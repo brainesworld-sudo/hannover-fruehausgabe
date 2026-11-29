@@ -96,7 +96,8 @@ button:disabled{opacity:.5;cursor:default}
     <div class="ctl"><button id="play" type="button">▶</button><input type="range" id="scrub" min="0" max="21" step="0.01" value="0"><span class="tm" id="tm">0,0 s</span></div>
     <div class="btns">
       <button class="pri" id="exp" type="button">Video exportieren</button>
-      <button id="png" type="button">Titelbild (PNG)</button>
+      <button id="png" type="button">Titelbild Tipp (PNG)</button>
+      <button id="png2" type="button">Titelbild Meter (PNG)</button>
     </div>
     <div class="bar"><i id="prog"></i></div>
     <div class="status" id="st"></div>
@@ -340,9 +341,9 @@ function drawRadar(t,alpha,scale){
 function header(t){
   const a=eo(t/0.5);
   c.textAlign='left';
-  font(500,34);c.fillStyle=col(CREAM,.95*a);const w=spaced('KONZERT-',90,262,5);
-  c.fillStyle=col(RED,a);spaced('RADAR',90+w+5,262,5);
-  font(400,26,'Barlow');c.fillStyle=col(CREAM,.55*a);c.fillText('Metal & Rock rund um Hannover · bis 300 km',90,302);
+  font(500,34);c.fillStyle=col(CREAM,.95*a);const w=spaced('KONZERT-',90,298,5);
+  c.fillStyle=col(RED,a);spaced('RADAR',90+w+5,298,5);
+  font(400,26,'Barlow');c.fillStyle=col(CREAM,.55*a);c.fillText('Metal & Rock rund um Hannover · bis 300 km',90,334);
 }
 
 function sceneScan(t){
@@ -413,15 +414,23 @@ function eqLevel(t,i,n){
   v=v*(0.62+0.38*beat)+0.18*half*sp;
   return clamp(v,0.06,1);
 }
+// Bandname auf der Hörtipp-Folie: einzeilig ab 118 px, sonst zweizeilig (96-130 px) statt winzig
+function listenTitle(){
+  const name=(S.band||'').toUpperCase(),MW=860;
+  for(let s=150;s>=118;s-=4){font(700,s);if(c.measureText(name).width<=MW)return {s,lines:[name],dy:0}}
+  for(let s=130;s>=96;s-=4){font(700,s);const l=wrap(name,MW);if(l.length<=2&&l.every(x=>c.measureText(x).width<=MW))return {s,lines:l,dy:(l.length-1)*Math.round(s*0.98)}}
+  const ft=fitLines(name,MW,96,60,700);return {s:ft.s,lines:ft.lines.slice(0,2),dy:(Math.min(ft.lines.length,2)-1)*Math.round(ft.s*0.98)};
+}
 function sceneListen(t){
   if(t<T_LISTEN-0.01||t>T_LISTEN_END+0.4)return;
   const k=t-T_LISTEN,a=eo(k/0.55)*(1-eo((t-T_LISTEN_END)/0.35));
   if(a<=0)return;
   c.save();c.globalAlpha=a;c.textAlign='center';
-  const X=540,PX=540,PY=1010,R0=210;
+  const bt=listenTitle();
+  const X=540,PX=540,PY=1010+bt.dy,R0=210;
   const up=(i,fn)=>{const p=eo((k-i*0.15)/0.55);if(p<=0)return;c.save();c.globalAlpha*=p;c.translate(0,(1-p)*36);fn();c.restore()};
   up(0,()=>{font(500,44);c.fillStyle=col(RED,1);spaced('JETZT REINHÖREN',X,452,8,'center')});
-  up(1,()=>{const bt=fitLines((S.band||'').toUpperCase(),860,150,84,700);font(700,bt.s);c.fillStyle=col(CREAM,1);
+  up(1,()=>{font(700,bt.s);c.fillStyle=col(CREAM,1);
     bt.lines.forEach((l,j)=>c.fillText(l,X,452+bt.s*1.02+18+j*bt.s*0.98))});
   // Kreis-Visualizer im Radar-Look
   const p=eo((k-0.25)/0.7);
@@ -457,7 +466,7 @@ function sceneListen(t){
     c.strokeStyle=col(CREAM,.6);c.beginPath();c.arc(PX,PY,R0+150,-Math.PI/2,-Math.PI/2+Math.PI*2*pr);c.stroke();
     c.restore();
   }
-  let y=1430;
+  let y=1430+bt.dy;
   if(S.hoer.trim()){up(3,()=>{font('italic 400',56,'Barlow');c.fillStyle=col(CREAM,.95);const ls=wrap('„'+S.hoer.trim()+'“',880).slice(0,2);ls.forEach((l,j)=>c.fillText(l,X,y+j*62))});y+=S.hoer.length>28?132:70}
   const dl=[dateLabel(S.date),S.club.trim()].filter(Boolean).join(' · ');
   if(dl)up(4,()=>{font(500,40);c.fillStyle=col(CREAM,.62);spaced('LIVE: '+dl.toUpperCase(),X,y,3,'center')});
@@ -642,7 +651,7 @@ $('exp').onclick=async()=>{
   if(sndOn()){try{status('Erzeuge Radar-Sound …');snd=await getSound();eac=new (window.AudioContext||window.webkitAudioContext)();await eac.resume()}catch(e){snd=null}}
   const mime=pickMime(!!snd);
   if(!mime||!cv.captureStream){status('Dieser Browser kann kein Video aufnehmen. Bitte Chrome am Rechner nutzen.','err');return}
-  busy=true;$('exp').disabled=$('png').disabled=true;
+  busy=true;$('exp').disabled=$('png').disabled=$('png2').disabled=true;
   status('Nehme auf … ('+D.toFixed(1).replace('.',',')+' s, bitte Tab offen lassen)');
   const stream=cv.captureStream(30);const chunks=[];let asrc=null;
   if(snd&&eac&&/opus|mp4a/.test(mime)){const dst=eac.createMediaStreamDestination();asrc=eac.createBufferSource();asrc.buffer=snd;asrc.connect(dst);dst.stream.getAudioTracks().forEach(tr=>stream.addTrack(tr))}
@@ -657,25 +666,29 @@ $('exp').onclick=async()=>{
   const blob=new Blob(chunks,{type:mime.split(';')[0]});
   $('prog').style.width='100%';
   const r=await save('tipp-des-tages-'+slug()+'.'+ext,blob);
-  busy=false;$('exp').disabled=$('png').disabled=false;setTimeout(()=>$('prog').style.width='0',800);
+  busy=false;$('exp').disabled=$('png').disabled=$('png2').disabled=false;setTimeout(()=>$('prog').style.width='0',800);
   if(r==='ok')status(ext==='mp4'?'Video gespeichert (MP4, '+(blob.size/1048576).toFixed(1).replace('.',',')+' MB).':'Video gespeichert als WebM. Für Instagram besser in Chrome am Rechner exportieren (dann MP4).','ok');
   else if(r==='declined')status('Speichern abgebrochen.');
   else status('Speichern hat nicht geklappt. Bitte noch einmal versuchen.','err');
   setT(cur);
 };
-$('png').onclick=async()=>{
-  if(busy)return;read();pause();const keep=cur;draw(6.6);
+// Titelbilder im Wechsel fürs Profilraster: Tipp-Karte (6,6 s) und Hörtipp-Meter (11,2 s)
+const TITEL={tipp:6.6,meter:T_LISTEN+2.2};
+function savePng(art){
+  if(busy)return;read();pause();const keep=cur;draw(TITEL[art]);
   cv.toBlob(async b=>{setT(keep);if(!b){status('Bild konnte nicht erzeugt werden.','err');return}
-    const r=await save('titelbild-'+slug()+'.png',b);
+    const r=await save('titelbild-'+art+'-'+slug()+'.png',b);
     status(r==='ok'?'Titelbild gespeichert.':r==='declined'?'Speichern abgebrochen.':'Speichern hat nicht geklappt.',r==='ok'?'ok':'');
   },'image/png');
-};
+}
+$('png').onclick=()=>savePng('tipp');
+$('png2').onclick=()=>savePng('meter');
 
 // ---------- start ----------
 load();read();
 const fontsReady=Promise.all(['700 100px Oswald','500 40px Oswald','400 40px Oswald','400 40px Barlow','italic 400 40px Barlow'].map(f=>document.fonts.load(f).catch(()=>{})));
 Promise.race([fontsReady,new Promise(r=>setTimeout(r,2500))]).then(()=>{setT(0);play()});
-window.__radar={D,draw,read,S:()=>S,pause,
+window.__radar={D,draw,read,TITEL,S:()=>S,pause,
   audioWav:async()=>{const b=await getSound(),u=wavBytes(b);let s2='';for(let i=0;i<u.length;i+=0x8000)s2+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(s2)},set:o=>{pause();F.forEach(k=>{if(o[k]!==undefined&&o[k]!==null)$(k).value=String(o[k])});if(o.cities!==undefined)$('optCities').checked=!!o.cities;read();draw(0);return S.g?{dist:Math.round(S.g.dist),dir:S.g.dir}:null}};
 })();
 </script>

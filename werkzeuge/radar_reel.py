@@ -2,7 +2,8 @@
 """Baut das Radar-Reel (1080x1920, MP4 mit Radar-Sound) und ein Titelbild zum Tipp des Tages.
 
 Aufruf:  python3 werkzeuge/radar_reel.py post.json reel_JJJJ-MM-TT.mp4
-         (legt zusätzlich reel_JJJJ-MM-TT_titel.png daneben)
+         (legt zusätzlich zwei Titelbilder daneben: reel_JJJJ-MM-TT_titel_tipp.png
+          und reel_JJJJ-MM-TT_titel_meter.png – im Profilraster abwechselnd verwenden)
 
 Nutzt dieselbe post.json wie insta_post.py, plus den Block "reel":
 {
@@ -24,7 +25,7 @@ Benötigt: python3-playwright mit Chromium, ffmpeg, npm (für die Schriften übe
 import base64, json, os, shutil, subprocess, sys, tempfile
 
 HIER = os.path.dirname(os.path.abspath(__file__))
-FPS, TITEL_T = 30, 6.6
+FPS = 30
 SCHRIFTEN = [  # (Familie, Stil, Gewicht, Paket, Datei)
     ("Oswald", "normal", 400, "oswald", "oswald-latin-400-normal.woff2"),
     ("Oswald", "normal", 500, "oswald", "oswald-latin-500-normal.woff2"),
@@ -64,7 +65,7 @@ def main():
         sys.exit(__doc__)
     d = json.load(open(sys.argv[1], encoding="utf-8"))
     ziel = os.path.abspath(sys.argv[2])
-    titel = os.path.splitext(ziel)[0] + "_titel.png"
+    basis = os.path.splitext(ziel)[0]
     html = open(os.path.join(HIER, "radar_reel.html"), encoding="utf-8").read()
     html = html.replace("</head>", schriften_css() + "</head>", 1)
     arbeit = tempfile.mkdtemp()
@@ -89,8 +90,11 @@ def main():
         for i in range(n + 1):
             url = pg.evaluate(f"(window.__radar.draw({i / FPS:.4f}), document.getElementById('cv').toDataURL('image/png'))")
             open(os.path.join(bilder, f"{i:04d}.png"), "wb").write(base64.b64decode(url.split(",", 1)[1]))
-        url = pg.evaluate(f"(window.__radar.draw({TITEL_T}), document.getElementById('cv').toDataURL('image/png'))")
-        open(titel, "wb").write(base64.b64decode(url.split(",", 1)[1]))
+        titel = []
+        for art, t in pg.evaluate("window.__radar.TITEL").items():
+            url = pg.evaluate(f"(window.__radar.draw({t:.4f}), document.getElementById('cv').toDataURL('image/png'))")
+            titel.append(f"{basis}_titel_{art}.png")
+            open(titel[-1], "wb").write(base64.b64decode(url.split(",", 1)[1]))
         ton = os.path.join(arbeit, "ton.wav")
         open(ton, "wb").write(base64.b64decode(pg.evaluate("window.__radar.audioWav()")))
         b.close()
@@ -103,7 +107,7 @@ def main():
                     "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest",
                     "-movflags", "+faststart", ziel], check=True)
     shutil.rmtree(arbeit, ignore_errors=True)
-    print(f"Reel: {ziel}  ({geo['dist']} km {geo['dir']} von Hannover)\nTitelbild: {titel}")
+    print(f"Reel: {ziel}  ({geo['dist']} km {geo['dir']} von Hannover)\nTitelbilder: {', '.join(titel)}")
 
 
 if __name__ == "__main__":
