@@ -1,0 +1,340 @@
+{
+  "stand": "Stand: Sonntag, 29. November (1. Advent), 3 Uhr",
+  "kurz": [
+    "<b>96 siegt in Osnabrück:</b> Joker <b>Mustapha Bundu</b> trifft in der 72. Minute zum <b>1:0</b>, die Roten klettern auf Platz sieben. Nächsten Samstag kommt Tabellenführer Hertha.",
+    "<b>BSW öffnet sich zur AfD:</b> Der Parteitag in Dresden erlaubt Landesverbänden Sachabsprachen mit allen Fraktionen, Koalitionen bleiben tabu. Mitgründer <b>Klaus Ernst</b> und rund 30 weitere treten aus.",
+    "<b>Kabayel bleibt Weltmeister:</b> Vor über <b>50.000 Fans</b> in Düsseldorf gibt Herausforderer Hysa in Runde 2 auf.",
+    "<b>Bundesliga-Samstag:</b> Paderborn zerlegt Schalke <b>8:1</b>, Bayern nach Kimmich-Rot nur 0:0 beim HSV, Union entlässt nach dem 1:2 in Mainz den Trainer.",
+    "<b>Wahlsonntag in Europa:</b> Spanien wählt ein neues Parlament, Umfragen sehen die konservative PP vorn. Die Schweiz stimmt über ein <b>Feuerwerksverbot</b> ab.",
+    "<b>Glatteis-Gefahr:</b> Heute bis <b>3 Grad</b>, ab dem Abend Regen auf gefrorenem Boden. Am kritischsten wird es in der Nacht zu Montag."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "hinweis": "Reddit (r/hannover) und die NDR-Regionalseite waren heute nicht erreichbar. Radio Hannover und die Polizeidirektion haben seit Freitagnachmittag nichts Neues veröffentlicht, deshalb ist das Ressort heute eher ein Wochenend-Service.",
+      "meldungen": [
+        {
+          "titel": "1. Advent mit Glatteis-Warnung",
+          "kurz": "Nach zwei Tagen Dauerfrost wird es heute milder, bis <b>3 Grad</b>. Ab dem Abend zieht Regen auf, und der kann auf dem noch gefrorenen Boden <b>sofort zu Eis</b> werden.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Der Deutsche Wetterdienst sieht die größte Gefahr in der Nacht zu Montag, wenn sich der Regen von Westen über Niedersachsen ausbreitet. Wer abends noch unterwegs ist oder früh zur Arbeit muss, sollte Zeit einplanen und Gehwege mit Vorsicht betreten.",
+            "Am Montag lassen die Niederschläge im Osten nach, örtlich bleibt es aber zunächst glatt. Danach bleibt es tagsüber im Plusbereich mit 5 bis 6 Grad, nachts weiter um den Gefrierpunkt."
+          ],
+          "einschaetzung": "DWD-Angaben über t-online, wetter.com mit derselben Glatteis-Warnung für Sonntagabend bis Montagmorgen.",
+          "quellen": [
+            {"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101548796/bis-zu-6-grad-frost-und-eisige-kaelte-in-hannover-wetterdienst-warnt.html"},
+            {"name": "wetter.com", "url": "https://www.wetter.com/wetter_aktuell/wettervorhersage/3_tagesvorhersage/deutschland/hannover/DE0004160.html"}
+          ]
+        },
+        {
+          "titel": "Advent mit Loriot im Georgengarten",
+          "kurz": "Das <b>Wilhelm-Busch-Museum</b> lädt heute von <b>11 bis 17 Uhr</b> zu „Weihnachten mit Loriot“ ein. Der Eintritt zum Programm und zu den Sammlungen ist frei.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Wilhelm-Busch-Museum", "suche": "Wilhelm Busch Museum Georgengarten Hannover"}],
+          "lang": [
+            "Ab 14 Uhr mischt sich die Improgruppe Improkokken unter die Besucher, der Jugendchor Badenstedt singt um 15 und 16 Uhr. Dazu gibt es einen Basar mit Arbeiten junger Designer, eine Vorlesestunde am Vormittag sowie Bratwurst und Punsch.",
+            "Wer die Sonderschau „Ach Was. 103 Jahre Loriot“ sehen will, zahlt heute fünf statt neun Euro. Die Ausstellung läuft noch bis Mitte März."
+          ],
+          "einschaetzung": "Programmangaben des Museums, berichtet von t-online.",
+          "quellen": [{"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101550704/mit-loriot-in-den-advent-hannover-feiert-ein-etwas-anderes-weihnachtsfest.html"}]
+        },
+        {
+          "titel": "Vahrenwalder Straße: Unfall-Spitzenreiter",
+          "kurz": "Eine Auswertung des Versicherers <b>Allianz Direct</b> sieht die Vahrenwalder Straße als <b>unfallreichste Straße Deutschlands</b>: 75 Unfälle mit Verletzten im Jahr 2025, gut ein Viertel mehr als im Vorjahr.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Vahrenwalder Straße", "suche": "Vahrenwalder Straße Hannover"}, {"name": "A2 bei Lehrte", "suche": "A2 Lehrte"}],
+          "lang": [
+            "Grundlage sind Daten der Bundesanstalt für Straßenwesen und des Unfallatlas. Auch Platz zwei und drei liegen in der Region: die A2 bei Lehrte mit 64 und die A7 bei der Wedemark mit 40 Unfällen.",
+            "Auf der Liste stehen außerdem Am Leineufer und die Schulenburger Landstraße. Wie die Versicherung „gefährlich“ genau gewichtet, etwa nach Verkehrsmenge, geht aus dem Bericht nicht hervor."
+          ],
+          "einschaetzung": "Zahlen aus amtlichen Quellen, das Ranking selbst ist aber eine Versicherer-Auswertung mit unklarer Methode.",
+          "quellen": [{"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101545856/gefaehrlichste-strasse-deutschlands-fuehrt-durch-hannover-unfallstudie.html"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Südschnellweg:</b> Zwischen Landwehrkreisel und Seelhorster Kreuz noch bis <b>Montag, 5 Uhr</b> gesperrt, auch die Auffahrt Hildesheimer Straße.",
+            "<b>Bahn:</b> Zwischen Hannover und Hamburg fallen bis Montag wegen Oberleitungsarbeiten viele Metronom-Züge aus, Fernzüge brauchen bis zu 40 Minuten länger.",
+            "<b>Davenstedt:</b> Zwei Unbekannte haben einen Paketzusteller mit Pfefferspray angegriffen und ein Paket erbeutet. Die Polizei sucht Zeugen.",
+            "<b>Misburg:</b> Bei einem Unfall an einer Ampel wurde ein Fußgänger verletzt. Wer Grün hatte, ist strittig, die Polizei bittet um Hinweise.",
+            "<b>TV Total:</b> Zwei Twitch-Streamer der Polizei Hannover zockten mit Sebastian Pufpaff GTA VI. Er hat versprochen, die Wache zu besuchen."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Landwehrkreisel", "suche": "Landwehrkreisel Hannover"}, {"name": "Davenstedt", "suche": "Davenstedt Hannover"}, {"name": "Misburg", "suche": "Misburg Hannover"}],
+          "einschaetzung": "Meldungen von Radio Hannover, der Polizeidirektion und t-online.",
+          "quellen": [
+            {"name": "Radio Hannover (Übersicht)", "url": "https://www.radio-hannover.de/aktuell/news"},
+            {"name": "Polizei Hannover (Davenstedt)", "url": "https://www.presseportal.de/blaulicht/pm/66841/6399557"},
+            {"name": "Polizei Hannover (Misburg)", "url": "https://www.presseportal.de/blaulicht/pm/66841/6399110"},
+            {"name": "t-online (TV Total)", "url": "https://hannover.t-online.de/region/hannover/id_101547514/-tv-total-polizei-hannover-zockt-mit-sebastian-pufpaff-gta-vi.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "BSW geht den „Magdeburger Weg“, Gründer gehen",
+          "kurz": "Rund 600 Delegierte lehnen in Dresden eine schärfere Abgrenzung zur AfD ab. Landesverbände dürfen künftig <b>Mehrheiten in der Sache</b> mit allen Fraktionen suchen. Koalitionen und Tolerierung bleiben ausgeschlossen.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Dresden", "suche": "Dresden"}],
+          "lang": [
+            "Hintergrund ist Sachsen-Anhalt: Dort hat das BSW mit der AfD bereits einen Ukraine-Antrag durchgebracht, der Landesverband will weiter mit ihr zusammenarbeiten. Der Vorstand um Sahra Wagenknecht setzte sich mit seinem Kompromiss durch, ein Antrag mehrerer Gründungsmitglieder fiel durch.",
+            "Die Folge: Mitgründer Klaus Ernst und die Berliner Co-Landesvorsitzende Josephine Thyrêt kündigen den Austritt an, insgesamt rund 30 Mitglieder. Grüne und Linke werfen dem BSW vor, sich vom demokratischen Lager verabschiedet zu haben."
+          ],
+          "einschaetzung": "Parteitagsbeschluss, von ZDF und Tagesspiegel übereinstimmend berichtet; das genaue Stimmergebnis ist nicht bekannt.",
+          "quellen": [
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/bsw-afd-sachsen-anhalt-100.html"},
+            {"name": "Tagesspiegel", "url": "https://www.tagesspiegel.de/politik/eklat-auf-dem-parteitag-bsw-lehnt-scharfere-abgrenzung-von-afd-ab--30-mitglieder-erklaren-austritt-16338881.html"}
+          ]
+        },
+        {
+          "titel": "Anschlagspläne auf Kölner Synagoge: Spur nach Iran",
+          "kurz": "Die Bundesanwaltschaft hat in <b>Köln und Heidelberg</b> zwei Verdächtige festnehmen lassen. Sie sollen zur pro-iranischen Gruppe <b>HAYI</b> gehören und Anschläge auf Synagogen vorbereitet haben.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Köln", "suche": "Köln"}, {"name": "Heidelberg", "suche": "Heidelberg"}],
+          "lang": [
+            "Die Festnahmen liefen bereits am Donnerstag. Die Pläne sollen auf Ende März zurückgehen, als Ziele gelten eine Synagoge in Köln und eine in einer weiteren europäischen Stadt. Fachleute sprechen von Staatsterrorismus und verweisen auf eine Serie von Brandanschlägen in Europa im Frühjahr.",
+            "Für Weihnachtsmärkte gibt es laut ZDF keinen Zusammenhang mit diesem Fall. Die Polizeigewerkschaft rät trotzdem zu Wachsamkeit, die Märkte gehören aber zu den am besten geschützten Veranstaltungen im Land."
+          ],
+          "einschaetzung": "Festnahmen gesichert, die Vorwürfe sind Ermittlungsstand und nicht gerichtlich geprüft.",
+          "quellen": [
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/terrorgefahr-iran-juden-weinachtsmaerkte-100.html"},
+            {"name": "taz", "url": "https://taz.de/Anschlagsplaene-auf-Synagoge/!6233519/"}
+          ]
+        },
+        {
+          "titel": "Rentenstreit: Jetzt meckert auch die Union",
+          "kurz": "Der Kompromiss zur <b>Rente nach 45 Jahren</b> ist kaum zwei Tage alt, schon kommt Kritik aus der Koalition selbst. Die Union stößt sich am Reformentwurf, Gewerkschaften hatten schon vorher protestiert.",
+          "bewertung": "plausibel",
+          "lang": [
+            "Nach den bekannt gewordenen Plänen sollen Zeiten mit Arbeitslosengeld, Krankengeld und Minijobs nicht mehr für die abschlagsfreie Frührente zählen, die Abschläge bei früherem Renteneintritt sollen steigen.",
+            "Welche Punkte die Union genau ändern will, geht aus dem ZDF-Ticker nicht hervor. Der Entwurf muss erst noch durchs Kabinett."
+          ],
+          "einschaetzung": "Nur Kurzmeldung im ZDF-Ticker, Details zur Unionskritik fehlen noch.",
+          "quellen": [{"name": "ZDFheute Ticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Isenbüttel (Kreis Gifhorn):</b> Bei einem Wohnhausbrand ist ein fünfjähriges Kind gestorben, fünf Menschen wurden leicht verletzt.",
+            "<b>Dresden:</b> Nach dem Spiel gegen St. Pauli umstellte die Polizei rund 450 mutmaßliche Dynamo-Ultras. Gegen 87 wird wegen Bildung einer kriminellen Vereinigung ermittelt.",
+            "<b>„Mein Schiff 3“:</b> Nach der Kollision mit zwei Containerschiffen im Oktober sticht das Kreuzfahrtschiff wieder in See, einige Sicherheitsarbeiten sind noch offen.",
+            "<b>Wohnen:</b> Bauministerin Hubertz verteidigt höhere Hürden für die Vergesellschaftung von Wohnraum.",
+            "<b>Tesla Grünheide:</b> Werkschef Thierig rechnet damit, dass Europa erweiterte Fahrassistenten bald freigibt."
+          ],
+          "bewertung": "plausibel",
+          "orte": [{"name": "Isenbüttel", "suche": "Isenbüttel"}],
+          "einschaetzung": "Kurzmeldungen aus dem ZDF-Ticker.",
+          "quellen": [{"name": "ZDFheute Ticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Spanien wählt, Sánchez droht die Abwahl",
+          "kurz": "Heute wird in Spanien vorgezogen ein neues Parlament gewählt. Die konservative <b>PP</b> gilt als Favorit, eine Mehrheit zusammen mit der rechtsextremen <b>Vox</b> erscheint möglich.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Madrid", "suche": "Madrid"}],
+          "lang": [
+            "Der Weg zur Neuwahl führte über den Streit um Mieterschutz und Wohnkosten, monatelange Proteste und Korruptionsvorwürfe. Käme Vox in die Regierung, säße erstmals seit dem Ende der Franco-Diktatur die extreme Rechte am Kabinettstisch.",
+            "Belastbare aktuelle Zahlen gibt es kaum: In den letzten Tagen vor der Wahl dürfen in Spanien keine Umfragen veröffentlicht werden. Erste Hochrechnungen kommen am Abend nach Schließung der Wahllokale."
+          ],
+          "einschaetzung": "Ausgangslage von ZDF und SRF übereinstimmend; der Ausgang ist offen.",
+          "quellen": [
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/ausland/spanien-parlamentswahl-sanchez-feijoo-extreme-rechte-100.html"},
+            {"name": "SRF", "url": "https://www.srf.ch/news/international/spanien-vor-der-wahl-steht-die-aera-sanchez-vor-dem-ende"}
+          ]
+        },
+        {
+          "titel": "Schweiz: Ein Volk stimmt über Böller ab",
+          "kurz": "Die Eidgenossen entscheiden heute über die <b>Feuerwerksinitiative</b>: Laute Böller und Raketen sollen für Privatleute weitgehend verboten werden. Außerdem auf dem Zettel: <b>0,4 Prozentpunkte mehr Mehrwertsteuer</b> für die 13. AHV-Rente.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Bern", "suche": "Bundeshaus Bern"}],
+          "lang": [
+            "Leises Feuerwerk bliebe erlaubt, Kantone könnten Ausnahmen für große Veranstaltungen genehmigen. Gegner sehen darin einen weiteren Eingriff in persönliche Freiheiten. Umfragen zeigten zuletzt Zustimmung, die laut SRF aber geschrumpft ist.",
+            "Zwei weitere Vorlagen: eine Initiative gegen die steuerliche Benachteiligung von Ehepaaren und gelockerte Regeln für Waffenexporte an Partnerstaaten. Gegen die Exportlockerung wurde das Referendum ergriffen."
+          ],
+          "einschaetzung": "Vorlagen laut SRF-Übersicht; Ergebnis kommt heute Nachmittag.",
+          "quellen": [
+            {"name": "SRF (Übersicht)", "url": "https://www.srf.ch/news/schweiz/abstimmungen-und-wahlen-darueber-wird-am-29-november-entschieden"},
+            {"name": "SRF (Umfrage)", "url": "https://www.srf.ch/news/zweite-srg-umfrage-feuerwerksinitiative-ja-anteil-schrumpft-erfolgschancen-nicht"}
+          ]
+        },
+        {
+          "titel": "Israel: Raam-Chef nennt Hamas Terrororganisation",
+          "kurz": "<b>Mansur Abbas</b>, Vorsitzender der arabischen Partei Raam, erfüllt damit eine Bedingung von <b>Gadi Eisenkot</b>. Der Weg für eine Regierung ohne Netanjahu wird breiter.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Knesset", "suche": "Knesset Jerusalem"}],
+          "lang": [
+            "Abbas sagt, seine Haltung sei immer klar gewesen, und fürchtet nach eigenen Worten nun um sein Leben. Netanjahu wirft ihm Täuschung vor und bietet Eisenkot parallel an, in einer Einheitsregierung zuerst den rotierenden Vorsitz zu übernehmen.",
+            "Eisenkot will den Ministerpräsidenten heute treffen. Vor dem Haus von Naftali Bennett demonstrierten Menschen gegen ein Bündnis mit dem Likud."
+          ],
+          "einschaetzung": "Times of Israel, Haaretz und ZDF-Ticker übereinstimmend.",
+          "quellen": [
+            {"name": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog-november-28-2026/"},
+            {"name": "ZDFheute Ticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Ukraine:</b> Selenskyj verbietet per Dekret Medienberichte über Schäden an kritischer Infrastruktur. In Kiew starb bei russischen Angriffen eine Frau, vier Menschen wurden verletzt.",
+            "<b>Frankreich:</b> Am siebten Samstag in Folge Proteste mit Zehntausenden, in Paris laut Polizei 12.500.",
+            "<b>Los Angeles:</b> Ein Erdbeben der Stärke 5,0 – zunächst keine Berichte über Verletzte.",
+            "<b>Albanien:</b> In Tirana Straßenschlachten bei Protesten gegen Regierungschef Rama.",
+            "<b>Kanaren:</b> Bei einem Bootsunglück auf der Migrationsroute starben mindestens 14 Menschen."
+          ],
+          "bewertung": "plausibel",
+          "orte": [{"name": "Kiew", "suche": "Kyiv"}, {"name": "Tirana", "suche": "Tirana"}],
+          "einschaetzung": "Meldungen aus dem ZDF-Ticker, Ukraine-Dekret zusätzlich von den Salzburger Nachrichten belegt.",
+          "quellen": [
+            {"name": "ZDFheute Ticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Salzburger Nachrichten", "url": "https://www.sn.at/politik/weltpolitik/kiew-meldet-angriffe-und-opfer-selenskyj-weitet-zensur-aus-art-686647"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "meldungen": [
+        {
+          "titel": "Bundu sticht: 96 gewinnt an der Bremer Brücke",
+          "kurz": "Nach torloser erster Hälfte trifft der eingewechselte <b>Mustapha Bundu</b> in der <b>72. Minute</b> nach Vorlage von Kolja Oudenne. Mit dem 1:0 springt 96 auf <b>Platz sieben</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Stadion an der Bremer Brücke", "suche": "Stadion an der Bremer Brücke Osnabrück"}],
+          "lang": [
+            "Es ist der erste Auswärtssieg unter Trainer Sandro Wagner, und sein Wechsel hat ihn entschieden. Seit dem verlorenen Derby in Braunschweig ist 96 nun vier Spiele ungeschlagen und holte zehn Punkte.",
+            "Nach oben ist trotzdem Luft: Spitzenreiter Hertha zieht einsam seine Kreise und kommt am <b>Samstag um 20:30 Uhr</b> nach Hannover."
+          ],
+          "einschaetzung": "Ergebnis, Torschütze und Minute von Sportschau und sport.de übereinstimmend.",
+          "quellen": [
+            {"name": "Sportschau (NDR)", "url": "https://www.sportschau.de/regional/ndr/Zweite-Liga-VfL-Osnabrueck-Hannover-96,nordduell-360.html"},
+            {"name": "sport.de (Ticker)", "url": "https://www.sport.de/fussball/deutschland-2-bundesliga/ma12195106/vfl-osnabrueck_hannover-96/liveticker/"},
+            {"name": "hessenschau (Spielplan)", "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~team_id-14.html"}
+          ]
+        },
+        {
+          "titel": "8:1 – Paderborn schickt Schalke in die Krise",
+          "kurz": "Aufsteiger Paderborn feiert den höchsten Bundesliga-Sieg der Vereinsgeschichte, <b>Stefano Marino</b> trifft dreimal. Schalke steht mit 7 Punkten aus 11 Spielen auf einem Abstiegsplatz.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Home Deluxe Arena", "suche": "Home Deluxe Arena Paderborn"}],
+          "lang": [
+            "Sechs verschiedene Paderborner trafen, Schalke gelang nur der zwischenzeitliche Ehrentreffer. Trainer Miron Muslić nahm Aufstellung und Matchplan auf seine Kappe und sagte, er schäme sich als Cheftrainer.",
+            "Und es wird nicht leichter: Als Nächstes wartet das Revierderby gegen Dortmund."
+          ],
+          "einschaetzung": "Sportschau und bundesliga.com übereinstimmend; bei der Minute von Marinos zweitem Tor weichen die Angaben um eine Minute ab.",
+          "quellen": [
+            {"name": "Sportschau (WDR)", "url": "https://www.sportschau.de/regional/wdr/wdr-schalke-desastroes-acht-gegentore-in-paderborn-100.html"},
+            {"name": "bundesliga.com", "url": "https://www.bundesliga.com/en/bundesliga/news/paderborn-make-statement-records-tumble-schalke-marino-40194"}
+          ]
+        },
+        {
+          "titel": "Kabayel bleibt Champion – Hysa gibt nach zwei Runden auf",
+          "kurz": "Vor mehr als <b>50.000 Zuschauern</b> in der Merkur Spiel-Arena warf Hysas Ecke nach der <b>zweiten Runde</b> das Handtuch. Kabayel verteidigt seinen WBC-Titel und bleibt <b>ungeschlagen</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Merkur Spiel-Arena", "suche": "Merkur Spiel-Arena Düsseldorf"}],
+          "lang": [
+            "Der Albaner schien sich am Arm oder an der Schulter verletzt zu haben und signalisierte in der Pause, dass er nicht weitermachen kann. Der Ringrichter zögerte kurz, nahm die Aufgabe dann an. Ein großer Boxabend wurde so zur kurzen Angelegenheit.",
+            "Für Kabayel geht der Blick nun auf 2027 und einen möglichen Vereinigungskampf um weitere Gürtel. Einen Gegner nennt noch niemand."
+          ],
+          "einschaetzung": "Ausgang von Boxing News, Spox und Yahoo Sports übereinstimmend berichtet.",
+          "quellen": [
+            {"name": "Boxing News", "url": "https://boxingnews.com/news/kabayel-stops-hysa-wbc-heavyweight-title"},
+            {"name": "Spox", "url": "https://www.spox.com/boxen/listen/boxen-live-agit-kabayel-vs-nelson-hysa-heute-im-liveticker/blt58be1db65d95e5f1"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>HSV – Bayern 0:0:</b> Kimmich sah vor der Pause Rot, weil er einen Gegenspieler an den Haaren zu Boden zog. Bayern ist seit drei Ligaspielen sieglos.",
+            "<b>Union:</b> Nach dem 1:2 in Mainz (Siegtor in der Nachspielzeit) trennt sich der Klub von Trainer <b>Mauro Lustrinelli</b>. Stuttgart und Frankfurt spielten unentschieden.",
+            "<b>Heute:</b> <b>15:30 Uhr</b> Freiburg – Leipzig, <b>19:30 Uhr</b> Dortmund – Leverkusen. Der BVB kann seine Tabellenführung ausbauen.",
+            "<b>Formel 1:</b> <b>George Russell</b> startet in Katar vor Weltmeister Kimi Antonelli von der Pole, Hülkenberg nur 16. Rennen um <b>17 Uhr</b>.",
+            "<b>Indians:</b> Heute um <b>18 Uhr</b> bei den Icefighters Leipzig. <b>Recken:</b> Montag, <b>19 Uhr</b>, bei den Füchsen Berlin."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Volksparkstadion", "suche": "Volksparkstadion Hamburg"}, {"name": "Lusail International Circuit", "suche": "Lusail International Circuit"}],
+          "einschaetzung": "Ergebnisse von ZDF und Sportschau, F1-Startplätze von formula1.com, Termine von den Vereinen.",
+          "quellen": [
+            {"name": "ZDFheute (HSV – Bayern)", "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-hamburger-sv-fc-bayern-muenchen-26-27-tore-ergebnis-kimmich-rot-100.html"},
+            {"name": "ZDFheute Ticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Formula 1", "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi"},
+            {"name": "Hannover Indians", "url": "https://www.hannover-indians.de/"},
+            {"name": "Die Recken", "url": "https://www.die-recken.de/spielplan/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "heise.de lässt keinen automatischen Abruf zu, Reddit war blockiert. Der Trends-Feed ist heute von Wrestling, TV und Hamburg geprägt.",
+      "trends": [
+        {"begriff": "triple h", "volumen": "10.000+", "anlass": "Trauer um Bronson Reed"},
+        {"begriff": "journal deluxe", "volumen": "2.000+", "anlass": "Eklat mit Ulf Poschardt"},
+        {"begriff": "rahlstedt", "volumen": "500+", "anlass": "Berichte über Schüsse in Hamburg"},
+        {"begriff": "hornets – nets", "volumen": "500+", "anlass": "NBA am Samstag"},
+        {"begriff": "ritus", "volumen": "200+", "anlass": "ARD-Mysteryserie"},
+        {"begriff": "lebensmittelwarnung.de", "volumen": "200+", "anlass": "Marshmallow-Rückruf"},
+        {"begriff": "jamie lee curtis", "volumen": "200+", "anlass": "68. Geburtstag"},
+        {"begriff": "rey mysterio", "volumen": "200+", "anlass": "Survivor Series"}
+      ],
+      "meldungen": [
+        {
+          "titel": "„Nö“: Poschardt bei Florian Schroeder",
+          "kurz": "In der dritten Folge der ZDF-Satire <b>„Journal deluxe“</b> lässt Gastgeber Schroeder den Welt-Herausgeber <b>Ulf Poschardt</b> auflaufen. Der antwortet einsilbig und beschwert sich danach auf X.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Schroeder sprach Poschardt auf seinen Rauswurf beim SZ-Magazin im Jahr 2000 an und später auf einen Text über einen angeblichen Austausch der Wählerschaft, den er als Verschwörungserzählung einordnete. Poschardt widersprach und wollte zwischendurch lieber über Fußball reden.",
+            "Hinterher schrieb er, die Sendung habe ihn als Nazi darstellen wollen. Die Folge ist in der ZDF-Mediathek abrufbar und spaltet das Netz: Die einen feiern die Konfrontation, die anderen sehen eine Vorführung."
+          ],
+          "einschaetzung": "Sendungsinhalt laut Tagesspiegel, Video in der ZDF-Mediathek nachprüfbar.",
+          "quellen": [
+            {"name": "Tagesspiegel", "url": "https://www.tagesspiegel.de/kultur/ulf-poschardt-bei-florian-schroeder-was-fur-eine-shitshow-16334056.html"},
+            {"name": "ZDF Mediathek", "url": "https://www.zdf.de/video/shows/journal-deluxe-100/journal-deluxe-110"}
+          ]
+        },
+        {
+          "titel": "„Ritus“: Bleibtreu ermittelt im Mystery-Dorf",
+          "kurz": "Die neue ARD-Serie mit <b>Moritz Bleibtreu</b> läuft seit Freitag in der Mediathek. Sechs Folgen über ein seit 18 Jahren vermisstes Mädchen, das tot und <b>scheinbar nicht gealtert</b> gefunden wird.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Kommissar Berger ermittelt gemeinsam mit dem Vater des Opfers, bald gibt es weitere Tote. Die Spur führt zu einem Ritual, das sich alle 18 Jahre wiederholt, und Berger zweifelt zunehmend an seiner eigenen Wahrnehmung.",
+            "Das Erste zeigte alle Folgen am Freitag und Samstag spät nachts. Manche Kritiker vergleichen die Serie bereits mit „True Detective“."
+          ],
+          "einschaetzung": "Sendetermine und Inhalt laut TV Movie.",
+          "quellen": [{"name": "TV Movie", "url": "https://www.tvmovie.de/news/ritus-als-deutsches-true-detective-neue-ard-serie-sorgt-fuer-begeisterung-162136"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Bronson Reed:</b> Der Tod des WWE-Stars treibt weiter die Suchen, diesmal über den Namen von WWE-Chef Triple H.",
+            "<b>Marshmallows:</b> Der Rückruf der „Rainbow Swirls“ von <b>ahead</b> wegen Salmonellen stammt schon vom 12. November, wird aber gerade wieder viel gesucht. Betroffene Packungen nicht essen.",
+            "<b>Rahlstedt:</b> Viele Suchen nach Berichten über Schüsse in dem Hamburger Stadtteil. Einen gesicherten aktuellen Stand haben wir nicht gefunden, deshalb keine Details."
+          ],
+          "bewertung": "vorsicht",
+          "einschaetzung": "Rückruf belegt, zu Rahlstedt bewusst nur der Hinweis auf den Trend.",
+          "quellen": [
+            {"name": "Ruhr Nachrichten (Rückruf)", "url": "https://www.ruhrnachrichten.de/service/ahead-rueckrufaktion-marshmallows-rainbow-swirls-gefahr-salmonellen-suessigkeiten-sweets-w1273981-2002299218/"},
+            {"name": "Google Trends", "url": "https://trends.google.com/trending?geo=DE"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Tabelle 2. Liga:</b> Die Sportschau-Tabelle zeigte in der Nacht noch den alten Stand mit 96 auf Platz neun. Laut Spielbericht ist 96 nach dem Sieg <b>Siebter</b>.",
+    "<b>Kabayel-Bilanz:</b> Boxing News nennt nach dem Kampf 28 Siege, eine Infobox derselben Seite noch 27. Richtig ist: ein Sieg mehr als vor dem Kampf, weiter ungeschlagen.",
+    "<b>Spanien:</b> In den letzten Tagen vor der Wahl dürfen in Spanien keine Umfragen veröffentlicht werden. Zahlen, die jetzt als „Geheimumfrage“ kursieren, sind nicht überprüfbar.",
+    "<b>Rahlstedt:</b> Ältere und neue Berichte über Schüsse in Hamburg-Rahlstedt vermischen sich gerade in den Suchergebnissen. Vor dem Teilen aufs Datum achten."
+  ],
+  "woche": [
+    {"wann": "So 29. Nov", "titel": "1. Advent, abends Glatteis", "text": "Stark bewölkt, <b>-1 bis 3 Grad</b>, ab dem Abend Regen mit <b>Glatteisgefahr</b>. Südschnellweg weiter gesperrt. <b>11–17 Uhr:</b> Loriot-Advent im Wilhelm-Busch-Museum. <b>15:30 Uhr:</b> Freiburg – Leipzig, <b>17 Uhr:</b> Formel 1 in Katar, <b>18 Uhr:</b> Indians in Leipzig, <b>19:30 Uhr:</b> Dortmund – Leverkusen. Abends Wahlergebnisse aus Spanien und der Schweiz."},
+    {"wann": "Mo 30. Nov", "titel": "Glatter Start, dann milder", "text": "Früh örtlich <b>spiegelglatt</b>, danach teils sonnig bei bis zu <b>6 Grad</b>. Südschnellweg ab <b>5 Uhr</b> wieder frei, Metronom Richtung Hamburg wieder planmäßig. <b>19 Uhr:</b> Füchse Berlin – Recken."},
+    {"wann": "Di 1. bis Sa 5. Dez", "titel": "Grau, mild, 96 gegen Hertha", "text": "Di <b>1 bis 6 Grad</b> und trocken, Mi mit kräftigerem Regen, nachts weiter Frost möglich, ab Samstag freundlicher. Mitte der Woche möglicherweise Spotify Wrapped. <b>Fr 20:30 Uhr:</b> Bayern – Paderborn. <b>Sa 5. Dez, 20:30 Uhr:</b> Hannover 96 – Hertha BSC. Formel-1-Finale in Abu Dhabi am Wochenende."}
+  ]
+}
