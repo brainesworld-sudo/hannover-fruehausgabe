@@ -4,139 +4,127 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Konzert-Radar – Metal & Rock rund um Hannover</title>
-<meta name="description" content="Das tägliche Konzert-Radar: neue Metal-, Rock- und Punk-Termine in Hannover und bis 300 km Umkreis, mit Hörtipps und 14-Tage-Kalender.">
+<meta name="description" content="Das tägliche Konzert-Radar für Metal, Rock und Punk in Hannover und bis zu 300 km Umkreis – mit neuen Tourdaten, Vorverkaufsstarts und Kalender.">
 <link rel="canonical" href="https://fruehausgabe.hilmerjahnke.de/konzerte/">
 <style>
-:root{--bg:#f7f3ec;--paper:#fffdf9;--ink:#1f1c19;--muted:#6d655c;--line:#e4dccf;--red:#9b1c1c;--teal:#0f6b6b;--ochre:#a86b12;--violet:#6a3d9a;--green:#2f7a45;--warn:#b4441c;--start:#24577a}
-:root[data-theme="dark"]{--bg:#171513;--paper:#211e1b;--ink:#eee8df;--muted:#a69d92;--line:#3a3530;--red:#e0625f;--teal:#4fb7b2;--ochre:#e0a64b;--violet:#b48ae6;--green:#6cc88a;--warn:#f08a5d;--start:#73b3dd}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#171513;--paper:#211e1b;--ink:#eee8df;--muted:#a69d92;--line:#3a3530;--red:#e0625f;--teal:#4fb7b2;--ochre:#e0a64b;--violet:#b48ae6;--green:#6cc88a;--warn:#f08a5d;--start:#73b3dd}}
+:root{--bg:#f7f3ec;--paper:#fffdf8;--ink:#221d18;--muted:#6f655a;--line:#e4dccf;--red:#9b1c1c;--petrol:#0f6b6f;--ocker:#a8730f;--violet:#6a3fa0;--green:#2f7a3e;--warn:#b5361f;--blue:#2b5c8a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17140f;--paper:#221e18;--ink:#efe8dc;--muted:#a89d8e;--line:#3a332a;--red:#e06a5f;--petrol:#4fb7ba;--ocker:#e0a93f;--violet:#b48ee6;--green:#6cc27c;--warn:#f07a5f;--blue:#7fb0e0}}
+:root[data-theme="dark"]{--bg:#17140f;--paper:#221e18;--ink:#efe8dc;--muted:#a89d8e;--line:#3a332a;--red:#e06a5f;--petrol:#4fb7ba;--ocker:#e0a93f;--violet:#b48ee6;--green:#6cc27c;--warn:#f07a5f;--blue:#7fb0e0}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Iowan Old Style","Palatino Linotype",Georgia,serif;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Iowan Old Style","Palatino Linotype",Georgia,serif}
 .wrap{max-width:980px;margin:0 auto;padding:28px 16px 40px}
-a{color:inherit}
-header h1{font:800 40px/1.05 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.02em;margin:0}
-.eyebrow{font:700 12px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.14em;color:var(--red);margin:0 0 6px}
-.date{font:600 14px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted);margin:8px 0 2px}
-.jump{font:700 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--green);text-decoration:none}
-.jump:hover{text-decoration:underline}
-.box{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:22px 0}
-.box h2{font:800 15px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px}
-.core{border-top:5px solid var(--red)}
-.core ul{margin:0;padding-left:20px}.core li{margin:5px 0}
-section{margin:34px 0 0}
+header{border-bottom:3px double var(--line);padding-bottom:14px;margin-bottom:22px}
+.eyebrow,.lbl{font:700 11.5px "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:44px;line-height:1.05;margin:6px 0 6px;letter-spacing:-.01em}
+.date{font:600 14px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
+.date a,.jump{color:var(--green);font-weight:700;text-decoration:none}
+a{color:var(--c,var(--blue))}
+section{margin:30px 0}
 .sec{display:flex;align-items:center;gap:10px;margin-bottom:12px}
-.sec h2{font:800 22px "Helvetica Neue",Helvetica,Arial,sans-serif;margin:0;letter-spacing:-.01em}
-.pill{background:var(--c);color:#fff;font:800 11px "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.08em;border-radius:999px;padding:4px 10px}
-.s-new{--c:var(--red)}.s-fest{--c:var(--teal)}.s-rem{--c:var(--ochre)}.s-tip{--c:var(--violet)}
+.pill{font:800 11px "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.1em;color:#fff;background:var(--c);border-radius:999px;padding:4px 10px}
+h2{font-size:24px;margin:0}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .card{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:14px 16px}
-.card h3{font:800 18px/1.25 "Helvetica Neue",Helvetica,Arial,sans-serif;margin:0 0 4px}
-.meta{font:600 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted);margin:0 0 8px}
+.card h3{margin:2px 0 4px;font-size:20px;line-height:1.2}
+.meta{font:600 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted);margin-bottom:6px}
 .card p{margin:6px 0}
-.chip{display:inline-block;font:800 10.5px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;border-radius:6px;padding:2px 7px;margin-bottom:6px;border:1px solid var(--c);color:var(--c)}
-.chip.vv{border-color:var(--start);color:var(--start)}.chip.fa{border-color:var(--warn);color:var(--warn)}.chip.off{border-color:var(--muted);color:var(--muted)}
+.chip{display:inline-block;font:700 10.5px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;border-radius:5px;padding:2px 7px;margin-bottom:4px;color:var(--c);border:1px solid currentColor}
 details{margin-top:8px}
 summary{cursor:pointer;font:700 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--c)}
 details p{font-size:15.5px}
 .src{font:12.5px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
-.src a{color:var(--c)}
 .sp{font:700 12px "Helvetica Neue",Helvetica,Arial,sans-serif;color:#1a8f4a;text-decoration:none;white-space:nowrap}.sp:hover{text-decoration:underline}
 .bl{font:12.5px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}.bl a{color:var(--c);font-weight:700;text-decoration:none}.bl a:hover{text-decoration:underline}
-.tip{border-left:5px solid var(--violet)}.tip h2{color:var(--violet)}.tip{--c:var(--violet)}
-.warn{border-left:5px solid var(--warn)}.warn h2{color:var(--warn)}.warn ul{margin:0;padding-left:20px}.warn li{margin:5px 0}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.box ul{margin:6px 0 0;padding-left:20px}.box li{margin:5px 0}
+.core{--c:var(--red);border-top:5px solid var(--c)}
+.s-new{--c:var(--red)}.s-fest{--c:var(--petrol)}.s-rem{--c:var(--ocker)}.s-tip{--c:var(--violet)}.s-warn{--c:var(--warn)}
+.tip{border:2px solid var(--violet)}
+.warnbox{border-left:5px solid var(--warn)}
 .s-cal{--c:var(--green)}.cal{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:6px 16px}.day{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:9px 0;border-top:1px solid var(--line)}.day:first-child{border-top:0}.dh{font:800 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--c)}.dh span{display:block;font-weight:600;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em}.day ul{margin:0;padding:0;list-style:none}.day li{margin:2px 0;font-size:15.5px}.tag{font:700 10.5px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--warn);border:1px solid currentColor;border-radius:5px;padding:0 5px;margin-left:4px;white-space:nowrap}.cal details{border-top:1px solid var(--line);padding:6px 0}
-footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font:13px/1.6 "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
+footer{border-top:3px double var(--line);margin-top:34px;padding-top:14px;font:13.5px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
 footer a{color:var(--ink)}
-@media(max-width:640px){.grid{grid-template-columns:1fr}.day{grid-template-columns:1fr;gap:2px}header h1{font-size:32px}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:36px}.day{grid-template-columns:1fr;gap:2px}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-<p class="eyebrow">Metal · Rock · Punk rund um Hannover</p>
+<div class="eyebrow">Metal · Rock · Punk · Hannover &amp; 300 km Umkreis</div>
 <h1>Konzert-Radar</h1>
-<p class="date">Mittwoch, 2. Dezember 2026 · Stand: 03:40 Uhr</p>
-<a class="jump" href="#kalender">→ Kalender der nächsten 14 Tage</a>
+<div class="date">Donnerstag, 3. Dezember 2026 · Stand: 03:43 Uhr</div>
+<div class="date"><a href="#kalender">→ Kalender der nächsten 14 Tage</a></div>
 </header>
 
 <div class="box core">
-<h2>Das Wichtigste in 60 Sekunden</h2>
+<div class="lbl" style="color:var(--red)">Das Wichtigste in 60 Sekunden</div>
 <ul>
-<li><b>Evanescence kommen nach Hannover:</b> Am <b>8. Juni 2027</b> spielen sie in der ZAG Arena, das ist eine von nur zwei eigenen Deutschland-Shows. Der Vorverkauf startet am <b>Freitag, 4.12., um 10 Uhr</b>.</li>
-<li>Ebenfalls am Freitag um 10 Uhr starten die Tickets für <b>The Smashing Pumpkins</b>. Sie spielen „Mellon Collie“ am 12.6.2027 in der Barclays Arena Hamburg.</li>
-<li>Beim <b>Reload Festival 2027</b> in Sulingen ist <b>Kreator</b> der dritte Headliner, neben Electric Callboy und Heaven Shall Burn. Über 15.000 Tickets sind schon verkauft.</li>
-<li><b>Deep Purple</b> holen ihre abgesagten Shows nach: Hamburg bleibt am 9.2., <b>Leipzig ist jetzt am 18.6.2027</b>. Gekaufte Tickets bleiben gültig.</li>
-<li><b>Bon Jovi</b> spielen am 8.6.2027 in Düsseldorf. Die Presales laufen <b>ab heute, 10 Uhr</b>.</li>
+<li><b>Wargasm kommen 2027 mit neuem Album:</b> Hamburg MS Stubnitz am 2.4. – Artist-Presale heute 11 Uhr, Eventim-Presale morgen 11 Uhr, freier Verkauf Montag.</li>
+<li><b>Morgen ab 10 Uhr Vorverkauf</b> für Evanescence (ZAG Arena Hannover, 8.6.27) und The Smashing Pumpkins (Hamburg, 12.6.27).</li>
+<li><b>PISS</b>, die meistdiskutierte Noisepunk-Band aus Vancouver, spielt erstmals in Deutschland – Hamburg am 27.2.27.</li>
+<li><b>Reconstruction Tour</b> mit Pennywise und Descendents: einziger Norddeutschland-naher Stopp ist Oberhausen am 15.5.27.</li>
+<li>Wochenende: <b>Hiraes</b> (Osnabrück, mit Hannover-Bezug) beenden ihre Nightflight-Tour am Sonntag im Turock Essen.</li>
+<li><b>Smoke Blow</b> am 11.12. in der Faust ist ausverkauft – Vorsicht bei Tickets aus Kleinanzeigen.</li>
 </ul>
 </div>
 
 <section class="s-new">
 <div class="sec"><span class="pill">NEU</span><h2>Neu entdeckt</h2></div>
+<p class="src" style="margin-top:-4px">Ehrlich gesagt: ein ruhiger Ankündigungstag. Vier neue Einträge, dafür mit Substanz.</p>
 <div class="grid">
 
 <article class="card">
 <span class="chip">Bestätigt</span>
-<h3>Blacktoothed + Plume, FYVR</h3>
-<p class="meta">Sa 16.1.2027 · Bahnhof Pauli, Hamburg · ca. 155 km · 19 Uhr</p>
-<p>Eine Release-Show einen Tag nach dem Album: Das neue Werk <b>„Feral Bloom“ erscheint am 15. Januar</b>. Die Band verspricht ihr bisher härtestes Material.</p>
-<p><strong>Hörtipp:</strong> „ADRENALINE“ <a class="sp" href="https://open.spotify.com/search/Blacktoothed%20ADRENALINE" target="_blank" rel="noopener">▶ Spotify</a> – die erste Single aus „Feral Bloom“, mit Breakdowns und Doppelgesang</p>
+<h3>Hiraes</h3>
+<div class="meta">So 6.12.2026 · Turock, Essen · ca. 250 km · ab 31,30 € · Beginn 18 Uhr</div>
+<p>Melodic Death Metal aus Osnabrück mit Ex-Mitgliedern von Dawn of Disease und <b>Sängerin Britta Görtz</b> – der Sonntagstermin in Essen ist der Ausklang der <b>Nightflight Tour 2026</b>.</p>
+<p><strong>Hörtipp:</strong> „Dormant“ (Album) <a class="sp" href="https://open.spotify.com/search/Hiraes%20Dormant" target="_blank" rel="noopener">▶ Spotify</a> – Skandinavische Schwermut, aber mit Druck nach vorn.</p>
+<p class="bl"><a href="https://label.napalmrecords.com/hiraes" target="_blank" rel="noopener">Website (Label)</a></p>
 <details><summary>Mehr über die Band</summary>
-<p>MoreCore beschreibt Blacktoothed als Rockband aus Leipzig. Ihr Sound verbindet moderne Rock-Rhythmen mit großen Pop-Refrains und Gitarrensoli im Stil der 80er. Hendrik Rathgeber singt die harten Parts, Mathilde Keitel die melodischen.</p>
-<p>Laut Ankündigung wird „Feral Bloom“ lauter, roher und emotionaler als die bisherigen Platten. Die Release-Shows finden außerdem in Leipzig (15.1.) und Berlin (17.1.) statt. Köln ist abgesagt.</p>
-<p class="src">Quellen: <a href="https://www.morecore.de/live/blacktoothed-feral-bloom-record-release-shows-konzerte" target="_blank" rel="noopener">MoreCore</a> · <a href="https://www.holdtight.co/news/2026/7/24/blacktoothed-surge-into-their-heaviest-chapter-with-new-single-adrenaline-from-the-upcoming-album-feral-bloom" target="_blank" rel="noopener">Hold Tight</a> · Tickets: über Eventim (siehe MoreCore)</p>
+<p>Hiraes entstanden 2020 in Osnabrück, als sich frühere Musiker von Dawn of Disease mit Britta Görtz zusammentaten, die vorher bei Critical Mess sang. Das Debüt „Solitary“ erschien 2021, der Nachfolger „Dormant“ 2024 bei Napalm Records.</p>
+<p>Der Sound: Göteborg-Schule, melancholische Leads, tiefe Growls. Live gilt die Band als eingespielt und tight – Fanbewertungen nach dem Auftritt im MusikZentrum Hannover im Oktober fielen fast durchweg begeistert aus.</p>
+<p>Wer den Weg ins Ruhrgebiet scheut: Am 23.1.2027 spielen Hiraes auch die Death Metal Night Vol. 5 im Alten Schlachthof Lingen.</p>
+<p class="src">Quellen: <a href="https://www.eventim.de/artist/hiraes/hiraes-nightflight-tour-2026-3548764/" target="_blank" rel="noopener">Eventim (Tickets)</a> · <a href="https://en.wikipedia.org/wiki/Hiraes" target="_blank" rel="noopener">Wikipedia</a> · <a href="https://www.mvp.de/niedersachsen/veranstaltungen/konzert-metal-hard-rock/" target="_blank" rel="noopener">MVP</a> · <a href="https://www.regioactive.de/konzert/death-metal-night-vol-5-hiraes-u-a-home-reared-meat-lingen-ems-alter-schlachthof-2027-01-23-V0WV38zXvS" target="_blank" rel="noopener">regioactive (Lingen)</a></p>
+</details>
+</article>
+
+<article class="card">
+<span class="chip">Vorverkauf startet</span>
+<h3>PISS</h3>
+<div class="meta">Sa 27.2.2027 · Turmzimmer, Hamburg · ca. 155 km · (26.2. Köln MTC, 2.3. Berlin Mikropol)</div>
+<p>Noisepunk aus Vancouver, erstmals in Deutschland. Das <b>Sub-Pop-Debüt „You Made Me / Skin On Linen“</b> ist eine wütende Klangcollage aus Lärm, Hardcore und Sprachsamples. Tickets laufen bereits.</p>
+<p><strong>Hörtipp:</strong> „You Made Me / Skin On Linen“ (Album) <a class="sp" href="https://open.spotify.com/search/PISS%20you%20made%20me%20skin%20on%20linen" target="_blank" rel="noopener">▶ Spotify</a> – am Stück hören, es ist als Ganzes gedacht.</p>
+<p class="bl"><a href="https://www.subpop.com/artists/piss" target="_blank" rel="noopener">Website (Label)</a></p>
+<details><summary>Mehr über die Band</summary>
+<p>PISS stammen aus Vancouver und verarbeiten in ihrer Musik Themen wie patriarchale Gewalt, Trauma und Täter-Opfer-Umkehr – kompromisslos und unbequem.</p>
+<p>In der Heimat hat sich die Band vor allem über ihre Liveshows einen Namen im Underground gemacht. Das Turmzimmer ist winzig: Wer hin will, sollte nicht lange warten.</p>
+<p class="src">Quellen: <a href="https://www.visions.de/news/piss-europatour-2027/" target="_blank" rel="noopener">VISIONS</a> · <a href="https://www.subpop.com/releases/piss/you_made_me_skin_on_linen" target="_blank" rel="noopener">Sub Pop</a> · Tickets über <a href="https://www.fkpscorpio.de" target="_blank" rel="noopener">FKP Scorpio</a></p>
+</details>
+</article>
+
+<article class="card">
+<span class="chip">Vorverkauf startet</span>
+<h3>Wargasm + Tropic Gold</h3>
+<div class="meta">Fr 2.4.2027 · MS Stubnitz, Hamburg · ca. 155 km · (1.4. Köln Kantine, 9.4. München)</div>
+<p>Das britische Nu-Metal-Duo bringt sein neues Album <b>„Right To Remain Violent“ (12.3.27, Hopeless)</b> auf die Bühne. <b>Artist-Presale heute, 11 Uhr</b>, Eventim-Presale Freitag 11 Uhr, allgemeiner Vorverkauf Montag 11 Uhr.</p>
+<p><strong>Hörtipp:</strong> „Bang Ya Head“ <a class="sp" href="https://open.spotify.com/search/Wargasm%20Bang%20Ya%20Head" target="_blank" rel="noopener">▶ Spotify</a> – Barhocker-Wut als Club-Hymne.</p>
+<details><summary>Mehr über die Band</summary>
+<p>Wargasm gründeten sich 2019 in London: Sam Matlock (vorher bei Dead!) und Milkie Way. Angefangen bei Pop-Punk, landeten die beiden schnell bei schrillem, elektronisch aufgeladenem Nu Metal.</p>
+<p>Das Mixtape „Explicit: The Mixxxtape“ (2022) und das Album „Venom“ (2023) brachten sie in die britischen Charts. Live ist das Duo laut, chaotisch und schweißtreibend – auf dem Schiff der MS Stubnitz dürfte das besonders eng werden.</p>
+<p class="src">Quellen: <a href="https://www.morecore.de/news/wargasm-kuendigen-neues-album-right-to-remain-violent-und-deutschland-tour-an" target="_blank" rel="noopener">MoreCore</a> · <a href="https://en.wikipedia.org/wiki/Sam_Matlock" target="_blank" rel="noopener">Wikipedia</a></p>
 </details>
 </article>
 
 <article class="card">
 <span class="chip">Bestätigt</span>
-<h3>Comastatic</h3>
-<p class="meta">Mi 10.2.2027 · Betty, Hamburg · ca. 155 km · 20 Uhr (9.2. Berlin, 11.2. Köln)</p>
-<p>Das Schweizer Duo bringt sein Debüt <b>„Live Fast Die Young“</b> in kleine Clubs. Es mischt Alternative Rock mit Trap- und Electro-Elementen und arbeitet oft mit Gastsängern.</p>
-<p><strong>Hörtipp:</strong> „American Nightmare“ <a class="sp" href="https://open.spotify.com/search/Comastatic%20American%20Nightmare" target="_blank" rel="noopener">▶ Spotify</a> – zeigt gut die Mischung aus Riffs und Trap-Beat</p>
-<details><summary>Mehr über die Band</summary>
-<p>Comastatic sind seit 2022 aktiv. Die Band besteht aus Sänger Mattia Di Paolo und Gitarrist Giuliano „Jules“ Luongo aus Zürich. Bekannt wurden sie durch Features mit Szene-Bands wie Point North und Yours Truly.</p>
-<p>Ihr Debütalbum mit elf Songs erschien im Mai 2026. Die Europatour im Februar ist ihre erste Headliner-Runde durch Deutschland.</p>
-<p class="src">Quellen: <a href="https://www.morecore.de/live/comastatic-europatour-2027-konzerte" target="_blank" rel="noopener">MoreCore</a> · <a href="https://www.suffermagazine.com/comastatic-released-new-single-american-nightmare-announced-debut-new-album-live-fast-die-young/" target="_blank" rel="noopener">Suffer Magazine</a> · Tickets: <a href="https://www.eventim.de/event/comastatic-europe-uk-2027-betty-22154243/" target="_blank" rel="noopener">Eventim</a></p>
-</details>
-</article>
-
-<article class="card">
-<span class="chip">Bestätigt</span>
-<h3>cleopatrick</h3>
-<p class="meta">So 7.3.2027 · Knust, Hamburg · ca. 155 km · 20 Uhr · ab 30,60 €</p>
-<p>Zwei Kanadier, nur Gitarre und Schlagzeug, und trotzdem sehr laut. Wer Royal Blood mag, sollte sich <b>das Duo aus Ontario</b> ansehen, es war schon deren Vorband.</p>
-<p><strong>Hörtipp:</strong> „hometown“ <a class="sp" href="https://open.spotify.com/search/cleopatrick%20hometown" target="_blank" rel="noopener">▶ Spotify</a> – der Durchbruchsong von 2017</p>
-<details><summary>Mehr über die Band</summary>
-<p>cleopatrick sind Luke Gruntz (Gesang, Gitarre) und Ian Fraser (Drums) aus Cobourg in Ontario. Ihr Debüt <b>„BUMMER“ (2021)</b> brachte eine JUNO-Nominierung und über 100 Millionen Streams.</p>
-<p>Das zweite Album „FAKE MOON“ (2025) ist leiser und lo-fi. Die neue Single „WHAAT“ ist wieder härter. Live gelten die beiden als sehr energiegeladen, sie spielten schon bei Reading &amp; Leeds und Lollapalooza.</p>
-<p class="src">Quellen: <a href="https://www.mvp.de/hamburg/veranstaltungen/cleopatrick/" target="_blank" rel="noopener">MVP Hamburg</a> · <a href="https://knusthamburg.de/programm/" target="_blank" rel="noopener">Knust</a> · Tickets: <a href="https://www.mvp.de/hamburg/veranstaltungen/cleopatrick/" target="_blank" rel="noopener">MVP</a></p>
-</details>
-</article>
-
-<article class="card">
-<span class="chip vv">Vorverkauf startet 4.12.</span>
-<h3>Evanescence</h3>
-<p class="meta">Di 8.6.2027 · ZAG Arena, Hannover · 0 km (2.6. Leipzig, QI Arena)</p>
-<p>Evanescence spielen eine von nur <b>zwei eigenen Deutschland-Shows</b> in Hannover. Im Programm ist das aktuelle Album „Sanctuary“. Tickets gibt es <b>ab Freitag, 10 Uhr</b>.</p>
-<p><strong>Hörtipp:</strong> „Who Will You Follow“ <a class="sp" href="https://open.spotify.com/search/Evanescence%20Who%20Will%20You%20Follow" target="_blank" rel="noopener">▶ Spotify</a> – die erste Single aus „Sanctuary“</p>
-<p class="bl"><a href="https://www.evanescence.com" target="_blank" rel="noopener">Website</a></p>
-<details><summary>Mehr über die Band</summary>
-<p>Die Band um Sängerin Amy Lee kommt aus Little Rock, Arkansas. Ihr Debüt „Fallen“ (2003) verkaufte sich über 17 Millionen Mal und gewann zwei Grammys. Ihr Stil verbindet Gothic, Alternative Metal und viel Klavier.</p>
-<p>Das sechste Album <b>„Sanctuary“ (Juni 2026)</b> kam in Deutschland in die Top 10. Die Single „End Of You“ mit Courtney LaPlante (Spiritbox) und Poppy ist für einen Grammy nominiert. Im Sommer 2027 sind sie außerdem Co-Headliner bei Rock am Ring und Rock im Park. Ein Support ist noch nicht bekannt.</p>
-<p class="src">Quellen: <a href="https://www.eventim.de/magazin/rock-pop/evanescence-kuendigen-zwei-deutschland-konzerte-fuer-2027-an" target="_blank" rel="noopener">Eventim Magazin</a> · <a href="https://www.morecore.de/news/evanescence-kuendigen-zwei-exklusive-arenashows-fuer-2027-an" target="_blank" rel="noopener">MoreCore</a> · <a href="https://paranoyd-magazin.de/tourdaten/evanescence-tour-2027/" target="_blank" rel="noopener">Paranoyd</a> · Tickets: über Eventim ab 4.12., 10 Uhr</p>
-</details>
-</article>
-
-<article class="card">
-<span class="chip vv">Vorverkauf startet 4.12.</span>
-<h3>The Smashing Pumpkins – The Rats In A Cage Tour</h3>
-<p class="meta">Sa 12.6.2027 · Barclays Arena, Hamburg · ca. 155 km (8.6. München, 13.6. Berlin Wuhlheide)</p>
-<p>30 Jahre „Mellon Collie and the Infinite Sadness“ als Abend in <b>zwei Sets und rund drei Stunden</b>. Im ersten Teil spielen sie das Doppelalbum, danach Hits und Raritäten.</p>
-<p><strong>Hörtipp:</strong> „Bullet With Butterfly Wings“ <a class="sp" href="https://open.spotify.com/search/Smashing%20Pumpkins%20Bullet%20With%20Butterfly%20Wings" target="_blank" rel="noopener">▶ Spotify</a> – der harte Kern von „Mellon Collie“</p>
-<details><summary>Mehr über die Band</summary>
-<p>Die Band aus Chicago gehört zu den prägenden Alternative-Rock-Bands der 90er. „Mellon Collie“ (1995) ist ihr Hauptwerk und reicht vom Grunge-Brecher bis zur Ballade.</p>
-<p>Aktuell spielen Billy Corgan, James Iha und Jimmy Chamberlin, an der zusätzlichen Gitarre steht Kiki Wong. Die Bühnenshow soll sich optisch am Artwork des Albums orientieren.</p>
-<p class="src">Quelle: <a href="https://thecircle.de/en/blogs/news/smashing-pumpkins-spielen-2027-in-deutschland-mellon-collie-shows" target="_blank" rel="noopener">The Circle</a> · Tickets: über Eventim ab 4.12., 10 Uhr</p>
+<h3>Pennywise + Descendents, End It, DFL</h3>
+<div class="meta">Sa 15.5.2027 · Turbinenhalle, Oberhausen · ca. 260 km · (12.5. Wiesbaden Schlachthof)</div>
+<p>Die <b>Reconstruction Tour</b> kehrt zurück: zwei Säulen des kalifornischen Punkrocks an einem Abend, dazu Hardcore von End It. <b>Ein fünfter Act</b> soll noch folgen; Tickets gibt es seit dem 20.11.</p>
+<p><strong>Hörtipps:</strong> „Bro Hymn“ <a class="sp" href="https://open.spotify.com/search/Pennywise%20Bro%20Hymn" target="_blank" rel="noopener">▶ Spotify</a> · „Hope“ <a class="sp" href="https://open.spotify.com/search/Descendents%20Hope" target="_blank" rel="noopener">▶ Spotify</a> – zwei Mitsing-Klassiker.</p>
+<details><summary>Mehr über die Bands</summary>
+<p>Pennywise aus Hermosa Beach stehen seit Ende der Achtziger für schnellen, melodischen Skatepunk; „Bro Hymn“ ist ihr Live-Ritual zum Schluss. Descendents gelten als Blaupause für unzählige Pop-Punk-Bands.</p>
+<p>End It aus Baltimore liefern kurzen, wütenden Hardcore, DFL bringen Old-School-Skatepunk mit. Haywire sind nur auf den UK-Terminen dabei.</p>
+<p class="src">Quellen: <a href="https://www.visions.de/news/reconstruction-tour-2027-pennywise-descendents-und-mehr/" target="_blank" rel="noopener">VISIONS</a> · <a href="https://ms-aktuell.de/?p=183112" target="_blank" rel="noopener">ms-aktuell</a></p>
 </details>
 </article>
 
@@ -147,128 +135,128 @@ footer a{color:var(--ink)}
 <div class="sec"><span class="pill">FEST</span><h2>Festivals &amp; Tour-Ankündigungen</h2></div>
 <div class="grid">
 <article class="card">
-<span class="chip fa">Rekord-Vorverkauf</span>
-<h3>Reload Festival 2027</h3>
-<p class="meta">12.–14.8.2027 · Festivalgelände Süstedt, Sulingen · ca. 70 km</p>
-<p>Zum ersten Mal stehen <b>drei deutsche Headliner</b> ganz oben: Electric Callboy, Heaven Shall Burn und jetzt auch <b>Kreator</b>. Neu dazu kommen unter anderem Biohazard, Danko Jones, Mantar, Sylosis, The Acacia Strain und Any Given Day. Damit stehen 51 Acts fest.</p>
-<p><strong>Hörtipp:</strong> „Violent Revolution“ <a class="sp" href="https://open.spotify.com/search/Kreator%20Violent%20Revolution" target="_blank" rel="noopener">▶ Spotify</a> – Thrash-Hymne des neuen Headliners</p>
-<details><summary>Mehr zum Festival</summary>
-<p>Über 15.000 Tickets sind laut Veranstalter schon verkauft, so viele wie noch nie in diesem Vorverkauf. Man rechnet mit einem frühen Ausverkauf. Von Hannover aus ist das Festival in gut einer Stunde erreichbar.</p>
-<p class="src">Quelle: <a href="https://www.morecore.de/news/reload-festival-2027-kreator-komplettieren-das-headliner-trio-20-weitere-bands-bestaetigt" target="_blank" rel="noopener">MoreCore</a> · Tickets: <a href="https://reload-festival.de/tickets" target="_blank" rel="noopener">reload-festival.de</a></p>
-</details>
-</article>
-<article class="card">
-<span class="chip vv">Presales ab heute</span>
-<h3>Bon Jovi – Forever Tour 2027</h3>
-<p class="meta">Di 8.6.2027 · Merkur Spiel-Arena, Düsseldorf · ca. 280 km (16.6. München, Allianz Arena)</p>
-<p>Die Stadionrocker kommen für <b>zwei Deutschland-Termine</b> zurück. Priority-Presales über PayPal und Telekom starten <b>heute um 10 Uhr</b>, der Ticketmaster-Presale folgt am Donnerstag.</p>
-<p><strong>Hörtipp:</strong> „Livin' on a Prayer“ <a class="sp" href="https://open.spotify.com/search/Bon%20Jovi%20Livin%27%20on%20a%20Prayer" target="_blank" rel="noopener">▶ Spotify</a> – der Klassiker</p>
-<details><summary>Mehr zur Tour</summary>
-<p>Die Presales laufen bis Freitag, 4.12., 9 Uhr. Wann der allgemeine Vorverkauf für Deutschland startet, nennt der Bericht nicht. Ticketpreise sind noch nicht bekannt.</p>
-<p class="src">Quelle: <a href="https://www.rollingstone.de/bon-jovi-forever-tour-2027-deutschland-konzerte-tickets-3222355/" target="_blank" rel="noopener">Rolling Stone</a></p>
-</details>
+<span class="chip">Details offen</span>
+<h3>In Extremo – Burgentour 2027</h3>
+<div class="meta">Sommer 2027 · Termine noch nicht verifiziert</div>
+<p>Die Mittelalter-Rocker haben gestern eine <b>neue Burgentour für 2027</b> angekündigt. Die Ankündigungsseite war heute nicht abrufbar; Orte und Vorverkaufsstart reichen wir nach, sobald sie bestätigt sind.</p>
+<p><strong>Hörtipp:</strong> „Vollmond“ <a class="sp" href="https://open.spotify.com/search/In%20Extremo%20Vollmond" target="_blank" rel="noopener">▶ Spotify</a> – Dudelsack trifft Gitarrenwand.</p>
+<p class="src">Quelle: <a href="https://frontstage-magazine.de/2026/12/02/in-extremo-kuendigen-burgentour-2027-an/" target="_blank" rel="noopener">Frontstage Magazine</a></p>
 </article>
 </div>
 </section>
 
 <section class="s-rem">
-<div class="sec"><span class="pill">ERINN.</span><h2>Nochmal zur Erinnerung</h2></div>
+<div class="sec"><span class="pill">ERINNERUNG</span><h2>Nochmal zur Erinnerung</h2></div>
 <div class="grid">
 <article class="card">
-<span class="chip">Bestätigt</span>
-<h3>Geoff Tate – Operation: Mindcrime, Final Chapter</h3>
-<p class="meta">So 6.12. · Factory, Magdeburg · Mo 7.12. · Fabrik, Hamburg</p>
-<p>Der Ex-Queensrÿche-Sänger spielt das Konzeptalbum <b>zum letzten Mal komplett</b>. Bis dahin sind es nur noch wenige Tage.</p>
-<p><strong>Hörtipp:</strong> „Revolution Calling“ <a class="sp" href="https://open.spotify.com/search/Queensryche%20Revolution%20Calling" target="_blank" rel="noopener">▶ Spotify</a> – zum Einstimmen</p>
-<p class="src">Quellen: <a href="https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/geoff-tate-operation-mindcrime-final-chapter/" target="_blank" rel="noopener">Hamburg Tourismus</a> · <a href="https://blabbermouth.net/news/geoff-tate-on-performing-entire-operation-mindcrime-album-for-last-time-i-feel-emotionally-drained-after-every-concert" target="_blank" rel="noopener">Blabbermouth</a></p>
+<span class="chip">Vorverkauf startet</span>
+<h3>Evanescence</h3>
+<div class="meta">Di 8.6.2027 · ZAG Arena, Hannover · ab 89,10 € · (2.6. Leipzig)</div>
+<p>Einer von nur zwei Deutschland-Terminen – <b>Vorverkauf morgen, Freitag, 10 Uhr</b>.</p>
+<p><strong>Hörtipp:</strong> „Bring Me To Life“ <a class="sp" href="https://open.spotify.com/search/Evanescence%20Bring%20Me%20To%20Life" target="_blank" rel="noopener">▶ Spotify</a> – der Klassiker schlechthin.</p>
+<p class="src">Quellen: <a href="https://www.morecore.de/news/evanescence-kuendigen-zwei-exklusive-arenashows-fuer-2027-an" target="_blank" rel="noopener">MoreCore</a> · <a href="https://www.mvp.de/hannover/veranstaltungen/konzert-metal-hard-rock/" target="_blank" rel="noopener">MVP</a></p>
+</article>
+<article class="card">
+<span class="chip">Vorverkauf startet</span>
+<h3>The Smashing Pumpkins</h3>
+<div class="meta">Sa 12.6.2027 · Barclays Arena, Hamburg · (13.6. Berlin)</div>
+<p>Alternative-Legende auf Europatour – <b>Tickets ab morgen 10 Uhr</b>.</p>
+<p><strong>Hörtipp:</strong> „Bullet With Butterfly Wings“ <a class="sp" href="https://open.spotify.com/search/Smashing%20Pumpkins%20Bullet%20With%20Butterfly%20Wings" target="_blank" rel="noopener">▶ Spotify</a> – 90er-Wut pur.</p>
+<p class="src">Quelle: <a href="https://www.visions.de/news/smashing-pumpkins-the-rats-in-a-cage-2027-tour/" target="_blank" rel="noopener">VISIONS</a></p>
 </article>
 <article class="card">
 <span class="chip">Bestätigt</span>
-<h3>Toxpack – 25 Jahre</h3>
-<p class="meta">Fr 4.12. · Bahnhof Pauli, Hamburg · Sa 12.12. · Hyde Park, Osnabrück</p>
-<p>Die Berliner Streetpunks feiern Jubiläum. <b>Osnabrück ist der nähere Termin</b> für alle aus Hannover.</p>
-<p><strong>Hörtipp:</strong> „Bastarde von Morgen“ <a class="sp" href="https://open.spotify.com/search/Toxpack%20Bastarde%20von%20Morgen" target="_blank" rel="noopener">▶ Spotify</a></p>
-<p class="src">Quellen: <a href="https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/toxpack-1/" target="_blank" rel="noopener">Hamburg Tourismus</a> · <a href="https://www.regioactive.de/konzert/toxpack-special-guest-osnabrueck-hyde-park-2026-12-12-Q26rhM01wC" target="_blank" rel="noopener">regioactive</a></p>
-</article>
-<article class="card">
-<span class="chip">Nachholtermin</span>
-<h3>Deep Purple</h3>
-<p class="meta">Di 9.2.2027 · Sporthalle, Hamburg · ca. 155 km (8.2. Berlin, 18.6. Leipzig)</p>
-<p>Ian Gillan musste nach einem medizinischen Notfall operiert werden und erholt sich. Jetzt stehen die Nachholtermine fest, und <b>Leipzig ist neu auf den 18.6. gelegt</b>.</p>
-<p><strong>Hörtipp:</strong> „Highway Star“ <a class="sp" href="https://open.spotify.com/search/Deep%20Purple%20Highway%20Star" target="_blank" rel="noopener">▶ Spotify</a></p>
-<p class="src">Quelle: <a href="https://www.metal-hammer.de/deep-purple-kehren-2027-nach-deutschland-zurueck-2565673/" target="_blank" rel="noopener">Metal Hammer</a></p>
+<h3>Pott Out Festival</h3>
+<div class="meta">Sa 5.12.2026 · RuhrCongress, Bochum · ca. 240 km</div>
+<p>Hallenfestival mit <b>W.A.S.P., Queensrÿche und Battle Beast</b> – die Ticketseite nennt allerdings keine Bands.</p>
+<p><strong>Hörtipp:</strong> „I Wanna Be Somebody“ (W.A.S.P.) <a class="sp" href="https://open.spotify.com/search/W.A.S.P.%20I%20Wanna%20Be%20Somebody" target="_blank" rel="noopener">▶ Spotify</a> – 80er-Stadionmetal.</p>
+<p class="src">Quelle: <a href="https://rausgegangen.de/en/events/pott-out-festival-2026-0/" target="_blank" rel="noopener">rausgegangen</a></p>
 </article>
 <article class="card">
 <span class="chip">Bestätigt</span>
-<h3>The Halo Effect + Lacuna Coil, Omnium Gatherum</h3>
-<p class="meta">Mi 24.2.2027 · Capitol, Hannover (19.2. Hamburg, Große Freiheit 36)</p>
-<p>Melodic Death Metal von Ex-In-Flames-Musikern mit Mikael Stanne am Mikro. Mit <b>Lacuna Coil als Co-Act</b> ist das einer der stärksten Hannover-Abende im Februar.</p>
-<p><strong>Hörtipp:</strong> „Shadowminds“ <a class="sp" href="https://open.spotify.com/search/The%20Halo%20Effect%20Shadowminds" target="_blank" rel="noopener">▶ Spotify</a></p>
-<p class="src">Quellen: <a href="https://www.eventim.de/event/the-halo-effect-european-tour-2027-capitol-21557456/" target="_blank" rel="noopener">Eventim</a> · <a href="https://grossefreiheit36.de/de/events/the-halo-effect-19-02-2027" target="_blank" rel="noopener">Große Freiheit 36</a></p>
+<h3>Unheilig + Alexander Eder</h3>
+<div class="meta">Fr 18.12.2026 · ZAG Arena, Hannover</div>
+<p>Der Graf auf der <b>Liebe, Glaube, Monster Tour</b> – großes Gothic-Rock-Pathos kurz vor Weihnachten.</p>
+<p><strong>Hörtipp:</strong> „Geboren um zu leben“ <a class="sp" href="https://open.spotify.com/search/Unheilig%20Geboren%20um%20zu%20leben" target="_blank" rel="noopener">▶ Spotify</a> – die Hymne der Band.</p>
+<p class="src">Quelle: <a href="https://www.mvp.de/hannover/veranstaltungen/unheilig-special-guests-liebe-glaube-monster-tour-hannover/" target="_blank" rel="noopener">MVP</a></p>
+</article>
+<article class="card">
+<span class="chip">Bestätigt</span>
+<h3>Lordfest (Lord of the Lost)</h3>
+<div class="meta">Fr/Sa 18./19.12.2026 · Große Freiheit 36, Hamburg · ca. 155 km</div>
+<p>Zwei Abende: Freitag mit <b>Nachtblut &amp; Velvet Rush</b>, Samstag mit <b>Nothgard &amp; Wisborg</b>; Tagestickets verfügbar.</p>
+<p><strong>Hörtipp:</strong> „Blood &amp; Glitter“ <a class="sp" href="https://open.spotify.com/search/Lord%20of%20the%20Lost%20Blood%20%26%20Glitter" target="_blank" rel="noopener">▶ Spotify</a> – Glam trifft Dark Rock.</p>
+<p class="src">Quellen: <a href="https://www.mvp.de/hamburg/veranstaltungen/lordfest-2026-tagesticket-freitag-nachtblut-velvet-rush/" target="_blank" rel="noopener">MVP Freitag</a> · <a href="https://www.mvp.de/hamburg/veranstaltungen/lordfest-2026-tagesticket-samstag-nothgard-wisborg-hamburg/" target="_blank" rel="noopener">MVP Samstag</a></p>
 </article>
 </div>
 </section>
 
+<section class="s-tip">
+<div class="sec"><span class="pill">TIPP</span><h2>Tipp des Tages</h2></div>
 <div class="box tip">
-<h2>Tipp des Tages</h2>
-<p><b>Evanescence · Di 8.6.2027 · ZAG Arena, Hannover · Vorverkauf ab Fr 4.12., 10 Uhr</b></p>
-<p>Eine Band dieser Größe spielt nur zwei eigene Deutschland-Shows, und eine davon ist in Hannover. Mit „Sanctuary“ haben Amy Lee und Band gerade eines ihrer stärksten Alben seit Jahren veröffentlicht. In der Arena kommen alte Hits wie „Bring Me To Life“ und die neuen, härteren Songs zusammen. Wer hin will, sollte sich Freitag 10 Uhr vormerken, denn die Nachfrage dürfte überregional groß sein.</p>
-<p><strong>Hörtipp:</strong> „Bring Me To Life“ <a class="sp" href="https://open.spotify.com/search/Evanescence%20Bring%20Me%20To%20Life" target="_blank" rel="noopener">▶ Spotify</a> · „Who Will You Follow“ <a class="sp" href="https://open.spotify.com/search/Evanescence%20Who%20Will%20You%20Follow" target="_blank" rel="noopener">▶ Spotify</a></p>
-<p class="bl"><a href="https://www.evanescence.com" target="_blank" rel="noopener">Website</a></p>
-<p class="src">Quellen: <a href="https://www.eventim.de/magazin/rock-pop/evanescence-kuendigen-zwei-deutschland-konzerte-fuer-2027-an" target="_blank" rel="noopener">Eventim Magazin</a> · <a href="https://www.morecore.de/news/evanescence-kuendigen-zwei-exklusive-arenashows-fuer-2027-an" target="_blank" rel="noopener">MoreCore</a></p>
+<p style="margin:0"><b>Hiraes · So 6.12. · Turock, Essen.</b> Eine Band aus der Region, die international bei Napalm Records veröffentlicht und live spürbar zugelegt hat. Melodic Death Metal mit Hirn und Härte, ein früher Sonntagsbeginn um 18 Uhr – und ein fairer Preis für einen Headliner-Abend. <a href="https://www.eventim.de/artist/hiraes/hiraes-nightflight-tour-2026-3548764/" target="_blank" rel="noopener">Tickets</a></p>
 </div>
+</section>
 
-<div class="box warn">
-<h2>Hier genau hinschauen</h2>
+<section class="s-warn">
+<div class="sec"><span class="pill">ACHTUNG</span><h2>Hier genau hinschauen</h2></div>
+<div class="box warnbox">
 <ul>
-<li><b>Victory:</b> Das Knust in Hamburg führt die Show am 2.4.2027 als <b>abgesagt</b>. Der Hannover-Termin im MusikZentrum (1.4.) steht bei MVP noch im Programm. Fragt vor dem Kauf beim Veranstalter nach, ob er stattfindet (<a href="https://knusthamburg.de/programm/" target="_blank" rel="noopener">Knust</a> · <a href="https://www.regioactive.de/konzert/victory-temple-of-the-fallen-culture-tour-2027-special-guest-why-amnesia-hannover-musikzentrum-2027-04-01-sg2xwJ62rr" target="_blank" rel="noopener">regioactive</a>).</li>
-<li><b>Evanescence und Bon Jovi:</b> Bei großen Vorverkaufsstarts tauchen schnell überteuerte Zweitmarkt-Angebote auf. Kauft nur über die offiziellen Vorverkaufsstellen und nicht über Angebote in sozialen Netzwerken mit Vorkasse.</li>
-<li><b>Deep Purple:</b> Bereits gekaufte Tickets gelten für die neuen Termine. Wer nicht kann, kann eine Erstattung beantragen.</li>
-<li><b>Blacktoothed:</b> Der Kölner Termin der Release-Shows (14.1.) ist abgesagt. Hamburg findet laut MoreCore statt.</li>
-<li><b>Endseeker im Knust (12.12.)</b> ist laut Knust <b>ausverkauft</b>. Kauft Restkarten nur über offizielle Wege.</li>
+<li><b>Hiraes:</b> Die Eventim-Tourseite erwähnt im Text noch einen alten Berlin-Termin (22.8.); maßgeblich ist der gelistete Termin am 6.12. in Essen.</li>
+<li><b>Metal Rendezvous Part 1</b> (Bochum, Matrix): Datum weiterhin widersprüchlich – 12.12.2026 oder 19.3.2027. Vor dem Kauf beim Veranstalter prüfen.</li>
+<li><b>Smoke Blow</b> (11.12., Faust) und <b>Grailknights</b> (19.12., Lux) sind ausverkauft: Tickets nur über offizielle Wiederverkaufsbörsen kaufen, nicht über Kleinanzeigen oder Social-Media-Angebote.</li>
+<li><b>Wargasm:</b> Drei Vorverkaufsstufen (Artist, Eventim, allgemein) – Angebote vor dem offiziellen Start sind meist Spekulation.</li>
+<li><b>In Extremo Burgentour 2027:</b> Termine noch nicht verifiziert; abwarten statt bei Drittanbietern zuschlagen.</li>
 </ul>
 </div>
+</section>
 
-<section class="s-cal" id="kalender"><div class="sec"><span class="pill">KAL</span><h2>Kalender: die nächsten 14 Tage</h2></div><div class="cal">
-<div class="day"><div class="dh">Mi 2.12. <span>heute</span></div><ul>
-<li>Polyphia + Perturbator · Docks, Hamburg</li>
-<li>Vorverkauf: Within Temptation, 11 Uhr</li>
-<li>Presales: Bon Jovi, 10 Uhr</li>
-</ul></div>
-<div class="day"><div class="dh">Do 3.12. <span>morgen</span></div><ul>
+<section class="s-cal" id="kalender"><div class="sec"><span class="pill">KAL</span><h2>Kalender: die nächsten 14 Tage</h2></div>
+<div class="cal">
+<div class="day"><div class="dh">Do 3.12. <span>heute</span></div><ul>
 <li><b>Coilguns + Park+Riot · Béi Chéz Heinz, Hannover</b></li>
 <li>Crashdiet · Bahnhof Pauli, Hamburg</li>
-<li>Pain of Perception + Interra u. a. (Metal Underground Night) · Logo, Hamburg</li>
+<li>Pain of Perception + Interra · Logo, Hamburg</li>
+<li>Death Angel · Fabrik, Coesfeld</li>
 <li>Avatar + Neckbreakker · Turbinenhalle, Oberhausen</li>
 </ul></div>
-<div class="day"><div class="dh">Fr 4.12.</div><ul>
+<div class="day"><div class="dh">Fr 4.12. <span>morgen</span></div><ul>
 <li><b>Swiss &amp; Die Andern · Capitol, Hannover</b></li>
+<li>Green Machine &amp; Nathanael · JUZ Heidberg, Braunschweig</li>
 <li>DYSE · Lagerhaus, Bremen</li>
-<li>Rising Insane · Hamburg</li>
+<li>Rising Insane · Betty, Hamburg</li>
 <li>Toxpack · Bahnhof Pauli, Hamburg</li>
 <li>Anchors &amp; Hearts · Logo, Hamburg</li>
 <li>Hæresis + Tristis · MS Stubnitz, Hamburg</li>
-<li>Vorverkauf: Evanescence, 10 Uhr <span class="tag">Tipp des Tages</span></li>
-<li>Vorverkauf: The Smashing Pumpkins, 10 Uhr</li>
+<li>From Fall To Spring · Turbinenhalle, Oberhausen</li>
+<li>Vorverkauf: Evanescence, The Smashing Pumpkins, 10 Uhr</li>
+<li>Vorverkauf: Wargasm (Eventim-Presale), 11 Uhr</li>
 </ul></div>
 <div class="day"><div class="dh">Sa 5.12.</div><ul>
 <li><b>SIXPACK Musikwettbewerb · MusikZentrum, Hannover</b></li>
-<li>Thormesis + Nalar · JZ B58, Braunschweig</li>
 <li>Bucketlist · KufA Haus, Braunschweig</li>
+<li>Thormesis + Nalar · JZ B58, Braunschweig</li>
 <li>The Gems · Musikhof, Wolfsburg</li>
+<li>Miscreance + Miasmic Serum · Jugendhaus Ost, Wolfsburg</li>
+<li>Rising Insane · Modernes, Bremen</li>
 <li>Metal Forces Festival · Markthalle, Hamburg</li>
 <li>Diceroller Fest · Dreibeken, Norderstedt</li>
+<li>Re-Animate Nu Metal Tribute Fest · Alter Schlachthof, Lingen</li>
 <li>Pott Out Festival · RuhrCongress, Bochum</li>
-<li>Eluveitie + Pain, Wolfheart · Turbinenhalle, Oberhausen</li>
+<li>Eluveitie + Pain · Turbinenhalle, Oberhausen</li>
+<li>Terror + Bane · Essigfabrik, Köln</li>
 </ul></div>
 <div class="day"><div class="dh">So 6.12.</div><ul>
 <li><b>Zebrahead · Pavillon, Hannover</b></li>
 <li>Steve 'n' Seagulls · Westand, Braunschweig</li>
-<li>Geoff Tate · Factory, Magdeburg</li>
 <li>Mental Cruelty + Sun Eater · KENT Club, Hamburg</li>
+<li>Half Me · Bahnhof Pauli, Hamburg</li>
+<li>Geoff Tate · Factory, Magdeburg</li>
+<li>Hiraes · Turock, Essen <span class="tag">Tipp des Tages</span></li>
 </ul></div>
 <div class="day"><div class="dh">Mo 7.12.</div><ul>
 <li>Geoff Tate · Fabrik, Hamburg</li>
+<li>Vorverkauf: Wargasm (allgemein), 11 Uhr</li>
 </ul></div>
 <div class="day"><div class="dh">Di 8.12.</div><ul>
 <li>Oathbreaker &amp; Portrayal of Guilt · Gebäude 9, Köln</li>
@@ -278,7 +266,7 @@ footer a{color:var(--ink)}
 <li><b>Dayseeker + Northlane · Capitol, Hannover</b></li>
 <li><b>In Extremo (Akustik) · Theater am Aegi, Hannover</b></li>
 <li>Vlad in Tears · EXIL, Göttingen</li>
-<li>Green Lung + High on Fire, Gnome · Große Freiheit 36, Hamburg</li>
+<li>Green Lung + High on Fire · Große Freiheit 36, Hamburg</li>
 <li>Medieval Steel + Templar · Bambi Galore, Hamburg</li>
 <li>Rauhbein + Liebe &amp; Krawall · Knust, Hamburg</li>
 <li>Evergrey + Ignea · Junkyard, Dortmund</li>
@@ -295,31 +283,36 @@ footer a{color:var(--ink)}
 </ul></div>
 <div class="day"><div class="dh">Sa 12.12.</div><ul>
 <li><b>Unzucht · MusikZentrum, Hannover</b></li>
-<li>Maelføy · Tower, Bremen</li>
 <li>In Extremo (Akustik) · Metropol Theater, Bremen</li>
+<li>Maelføy · Tower, Bremen</li>
 <li>Endseeker (Farewell) · Knust, Hamburg <span class="tag">ausverkauft</span></li>
 <li>Metal Rendezvous Part 1 · Matrix, Bochum <span class="tag">Datum unklar</span></li>
 </ul></div>
 <div class="day"><div class="dh">So 13.12.</div><ul>
 <li>Death Angel + Vio-lence · Fabrik, Hamburg</li>
-<li>Soen + Tribulation, Vulkan · Uebel &amp; Gefährlich, Hamburg</li>
+<li>Soen + Tribulation · Uebel &amp; Gefährlich, Hamburg</li>
 </ul></div>
 <div class="day"><div class="dh">Mo 14.12.</div><ul>
-<li>Nile + Intrepid · Turock, Essen</li>
 <li>Arkona + Seth · Musikbrauerei, Berlin</li>
+<li>Nile + Intrepid · Turock, Essen</li>
 </ul></div>
 <div class="day"><div class="dh">Di 15.12.</div><ul>
 <li><b>Ankor &amp; Self Deception · MusikZentrum, Hannover</b></li>
 <li>Accept · KulturWerk, Herford</li>
 <li>Doro + Madame Mayhem · Aladin Music Hall, Bremen</li>
 </ul></div>
+<div class="day"><div class="dh">Mi 16.12.</div><ul>
+<li><b>Dominum + The Night Flight Orchestra · Capitol, Hannover</b></li>
+<li>Combichrist · Knust, Hamburg</li>
+</ul></div>
 </details>
-</div></section>
+</div>
+</section>
 
 <footer>
 <p><a href="/konzerte/archiv/">Radar-Archiv</a></p>
 <p><a href="/">Hannover Frühausgabe</a> · <a href="/impressum.html">Impressum</a> · <a href="https://hilmerjahnke.de">hilmerjahnke.de</a></p>
-<p>Alle Termine ohne Gewähr. Prüft Datum, Ort und Preis vor dem Ticketkauf bitte beim Veranstalter.</p>
+<p>Alle Termine ohne Gewähr – bitte vor dem Ticketkauf beim Veranstalter prüfen.</p>
 </footer>
 </div>
 </body>

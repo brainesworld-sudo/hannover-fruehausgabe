@@ -1,0 +1,349 @@
+{
+  "stand": "Stand: Donnerstag, 3. Dezember, 3 Uhr",
+  "kurz": [
+    "<b>Spritpreisdeckel beschlossen:</b> Das Kabinett bringt bundesweite Höchstpreise für Benzin und Diesel auf den Weg. Gültig ab Januar, die ersten Obergrenzen greifen frühestens am <b>5. Januar um 12 Uhr</b>. Autobahntankstellen dürfen <b>35 Cent</b> mehr nehmen.",
+    "<b>Merkel warnt vor AfD-Ministerpräsident:</b> Die Ex-Kanzlerin hofft, dass niemand Ulrich Siegmund in Sachsen-Anhalt ins Amt hilft. Gewählt wird am <b>8. Dezember</b>, der AfD fehlen drei Stimmen.",
+    "<b>Hochschule Hannover wieder offen:</b> Nach dem Messerangriff auf einen Professor läuft der Betrieb in Linden seit Mittwoch wieder. Der Täter ist <b>weiter flüchtig</b>.",
+    "<b>Unglück vor Mauretanien:</b> Nach dem Kentern eines Flüchtlingsboots steigt die Zahl der Toten auf <b>224</b>. An Bord waren laut senegalesischen Behörden fast 400 Menschen.",
+    "<b>Sport:</b> Frankfurt wirft Bundesliga-Spitzenreiter Dortmund mit <b>5:2</b> aus dem Pokal, Ebnoutalib trifft dreimal. Leipzig gewinnt in Leverkusen <b>5:4 nach Verlängerung</b>. Samstag um 20:30 Uhr kommt Tabellenführer Hertha zu 96.",
+    "<b>Wetter:</b> Heute grau, morgens leichter Regen, <b>3 bis 7 Grad</b>. Ab Freitag Frost in der Nacht, am Samstag tagsüber kaum über <b>0 Grad</b>."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "meldungen": [
+        {
+          "titel": "Hochschule nimmt Betrieb wieder auf, Angreifer weiter auf der Flucht",
+          "kurz": "Zwei Tage nach dem Messerangriff auf einen <b>65-jährigen Professor</b> ist der Campus in Linden wieder offen. Wer zugestochen hat, ist <b>noch unklar</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Hochschule Hannover, Campus Linden", "suche": "Hochschule Hannover Ricklinger Stadtweg Hannover"}],
+          "lang": [
+            "Die Hochschule Hannover hat am Mittwoch den regulären Betrieb wieder aufgenommen, nachdem der Campus am Dienstag geschlossen geblieben war. Eine direkte Gefahr für Studierende und Beschäftigte sieht die Hochschule nicht. Der am Montagabend verletzte Professor wurde notoperiert und ist außer Lebensgefahr, befragt werden konnte er bislang aber nicht.",
+            "Die Polizei ermittelt wegen eines versuchten Tötungsdelikts. Identität und Motiv des Täters sind offen, Zeugen gibt es nach Angaben der Ermittler keine, die Tatwaffe fehlt. Weiter wird geprüft, ob sich Opfer und Täter kannten. Ein Polizeieinsatz wegen eines verletzten Mannes in einem Wohnheim auf dem Expo-Gelände am Dienstagabend hat laut Polizei nichts mit dem Angriff zu tun."
+          ],
+          "einschaetzung": "Zwei Lokalmedien berichten übereinstimmend und berufen sich auf Polizei und Hochschule.",
+          "quellen": [
+            {"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101558100/hochschule-hannover-oeffnet-wieder-angreifer-weiter-fluechtig.html"},
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/nach-angriff-auf-prof-hochschule-hannover-wieder-geoeffnet"}
+          ]
+        },
+        {
+          "titel": "Bus und Bahn werden ab Januar teurer",
+          "kurz": "Die Einzelfahrt in einer Tarifzone soll ab 1. Januar <b>3,80 Euro</b> kosten, zehn Cent mehr als bisher. Im Schnitt steigen die Preise um <b>3,4 Prozent</b>.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Kröpcke Hannover", "suche": "Kröpcke Hannover"}],
+          "lang": [
+            "Die neue Preisliste für Üstra und den GVH ist veröffentlicht: Zwei Zonen kosten künftig 4,90 Euro, drei Zonen 5,90 Euro. Die Tageskarte für eine Zone steigt auf 7,60 Euro, die Monatskarte für Zone A liegt bei 88 Euro. Die Region begründet die vierte Erhöhung in Folge mit höheren Personal- und Energiekosten und rechnet mit rund 4,4 Millionen Euro Mehreinnahmen.",
+            "Ganz fix ist das noch nicht: Die Tarife stehen unter dem Vorbehalt der endgültigen Genehmigung. Beim Deutschlandticket widersprechen sich die Angaben: t-online nennt einen Anstieg auf 66,80 Euro, ältere Berichte sprachen von stabilen Preisen."
+          ],
+          "einschaetzung": "Die Zahlen sind konkret und decken sich mit der Ankündigung vom Sommer, die Genehmigung fehlt aber noch.",
+          "quellen": [
+            {"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101558256/uestra-in-hannover-was-einzelkarten-und-monatstickets-2027-kosten-sollen.html"},
+            {"name": "Radio Hannover (Juni)", "url": "https://www.radio-hannover.de/hannover-news/wieder-preisanhebung-uestra-preise-steigen-zum-jahresanfang-2027"}
+          ]
+        },
+        {
+          "titel": "S-Bahn-Krise: Werkstatt in Celle arbeitet jetzt in drei Schichten",
+          "kurz": "Nach einem Spitzentreffen von Region und Betreiber <b>Transdev</b> sollen defekte Züge schneller repariert werden. Region und Betreiber treffen sich künftig <b>alle zwei Monate</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Hauptbahnhof Hannover", "suche": "Hauptbahnhof Hannover"}],
+          "lang": [
+            "Regionspräsidentin Eva Bender und Transdev haben sich auf einen ersten Schritt geeinigt: In der Werkstatt in Celle läuft eine zusätzliche dritte Schicht. Damit sollen mehr S-Bahnen einsatzbereit sein und der Reparaturstau schrumpfen.",
+            "Bender dämpft die Erwartungen. Viele Ausfälle haben auch mit dem Netz zu tun, etwa kaputten Weichen und Oberleitungen. Konkrete Zahlen zu Ausfällen oder zusätzlichen Zügen nennt der Bericht nicht."
+          ],
+          "einschaetzung": "Ein Lokalbericht mit klaren Angaben der Region; ob die Maßnahme wirkt, zeigt sich erst in den nächsten Wochen.",
+          "quellen": [{"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/spitzentreffen-zur-s-bahn-bringt-erstes-ergebnis"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Sehnde:</b> Zwei maskierte Männer überfallen am Dienstagabend einen Sonderpostenmarkt, bedrohen zwei Mitarbeiterinnen mit einem Messer und sperren sie in eine Toilette. Die Frauen befreien sich unverletzt. Die Täter fliehen mit Geld im <b>niedrigen fünfstelligen Bereich</b> in einem gestohlenen roten Nissan Juke.",
+            "<b>Ronnenberg:</b> Das Mietrad-System sprintRad endet zum Jahresende. In zwei Jahren wurden die <b>100 Räder</b> nur rund 4.500-mal ausgeliehen, sie wandern jetzt nach Hannover.",
+            "<b>Theater am Aegi:</b> Eine Pop-Divas-Show fällt aus, es wurden kaum Karten verkauft.",
+            "<b>Handball-WM 2027:</b> Für die Spiele in Hannover hat der letzte Ticketverkauf begonnen.",
+            "<b>Bemerode:</b> Die Feuerwehr löscht eine brennende Gartenlaube."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Sehnde", "suche": "Sehnde Region Hannover"}, {"name": "Ronnenberg", "suche": "Ronnenberg Region Hannover"}, {"name": "Theater am Aegi", "suche": "Theater am Aegi Hannover"}],
+          "quellen": [
+            {"name": "Radio Hannover (Sehnde)", "url": "https://www.radio-hannover.de/hannover-news/sehnde-sonderpostenmarkt-ueberfallen"},
+            {"name": "Radio Hannover (sprintRad)", "url": "https://www.radio-hannover.de/hannover-news/ronnenberg-mietradsystem-sprintrad-wird-eingestellt"},
+            {"name": "t-online (Aegi)", "url": "https://hannover.t-online.de/region/hannover/id_101556968/-pop-divas-im-theater-am-aegi-in-hannover-abgesagt-kaum-tickets-verkauft.html"},
+            {"name": "t-online (Handball-WM)", "url": "https://hannover.t-online.de/region/hannover/id_101554494/handball-wm-2027-finaler-ticketverkauf-fuer-hannover-startet-heute-mittag.html"},
+            {"name": "Radio Hannover (Bemerode)", "url": "https://www.radio-hannover.de/hannover-news/feuerwehr-loescht-brennende-gartenlaube-in-bemerode"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Spritpreisdeckel beschlossen: So wird der Höchstpreis berechnet",
+          "kurz": "Grundlage sind die Großhandelspreise in <b>elf Tanklagerregionen</b>. Der Deckel gilt zunächst <b>bis Ende März</b> und kann höchstens bis Ende 2027 verlängert werden.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Bundeskanzleramt Berlin", "suche": "Bundeskanzleramt Berlin"}],
+          "lang": [
+            "Das Kabinett hat am Mittwoch das Kraftstoffhöchstpreisgesetz samt Verordnung verabschiedet. Die Obergrenze ergibt sich aus dem Mittel der zweit- bis viertteuersten Tanklagerregion über sieben Tage, dazu kommen feste Aufschläge für Tankstellen und die Mehrwertsteuer. Die ursprünglich geplante Bedingung, dass die Preise erst deutlich stärker als im EU-Schnitt steigen müssen, ist gestrichen. Autobahntankstellen sind einbezogen, dürfen aber 35 Cent je Liter mehr verlangen. Die Länder können bei Versorgungsproblemen regional abweichen.",
+            "Wirtschaftsministerin Reiche (CDU) bremst die Erwartungen: Der Deckel dämpfe nur den Anstieg und sei keine Entlastung wie der Tankrabatt. „Ein niedriger Preis hilft niemandem, wenn die Tankstelle geschlossen bleibt“, sagte sie. Zum Jahresende läuft die Steuersenkung aus, das dürfte Sprit um rund 17 Cent pro Liter verteuern. Jetzt muss der Bundestag im Eilverfahren zustimmen."
+          ],
+          "einschaetzung": "Kabinettsbeschluss, von Reuters und weiteren Medien übereinstimmend berichtet; die Höhe der Grenze in Cent steht erst mit den ersten Berechnungen fest.",
+          "quellen": [
+            {"name": "onvista / Reuters", "url": "https://www.onvista.de/news/2026/12-02-bundesregierung-beschliesst-spritpreisdeckel-reiche-warnt-vor-risiken-0-20-26584885"},
+            {"name": "taz", "url": "https://taz.de/Kompromiss-beim-Spritpreis/!6235037/"}
+          ]
+        },
+        {
+          "titel": "Merkel warnt: Wahl eines AfD-Ministerpräsidenten wäre eine Zäsur",
+          "kurz": "Am <b>8. Dezember</b> stellt sich Ulrich Siegmund im Landtag von Sachsen-Anhalt zur Wahl. Die AfD hat <b>39 Sitze</b>, für die ersten beiden Wahlgänge braucht er 42 Stimmen.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Landtag Sachsen-Anhalt, Magdeburg", "suche": "Landtag Sachsen-Anhalt Magdeburg"}],
+          "lang": [
+            "Bei einem Gespräch in Berlin sagte Angela Merkel, sie hoffe, dass niemand dem AfD-Politiker zur Mehrheit verhilft, am wenigsten jemand aus der CDU. Der Landesverfassungsschutz stuft die AfD in Sachsen-Anhalt als gesichert rechtsextrem ein. Die CDU-Fraktion hatte schon im Oktober angekündigt, bei der Wahl geschlossen den Saal zu verlassen.",
+            "Kritisch wird es im dritten Wahlgang, dort reicht die einfache Mehrheit der abgegebenen Stimmen. Siegmund hat allerdings angekündigt, nur im ersten Durchgang anzutreten. Im Netz ist das Thema groß: „Eva von Angern“, die Linken-Fraktionschefin im Landtag, gehört zu den meistgesuchten Begriffen der Nacht."
+          ],
+          "einschaetzung": "Merkels Äußerungen und der Wahltermin sind mehrfach belegt; wie die Abstimmung ausgeht, ist offen.",
+          "quellen": [
+            {"name": "Pollar (Zusammenfassung)", "url": "https://pollar.news/en/event/merkel-warns-on-saxony-anhalt-vote"},
+            {"name": "Spiegel", "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-warnt-vor-wahl-von-afd-politiker-ulrich-siegmund-a-175eb7df-32df-418f-90df-2a685f493107"},
+            {"name": "ZDFheute (Hintergrund)", "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-100.html"}
+          ]
+        },
+        {
+          "titel": "Rentenkompromiss: Regierung hält Kurs, Ökonomen sprechen von Bankrott",
+          "kurz": "Die abschlagsfreie Frührente soll nach einer Übergangszeit bis <b>2047</b> nur noch ein Jahr vor dem regulären Rentenalter möglich sein. Kanzler Merz will den Rententeil <b>vor Weihnachten</b> durchs Kabinett bringen.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Bundesministerium für Arbeit und Soziales, Berlin", "suche": "Bundesministerium für Arbeit und Soziales Berlin"}],
+          "lang": [
+            "Eine Verhandlungsgruppe unter Arbeitsminister Schweitzer (SPD) hat sich am Montag grundsätzlich geeinigt, die Details kennt man bislang aber nur aus Medienberichten. Laut Ministerium wird noch gerechnet, der Gesetzentwurf ist nicht angepasst. Regierungssprecher Kornelius gibt sich trotzdem zuversichtlich.",
+            "Die Kritik ist heftig: Das Institut der deutschen Wirtschaft bemängelt, dass rund 2,6 Millionen Babyboomer der Jahrgänge 1963 bis 1969 weitgehend verschont blieben. Wirtschaftsweiser Werding hält die Einschnitte für viel zu spät, Ökonomin Schnitzer sprach von einer „Bankrotterklärung“."
+          ],
+          "einschaetzung": "Dass es eine Grundsatzeinigung gibt, ist bestätigt; die konkreten Zahlen sind noch nicht amtlich.",
+          "quellen": [
+            {"name": "ARIVA / dpa-AFX", "url": "https://www.ariva.de/news/roundup-koalition-vor-renten-einigung-kritik-von-oekonomen-12228085"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Grüne:</b> Das Landgericht Berlin hält die per Urabstimmung beschlossenen Satzungsänderungen für unvereinbar mit dem Parteiengesetz. Kurz vor dem Parteitag am Wochenende hat die Parteilinke damit einen <b>Teilerfolg</b> erzielt.",
+            "<b>Innenministerkonferenz:</b> In Hamburg beraten Bund und Länder drei Tage lang unter anderem über die Abhängigkeit von US-Technik und hybride Bedrohungen.",
+            "<b>Silvester:</b> Die Bundesärztekammer will ein generelles <b>Böllerverbot</b>, Innenminister Dobrindt hält das derzeit für unrealistisch.",
+            "<b>Teilkrankschreibung:</b> Die OECD lobt den Plan, ab <b>2028</b> eine teilweise Krankschreibung zu ermöglichen.",
+            "<b>SPD:</b> Vizekanzler Klingbeil startet unter dem Titel „Deutschland 2035“ eine Zukunftsdebatte."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Landgericht Berlin", "suche": "Landgericht Berlin Tegeler Weg"}, {"name": "Hamburg Rathaus", "suche": "Rathaus Hamburg"}],
+          "quellen": [
+            {"name": "beck-aktuell", "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsgeschehen/gruene-erzielen-gerichtserfolg-gegen-eigene-parteifuehrung-2026-12-02"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Bootsunglück vor Mauretanien: 224 Tote",
+          "kurz": "Das Boot aus dem senegalesischen <b>Bargny</b> war auf dem Weg nach Spanien. Von <b>395 Menschen</b> an Bord haben laut Stadtverwaltung nur 171 überlebt.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Nouadhibou, Mauretanien", "suche": "Nouadhibou Mauretanien"}, {"name": "Bargny, Senegal", "suche": "Bargny Senegal"}],
+          "lang": [
+            "Die Zahl der Opfer ist noch einmal deutlich gestiegen. Das Fischerboot kenterte vor der mauretanischen Küste auf der Atlantikroute zu den Kanarischen Inseln, die zu den gefährlichsten Fluchtwegen der Welt gehört.",
+            "Die Angaben stammen von der Stadtverwaltung in Bargny, aus der viele Menschen an Bord kamen. Internationale Medien und die Vatikan-Nachrichten berichten übereinstimmend von mehr als 200 Toten."
+          ],
+          "einschaetzung": "Mehrere unabhängige Medien berichten dieselben Zahlen, sie gehen aber auf eine einzige amtliche Quelle zurück.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Vatican News", "url": "https://www.vaticannews.va/en/world/news/2026-12/senegal-mauritania-migrant-boat-tragedy-europe-atlantic.html"}
+          ]
+        },
+        {
+          "titel": "Israel: Bennett stellt neue Bedingungen, Koalition wackelt",
+          "kurz": "Der mit der Regierungsbildung beauftragte Ex-Generalstabschef <b>Gadi Eisenkot</b> meldete am Dienstag eine Einigung, doch Naftali Bennett zieht neue rote Linien. Eisenkots Frist läuft <b>bis Sonntag</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Knesset, Jerusalem", "suche": "Knesset Jerusalem"}],
+          "lang": [
+            "Bennett will keiner Regierung angehören, die sich auf die arabisch geprägte Vereinte Liste stützt, und auch keine von ihr geduldete Minderheitsregierung mit 48 der 120 Sitze mittragen. Außerdem verlangt er eine stärkere Wehrpflicht für alle, was einen Kompromiss mit den ultraorthodoxen Parteien kaum möglich macht.",
+            "Damit ist offen, wie Eisenkot eine Mehrheit gegen Netanjahus Likud zusammenbringen will. Die Frist kann um 14 Tage verlängert werden."
+          ],
+          "einschaetzung": "dpa-Meldung, die von mehreren Medien übernommen wurde und zum ZDF-Ticker passt.",
+          "quellen": [
+            {"name": "Jüdische Allgemeine / dpa", "url": "https://www.juedische-allgemeine.de/israel/koalition-in-israel-wackelt-bennett-zieht-rote-linien/"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Kapstadt: Über 100 Leichen in Lagerhalle entdeckt",
+          "kurz": "Bei Ermittlungen gegen Bestattungsunternehmen fand die Polizei <b>112 Leichen</b> in einer Lagerhalle. Familien hatten offenbar gefälschte Einäscherungsurkunden bekommen.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Kapstadt, Südafrika", "suche": "Kapstadt Südafrika"}],
+          "lang": [
+            "Insgesamt prüfen die Ermittler 122 Todesfälle, weitere Tote lagen in flachen Gräbern auf Friedhöfen. Manche Leichen sollen bis zu zwei Jahre gelagert worden sein. Familien, die für eine Einäscherung bezahlt hatten, erhielten teils Asche, die offenbar nicht von ihren Angehörigen stammte.",
+            "Ein Sonderteam aus Kriminalpolizei, Identifizierungsexperten und Rechtsmedizin ist im Einsatz, bisher sind 30 Tote identifiziert. Festnahmen werden in den Berichten nicht genannt."
+          ],
+          "einschaetzung": "Von der Polizei bestätigt und von südafrikanischen Medien ausführlich berichtet; die Gesamtzahl unterscheidet sich je nach Zählweise.",
+          "quellen": [
+            {"name": "Mail & Guardian", "url": "https://mg.co.za/news/south-africa/2026-12-02-122-bodies-under-investigation-in-cape-town/"},
+            {"name": "IOL", "url": "https://iol.co.za/news/south-africa/western-cape/2026-12-02-breaking-over-100-bodies-found-in-a-cape-town-storage-facility/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Epstein-Akten:</b> Nach dem Repräsentantenhaus stimmt auch der US-Senat einem Gesetz zu, mit dem Bundesstaaten und Betroffene die Herausgabe zurückgehaltener Akten einklagen können. Ob Trump <b>unterschreibt</b>, ist offen.",
+            "<b>Syrien:</b> Der frühere Assad-Sicherheitsberater Bassam al-Hassan wurde im Libanon festgenommen und an Frankreich überstellt. Ihm werden Kriegsverbrechen vorgeworfen.",
+            "<b>G20 in Miami:</b> Trump sagt, Russland nehme am Gipfel am <b>14. und 15. Dezember</b> teil. Ob Putin kommt, weiß er nach eigenen Worten nicht.",
+            "<b>Maceo Parker:</b> Der Saxofonist, der mit James Brown und Prince spielte, ist mit <b>83 Jahren</b> gestorben.",
+            "<b>Unesco:</b> Das Wissen ums Baklava-Backen ist jetzt immaterielles Kulturerbe."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "US-Kapitol Washington", "suche": "United States Capitol Washington"}, {"name": "Miami", "suche": "Miami Florida"}],
+          "quellen": [
+            {"name": "ARIVA / dpa (Epstein)", "url": "https://www.ariva.de/news/us-kongress-treibt-epstein-aufarbeitung-mit-neuem-gesetz-12228370"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "hinweis": "Die Eishockey-Termine von Scorpions und Indians fürs Wochenende ließen sich heute nicht verlässlich prüfen und fehlen deshalb.",
+      "meldungen": [
+        {
+          "titel": "Frankfurt fegt den Spitzenreiter aus dem Pokal",
+          "kurz": "Die Eintracht schlägt Borussia Dortmund im Achtelfinale <b>5:2</b>. <b>Younes Ebnoutalib</b> trifft dreimal, zwei Tore fallen in der Nachspielzeit.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Deutsche Bank Park Frankfurt", "suche": "Deutsche Bank Park Frankfurt"}],
+          "lang": [
+            "Burkardt bringt Frankfurt per Elfmeter in Führung, Fabio Silva gleicht kurz nach der Pause aus. Danach zieht Ebnoutalib mit seinen Toren in der 67. und 81. Minute davon. Nmechas Anschluss zum 3:2 bringt nur kurz Spannung, in der Nachspielzeit treffen noch Chaibi und erneut Ebnoutalib.",
+            "Für den BVB ist es ein herber Rückschlag in einer starken Saison: In der Liga steht Dortmund an der Spitze, im Pokal ist jetzt Schluss."
+          ],
+          "einschaetzung": "Ergebnis und Torschützen decken sich bei t-online und SRF.",
+          "quellen": [
+            {"name": "t-online", "url": "https://www.t-online.de/sport/fussball/dfb-pokal/id_101558734/dfb-pokal-tor-spektakel-frankfurt-schiesst-den-bvb-raus.html"},
+            {"name": "SRF", "url": "https://www.srf.ch/sport/fussball/internationale-ligen/achtelfinals-im-dfb-pokal-frankfurt-eliminiert-dortmund-rieder-schiesst-augsburg-weiter"}
+          ]
+        },
+        {
+          "titel": "Neun Tore in Leverkusen, Leipzig siegt in der 119. Minute",
+          "kurz": "RB Leipzig gewinnt bei Bayer <b>5:4 nach Verlängerung</b>, <b>Christopher Nkunku</b> trifft kurz vor dem Elfmeterschießen. Freiburg und Augsburg kommen jeweils mit 2:1 weiter.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "BayArena Leverkusen", "suche": "BayArena Leverkusen"}],
+          "lang": [
+            "Schick, Quansah und Maza treffen für Bayer, Nusa, Banzuzi und Reitz für Leipzig, nach 90 Minuten steht es 3:3. In der Verlängerung bringt Henrichs Leipzig nach vorn, Kofane gleicht aus, dann entscheidet Nkunku. Laut Berichten gab es außerdem zwei Rote Karten.",
+            "In Kaiserslautern lässt der SC Freiburg nach dem Ausgleich der Pfälzer nicht locker, Matanovic trifft zum 2:1. Augsburg siegt in Bochum durch einen späten Elfmeter von Fabian Rieder ebenfalls 2:1."
+          ],
+          "einschaetzung": "Die Ergebnisse stimmen bei ORF, SRF und weiteren Ergebnisdiensten überein.",
+          "quellen": [
+            {"name": "ORF Sport", "url": "https://sport.orf.at/stories/3165743/"},
+            {"name": "SRF", "url": "https://www.srf.ch/sport/fussball/internationale-ligen/achtelfinals-im-dfb-pokal-frankfurt-eliminiert-dortmund-rieder-schiesst-augsburg-weiter"}
+          ]
+        },
+        {
+          "titel": "96 gegen Hertha: Achter gegen Rekord-Tabellenführer",
+          "kurz": "Hertha hat aus 13 Spielen <b>37 Punkte</b> geholt und noch nicht verloren. Hannover 96 steht mit 18 Punkten auf <b>Platz 8</b>. Anpfiff ist am Samstag um <b>20:30 Uhr</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Heinz von Heiden Arena", "suche": "Heinz von Heiden Arena Hannover"}],
+          "lang": [
+            "Die Berliner haben zwölf Siege und ein Remis bei 33:9 Toren auf dem Konto. Das 1:6 im Pokal bei den Bayern am Dienstag war die erste Niederlage der Saison überhaupt. 96 kommt mit einer guten Serie: Vier der letzten fünf Ligaspiele hat Hannover gewonnen, zuletzt 1:0 in Osnabrück.",
+            "Für 96 ist es ein Flutlichtspiel daheim. Danach geht es am 12. Dezember zu Holstein Kiel, das in der Liga Vorletzter ist, im Pokal aber gerade Köln 5:2 geschlagen hat."
+          ],
+          "einschaetzung": "Tabelle und Ansetzung stammen von der DFL-Seite und decken sich mit dem Ergebnisdienst des hr.",
+          "quellen": [
+            {"name": "bundesliga.com (Tabelle)", "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/hannover-96-vs-hertha-bsc/table"},
+            {"name": "hessenschau.de (96-Spielplan)", "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~team_id-14.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Recken:</b> Am Sonntag um <b>16 Uhr</b> geht es in der ZAG Arena gegen die HSG Wetzlar.",
+            "<b>Bundesliga:</b> Der 12. Spieltag beginnt am Freitag um <b>20:30 Uhr</b> mit Bayern – Paderborn. Am Sonntag steigt das Revierderby Schalke – Dortmund.",
+            "<b>Formel 1:</b> Das Saisonfinale in Abu Dhabi startet am Sonntag um <b>14 Uhr</b> deutscher Zeit.",
+            "<b>96-Programm:</b> Nach Hertha folgen Kiel auswärts (12.12., 13 Uhr) und Kaiserslautern daheim (20.12., 13:30 Uhr)."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "ZAG Arena", "suche": "ZAG Arena Hannover"}],
+          "quellen": [
+            {"name": "Die Recken – Spielplan", "url": "https://www.die-recken.de/spielplan/"},
+            {"name": "bundesliga.com (12. Spieltag)", "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit (r/hannover, r/de) war blockiert und wurde nicht über Umwege abgerufen. Auch tagesschau.de war gesperrt, heise.de lieferte nur veraltete Inhalte.",
+      "trends": [
+        {"begriff": "lottozahlen mittwoch", "volumen": "10.000+", "anlass": "Ziehung vom 2. Dezember"},
+        {"begriff": "turbo twister shaker", "volumen": "1.000+", "anlass": "Erfindung aus „Die Millionenidee“ bei Lidl"},
+        {"begriff": "eva von angern", "volumen": "1.000+", "anlass": "Linke vor MP-Wahl in Sachsen-Anhalt"},
+        {"begriff": "test", "volumen": "500+", "anlass": "Chinas Waffentest im All"},
+        {"begriff": "die welt", "volumen": "200+", "anlass": "Streit um „Die 100“ und Wurstgulasch"},
+        {"begriff": "peter thiel", "volumen": "200+", "anlass": "Großer Palantir-Aktienkauf"},
+        {"begriff": "zentralbank", "volumen": "200+", "anlass": "Neuer EZB-Chef, Russlands Zinsentscheid"},
+        {"begriff": "happy meal pokémon", "volumen": "100+", "anlass": "Sammelaktion bei McDonald's"}
+      ],
+      "meldungen": [
+        {
+          "titel": "US-Behörden: KI-Funde machen schnelleren Wechsel der Verschlüsselung nötig",
+          "kurz": "NSA, CISA und das Weiße Haus rufen dazu auf, schneller auf <b>Post-Quanten-Kryptografie</b> umzusteigen. Auslöser sind Erkenntnisse, die KI-Firmen mit den Behörden geteilt haben.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "NSA, Fort Meade", "suche": "Fort Meade Maryland"}],
+          "lang": [
+            "Laut der gemeinsamen Erklärung berühren Entdeckungen von KI-Laboren die Sicherheit einiger heute genutzter Verschlüsselungsverfahren. Eine akute, breite Gefahr sehen die Behörden nicht. Sie warnen aber davor, dass Angreifer schon jetzt verschlüsselte Daten sammeln könnten, um sie später zu knacken.",
+            "Welche Firmen und welche Algorithmen betroffen sind, steht nicht in der Erklärung. Tage zuvor hatte Anthropic theoretische Arbeiten zur Gitter-Kryptografie veröffentlicht, die auch neue NIST-Standards betreffen. Einen Zusammenhang haben die Behörden nicht hergestellt."
+          ],
+          "einschaetzung": "Die Erklärung selbst ist belegt, ihre Tragweite lässt sich ohne technische Details nicht unabhängig bewerten.",
+          "quellen": [
+            {"name": "Crypto Briefing", "url": "https://cryptobriefing.com/nsa-warns-frontier-ai-cryptography-risks/"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "17,5 Millionen Euro: Lotto-Jackpot geht nach Schleswig-Holstein",
+          "kurz": "Ein Spieler aus dem Süden Schleswig-Holsteins hatte als Einziger <b>sechs Richtige plus Superzahl</b>. Sein Gewinn: rund <b>17,5 Millionen Euro</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Schleswig-Holstein", "suche": "Schleswig-Holstein"}],
+          "lang": [
+            "Der Jackpot bei Lotto 6aus49 ist geknackt, der Tipp stammt von der Ziehung am Samstag. Danach startet der Jackpot wieder bei der Mindestsumme.",
+            "Die Mittwochsziehung war in der Nacht der mit Abstand größte Suchtrend in Deutschland, mehr als 10.000 Anfragen allein für die Gewinnzahlen."
+          ],
+          "einschaetzung": "Gewinnmeldungen gehen auf die Lottogesellschaften zurück und sind in der Regel zuverlässig.",
+          "quellen": [
+            {"name": "WEB.DE", "url": "https://web.de/magazine/panorama/lotto/175-millionen-euro-lotto-glueckspilz-knackt-jackpot-42998284"},
+            {"name": "Stern (Lottozahlen)", "url": "https://www.stern.de/panorama/weltgeschehen/lottozahlen-heute--die-gewinnzahlen-von-mittwoch--2--dezember-2026-38629780.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>TurboTwister:</b> Ein junger Wuppertaler Erfinder hat mit einem Shaker, der dreht statt schüttelt, die Show „Die Millionenidee“ gewonnen. Jetzt verkauft ihn Lidl, und der Suchbegriff springt auf über <b>1.000</b> Anfragen.",
+            "<b>Wurstgulasch-Streit:</b> Die ARD-Sendung „Die 100“ hat ein Instagram-Mittagessen von AfD-Mann Siegmund nachgestellt und als Wahlkampfinszenierung gedeutet. Kritiker halten das für überzogen.",
+            "<b>Peter Thiel:</b> Laut Börsenberichten kauft der Investor Palantir-Aktien für <b>122 Millionen Dollar</b>, am selben Tag verkauft Konzernchef Karp."
+          ],
+          "bewertung": "plausibel",
+          "quellen": [
+            {"name": "Cicero (Kommentar)", "url": "https://www.cicero.de/kultur/ard-die-100-ulrich-siegmund-wurstgulasch"},
+            {"name": "Focus (TurboTwister)", "url": "https://www.focus.de/kultur/kino-tv/du-bist-mir-weit-voraus-ralf-duemmel-von-20-jaehrigem-erfinder-begeistert_0ca815d0-ce56-41d3-8777-94faf32f0358.html"},
+            {"name": "AktienCheck (Thiel)", "url": "https://aktiencheck.de/artikel/palantir-aktie-peter-thiel-steckt-122-millionen-dollar-in-palantir-am-tag-an-dem"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Korrektur:</b> Gestern schrieben wir von „mehr als 100 Toten“ vor Mauretanien, inzwischen sind es <b>224</b>. Beim Spritpreisdeckel nannten wir den 4. Januar als Start: Das Gesetz gilt ab 1. Januar, die ersten Höchstpreise greifen laut Reuters <b>frühestens am 5. Januar ab 12 Uhr</b>.",
+    "<b>Deutschlandticket:</b> t-online nennt für 2027 einen Preis von 66,80 Euro, ein Bericht vom Sommer sprach von unveränderten Preisen. Die GVH-Tarife sind insgesamt noch nicht endgültig genehmigt.",
+    "<b>KI und Verschlüsselung:</b> Die US-Behörden nennen weder Firmen noch Verfahren. Dass die Anthropic-Arbeiten der Auslöser sind, ist eine Vermutung von Medien, keine amtliche Aussage.",
+    "<b>Kapstadt:</b> Einige Medien schreiben von 112, andere von 122 Toten. Die 112 wurden in der Lagerhalle gefunden, die übrigen offenbar in Gräbern auf Friedhöfen."
+  ],
+  "woche": [
+    {"wann": "Do 3. Dez", "titel": "Grau, morgens Regen", "text": "Meist stark bewölkt, am Morgen leichter Regen, <b>3 bis 7 Grad</b>, schwacher Ostwind. In Hamburg tagt weiter die <b>Innenministerkonferenz</b>, in Brüssel treffen sich die EU-Innenminister. Abends um 22 Uhr Tesla-Hauptversammlung."},
+    {"wann": "Fr 4. Dez", "titel": "Nebel und erster Frost", "text": "Morgens neblig, dann wolkig, <b>minus 1 bis 3 Grad</b>. Bundesliga-Auftakt um <b>20:30 Uhr</b>: Bayern – Paderborn."},
+    {"wann": "Sa 5. bis So 6. Dez", "titel": "Kalt, 96 gegen Hertha", "text": "Samstag mit etwas Sonne, tagsüber um <b>0 Grad</b>, nachts bis <b>minus 2 Grad</b>, Glätte möglich. <b>Sa 20:30 Uhr:</b> Hannover 96 – Hertha BSC. Grünen-Parteitag in Berlin. <b>So 14 Uhr:</b> Formel-1-Finale Abu Dhabi, <b>16 Uhr:</b> Recken – Wetzlar, 15:30 Uhr Schalke – Dortmund. Sonntag ist Nikolaus. Ausblick: Am Dienstag, 8. Dezember, wählt Sachsen-Anhalt den Ministerpräsidenten."}
+  ]
+}
