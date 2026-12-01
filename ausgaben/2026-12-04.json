@@ -1,0 +1,348 @@
+{
+  "stand": "Stand: Freitag, 4. Dezember, 3 Uhr",
+  "kurz": [
+    "<b>Strom so teuer wie nie:</b> An der Börse kostete die Megawattstunde am Donnerstag kurz nach 16:45 Uhr rund <b>994 Euro</b>. Gründe sind Windflaute und teures Gas wegen des Iran-Kriegs. Wer einen dynamischen Tarif hat, zahlte tagsüber fast durchgehend <b>90 Cent</b> und mehr je Kilowattstunde.",
+    "<b>Drohne an deutscher Botschaft in Kiew:</b> Berlin bestellt den russischen Botschafter ein. Außenminister Wadephul nennt den Einschlagsort „kein Zufall“, Pistorius schickt zusätzliche <b>Iris-T-Raketen</b>.",
+    "<b>Sieben Tonnen Opioid in Hannover:</b> Der Zoll hat in einer Lagerhalle Tramadol-Pulver für rund <b>30 Millionen Tabletten</b> gefunden. Ein 43-Jähriger sitzt in Haft und soll an Schweden ausgeliefert werden.",
+    "<b>Israel:</b> Alle sechs Abgeordneten von Naftali Bennett sagen sich von ihm los und verhandeln allein mit Gadi Eisenkot. Damit wird eine Regierung ohne Netanjahu wahrscheinlicher, Eisenkots Frist endet am <b>Sonntag</b>.",
+    "<b>Sport:</b> Die Bundesliga startet heute um <b>20:30 Uhr</b> mit Bayern gegen Paderborn. Morgen um <b>20:30 Uhr</b> kommt Tabellenführer Hertha zu Hannover 96. Die Recken verloren in Berlin <b>27:35</b> und empfangen am Sonntag Wetzlar.",
+    "<b>Wetter:</b> Heute grau und trocken bei <b>1 bis 4 Grad</b>. Am Wochenende Dauerfrost möglich, nachts bis <b>minus 3 Grad</b>. Ab Dienstag wird es deutlich milder und nasser."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "meldungen": [
+        {
+          "titel": "Sieben Tonnen Tramadol: Zoll hebt Opioid-Lager in Hannover aus",
+          "kurz": "In einer Lagerhalle standen rund <b>300 Fässer</b> mit Tramadol-Pulver. Ein 43-jähriger Verdächtiger wurde schon am <b>18. November</b> in seiner Wohnung festgenommen.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Zollfahndungsamt Hannover", "suche": "Zollfahndungsamt Hannover"}],
+          "lang": [
+            "Den Anstoß gab der schwedische Zoll: Dort fielen zahlreiche Pakete mit Tramadol auf, die Spur führte nach Hannover. Bei einer Durchsuchung Anfang Juli fanden die Fahnder mehr als sieben Tonnen des Schmerzmittels und etwa 25 Kilogramm Ketamin. Über 140 leere Fässer deuten darauf hin, dass dort schon vorher große Mengen lagerten. Der Mann soll in 37 Fällen mindestens 1,1 Millionen Tabletten nach Schweden geschmuggelt haben.",
+            "Warum das in Schweden ein Drogendelikt ist und hier nicht ganz: In Deutschland ist Tramadol ein verschreibungspflichtiges Arzneimittel, in Schweden gilt es als Betäubungsmittel. Dem Verdächtigen drohen dort bis zu zehn Jahre Haft, er soll ausgeliefert werden. Die Ermittler halten den Fund nur für einen Teil eines größeren Geschäfts."
+          ],
+          "einschaetzung": "Zoll-Angaben, übereinstimmend von Radio Hannover, Antenne Niedersachsen und citynews berichtet.",
+          "quellen": [
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/festnahme-in-hannover-zoll-beschlagnahmt-sieben-tonnen-tramadol"},
+            {"name": "citynews Hannover", "url": "https://hannover.citynews-online.de/aktuelles/tramadol-beschlagnahme-in-hannover-zoll-stoppt-ueber-sieben-tonnen-opioid-pulver/"}
+          ]
+        },
+        {
+          "titel": "1.200 Fahrräder im alten Bunker unter dem Ernst-August-Platz",
+          "kurz": "Die Stadt konkretisiert ihre Radstation am Hauptbahnhof. Kosten: rund <b>8,6 Millionen Euro</b>, Baubeginn frühestens <b>Anfang 2028</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Ernst-August-Platz", "suche": "Ernst-August-Platz Hannover"}],
+          "lang": [
+            "Genutzt werden soll ein stillgelegter Zivilschutzbunker an der Westseite des Platzes. Hinein geht es über eine Fahrrad-Rolltreppe, eine zweite Verbindung soll im Osten zur Niki-de-Saint-Phalle-Promenade führen, damit man überdacht und ohne Stufen zwischen Bahnhof, Innenstadt und Radstation wechseln kann. Geparkt wird überwiegend in Doppelstock-Ständern, der Betrieb wird ausgeschrieben. Einen großen Teil der Kosten soll der Bund tragen.",
+            "Oben auf dem Platz verschwinden dafür die meisten Fahrradständer, auch Taxi-Zufahrt und Kurzzeitparken auf der Westseite ändern sich. Märkte und Veranstaltungen sollen bleiben. Die Pläne liegen jetzt den Ratsausschüssen vor, beschlossen ist noch nichts."
+          ],
+          "einschaetzung": "Angaben der Stadtverwaltung, von zwei Lokalmedien gleich wiedergegeben; ein Ratsbeschluss steht aus.",
+          "quellen": [
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/rund-1-200-stellplaetze-stadt-konkretisiert-plaene-fuer-fahrradstation-im-ehemaligen-zivilschutzbunker-am-bahnhof"},
+            {"name": "citynews Hannover", "url": "https://hannover.citynews-online.de/aktuelles/radstation-am-ernst-august-platz-hannover-plant-1-200-plaetze-unter-dem-platz/"}
+          ]
+        },
+        {
+          "titel": "Neue Stadtbahnlinie 16 kommt frühestens 2028",
+          "kurz": "Eigentlich sollte die Linie vom <b>Braunschweiger Platz zur Messe/Ost</b> zum Fahrplanwechsel Mitte Dezember starten. Der Üstra fehlen aber <b>vier Stadtbahnen</b>.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Braunschweiger Platz", "suche": "Braunschweiger Platz Hannover"}, {"name": "Messe/Ost", "suche": "Stadtbahn Messe/Ost Hannover"}],
+          "lang": [
+            "Hauptgrund für den Mangel sind Unfälle: Immer öfter beschädigen abbiegende Autos und Lkw die Fahrerkabinen der Bahnen. Die Werkstatt ist laut Üstra seit Monaten ausgelastet, Reparaturen dauern entsprechend.",
+            "Dazu kommt, dass die Region die zusätzliche Linie noch gar nicht bestellt hat, offenbar aus Geldgründen. Zahlen zu den Unfällen oder einen Plan für neue Fahrzeuge nennt der Bericht nicht."
+          ],
+          "einschaetzung": "Der Fahrzeugmangel geht auf einen HAZ-Bericht zurück, den Radio Hannover aufgreift; eine offizielle Mitteilung der Region liegt nicht vor.",
+          "quellen": [{"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/uestra-neue-stadtbahnlinie-16-kommt-fruehestens-2028"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Rathaus:</b> SPD und Grüne wollen ihren Koalitionsvertrag für den Stadtrat vor Weihnachten fertig haben, möglicher Unterschriftstermin ist der <b>21. Dezember</b>. Verhandelt wird über Verkehrswende, Klimaschutz und Wohnungsmangel.",
+            "<b>Metall- und Elektroindustrie:</b> Rund <b>100.000 Beschäftigte</b> in Niedersachsen bekommen ab Mai 2027 zwei Prozent mehr, ein Jahr später weitere 2,3 Prozent, dazu eine Einmalzahlung von mindestens 150 Euro.",
+            "<b>Messebahnhof Laatzen:</b> Bundes- und Landespolizei haben dort rund sieben Stunden lang einen Terrorangriff mit Bewaffneten geübt.",
+            "<b>Hannover-Marathon 2027:</b> Der Halbmarathon ist schon ausgebucht, für die anderen Strecken gibt es noch Plätze.",
+            "<b>Amtsgericht:</b> Ein Mann muss sich verantworten, weil er gegen Geld Führerschein-Theorieprüfungen und Sprachtests für Einbürgerungen manipuliert haben soll."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Neues Rathaus Hannover", "suche": "Neues Rathaus Hannover"}, {"name": "Messebahnhof Laatzen", "suche": "Bahnhof Hannover Messe/Laatzen"}],
+          "quellen": [
+            {"name": "Radio Hannover (Koalition)", "url": "https://www.radio-hannover.de/hannover-news/rat-in-hannover-koalition-zwischen-spd-und-gruenen-soll-vor-weihnachten-stehen"},
+            {"name": "Radio Hannover (Tarif)", "url": "https://www.radio-hannover.de/hannover-news/tarifeinigung-metallindustrie-beschaeftigte-in-niedersachsen-bekommen-mehr-geld"},
+            {"name": "Radio Hannover (Übersicht)", "url": "https://www.radio-hannover.de/aktuell/news"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Rekord an der Strombörse: fast 1.000 Euro je Megawattstunde",
+          "kurz": "Am Donnerstag um <b>16:45 Uhr</b> kletterte der Großhandelspreis auf rund <b>994 Euro</b>. Der bisherige Rekord vom Dezember 2024 lag bei 936 Euro.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Zusammengekommen ist alles auf einmal: Windflaute und kaum Sonne, dazu Gas, das wegen des Iran-Kriegs und der blockierten Straße von Hormus fast dreimal so viel kostet wie vor einem Jahr. Die Gasspeicher waren zu Beginn der Heizsaison knapp, und weil die Nachbarländer dasselbe Wetter haben, half auch Import wenig. Am Ende setzt das teuerste Gaskraftwerk den Preis für den ganzen Markt.",
+            "Wer einen festen Stromtarif hat, merkt davon vorerst wenig, weil Versorger Jahre im Voraus einkaufen. Anders bei dynamischen Tarifen: Dort lag der Endkundenpreis tagsüber fast durchgehend bei 90 Cent oder mehr. Nachts war Strom dagegen deutlich billiger, rund um 3 Uhr am günstigsten. Waschmaschine und E-Auto lohnen sich an solchen Tagen also spät am Abend."
+          ],
+          "einschaetzung": "Börsendaten, übereinstimmend von dpa und t-online berichtet; ob die Preise bleiben, hängt von Wind und Gasmarkt ab.",
+          "quellen": [
+            {"name": "Tagesspiegel / dpa", "url": "https://www.tagesspiegel.de/wirtschaft/dpa-strommarkt-dunkelflaute-und-teures-gas-treiben-strompreise-in-die-hohe-16365089.html"},
+            {"name": "t-online", "url": "https://www.t-online.de/heim-garten/aktuelles/id_101559372/iran-krieg-trifft-dunkelflaute-strom-preis-steigt-kurzzeitig-auf-rekord.html"}
+          ]
+        },
+        {
+          "titel": "Drohne an deutscher Botschaft in Kiew: Russischer Botschafter einbestellt",
+          "kurz": "Eine russische Drohne schlug am Mittwoch in der Nähe der Botschaft ein, Fassade und Fenster sind beschädigt. Die Mitarbeiter saßen im Schutzraum, <b>niemand wurde verletzt</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Deutsche Botschaft Kiew", "suche": "Deutsche Botschaft Kiew"}, {"name": "Auswärtiges Amt Berlin", "suche": "Auswärtiges Amt Berlin"}],
+          "lang": [
+            "Außenminister Wadephul ließ Botschafter Sergej Netschajew am Donnerstagnachmittag ins Auswärtige Amt kommen. Solche Drohnen ließen sich genau steuern, der Einschlagsort sei „kein Zufall“. Eine Ausweisung des Botschafters hält Wadephul für die richtige Reaktion. Verteidigungsminister Pistorius kündigte kurzfristig weitere Iris-T-Flugabwehrraketen aus Bundeswehrbeständen an, Kanzler Merz zeigte sich erleichtert, dass niemand verletzt wurde.",
+            "Netschajew weist alles zurück: Russland greife keine zivilen Ziele an, Deutschland habe keine Beweise vorgelegt, möglicherweise seien es Trümmer der ukrainischen Abwehr gewesen. Schon am Dienstag war in Kiew die Residenz des britischen Botschafters durch Trümmer beschädigt worden."
+          ],
+          "einschaetzung": "dpa-Roundup und ZDF-Ticker stimmen überein; die russische Gegendarstellung ist unbelegt.",
+          "quellen": [
+            {"name": "ARIVA / dpa", "url": "https://www.ariva.de/news/roundup-6-russischer-botschafter-nach-drohnenabsturz-12229967"},
+            {"name": "ZDFheute", "url": "https://zdfheute.de/politik/ausland/botschafter-einbestellung-ukraine-krieg-russland-100.html"}
+          ]
+        },
+        {
+          "titel": "Gericht zwingt Baden-Württemberg zu mehr Klimaschutz",
+          "kurz": "Der Verwaltungsgerichtshof in Mannheim gibt der <b>Deutschen Umwelthilfe</b> recht. Das Land verfehlt seine Ziele laut Gutachten um rund <b>17 Prozent</b> und muss nachsteuern.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "VGH Baden-Württemberg, Mannheim", "suche": "Verwaltungsgerichtshof Baden-Württemberg Mannheim"}],
+          "lang": [
+            "Das Landesklimagesetz verlangt bis 2030 mindestens 65 Prozent weniger Treibhausgase als 1990 und Klimaneutralität bis 2040. Weichen die Prognosen erheblich ab, muss die Regierung zusätzliche Maßnahmen beschließen. Genau das blieb aus, weil sich die Koalition nicht einigen konnte, ob die Abweichung erheblich ist.",
+            "Die Richter sagen: Sie ist es, und darüber hat die Regierung keinen Spielraum. Welche Maßnahmen sie ergreift, bleibt ihr weitgehend überlassen, sie müssen aber tatsächlich reichen. Eine Frist nennt die Berichterstattung nicht."
+          ],
+          "einschaetzung": "Urteil mit Aktenzeichen, von LTO, beck-aktuell und dem ZDF-Ticker berichtet.",
+          "quellen": [
+            {"name": "LTO", "url": "https://www.lto.de/recht/nachrichten/n/vgh-baden-wuerrtemberg-10s106125-duh-klage-landesregierung-klimaziele"},
+            {"name": "beck-aktuell", "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/vgh-mannheim-klimaschutz-baden-wuerttemberg-klimaziele-verurteilung-2026-12-03"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Schattenflotte:</b> Innenminister Dobrindt sagt bei der Innenministerkonferenz in Hamburg, die Bundespolizei habe mehrfach russische Tanker kontrolliert, ihnen die Weiterfahrt verboten oder sie aus deutschen Gewässern geschickt. Zahlen nennt er nicht.",
+            "<b>Rente:</b> Die Selbstverwaltung der Rentenversicherung kritisiert die Koalitionspläne, vor allem mögliche Nachteile für Jüngere.",
+            "<b>Energiepaket:</b> Branchenverbände warnen vor einer Förderlücke ab 2027, weil EEG-Reform und Netzpaket noch nicht beschlossen sind.",
+            "<b>Asyl:</b> Deutschland will im EU-Verteilmechanismus 2027 kaum Menschen aufnehmen und frühere Belastungen anrechnen lassen.",
+            "<b>Europol:</b> Der deutsche Beamte Jürgen Ebner wird ab <b>16. Dezember</b> neuer Chef der EU-Polizeibehörde."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Hamburg Rathaus", "suche": "Rathaus Hamburg"}],
+          "quellen": [
+            {"name": "ARIVA / dpa (Schattenflotte)", "url": "https://www.ariva.de/news/dobrindt-vielzahl-von-massnahmen-gegen-schattenflotte-12229585"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Israel: Bennetts Partei läuft zu Eisenkot über",
+          "kurz": "Alle <b>sechs Abgeordneten</b> von Naftali Bennett verhandeln jetzt ohne ihn mit Gadi Eisenkot. Der könnte mit einer Minderheitsregierung Netanjahu ablösen, seine erste Frist endet am <b>6. Dezember</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Knesset, Jerusalem", "suche": "Knesset Jerusalem"}],
+          "lang": [
+            "Auslöser war Bennetts Nein zu jeder Regierung, die von der arabisch geprägten Vereinten Liste geduldet wird. Seine Fraktion sah das anders und kündigte an, eigenständig weiterzuverhandeln. Damit ist Bennett faktisch ohne Partei im Parlament.",
+            "Die Rechnung des Eisenkot-Lagers: Es hat 48 der 120 Sitze, Netanjahu und Partner kommen auf 46. Enthalten sich die arabischen Parteien und womöglich auch die Ultraorthodoxen bei der Vertrauensabstimmung, reicht die einfache Mehrheit. Präsident Herzog kann die Frist um 14 Tage verlängern."
+          ],
+          "einschaetzung": "Al Jazeera, Haaretz und Ynet berichten übereinstimmend; ob die Minderheitsregierung zustande kommt, ist offen.",
+          "quellen": [
+            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot"},
+            {"name": "Ynet", "url": "https://www.ynetnews.com/article/hyvn9cc17x"}
+          ]
+        },
+        {
+          "titel": "Gefälschtes Macron-Burnham-Protokoll: Moskau droht trotzdem",
+          "kurz": "Ein angebliches Telefonat, in dem Frankreichs Präsident und der britische Premier eine <b>Blockade Kaliningrads</b> planen, ist laut Paris und London erfunden. Außenminister Lawrow lehnt Gespräche mit beiden ab.",
+          "bewertung": "vorsicht",
+          "orte": [{"name": "Kaliningrad", "suche": "Kaliningrad"}],
+          "lang": [
+            "Das Papier tauchte zuerst auf der Blogplattform Medium auf, gepostet von einem Konto mit kaum Followern, und wurde dann von russischen Staatsmedien und Telegram-Kanälen verbreitet. Darin sollen Macron und Burnham besprechen, den Ukraine-Krieg bis 2029 laufen zu lassen. Belege wie eine Aufnahme gibt es nicht, Journalisten fanden Fehler, und Frankreich spottete über ein Begleitbild mit dem Datum 2008.",
+            "Russland nimmt das Papier trotzdem zum Anlass: Das Außenministerium bestellte die Botschafter Frankreichs und Großbritanniens ein, Ex-Präsident Medwedew drohte mit Atomschlägen. Bei Google zählt „andy burnham“ in Deutschland zu den Suchtrends der Nacht."
+          ],
+          "einschaetzung": "Dass das Protokoll kursiert und Russland reagiert, ist belegt; der Inhalt selbst ist nach allen unabhängigen Prüfungen nicht glaubwürdig.",
+          "quellen": [
+            {"name": "Meduza", "url": "https://meduza.io/en/news/2026/12/04/russian-foreign-minister-ruled-out-talks-with-macron-and-burnham-citing-a-fake-transcript-of-the-two-plotting-to-blockade-kaliningrad-and-crimea"},
+            {"name": "Kyiv Post", "url": "https://www.kyivpost.com/post/91954"}
+          ]
+        },
+        {
+          "titel": "Trump: Hegseth bleibt",
+          "kurz": "Die <b>Washington Post</b> berichtet, Trump habe um Thanksgiving herum nach Nachfolgern für seinen Verteidigungsminister gefragt. Trump nennt das „falsch“ und sich „sehr zufrieden“.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Pentagon", "suche": "Pentagon Arlington Virginia"}, {"name": "Mar-a-Lago", "suche": "Mar-a-Lago Palm Beach"}],
+          "lang": [
+            "Die Zeitung stützt sich auf vier ungenannte Personen, denen Trump in Mar-a-Lago die Frage gestellt haben soll. Ob er wirklich einen Wechsel plant, lässt auch die Post offen.",
+            "Gerüchte über eine Ablösung gibt es, seit die Republikaner bei den Zwischenwahlen ihre Mehrheiten in Senat und Repräsentantenhaus verloren haben. Öffentlich hat Trump Hegseth bislang immer gestützt."
+          ],
+          "einschaetzung": "Bericht und Dementi sind belegt, was stimmt, lässt sich von außen nicht prüfen.",
+          "quellen": [
+            {"name": "ORF", "url": "https://orf.at/stories/3450031/"},
+            {"name": "The Hill", "url": "https://thehill.com/homenews/administration/6256143-donald-trump-blasts-washington-post-reporting-pete-hegseth-replacements/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Prag:</b> Ein Wohnungsbrand in der Brückengasse nahe der Karlsbrücke löst einen Großeinsatz aus, ein Mensch wird verletzt. Die Brücke war zeitweise gesperrt, beschädigt wurde sie nicht.",
+            "<b>Golfregion:</b> In Riad treffen Trümmer einer abgefangenen Huthi-Rakete ein Bürohochhaus, laut Zivilschutz gibt es <b>vier Verletzte</b>. Die Seefahrtsorganisation IMO zählt 2026 schon über 150 Angriffe im Persischen Golf und in der Straße von Hormus.",
+            "<b>Rheinmetall:</b> Die geplante Munitionsfabrik in der Ukraine wird laut Konzernchef Papperger wohl nicht gebaut, weil Kiew inzwischen viel selbst produziert.",
+            "<b>Egon Krenz:</b> Putin verleiht dem früheren DDR-Staatsratsvorsitzenden den russischen Orden der Freundschaft."
+          ],
+          "bewertung": "plausibel",
+          "orte": [{"name": "Karlsbrücke Prag", "suche": "Karlsbrücke Prag"}, {"name": "Riad", "suche": "Riad Saudi-Arabien"}],
+          "quellen": [
+            {"name": "derStandard (Prag)", "url": "https://www.derstandard.at/story/3000000352549/brand-bei-historischer-karlsbr252cke-in-prag"},
+            {"name": "Schaaf Media Iran-Check (Riad)", "url": "https://www.schaaf-media.com/iran-check-5-eskalationssignale-vom-03-12-2026/"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "hinweis": "Die Termine der Hannover Scorpions ließen sich heute nicht abrufen und fehlen deshalb.",
+      "meldungen": [
+        {
+          "titel": "Flutlicht gegen den Spitzenreiter: 96 empfängt Hertha",
+          "kurz": "Samstag um <b>20:30 Uhr</b> trifft der Achte auf die noch ungeschlagenen Berliner. 96 hat nach 13 Spielen <b>18 Punkte</b>, Hertha <b>37</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Heinz von Heiden Arena", "suche": "Heinz von Heiden Arena Hannover"}],
+          "lang": [
+            "Hannovers Bilanz: fünf Siege, drei Remis, fünf Niederlagen. Zuletzt lief es: 2:1 gegen Fürth, dann 1:0 in Osnabrück. Hertha kommt mit zwölf Siegen und einem Remis, hat aber am Dienstag im Pokal 1:6 bei den Bayern verloren.",
+            "Danach wird es eng getaktet: Am 12. Dezember um 13 Uhr spielt 96 in Kiel, am 20. Dezember um 13:30 Uhr kommt Kaiserslautern."
+          ],
+          "einschaetzung": "Spielplan und Ergebnisse aus dem hr-Ergebnisdienst, Tabelle von der DFL-Seite.",
+          "quellen": [
+            {"name": "hessenschau.de (96-Spielplan)", "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~team_id-14.html"},
+            {"name": "bundesliga.com (Tabelle)", "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/hannover-96-vs-hertha-bsc/table"}
+          ]
+        },
+        {
+          "titel": "Recken chancenlos in Berlin, Sonntag kommt Wetzlar",
+          "kurz": "Bei den Füchsen verliert die TSV Hannover-Burgdorf am Montagabend <b>27:35</b>. Am Sonntag um <b>16 Uhr</b> geht es zu Hause gegen die HSG Wetzlar.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "ZAG Arena", "suche": "ZAG Arena Hannover"}],
+          "lang": [
+            "Gegen den Tabellenvierten war in der Hauptstadt wenig zu holen. Zuvor hatten die Recken daheim 34:34 gegen Stuttgart gespielt.",
+            "Bis Weihnachten stehen noch vier Spiele an: nach Wetzlar am 12. Dezember in Eisenach, am 20. Dezember gegen Magdeburg und am 22. Dezember beim HC Hamburg."
+          ],
+          "einschaetzung": "Ergebnis laut Sportschau-Datendienst, Spielplan von der Vereinsseite.",
+          "quellen": [
+            {"name": "Sportschau (Ergebnis)", "url": "https://www.sportschau.de/live-und-ergebnisse/handball/deutschland-hbl/ma12190786/fuechse-berlin_tsv-hannover-burgdorf/spiel-kader"},
+            {"name": "Die Recken – Spielplan", "url": "https://www.die-recken.de/spielplan/"}
+          ]
+        },
+        {
+          "titel": "Formel 1: Titel vergeben, Abu Dhabi entscheidet nur noch Platz drei",
+          "kurz": "Weltmeister ist <b>Kimi Antonelli</b>, Mercedes hat die Teamwertung. Russell (282), Hamilton (275) und Norris (274) kämpfen um WM-Rang drei. Rennen am Sonntag um <b>14 Uhr</b>.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Yas Marina Circuit", "suche": "Yas Marina Circuit Abu Dhabi"}],
+          "lang": [
+            "Antonelli machte den Fahrertitel schon in Mexiko perfekt, Mercedes die Konstrukteurswertung in São Paulo. Verstappen ist Zweiter sicher. Bei den Teams sind Red Bull und McLaren mit je 456 Punkten gleichauf im Duell um Platz drei.",
+            "Heute laufen die Trainings um 10:30 und 14 Uhr, das Qualifying folgt am Samstag um 15 Uhr. Es ist ein normales Wochenende ohne Sprint."
+          ],
+          "einschaetzung": "Punktestände aus einer Vorschau, die sich mit weiteren Fachseiten deckt; eine amtliche FIA-Tabelle haben wir nicht direkt geprüft.",
+          "quellen": [
+            {"name": "Es wird Morgen (Vorschau)", "url": "https://www.es-wird-morgen.de/formel-1-abu-dhabi-vorschau/"},
+            {"name": "grandepremio.com", "url": "https://grandepremio.com/en/f1/f1-abu-dhabi-2026-what-is-still-at-stake/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Bundesliga:</b> Heute <b>20:30 Uhr</b> Bayern – Paderborn. Samstag fünf Spiele um 15:30 Uhr, um 18:30 Uhr Frankfurt – Bremen. Sonntag <b>15:30 Uhr</b> Revierderby Schalke – Dortmund, 17:30 Uhr Elversberg – Stuttgart.",
+            "<b>Bayern ohne Kane:</b> Der Stürmer fehlt nach einem Syndesmoseriss rund drei Monate. Bei Google wird über eine Rückkehr von Robert Lewandowski spekuliert, mehr als Gerüchte gibt es nicht.",
+            "<b>Hannover Indians:</b> Heute Abend in Duisburg, Sonntag zu Hause gegen Erfurt. Zuletzt gab es ein 8:2 gegen Neuwied und ein 2:3 in Leipzig.",
+            "<b>Schach-WM in Genf:</b> Partie 8 endet schnell remis, Herausforderer Sindarov führt damit <b>5:3</b> gegen Weltmeister Gukesh. Heute folgt Partie 9, wer zuerst 7,5 Punkte hat, gewinnt."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Allianz Arena", "suche": "Allianz Arena München"}, {"name": "Veltins-Arena", "suche": "Veltins-Arena Gelsenkirchen"}],
+          "quellen": [
+            {"name": "bundesliga.com (12. Spieltag)", "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12"},
+            {"name": "FC Bayern (Anstoß)", "url": "https://fcbayern.com/de/spiele/profis/bundesliga/2026-2027/fc-bayern-muenchen-sc-paderborn-07-05-12-2026/spieltag"},
+            {"name": "ZDFheute (Kane)", "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fc-bayern-muenchen-personalsituation-harry-kane-100.html"},
+            {"name": "hockey-db (Indians)", "url": "https://www.hockey-db.de/spiele/saison/2026-2027/verein/hannover-indians"},
+            {"name": "Chess.com (WM-Stand)", "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-8"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit (r/hannover, r/de) wurde nicht abgerufen. heise.de lieferte nur veraltete Inhalte, mehrere internationale Seiten (Guardian, Le Figaro, Eurogamer) waren gesperrt und wurden nicht über Umwege geholt.",
+      "trends": [
+        {"begriff": "bargeld", "volumen": "1.000+", "anlass": "EU-Obergrenze ab 2027"},
+        {"begriff": "fc bayern münchen lewandowski", "volumen": "1.000+", "anlass": "Stürmersuche nach Kane-Verletzung"},
+        {"begriff": "rams – chiefs", "volumen": "500+", "anlass": "NFL am Donnerstagabend"},
+        {"begriff": "chess", "volumen": "500+", "anlass": "Schach-WM Gukesh – Sindarov"},
+        {"begriff": "andy burnham", "volumen": "200+", "anlass": "Gefälschtes Telefonat mit Macron"},
+        {"begriff": "prag", "volumen": "200+", "anlass": "Brand an der Karlsbrücke"},
+        {"begriff": "emmanuel macron", "volumen": "200+", "anlass": "Pläne für Mini-Atomreaktoren"},
+        {"begriff": "game awards 2026", "volumen": "100+", "anlass": "Gerüchte um „The Witcher 4“"}
+      ],
+      "meldungen": [
+        {
+          "titel": "Bargeld-Obergrenze: Was ab Juli 2027 wirklich gilt",
+          "kurz": "Händler und Dienstleister dürfen ab dem <b>10. Juli 2027</b> keine Barzahlungen über <b>10.000 Euro</b> mehr annehmen. Private Geschäfte unter Privatleuten sind ausgenommen.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Grundlage ist die EU-Geldwäscheverordnung, die schon seit 2024 in Kraft ist, deren Kernregeln aber erst 2027 greifen. Die Grenze gilt auch, wenn jemand eine große Summe in mehrere kleine Barzahlungen stückelt. Schon ab 3.000 Euro müssen sich Kunden bei Gelegenheitsgeschäften ausweisen.",
+            "Wer sein Auto privat an einen Privatkäufer verkauft, darf weiter bar kassieren. Auch Bareinzahlungen bei der Bank bleiben möglich, große Beträge werden aber gemeldet. Bargeld wird nicht abgeschafft, und niemand muss Ersparnisse über 10.000 Euro abgeben. Die Suchanfragen zu „bargeld“ sind in der Nacht auf über 1.000 gestiegen."
+          ],
+          "einschaetzung": "EU-Recht mit festem Datum, von mehreren Verbraucherseiten gleich beschrieben.",
+          "quellen": [
+            {"name": "Stuttgarter Zeitung", "url": "https://www.stuttgarter-zeitung.de/inhalt.bargeldobergrenze-10000-euro-mhsd.6e7f611e-9903-4206-a984-321154996207.html"},
+            {"name": "t-online", "url": "https://www.t-online.de/finanzen/ratgeber/verbraucher/verbrauchertipps/id_100727280/bargeld-das-aendert-sich-beim-bezahlen-ab-2027.html"}
+          ]
+        },
+        {
+          "titel": "Schach-WM: Sindarov greift nach der Krone",
+          "kurz": "Nach acht von 14 Partien führt der Usbeke Javokhir Sindarov <b>5:3</b>. Weltmeister Gukesh braucht in den letzten sechs Partien Siege.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Genf", "suche": "Genf Schweiz"}],
+          "lang": [
+            "Die ersten Partien endeten remis, dann gewann Sindarov zweimal in Folge. In Partie 8 hatte Gukesh die weißen Steine, doch das Spiel war schnell vorbei, Sindarov sicherte sich ein Remis.",
+            "Weltmeister wird, wer zuerst 7,5 Punkte erreicht. Sindarov fehlen damit noch 2,5 Punkte. Steht es nach 14 Partien unentschieden, gibt es am 12. Dezember einen Tiebreak."
+          ],
+          "einschaetzung": "Stand vor Partie 8 laut Chess.com; das Remis melden Chess.com und Guardian in ihren Überschriften, den Spielbericht selbst konnten wir nicht öffnen.",
+          "quellen": [
+            {"name": "Chess.com", "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-8"},
+            {"name": "ChessBase", "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>The Game Awards:</b> Laut Eurogamer und PC Gamer deuten CD Projekt Red und Show-Erfinder Geoff Keighley einen Auftritt von <b>„The Witcher 4“</b> bei der Preisverleihung an.",
+            "<b>Emma Watson:</b> Die Schauspielerin zeigt sich selten öffentlich, jetzt ehrt sie bei dessen Stern auf dem Walk of Fame den ersten „Harry Potter“-Regisseur Chris Columbus.",
+            "<b>Macron und Atomkraft:</b> Laut Le Figaro kündigt der Präsident drei Projekte für kleine modulare Reaktoren an, franceinfo erwartet bald auch acht große neue Reaktoren.",
+            "<b>Spotify Wrapped:</b> In Hannover liegt laut t-online ein Hit von 2003 auf Platz eins."
+          ],
+          "bewertung": "plausibel",
+          "quellen": [
+            {"name": "Google Trends (RSS)", "url": "https://trends.google.com/trending/rss?geo=DE"},
+            {"name": "Variety (Watson)", "url": "https://variety.com/2026/film/news/emma-watson-harry-potter-director-walk-of-fame-ceremony-1236964369/"},
+            {"name": "t-online Hannover (Spotify)", "url": "https://hannover.t-online.de/region/hannover/id_101558496/spotify-wrapped-2026-warum-ein-hit-von-2003-in-hannover-auf-platz-1-landet.html"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Korrektur:</b> Gestern schrieben wir, 96 habe vier der letzten fünf Ligaspiele gewonnen. Richtig sind <b>drei Siege, ein Remis und eine Niederlage</b> (2:0-Pleite in Braunschweig, 2:2 in Heidenheim).",
+    "<b>Macron-Burnham-Telefonat:</b> Das angebliche Protokoll hat keine überprüfbare Quelle. Dass Russland darauf diplomatisch reagiert, macht es nicht echter.",
+    "<b>Drohne in Kiew:</b> Berlin spricht von gezieltem Vorgehen, Moskau von ukrainischen Abwehrtrümmern. Eine unabhängige Untersuchung gibt es bislang nicht.",
+    "<b>Lewandowski zu Bayern:</b> Der Suchtrend beruht auf Spekulationen in Sportmedien. Eine Bestätigung von Verein oder Spieler gibt es nicht, die Vereinsführung will im Winter eher niemanden holen."
+  ],
+  "woche": [
+    {"wann": "Fr 4. Dez", "titel": "Grau, trocken, Bundesliga", "text": "Meist bewölkt, kaum Sonne, <b>1 bis 4 Grad</b>, schwacher Ostwind, kein Regen. Formel-1-Trainings in Abu Dhabi um 10:30 und 14 Uhr. <b>14:30 Uhr:</b> US-Arbeitsmarktbericht. Schach-WM Partie 9 in Genf. Abends Indians in Duisburg, <b>20:30 Uhr:</b> Bayern – Paderborn."},
+    {"wann": "Sa 5. Dez", "titel": "Frostig, 96 gegen Hertha", "text": "Bewölkt und trocken, <b>minus 2 bis 1 Grad</b>, Glätte möglich. <b>15 Uhr:</b> F1-Qualifying. Bundesliga ab 15:30 Uhr. <b>20:30 Uhr:</b> Hannover 96 – Hertha BSC, warm anziehen."},
+    {"wann": "So 6. bis Do 10. Dez", "titel": "Nikolaus, dann Tauwetter", "text": "Sonntag wechselnd bewölkt, nachts bis <b>minus 3 Grad</b>, abends etwas Niederschlag möglich. <b>So 14 Uhr:</b> F1-Finale, <b>15:30 Uhr:</b> Schalke – Dortmund, <b>16 Uhr:</b> Recken – Wetzlar, Indians gegen Erfurt. Ab Montag 7. Dezember startet im NDR die neue Staffel der Zoo-Serie aus Hannover. <b>Di 8. Dez:</b> Wahl des Ministerpräsidenten in Sachsen-Anhalt. Ab Dienstag deutlich milder, Regen und bis zu <b>8 bis 9 Grad</b> (Trend für Norddeutschland)."}
+  ]
+}
