@@ -1,0 +1,355 @@
+{
+  "stand": "Stand: Dienstag, 1. Dezember, 3:30 Uhr",
+  "kurz": [
+    "<b>Messerangriff an der Hochschule Hannover:</b> Ein Unbekannter verletzt am Montagabend einen <b>65-jährigen Professor</b> am Ricklinger Stadtweg lebensgefährlich und flüchtet. Die Polizei geht von einer gezielten Tat aus.",
+    "<b>Sarkozy bleibt verurteilt:</b> Das Pariser Berufungsgericht bestätigt <b>fünf Jahre Haft</b> in der Libyen-Affäre. Ins Gefängnis muss der Ex-Präsident vorerst nicht, er kann noch in Revision gehen.",
+    "<b>Estland macht dicht:</b> Seit heute sind alle Straßen- und Fußgängerübergänge nach Russland für <b>mindestens sechs Monate</b> geschlossen. Tallinn wirft Moskau einen vereitelten Brandanschlag auf eine Drohnenfabrik vor.",
+    "<b>Rente weiter offen:</b> Koalitionsspitzen verhandelten am Montagabend stundenlang im Kanzleramt, ohne Ergebnis nach außen. Bei Ökostrom gibt es dagegen eine Einigung: Die <b>Einspeisevergütung</b> für kleine Solaranlagen bleibt, aber nur noch fünf Jahre.",
+    "<b>Sport:</b> Die Recken verlieren bei den Füchsen Berlin mit <b>27:35</b>, Füchse-Star Gidsel trifft 14-mal. Union Berlin holt <b>Jess Thorup</b> als neuen Trainer. Am Samstag empfängt 96 Hertha BSC.",
+    "<b>Wetter:</b> Bis 10 Uhr gilt eine <b>Glättewarnung</b>, danach trocken und teils freundlich bei <b>1 bis 5 Grad</b>. Ab Mittwoch kommt Regen."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "meldungen": [
+        {
+          "titel": "Professor an der Hochschule niedergestochen – Täter auf der Flucht",
+          "kurz": "Am Montag gegen <b>17:45 Uhr</b> greift ein Unbekannter in der Hochschule Hannover am <b>Ricklinger Stadtweg</b> einen 65-jährigen Professor an. Der Mann schwebt in Lebensgefahr.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Hochschule Hannover, Ricklinger Stadtweg", "suche": "Hochschule Hannover Ricklinger Stadtweg Hannover"}],
+          "lang": [
+            "Der Täter stach in den Räumen der Hochschule in Linden-Süd mehrmals auf den Hochschullehrer ein und konnte entkommen. Womit er zustach, ist noch unklar. Rettungskräfte brachten den Schwerverletzten in eine Klinik. Der Zentrale Kriminaldienst ermittelt wegen eines versuchten Tötungsdelikts, ein Verdächtiger wurde bis zur Nacht nicht gefasst.",
+            "Die Ermittler sprechen von einem gezielten Angriff auf den Professor. Hinweise auf eine Gefahr für andere Hochschulangehörige oder die Bevölkerung sehen sie nicht. Eine Täterbeschreibung hat die Polizei bisher nicht veröffentlicht. „Hochschule Hannover“ gehört in der Nacht zu den meistgesuchten Begriffen in Deutschland."
+          ],
+          "einschaetzung": "Polizeimeldung und mehrere Medien decken sich; Motiv und Täter sind aber noch völlig offen, Gerüchte im Netz daher mit Vorsicht behandeln.",
+          "quellen": [
+            {"name": "Polizeidirektion Hannover (presseportal)", "url": "https://www.presseportal.de/blaulicht/pm/66841/6400986"},
+            {"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101553920/angriff-an-der-hochschule-hannover-professor-lebensgefaehrlich-verletzt.html"}
+          ]
+        },
+        {
+          "titel": "VW-Tarifstreit: Lies rüffelt den Konzernvorstand",
+          "kurz": "Niedersachsens Ministerpräsident <b>Olaf Lies</b> kritisiert, dass VW alle <b>zehn Tarifverträge</b> gekündigt hat. Für das Werk in Stöcken wird der Ton damit rauer.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "VW Nutzfahrzeuge Stöcken", "suche": "Volkswagen Nutzfahrzeuge Werk Hannover Stöcken"}],
+          "lang": [
+            "Lies, als Ministerpräsident auch im VW-Aufsichtsrat vertreten, nennt das Vorgehen des Vorstands gegenüber der IG Metall in der Neuen Osnabrücker Zeitung „keine Art des Umgangs“. Er verlangt, dass Volkswagen in zukunftsfähige Produktion investiert, statt nur bei den Beschäftigten zu kürzen.",
+            "Die Friedenspflicht endet Ende Dezember. Danach sind Warnstreiks möglich, die IG Metall kündigt schon jetzt einen harten Arbeitskampf an. Für Hannover mit dem Nutzfahrzeugwerk in Stöcken ist das eine der wichtigsten Wirtschaftsfragen des Winters."
+          ],
+          "einschaetzung": "Zitat und Fakten sind über die dpa-Meldung belegt; wie viel Lies' Kritik im Konzern bewegt, ist offen.",
+          "quellen": [
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/lies-kritisiert-vw-fuehrung-im-tarifstreit-keine-art-des-umgangs"}
+          ]
+        },
+        {
+          "titel": "Familienbefragung: Alleinerziehende stehen finanziell schlecht da",
+          "kurz": "Über <b>9.000 Familien</b> haben bei der städtischen Online-Umfrage mitgemacht. Gut die Hälfte nennt die eigenen Finanzen gut, bei Alleinerziehenden nur <b>26 Prozent</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Neues Rathaus Hannover", "suche": "Neues Rathaus Hannover Trammplatz"}],
+          "lang": [
+            "Die Ergebnisse lagen am Montag im Jugendhilfeausschuss vor. Insgesamt bewerten rund 56 Prozent der Familien ihre Finanzlage als gut oder sehr gut. Etwa ein Drittel würde gern umziehen, meist weil die Wohnung zu klein ist. Die größten Sorgen betreffen Schulplätze und bezahlbaren Wohnraum.",
+            "Die Stadt will daraus Konsequenzen ziehen: mehr Ganztagsangebote in Kita und Schule sowie Entlastungen für Alleinerziehende. Konkrete Summen oder Zeitpläne wurden noch nicht genannt."
+          ],
+          "einschaetzung": "Zahlen aus einer offiziellen Präsentation im Ausschuss; Online-Befragungen sind aber nicht automatisch repräsentativ.",
+          "quellen": [
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/familienbefragung-ergebnisse-im-jugendhilfeausschuss-vorgelegt"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Garbsen:</b> Vier Unbekannte überfallen einen 62-Jährigen in seinem Einfamilienhaus in Alt-Garbsen, nehmen Uhren mit und zwingen ihn zu einer <b>fünfstelligen Überweisung</b>. Die Polizei sucht Zeugen.",
+            "<b>Vinnhorst:</b> Zwei bewaffnete Unbekannte rauben in der Nacht zu Sonntag zwei junge Frauen in einem <b>Hotelzimmer</b> aus, eine wird leicht verletzt.",
+            "<b>Straßendienst:</b> Verkehrsminister <b>Grant Hendrik Tonne</b> startet eine Plakatkampagne für mehr Respekt, weil Beschäftigte zunehmend beleidigt und bedroht werden.",
+            "<b>MusikZentrum:</b> Die Deathcore-Band <b>Thy Art Is Murder</b> sagt ihr Konzert vom 25. Februar 2027 ab, die ganze Europatour fällt wegen Albumaufnahmen aus. Tickets gibt es dort zurück, wo sie gekauft wurden.",
+            "<b>Badenstedt:</b> Die Polizei hat bereits am 27. November eine Veranstaltung mit Bezug zur verbotenen <b>PKK</b> beendet und <b>186</b> Ermittlungsverfahren eingeleitet."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "MusikZentrum Hannover", "suche": "MusikZentrum Hannover Emil-Meyer-Straße"}],
+          "lang": ["Kleinere Meldungen aus Polizei, Land und Kultur vom Montag."],
+          "einschaetzung": "Alle Punkte stammen aus Polizeimeldungen oder Veranstalterangaben.",
+          "quellen": [
+            {"name": "Polizeidirektion Hannover", "url": "https://www.presseportal.de/blaulicht/nr/66841"},
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/nach-anfeindungen-kampagne-wirbt-fuer-mehr-respekt-gegenueber-strassendienst"},
+            {"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101553028/absage-in-hannover-deathcore-band-cancelt-tour-komplett-der-grund.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Rente: Nachtsitzung im Kanzleramt, Ergebnis unbekannt",
+          "kurz": "Schweitzer, Warken, Dobrindt und Finanzstaatssekretär Böhning verhandelten am Montagabend über die <b>Rente nach 45 Beitragsjahren</b> und Minijobs. Nach außen drang nichts.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Bundeskanzleramt Berlin", "suche": "Bundeskanzleramt Berlin"}],
+          "lang": [
+            "Auslöser des Streits ist der nicht abgestimmte Gesetzentwurf von Arbeitsminister Alexander Schweitzer (SPD), der die abschlagsfreie Rente enger fassen will. Die Union hält ihn für unterfinanziert. Die Runde beriet über mehrere Stunden, Zwischenstände wurden nicht bekannt.",
+            "Damit gerät Kanzler Merz' Zeitplan ins Wanken: Das Kabinett sollte laut Koalitionsausschuss am <b>9. oder 16. Dezember</b> entscheiden, damit das Gesetz noch vor Weihnachten in den Bundestag kommt."
+          ],
+          "einschaetzung": "Dass verhandelt wurde, ist belegt; über Inhalte gibt es bisher nur Spekulation.",
+          "quellen": [
+            {"name": "Handelsblatt (dpa)", "url": "https://www.handelsblatt.com/politik/deutschland/zukunft-der-altersversorgung-stillschweigen-ueber-rentengespraeche-im-kanzleramt/100273921.html"},
+            {"name": "cash-online (Koalitionsausschuss 18.11.)", "url": "https://www.cash-online.de/a/stromsteuer-sinkt-rentenreform-wartet-was-der-koalitionsausschuss-beschlossen-hat-730813/"}
+          ]
+        },
+        {
+          "titel": "Solarförderung bleibt – mit Ablaufdatum",
+          "kurz": "Union und SPD einigen sich auf EEG-Novelle und Netzpaket. Neue kleine Solaranlagen bekommen weiter eine feste Vergütung, aber nur <b>fünf Jahre</b> lang.",
+          "bewertung": "gesichert",
+          "orte": [],
+          "lang": [
+            "Danach sollen die Anlagen in die geförderte Direktvermarktung wechseln. Wirtschaftsministerin Reiche wollte die Förderung für kleine Dachanlagen ursprünglich ganz streichen, ihr Entwurf wird nun deutlich umgebaut.",
+            "Auch beim Netz weichen die Fraktionen ab: Statt des umstrittenen Redispatch-Vorbehalts soll eine „systemdienliche Anschlussleistung“ verhindern, dass überlastete Regionen mit Wind- und Solarstrom geflutet werden. Geringere Entschädigungen für abgeregelte Windparks sind vom Tisch. Ein Termin für den Bundestag steht noch nicht fest."
+          ],
+          "einschaetzung": "Durch Schreiben der Fraktionsvizes und mehrere Medien belegt; Details der neuen Regeln müssen erst im Gesetzestext stehen.",
+          "quellen": [
+            {"name": "t-online", "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101553574/netzpaket-und-eeg-novelle-einspeiseverguetung-bleibt-doch-mit-einem-haken.html"},
+            {"name": "Tagesspiegel", "url": "https://www.tagesspiegel.de/politik/gerade-noch-rechtzeitig-einigung-der-koalition-bei-eeg-novelle-und-netzpaket-16349387.html"}
+          ]
+        },
+        {
+          "titel": "Gefahrenlage in Trier: Weihnachtsmarkt geräumt, 22-Jähriger gefasst",
+          "kurz": "Die Polizei sperrt am Montag große Teile der Trierer Innenstadt. Am Nachmittag wird ein <b>22-jähriger Student</b> nach kurzer Flucht am Paulusplatz festgenommen.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Hauptmarkt Trier", "suche": "Hauptmarkt Trier"}, {"name": "Paulusplatz Trier", "suche": "Paulusplatz Trier"}],
+          "lang": [
+            "Ausgangspunkt war laut Polizei ein Video im Netz; mehrere Quellen deuteten darauf hin, dass von dem Mann erhebliche Gefahr ausgehen könnte. Geschäfte, Behörden und Banken schlossen, Kliniken bereiteten sich vorsorglich auf viele Verletzte vor. Wogegen sich die mutmaßliche Drohung richtete, sagt die Polizei nicht.",
+            "Nach der Festnahme gab die Polizei Entwarnung, der Weihnachtsmarkt öffnete am Abend wieder. Laut dpa-Informationen kam der Hinweis von einem ausländischen Geheimdienst, das ist offiziell nicht bestätigt."
+          ],
+          "einschaetzung": "Einsatz und Festnahme sind gesichert; Motiv, Hintergrund und Geheimdienst-Hinweis sind noch unbestätigt.",
+          "quellen": [
+            {"name": "t-online", "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101553756/trier-weihnachtsmarkt-geraeumt-festnahme-nach-grosseinsatz.html"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Rom:</b> Merz und Meloni warnen Kiew vor einer Ausweitung des Krieges ins <b>Mittelmeer</b>, nachdem ukrainische Angriffe auf russische Schiffe gemeldet wurden. Beim Papst überreichte Merz einen von Zverev signierten Tennisschläger.",
+            "<b>Rüstung:</b> Rheinmetall zeigt in <b>Weeze</b> das erste in Deutschland gebaute Rumpfmittelteil für den Tarnkappenjet F-35, Pistorius ist dabei.",
+            "<b>Börse:</b> Der Dax schließt bei <b>25.373 Punkten</b> und verliert im November rund 1,7 Prozent. Der Euro fällt auf 1,0877 Dollar, den tiefsten Stand seit April 2025.",
+            "<b>Kabinett:</b> Am Mittwoch soll laut Koalitionsplan über den <b>Spritpreisdeckel</b> entschieden werden, der ab Januar den Tankrabatt ablösen soll."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Palazzo Chigi Rom", "suche": "Palazzo Chigi Rom"}, {"name": "Rheinmetall Weeze", "suche": "Flughafen Weeze"}],
+          "lang": ["Weitere Meldungen aus Politik und Wirtschaft vom Montag."],
+          "einschaetzung": "Agenturmeldungen; der Kabinettstermin stammt aus dem Koalitionsbeschluss vom 18. November und kann sich verschieben.",
+          "quellen": [
+            {"name": "Euronews", "url": "https://de.euronews.com/2026/11/30/meloni-trifft-merz-angst-vor-ausweitung-des-krieges-im-mittelmeer"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "cash-online", "url": "https://www.cash-online.de/a/stromsteuer-sinkt-rentenreform-wartet-was-der-koalitionsausschuss-beschlossen-hat-730813/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Sarkozy auch in zweiter Instanz schuldig",
+          "kurz": "Das Pariser Berufungsgericht bestätigt <b>fünf Jahre Haft</b> und fünf Jahre Wählbarkeitsverbot wegen Mitgliedschaft in einer kriminellen Vereinigung. Diesmal ohne sofortige Vollstreckung.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Justizpalast Paris", "suche": "Palais de Justice Paris Île de la Cité"}],
+          "lang": [
+            "Es geht um mutmaßliches Geld aus Gaddafis Libyen für Sarkozys Wahlkampf 2007. Das Gericht sieht einen Korruptionspakt, kann ihn aber nicht als Bestechlichkeit ahnden, weil die Gegenleistung in seine Amtszeit gefallen wäre und damit unter die Immunität fällt. Vom Vorwurf der illegalen Wahlkampffinanzierung wird der 71-Jährige freigesprochen.",
+            "Nach dem ersten Urteil hatte Sarkozy rund drei Wochen im Gefängnis gesessen. Jetzt bleibt er frei, bis über eine Revision entschieden ist. Er bestreitet die Vorwürfe weiterhin."
+          ],
+          "einschaetzung": "Übereinstimmend von SRF, NZZ, t-online und beck-aktuell berichtet.",
+          "quellen": [
+            {"name": "SRF", "url": "https://www.srf.ch/news/international/berufungsprozess-in-frankreich-schlappe-fuer-sarkozy-gericht-bestaetigt-fuenf-jahre-haft"},
+            {"name": "beck-aktuell", "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bewaehrung-sarkozy-5-jahre-haft-libyen-affaere-2026-11-30"}
+          ]
+        },
+        {
+          "titel": "Estland schließt die Grenze zu Russland",
+          "kurz": "Seit heute sind alle Straßen- und Fußgängerübergänge, auch die Brücke in <b>Narva</b>, für mindestens <b>sechs Monate</b> zu. Nur Güterzüge rollen noch.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Grenzübergang Narva", "suche": "Narva Grenzübergang Freundschaftsbrücke"}],
+          "lang": [
+            "Die Regierung in Tallinn begründet den Schritt mit einem vereitelten Brandanschlag auf eine Drohnenfabrik nahe der Hauptstadt im November, hinter dem sie Moskau vermutet. Regierungschef Kristen Michal spricht von nationaler Sicherheit. Am Montagabend durften die letzten Reisenden passieren.",
+            "Russland bestreitet die Vorwürfe, spricht von einem neuen „Eisernen Vorhang“ und warnt sogar vor der Gefahr eines offenen Krieges. Für die überwiegend russischsprachige Grenzstadt Narva bedeutet die Schließung tiefe Einschnitte im Alltag."
+          ],
+          "einschaetzung": "Schließung offiziell und mehrfach belegt; die Sabotagevorwürfe sind Aussage gegen Aussage.",
+          "quellen": [
+            {"name": "Euronews", "url": "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-"},
+            {"name": "ZDFheute", "url": "https://zdfheute.de/politik/ausland/estland-grenze-russland-sabotage-drohnenhersteller-100.html"}
+          ]
+        },
+        {
+          "titel": "Polen: Präsident stoppt lockereres Abtreibungsrecht",
+          "kurz": "Karol Nawrocki legt sein Veto gegen <b>zwei Gesetze</b> ein, die Abtreibungen bei schweren Fehlbildungen erlauben und Beihilfe entkriminalisieren sollten.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Warschau", "suche": "Präsidentenpalast Warschau"}],
+          "lang": [
+            "Sejm und Senat hatten die Vorlagen im Oktober und November beschlossen. Nawrocki beruft sich auf den verfassungsrechtlichen Schutz des ungeborenen Lebens und warnt vor einer Begünstigung illegaler Strukturen. Damit bleibt eines der strengsten Abtreibungsrechte Europas in Kraft.",
+            "Regierungschef Tusk kündigt an, einen anderen Weg zu suchen. Parlamentspräsident Czarzasty will das Verfassungsgericht einschalten, dessen Legitimität in Polen allerdings selbst umstritten ist."
+          ],
+          "einschaetzung": "Veto durch mehrere internationale Quellen belegt; wie die Regierung reagiert, ist offen.",
+          "quellen": [
+            {"name": "Notes from Poland", "url": "https://notesfrompoland.com/2026/11/30/president-vetoes-bills-seeking-to-liberalise-polands-strict-abortion-laws/"},
+            {"name": "ORF", "url": "https://orf.at/stories/3449726/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Ukraine/Belarus:</b> Kiew erwägt laut Reuters-Insidern, <b>Getreide per Bahn</b> über Belarus zu Ostseehäfen zu schicken. Offiziell bestätigt ist das nicht.",
+            "<b>Paris:</b> Die französische IS-Propagandistin Emilie König wird zu <b>16 Jahren Haft</b> verurteilt.",
+            "<b>Hurrikansaison:</b> Laut Munich Re verursachten Wirbelstürme dieses Jahr rund <b>25 Milliarden Dollar</b> Schaden, weit unter dem Fünfjahresschnitt von 101 Milliarden.",
+            "<b>Argentinien:</b> Präsident Milei kündigt ein LNG-Projekt über <b>51 Milliarden Dollar</b> mit Eni und XRG an."
+          ],
+          "bewertung": "plausibel",
+          "orte": [],
+          "lang": ["Weitere Auslandsmeldungen vom Montag."],
+          "einschaetzung": "Agenturmeldungen; der Belarus-Plan beruht auf anonymen Quellen.",
+          "quellen": [
+            {"name": "t-online (Reuters)", "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101553876/ukraine-krieg-selenskyj-erwaegt-wohl-getreidedeal-mit-belarus.html"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "hinweis": "Aktuelle Ergebnisse von Scorpions und Indians waren in der Nacht nicht verlässlich zu finden. Das Recken-Ergebnis ist bisher nur über eine dpa-Meldung belegt.",
+      "meldungen": [
+        {
+          "titel": "Recken chancenlos gegen Gidsel",
+          "kurz": "Die Recken verlieren in Berlin mit <b>27:35</b> (Halbzeit 13:17). Füchse-Superstar <b>Mathias Gidsel</b> wirft allein 14 Tore.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Max-Schmeling-Halle", "suche": "Max-Schmeling-Halle Berlin"}],
+          "lang": [
+            "Vor 8.234 Zuschauern in der Max-Schmeling-Halle lag Hannover-Burgdorf schon zur Pause mit vier Toren hinten und kam danach nicht mehr heran. Neben Gidsel traf auch Tobias Grøndahl sechsmal für Berlin, das damit auf Platz vier zurückkehrt.",
+            "Die Recken waren nach dem 34:34 gegen Stuttgart als Neunte mit 13:13 Punkten angereist. Am Sonntag um 16 Uhr geht es daheim gegen Wetzlar weiter."
+          ],
+          "einschaetzung": "Ergebnis stammt aus einer dpa-Meldung; die Ergebnisdienste zeigten es in der Nacht noch nicht an.",
+          "quellen": [
+            {"name": "Volksstimme (dpa)", "url": "https://www.volksstimme.de/panorama/wieder-14-gidsel-tore-fuchse-siegen-klar-gegen-hannover-4365635"},
+            {"name": "Die Recken (Vorbericht)", "url": "https://www.die-recken.de/recken-reisen-in-die-hauptstadt-zu-den-fuechsen/"}
+          ]
+        },
+        {
+          "titel": "96 im Aufwind vor dem Hertha-Kracher",
+          "kurz": "Drei Siege aus den letzten vier Spielen, zuletzt das <b>1:0 in Osnabrück</b>: Am Samstag um <b>20:30 Uhr</b> kommt Tabellenführer Hertha BSC in die Arena.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Heinz von Heiden Arena", "suche": "Heinz von Heiden Arena Hannover"}],
+          "lang": [
+            "Nach der Pleite in Braunschweig hat sich 96 mit Siegen gegen Dresden und Fürth sowie einem Remis in Heidenheim stabilisiert.",
+            "Gegen Hertha wartet nun der Härtetest des Herbstes. Das Spiel ist das Samstagabend-Topspiel des 14. Spieltags."
+          ],
+          "einschaetzung": "Ergebnisse und Termin per Ergebnisdienst und Lokalpresse abgeglichen.",
+          "quellen": [
+            {"name": "hessenschau Ergebnisse", "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~team_id-14.html"},
+            {"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101551398/hannover-96-gewinnt-beim-vfl-osnabrueck-sandro-wagners-joker-trifft.html"}
+          ]
+        },
+        {
+          "titel": "Union feuert Lustrinelli, Thorup übernimmt",
+          "kurz": "Nach dem späten <b>1:2 in Mainz</b> zieht Union Berlin die Reißleine. Neuer Trainer ist der Däne <b>Jess Thorup</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Stadion An der Alten Försterei", "suche": "Stadion An der Alten Försterei Berlin"}],
+          "lang": [
+            "Mauro Lustrinelli musste nach nur 13 Pflichtspielen gehen. Der geplante spielerische Umbau sei komplett misslungen, heißt es. Union steht nach elf Spieltagen mit nur einem Sieg und sieben Punkten auf dem vorletzten Platz.",
+            "Thorup kennt die Liga aus seiner Zeit in Augsburg. Vertragsdetails nannte der Verein nicht."
+          ],
+          "einschaetzung": "Vereinsmitteilung, von der Sportschau berichtet.",
+          "quellen": [
+            {"name": "Sportschau (rbb)", "url": "https://www.sportschau.de/regional/rbb/rbb-jess-thorup-wird-neuer-trainer-von-union-berlin-102.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Freiburg – Leipzig 2:2:</b> Baumgartner gleicht in der <b>90.+3</b> aus und schießt Freiburg damit von der Tabellenspitze.",
+            "<b>Hoffenheim – Augsburg 0:4:</b> Alle Tore fallen schon vor der Pause, Hoffenheim spielt nach Roter Karte in Unterzahl.",
+            "<b>FC Bayern:</b> Auch <b>Konrad Laimer</b> fällt verletzt aus, Freitag um 20:30 Uhr kommt Paderborn.",
+            "<b>Leichtathletik:</b> Marathonläufer <b>Amanal Petros</b> ist erneut „Läufer des Jahres“."
+          ],
+          "bewertung": "gesichert",
+          "orte": [],
+          "lang": ["Nachträge vom Bundesliga-Sonntag und weitere Sportmeldungen."],
+          "einschaetzung": "Endergebnisse aus Spielberichten von Sportschau und t-online.",
+          "quellen": [
+            {"name": "Sportschau Freiburg – Leipzig", "url": "https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html"},
+            {"name": "Sportschau Hoffenheim – Augsburg", "url": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html"},
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/amanal-petros-erneut-laeufer-des-jahres"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit (r/hannover, r/de) war blockiert und wurde nicht über Umwege abgerufen. heise.de ließ sich in der Nacht nicht abrufen.",
+      "trends": [
+        {"begriff": "belarus", "volumen": "1.000+", "anlass": "Getreide-Plan Kiews"},
+        {"begriff": "adventskalender", "volumen": "500+", "anlass": "Erstes Türchen am 1. Dezember"},
+        {"begriff": "hochschule hannover", "volumen": "200+", "anlass": "Angriff auf Professor"},
+        {"begriff": "strompreis", "volumen": "200+", "anlass": "Börsenpreis über 300 Euro/MWh"},
+        {"begriff": "online adventskalender 2026", "volumen": "200+", "anlass": "Gewinnspiele von Städten"},
+        {"begriff": "travel tuesday", "volumen": "200+", "anlass": "Reise-Rabatte nach Cyber Monday"},
+        {"begriff": "rockets – lakers", "volumen": "200+", "anlass": "NBA-Topspiel in Houston"},
+        {"begriff": "bitcoin gold", "volumen": "100+", "anlass": "Beide schwächeln mit den Börsen"}
+      ],
+      "meldungen": [
+        {
+          "titel": "Nvidia-Chef Huang muss heute vor den Kongress",
+          "kurz": "Heute befragen drei Ausschüsse des Repräsentantenhauses <b>Jensen Huang</b> hinter verschlossenen Türen, am Donnerstag folgt eine <b>öffentliche Senatsanhörung</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "US-Kapitol Washington", "suche": "United States Capitol Washington"}],
+          "lang": [
+            "Vorab verspricht Nvidia schärfere Kontrollen: Betreiber von KI-Rechenzentren außerhalb der USA sollen ein System nutzen, mit dem US-Prüfer nachvollziehen können, wo die Chips stehen. Dazu kommen neue Managementposten für Exportregeln und nationale Sicherheit.",
+            "Hintergrund sind Fragen, ob Chips trotz Verbots über Umwege nach China gelangten, und Huangs Affären, wegen derer er Mitte November zurückgetreten war. Nach Druck von Präsident Trump kehrte er vor einer Woche an die Spitze zurück."
+          ],
+          "einschaetzung": "Termine und Zusagen durch Handelsblatt und weitere Wirtschaftsmedien belegt.",
+          "quellen": [
+            {"name": "Handelsblatt", "url": "https://www.handelsblatt.com/unternehmen/dienstleister/chipkonzern-vor-huang-anhoerung-nvidia-verspricht-bessere-exportkontrollen/100273878.html"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "KI-Firma Anthropic legt Training des nächsten Modells auf Eis",
+          "kurz": "Der Claude-Entwickler verschiebt das Vortraining seines nächsten Spitzenmodells um <b>mindestens sechs Wochen</b> in den Januar, um Sicherheit und Ausrichtung zu verbessern.",
+          "bewertung": "gesichert",
+          "orte": [],
+          "lang": [
+            "Laut Firmenchef Dario Amodei werden über 100 Fachleute in Sicherheits- und Alignment-Projekte verlegt. Einen konkreten Vorfall als Auslöser gibt es nach Firmenangaben nicht. Intern will Anthropic neue Modelle zwei Wochen lang nicht für die Weiterentwicklung künftiger Modelle einsetzen.",
+            "Zugleich fordert Amodei Gesetze, die das Training besonders fähiger Modelle an Sicherheitsauflagen und staatliche Tests knüpfen. Kritiker verweisen auf frühere Lobbyarbeit des Unternehmens gegen strengere Regeln."
+          ],
+          "einschaetzung": "Von TechCrunch, CNN und ZDFheute übereinstimmend berichtet. Hinweis: Diese Ausgabe wird mit Claude erstellt, einem Modell von Anthropic.",
+          "quellen": [
+            {"name": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"},
+            {"name": "CNN", "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Strompreis:</b> Der Day-Ahead-Preis an der Strombörse lag erneut über <b>300 Euro pro Megawattstunde</b>, das treibt die Suchanfragen. Für Haushaltskunden mit festem Tarif ändert sich kurzfristig nichts.",
+            "<b>Adventskalender:</b> Zum 1. Dezember starten viele Städte und Zeitungen Online-Adventskalender mit täglichen Gewinnspielen.",
+            "<b>Travel Tuesday:</b> Nach Black Friday und Cyber Monday locken Airlines heute mit Flugrabatten, vor allem in den USA."
+          ],
+          "bewertung": "plausibel",
+          "orte": [],
+          "lang": ["Was die Trend-Liste sonst noch bewegt."],
+          "einschaetzung": "Anlässe aus den im Trends-Feed verlinkten Meldungen; Strompreis-Angabe nur aus einer Fachquelle.",
+          "quellen": [
+            {"name": "Google Trends Deutschland", "url": "https://trends.google.de/trending?geo=DE"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Korrektur:</b> Beim Wohnheimbrand in der Nordstadt nennt die Polizei nur <b>einen leicht verletzten 26-Jährigen</b>. Die gestern genannten zehn Verletzten stammten aus einem Medienbericht und sind damit nicht bestätigt. Die Polizei ermittelt wegen fahrlässiger Brandstiftung gegen einen Bewohner. Außerdem stehen die Sonntagsergebnisse fest: Freiburg – Leipzig <b>2:2</b>, Hoffenheim – Augsburg <b>0:4</b>.",
+    "<b>Hochschule Hannover:</b> Über Täter und Motiv ist nichts Gesichertes bekannt. Spekulationen in sozialen Netzwerken nicht weiterverbreiten.",
+    "<b>Belarus-Getreidedeal:</b> Stützt sich auf zwei anonyme Quellen. Weder Kiew noch Minsk haben das bestätigt.",
+    "<b>Trier:</b> Der angebliche Tipp eines ausländischen Geheimdienstes ist eine dpa-Information, die Polizei hat ihn nicht bestätigt."
+  ],
+  "woche": [
+    {"wann": "Di 1. Dez", "titel": "Glatter Start, Huang vor dem Kongress", "text": "Bis <b>10 Uhr</b> Glättewarnung, danach trocken und teils sonnig bei <b>1 bis 5 Grad</b>. Am Hauptbahnhof gilt ab heute wieder das Waffenverbot. In Washington wird Nvidia-Chef Huang nicht öffentlich befragt."},
+    {"wann": "Mi 2. Dez", "titel": "Regen und Kabinett", "text": "Ab Mittag Regen, in der Nacht kräftiger, bei <b>3 bis 6 Grad</b>. Das Kabinett soll über den <b>Spritpreisdeckel</b> beraten. Möglicher Starttermin für Spotify Wrapped."},
+    {"wann": "Do 3. bis So 6. Dez", "titel": "96 gegen Hertha, Recken gegen Wetzlar", "text": "Donnerstag bis <b>7 Grad</b>, zum Wochenende kühler mit Nachtfrost möglich. <b>Do:</b> öffentliche Huang-Anhörung im US-Senat. <b>Fr 20:30 Uhr:</b> Bayern – Paderborn. <b>Sa 20:30 Uhr:</b> Hannover 96 – Hertha BSC. <b>So 16 Uhr:</b> Recken – Wetzlar. Am Wochenende Formel-1-Finale in Abu Dhabi."}
+  ]
+}
