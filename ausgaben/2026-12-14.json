@@ -1,0 +1,334 @@
+{
+  "stand": "Stand: Montag, 14. Dezember, 3 Uhr",
+  "kurz": [
+    "<b>G20 in Miami beginnt:</b> Rund 30 Staats- und Regierungschefs treffen sich ab heute auf Trumps Golfresort Doral. Kanzler Merz sprach vorab mit <b>Xi und Modi</b>, Putin wird per Video zugeschaltet, Selenskyj ist nicht eingeladen.",
+    "<b>Israel will den 7. Oktober aufarbeiten:</b> Die neue Regierung unter Gadi Eisenkot lässt ihr Kabinett heute über eine <b>staatliche Untersuchungskommission</b> abstimmen, die Netanjahu jahrelang verhindert hatte.",
+    "<b>Gasspeicher und Ladenkassen:</b> Die Speicher sind nur zu rund <b>45 Prozent</b> gefüllt, die Grünen werfen der Regierung Leichtsinn vor. Im Handel sind <b>72 Prozent</b> der befragten Händler mit dem Weihnachtsgeschäft unzufrieden.",
+    "<b>Bayern stolpert in Sinsheim:</b> Hoffenheim gewinnt <b>3:1</b>, Leverkusen siegt 3:0 in Bremen und zieht vorbei. Die DHB-Frauen schlagen Frankreich bei der EM <b>23:22</b> und führen ihre Gruppe an.",
+    "<b>Niedersachsens Kommunen schauen nach Bückeburg:</b> Der Staatsgerichtshof urteilt heute über die Klage des Kreises Helmstedt, ob das Land die Kommunen <b>ausreichend finanziert</b>.",
+    "<b>Wetter:</b> Heute in Hannover den ganzen Tag Regen bei <b>4 bis 9 Grad</b>, abends am kräftigsten. Dienstag weitgehend trocken und mild mit bis zu <b>11 Grad</b>."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "hinweis": "hannover.de lieferte keine Seite, HAZ und Reddit waren für uns gesperrt. Die Polizeidirektion hat seit Samstag keine neuen Meldungen veröffentlicht.",
+      "meldungen": [
+        {
+          "titel": "Heute fällt das Urteil zum Geld der Kommunen",
+          "kurz": "Der Staatsgerichtshof in Bückeburg entscheidet über die Klage des Landkreises Helmstedt gegen das Land. Es geht um die Frage, ob Niedersachsen seinen Kommunen <b>genug Geld</b> für Pflichtaufgaben gibt.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Staatsgerichtshof Bückeburg", "suche": "Niedersächsischer Staatsgerichtshof Bückeburg"}],
+          "lang": [
+            "Helmstedt beruft sich auf die Landesverfassung: Wer den Kommunen Aufgaben überträgt, muss sie auch bezahlen. Der Kreis meldet für 2025 ein Minus von rund <b>60 Millionen Euro</b> aus dem laufenden Betrieb und sieht seine Selbstverwaltung verletzt. Der Kreistag hatte die Klage schon im Dezember 2024 beschlossen.",
+            "Das Urteil reicht weit über Helmstedt hinaus. Niedersachsens Kommunen gaben 2025 zusammen etwa 3,7 Milliarden Euro mehr aus, als sie einnahmen, die Gesamtschulden liegen bei rund 43 Milliarden. Bekommt der Kreis recht, dürften auch Stadt und Region Hannover auf mehr Geld vom Land pochen."
+          ],
+          "einschaetzung": "Termin und Zahlen stammen aus einem Vorbericht; eine zweite Bestätigung des Verkündungstermins fanden wir nicht.",
+          "quellen": [{"name": "Hannoversche Rundschau", "url": "https://www.hannoversche-rundschau.de/2026/12/13/kommunen-im-minus-was-entscheidet-der-staatsgerichtshof/"}]
+        },
+        {
+          "titel": "Schneller nach München, umständlich nach Berlin",
+          "kurz": "Mit dem neuen Fahrplan fahren täglich <b>drei zusätzliche ICE-Sprinter</b> von Hannover nach München, ab 8.41, 12.41 und 16.41 Uhr. Richtung Berlin bleibt die Schnellstrecke über Wolfsburg dagegen bis <b>Dezember 2027</b> dicht.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Hannover Hauptbahnhof", "suche": "Hannover Hauptbahnhof"}],
+          "lang": [
+            "Die Sprinter zwischen Hamburg und München halten unterwegs nur in Hannover und Nürnberg. Neu ist auch ein ICE von Flensburg über Hannover bis Saarbrücken. Nach Amsterdam gibt es vorerst nur zwei direkte Züge pro Tag und Richtung.",
+            "Wer nach Berlin will, braucht Geduld: Wegen der Generalsanierung werden die Züge umgeleitet und halten öfter in Braunschweig, der stündliche IC über Magdeburg nach Leipzig fällt weg. Für 2027 sind weitere Sperrungen angekündigt, unter anderem fährt zwischen <b>10. Juli und 15. Oktober</b> kein ICE zwischen Hannover und Osnabrück."
+          ],
+          "einschaetzung": "Konkrete Fahrplanangaben aus der Lokalpresse; der Sprinter Hamburg–München war schon vorab angekündigt.",
+          "quellen": [{"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101574574/hannover-neue-ice-verbindungen-und-einschraenkungen-ab-sonntag.html"}]
+        },
+        {
+          "titel": "Stadt will Apartmenthaus in Linden kaufen",
+          "kurz": "Hannover möchte ein saniertes Altbauhaus mit <b>52 möblierten Mikroapartments</b> in Linden erwerben und dort Geflüchtete unterbringen.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Das Haus wurde 2022/23 modernisiert und könnte sofort bezogen werden. Es soll eine aufgegebene Unterkunft mit 45 Plätzen ersetzen. Den Kaufpreis nennt die Verwaltung nicht öffentlich, die Zahlen stehen in einer vertraulichen Vorlage.",
+            "Bevor gekauft wird, beraten mehrere Ratsausschüsse. Die Stadt erklärt dazu, sie wolle mehr dauerhaft nutzbaren Wohnraum für wohnungslose und geflüchtete Menschen schaffen, statt auf befristete Lösungen zu setzen."
+          ],
+          "einschaetzung": "Beruht auf einer öffentlichen Beschlussvorlage der Stadt; offen sind Preis und Sitzungstermine.",
+          "quellen": [{"name": "Hannoversche Rundschau", "url": "https://www.hannoversche-rundschau.de/2026/12/12/stadt-will-mikroappartementhaus-in-linden-als-unterkunft-kaufen/"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Kultur, Planung und Konzerte aus Stadt und Region.",
+          "liste": [
+            "<b>Sprengel Museum:</b> Die Retrospektive „Ihr werdet schon sehen“ zeigt Werke des Hannoveraner Künstlers Hannes Malte Mahler, noch bis <b>21. März</b>. Freitags und samstags von 15 bis 17 Uhr gibt es eine begehbare Beichtstuhl-Performance.",
+            "<b>Altwarmbüchen:</b> Der Bebauungsplan für das neue Hallenbad in Isernhagen liegt öffentlich aus, Bürger können Stellung nehmen.",
+            "<b>Theater am Aegi:</b> Die A-cappella-Band Maybebop spielt zwischen <b>15. und 19. Dezember</b> sechs Konzerte.",
+            "<b>Stadtbahn:</b> Seit Sonntag gelten neue Haltestellennamen, aus „Bothfelder Kirchweg“ (Linie 13) wird <b>„Ludwig-Sievers-Ring“</b>."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Sprengel Museum", "suche": "Sprengel Museum Hannover"}, {"name": "Theater am Aegi", "suche": "Theater am Aegi Hannover"}],
+          "lang": ["Kleinere Meldungen vom Wochenende, jeweils aus einer Quelle."],
+          "einschaetzung": "Termin- und Planungsmeldungen ohne Widersprüche.",
+          "quellen": [
+            {"name": "Hannoversche Rundschau (Sprengel)", "url": "https://www.hannoversche-rundschau.de/2026/12/12/sprengel-museum-hannover-retrospektive-hannes-malte-mahler/"},
+            {"name": "Hannoversche Rundschau (Hallenbad)", "url": "https://www.hannoversche-rundschau.de/2026/12/12/isernhagen-bebauungsplan-neues-hallenbad-altwarmbuechen-auslegung/"},
+            {"name": "Newslocker/HAZ (Wochenvorschau)", "url": "https://www.newslocker.com/de-de/region/hannover/unheilig-die-fantastischen-vier-und-ein-leuchtender-autokorso-das-ist-vom-14-bis-20-dezember-in-hannover-los/"},
+            {"name": "t-online Hannover (ÜSTRA)", "url": "https://hannover.t-online.de/region/hannover/id_101575012/hannover-uestra-benennt-haltestellen-um-das-aendert-sich-noch-ab-heute.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Gasspeicher halb leer, Grüne greifen Merz an",
+          "kurz": "Die deutschen Speicher sind nur zu rund <b>45 Prozent</b> gefüllt. Grünen-Chefin Franziska Brantner wirft der Regierung vor, die Versorgung leichtfertig zu gefährden.",
+          "bewertung": "plausibel",
+          "lang": [
+            "Brantner zielt vor allem auf Wirtschaftsministerin Katherina Reiche, die trotz Warnungen zu wenig getan habe. Zahlen müssten am Ende Haushalte über die Heizkosten, ein kalter Januar könne die Lage eng machen. Der Füllstand liegt laut Bericht etwa 35 Prozentpunkte unter dem Schnitt der Jahre 2017 bis 2021.",
+            "Die Bundesnetzagentur sieht das gelassener: Sie bewertet die Versorgung als stabil und das Risiko einer angespannten Lage als gering. Eine nationale Gasreserve soll zusätzlich absichern."
+          ],
+          "einschaetzung": "Der Füllstand ist belegt (je nach Quelle 45 oder 46 Prozent), die Gefahr für den Winter ist politisch umstritten.",
+          "quellen": [
+            {"name": "ad-hoc-news (dts)", "url": "https://www.ad-hoc-news.de/politik/gasspeicher-nur-45-prozent-voll-brantner-greift-merz-an/70668867"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Weihnachtsgeschäft enttäuscht den Handel",
+          "kurz": "In einer Umfrage des Handelsverbands HDE nennen <b>72 Prozent</b> der Händler die vergangene Woche schwach. Bei kleinen Geschäften sind es sogar <b>80 Prozent</b>.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Rund 300 Händler wurden zwischen Freitag und Sonntag befragt. Drei von vier berichten von weniger Kundschaft in den Läden als vor einem Jahr, nur etwa jeder siebte ist zufrieden. Der Trend zum Online-Kauf hält an.",
+            "Der Verband hofft auf einen Endspurt in der letzten Woche vor dem Fest, doch 61 Prozent sehen auch die kommenden Tage skeptisch. Die Gesamtprognose von 129,2 Milliarden Euro Umsatz für November und Dezember klingt nach Plus, ist aber nicht um die Inflation bereinigt."
+          ],
+          "einschaetzung": "Verbandsumfrage, von ZDF und dpa-AFX übereinstimmend berichtet; als Stimmungsbild zu lesen, nicht als Umsatzstatistik.",
+          "quellen": [
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/wirtschaft/handel-weihnachten-weihnachtsgeschaeft-haendler-umsatz-100.html"},
+            {"name": "investing.com (dpa-AFX)", "url": "https://de.investing.com/news/economy-news/weiter-probleme-im-weihnachtsgeschaft--handler-enttauscht-3809953"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was am Wochenende sonst in Deutschland passierte.",
+          "liste": [
+            "<b>Sachsen-Anhalt:</b> Familienministerin Karin Prien nennt die Wahl von Ulrich Siegmund (AfD) zum Ministerpräsidenten eine Schande, hält die Entwicklung aber nicht für unumkehrbar.",
+            "<b>Linke:</b> Der Parteivorstand beschloss ein Strategiepapier zum Umgang mit der AfD, Schwerpunkt ist eine „antifaschistische“ Wirtschaftspolitik.",
+            "<b>Glätte:</b> Der Wetterdienst warnt zum Wochenstart vor glatten Straßen, vor allem im <b>Nordosten und Osten</b>.",
+            "<b>Schafstädt (Sachsen-Anhalt):</b> Bei der Explosion einer Gaskartusche in einer Garage wurde ein <b>22-Jähriger</b> schwer verletzt.",
+            "<b>Kino:</b> Der Kinoverband HDF fordert mehr Spielraum für Eltern bei Altersfreigaben."
+          ],
+          "bewertung": "gesichert",
+          "lang": ["Kürzere Meldungen aus den Nachrichtentickern vom Sonntag."],
+          "einschaetzung": "Ticker-Meldungen ohne Widersprüche, jeweils aus einer seriösen Quelle.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Google Trends (Gasexplosion)", "url": "https://trends.google.com/trending?geo=DE"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "G20 in Miami: Gipfel ohne Selenskyj, Putin per Video",
+          "kurz": "Auf Trumps Golfanlage Doral beginnt heute der zweitägige G20-Gipfel. Trump will nur über <b>Wirtschaft</b> reden, Merz will die Ukraine trotzdem auf den Tisch bringen.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Trump National Doral", "suche": "Trump National Doral Miami"}],
+          "lang": [
+            "Merz reiste mit Finanzminister Klingbeil an und traf am Sonntag Indiens Premier Modi und Chinas Präsidenten Xi. Heute stehen Gespräche mit Erdoğan und Kanadas Premier Carney an. Der erste Arbeitsblock dreht sich um Wachstum und Bürokratieabbau.",
+            "Kremlsprecher Peskow bestätigte, dass Putin per Video teilnimmt. Selenskyj steht nicht auf der Gästeliste, Trump begründete das damit, die Ukraine sei kein G20-Mitglied. Der Ukrainer mahnte, man dürfe nicht vergessen, wer der Angreifer ist. Am Dienstag ist ein Abendessen von Trump und Xi geplant."
+          ],
+          "einschaetzung": "Programm und Teilnehmer bei dpa/Handelsblatt, Euronews und ZDF übereinstimmend.",
+          "quellen": [
+            {"name": "Handelsblatt (dpa)", "url": "https://www.handelsblatt.com/politik/international/gipfel-in-miami-merz-trifft-xi-und-modi-vor-g20-gipfel/100277423.html"},
+            {"name": "Euronews", "url": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large"}
+          ]
+        },
+        {
+          "titel": "Israel will den 7. Oktober untersuchen lassen",
+          "kurz": "Das Kabinett von Premier Gadi Eisenkot stimmt heute über eine <b>staatliche Untersuchungskommission</b> zum Hamas-Massaker von 2023 ab, die höchste Form der Aufarbeitung im Land.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Jerusalem", "suche": "Jerusalem"}],
+          "lang": [
+            "Netanjahu hatte eine solche Kommission stets blockiert und dem Obersten Gericht Voreingenommenheit unterstellt. Die neue Koalition hatte zugesagt, sie binnen zwei Wochen nach der Vereidigung einzusetzen. Ursprünglich sollte das Kabinett im Kibbuz Nir Oz tagen, nun trifft es sich in Jerusalem.",
+            "Angehörige von Opfern und Geiseln fordern die Kommission seit Langem, Umfragen zeigen breite Unterstützung. Der neue Außenminister Jair Lapid kündigte zudem einen außenpolitischen Neustart an."
+          ],
+          "einschaetzung": "Ankündigung des Premierbüros, von Jüdischer Allgemeiner und ZDF berichtet; das Abstimmungsergebnis steht noch aus.",
+          "quellen": [
+            {"name": "Jüdische Allgemeine", "url": "https://www.juedische-allgemeine.de/israel/eisenkot-staatliche-kommission-soll-7-oktober-untersuchen/"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Russische Angriffe auf Busse in Saporischschja",
+          "kurz": "Bei Angriffen auf zwei Busse in der südukrainischen Stadt starben am Freitag <b>mindestens 25 Menschen</b>. Selenskyj sprach von einer gezielten Attacke auf Zivilisten.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Saporischschja", "suche": "Saporischschja Ukraine"}],
+          "lang": [
+            "Laut den örtlichen Behörden starben allein in einem Stadtbus mindestens 20 Menschen, zuvor fünf in einem Kleinbus. Die Stadt liegt nur rund 20 Kilometer von der Front entfernt und war schon am Abend zuvor beschossen worden.",
+            "In Kiew tötete eine Autoexplosion vier Menschen, darunter nach Medienberichten ranghohe Offiziere. Die Staatsanwaltschaft ermittelt wegen Terrors. Eine russische Stellungnahme zu den Busangriffen lag nicht vor."
+          ],
+          "einschaetzung": "Der Angriff ist gut belegt, die Opferzahl schwankt: ZDF nennt 25, Euronews mindestens 27 Tote.",
+          "quellen": [
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/ausland/angriff-bus-saporischschja-ukraine-krieg-russland-100.html"},
+            {"name": "Euronews", "url": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Weitere Meldungen aus aller Welt.",
+          "liste": [
+            "<b>Serbien:</b> Nach den Explosionen in der Sprengstofffabrik bei Belgrad ist die Zahl der Toten auf <b>13</b> gestiegen, rund 1.800 Menschen wurden verletzt. Das Land verschärft die Sicherheit an ähnlichen Anlagen.",
+            "<b>Kolumbien:</b> Bei einem Drohnenangriff in der Region Catatumbo starben <b>sechs Soldaten</b>.",
+            "<b>Frankreich:</b> Die Grünen unterstützen Jean-Luc Mélenchon für die Präsidentschaftswahl 2027, Parteichefin Tondelier verzichtet auf eine eigene Kandidatur.",
+            "<b>Vatikan:</b> Papst Leo XIV. ernennt am 22. Februar sieben neue Kardinäle, kein Deutscher ist dabei.",
+            "<b>USA:</b> Die Republikaner gewinnen die letzten beiden offenen Midterm-Rennen in Louisiana."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Barič", "suche": "Barič Serbien"}],
+          "lang": ["Kürzere Meldungen aus dem ZDF-Ticker vom Sonntag."],
+          "einschaetzung": "Ticker-Meldungen; die Opferzahlen in Serbien wurden mehrfach korrigiert.",
+          "quellen": [{"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "hinweis": "Das Ergebnis der Indians in Rostock und aktuelle Zahlen zu den Scorpions fanden wir bis Redaktionsschluss nicht. Die Bundesliga-Tabelle haben wir aus Einzelergebnissen zusammengesetzt.",
+      "meldungen": [
+        {
+          "titel": "Hoffenheim schlägt Bayern 3:1",
+          "kurz": "Adam Hlozek trifft doppelt, einmal per Elfmeter. Für die Münchner ist es laut ESPN die <b>erste Auswärtsniederlage</b> in der Liga seit Dezember 2024.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "PreZero Arena", "suche": "PreZero Arena Sinsheim"}],
+          "lang": [
+            "Hlozek verwandelte nach 19 Minuten einen Strafstoß, Nathaniel Brown glich zehn Minuten später aus. Kurz darauf parierte Sven Ulreich einen zweiten Elfmeter von Fisnik Asllani. Nach einem Ballverlust im Münchner Aufbauspiel traf Hlozek zum 2:1, Asllani machte in der 85. Minute alles klar.",
+            "Bayern bleibt bei 26 Punkten und fällt hinter Leverkusen und Freiburg auf Rang vier zurück. Hoffenheim beendet eine Serie von drei Ligaspielen ohne Sieg."
+          ],
+          "einschaetzung": "Ergebnis und Torschützen bei ESPN und weiteren Ergebnisdiensten identisch.",
+          "quellen": [
+            {"name": "ESPN", "url": "https://www.espn.com/soccer/report/_/gameId/401884707"},
+            {"name": "München Fußball News", "url": "https://munchenfussballnews.de/spiel/bundesliga/tsg-hoffenheim-fc-bayern-munchen/13-12-2026"}
+          ]
+        },
+        {
+          "titel": "Leverkusen siegt in Bremen und ist Zweiter",
+          "kurz": "Bayer gewinnt im Weserstadion <b>3:0</b>. Kofane, Moreira und Tillman treffen, Werder spielt die letzte Viertelstunde in Unterzahl.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Weserstadion", "suche": "Weserstadion Bremen"}],
+          "lang": [
+            "Christian Kofane eröffnete nach einem Konter in der 26. Minute, Afonso Moreira erhöhte kurz nach der Pause. Bremen hatte durch Maza einen Lattentreffer, dann sah Kapitän Marco Friedl Gelb-Rot. Malik Tillman setzte kurz vor Schluss den Schlusspunkt.",
+            "Oben stehen nun Dortmund mit 30 Punkten, Leverkusen mit 28 und Freiburg mit 27 nach einem 4:1 gegen Mainz. Dahinter lauert Bayern mit 26 Punkten."
+          ],
+          "einschaetzung": "Ergebnis bei Sky und weiteren Diensten gleich; den Tabellenstand haben wir aus den Ergebnissen errechnet.",
+          "quellen": [
+            {"name": "Sky Sport", "url": "https://sport.sky.de/fussball/bremen-vs-leverkusen/spielbericht/563423"},
+            {"name": "VAVEL", "url": "https://www.vavel.com/en/football/2026/12/13/1283650-werder-bremen-vs-bayer-leverkusen-live-latest-score-goals-and-bundesliga-updates.html"}
+          ]
+        },
+        {
+          "titel": "DHB-Frauen gewinnen EM-Krimi gegen Frankreich",
+          "kurz": "<b>23:22</b> in Kattowitz: Deutschland führt die Hauptrundengruppe mit <b>6:0 Punkten</b> an und hat das Halbfinale vor Augen.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Spodek Arena", "suche": "Spodek Katowice"}],
+          "lang": [
+            "Zur Pause stand es 13:9, Alexia Hauf traf in der ersten Halbzeit fünfmal. Frankreich glich in der 49. Minute zum 20:20 aus, doch die Deutschen zogen wieder auf zwei Tore davon und retteten den Vorsprung ins Ziel.",
+            "Nur die Gruppensieger erreichen das Halbfinale. Weiter geht es am Dienstag um <b>20.30 Uhr</b> gegen Kroatien und am Mittwoch um 18 Uhr gegen die Niederlande."
+          ],
+          "einschaetzung": "Sportschau und sport.de melden dasselbe Ergebnis.",
+          "quellen": [
+            {"name": "Sportschau", "url": "https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html"},
+            {"name": "sport.de", "url": "https://www.sport.de/handball/ehf-em-frauen/ma12000350/deutschland_frankreich/liveticker/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "UFC-Ergebnisse und die nächsten Spiele der Hannoveraner Teams.",
+          "liste": [
+            "<b>UFC 335:</b> Diego Lopes schlägt Charles Oliveira nach nur <b>58 Sekunden</b> k.o. und holt den BMF-Gürtel. Alex Pereira besiegt Sergei Pavlovich in Runde zwei ebenfalls vorzeitig.",
+            "<b>Hannover 96:</b> Nach dem 0:4 in Kiel kommt am Sonntag um <b>13.30 Uhr</b> der 1. FC Kaiserslautern.",
+            "<b>Recken:</b> Jahresabschluss in eigener Halle am Sonntag um <b>16.30 Uhr</b> gegen den SC Magdeburg.",
+            "<b>Indians:</b> Nächstes Heimspiel am Sonntag um <b>19 Uhr</b> am Pferdeturm gegen die Saale Bulls Halle."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Eisstadion am Pferdeturm", "suche": "Eisstadion am Pferdeturm Hannover"}],
+          "lang": ["UFC-Ergebnisse aus mehreren Berichten, Spieltermine aus Vereins- und Ergebnisseiten."],
+          "einschaetzung": "Der Lopes-Sieg ist bei AP/ABC, Fox Sports und TNT Sports gleich beschrieben.",
+          "quellen": [
+            {"name": "ABC News (AP)", "url": "https://abcnews.com/Sports/wireStory/diego-lopes-knocks-charles-oliveira-58-seconds-win-138882278"},
+            {"name": "TNT Sports", "url": "https://www.tntsports.co.uk/mixed-martial-arts/ufc/2026/ufc-335-charles-oliveira-diego-lopes-bmf-title_sto23364121/story.shtml"},
+            {"name": "hessenschau (96-Spielplan)", "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~team_id-14.html"},
+            {"name": "Hannover Indians", "url": "https://www.hannover-indians.de/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit war für uns gesperrt, heise.de lieferte nur eine veraltete Seite. Die Trends stammen vom Sonntagabend.",
+      "trends": [
+        {"begriff": "muse whatsapp", "volumen": "1000+", "anlass": "Neues KI-Symbol im Messenger"},
+        {"begriff": "fortnite shop", "volumen": "500+", "anlass": "Ärger um Gratis-Token-Video"},
+        {"begriff": "smillas gespür für schnee", "volumen": "200+", "anlass": "Neue Serie in der ARD Mediathek"},
+        {"begriff": "gasexplosion", "volumen": "200+", "anlass": "Verletzter in Schafstädt"},
+        {"begriff": "packers – bills", "volumen": "200+", "anlass": "NFL am Sonntagabend"},
+        {"begriff": "bulls – rockets", "volumen": "200+", "anlass": "NBA: Chicago gewinnt 115:107"},
+        {"begriff": "real madrid – osasuna", "volumen": "200+", "anlass": "Real gewinnt deutlich"},
+        {"begriff": "kassenbon", "volumen": "100+", "anlass": "Papierpflicht fällt ab 2028"}
+      ],
+      "meldungen": [
+        {
+          "titel": "Das neue Männchen in WhatsApp heißt Muse",
+          "kurz": "Viele Nutzer rätseln über ein neues Symbol im Messenger: Es gehört zu <b>Muse</b>, Metas persönlichem KI-Agenten, der seit Anfang Dezember auch in Deutschland verfügbar ist.",
+          "bewertung": "plausibel",
+          "lang": [
+            "Anders als der Chatbot Meta AI soll Muse Aufgaben erledigen: Reisen buchen, E-Mails entwerfen, bei Partnern wie Flixbus, Sixt oder Spotify bestellen und per PayPal bezahlen. Vor Käufen oder dem Versand von Mails fragt er laut Meta nach. Wer sein Konto nicht verknüpft, nutzt ihn nicht. Das Symbol selbst lässt sich nach bisherigen Recherchen aber nicht offiziell ausblenden, trennen geht nur über das Profil des Muse-Chats am Haupthandy.",
+            "Gleichzeitig räumt Meta bei der Konkurrenz auf: Der KI-Agent <b>Instinct</b> wird ab heute aus WhatsApp entfernt. In Europa, Brasilien und der Türkei darf er bleiben, weil dort Behörden gegen Meta vorgegangen sind. Die britische Wettbewerbsbehörde CMA prüft den Fall."
+          ],
+          "einschaetzung": "Funktionen und Datenschutz-Zusagen stammen vor allem von Meta selbst; unabhängige Prüfungen gibt es noch nicht.",
+          "quellen": [
+            {"name": "netzwelt", "url": "https://www.netzwelt.de/news/261827-vergesst-meta-ai-meta-startet-ab-heute-persoenlichen-ki-agenten-muse-whatsapp-muesst-wissen.html"},
+            {"name": "Südostschweiz", "url": "https://www.suedostschweiz.ch/panorama/neues-symbol-bei-whatsapp-so-trennt-ihr-muse-von-eurem-konto-2266915"},
+            {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"}
+          ]
+        },
+        {
+          "titel": "Der Kassenbon wird digital",
+          "kurz": "Der Bundestag hat beschlossen: Ab <b>2028</b> müssen Geschäfte keinen Papierbon mehr ausdrucken. Stattdessen gibt es den Beleg per QR-Code oder Mail, Papier nur noch auf Wunsch.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Händler müssen dann einen digitalen Beleg anbieten. Gleichzeitig kommt eine Kassenpflicht: Betriebe mit mehr als 100.000 Euro Jahresumsatz brauchen ab 2028 eine elektronische Registrierkasse, um Steuerbetrug zu erschweren.",
+            "Laut Gesetzentwurf müssen rund 114.800 Kassen ersetzt werden, im Schnitt für 575 Euro. Der Bundesrat muss noch zustimmen."
+          ],
+          "einschaetzung": "Beschluss von Fachpresse und Bundesregierung bestätigt; die Zustimmung des Bundesrats steht aus.",
+          "quellen": [
+            {"name": "FashionUnited", "url": "https://fashionunited.de/nachrichten/business/kassenbon-wird-digital-bundestag-beschliesst-anderung/2026121169779"},
+            {"name": "Lebensmittel Praxis", "url": "https://lebensmittelpraxis.de/handel-aktuell/zentrale-management/50699-handel-und-steuern-bundestag-schafft-pflicht-zum-kassenbon-aus-papier-ab.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst in den Suchtrends auftauchte.",
+          "liste": [
+            "<b>Fortnite:</b> Epic nennt ein Video eines bekannten YouTubers über angeblich unendliche Gratis-Token irreführend, es wurde entfernt.",
+            "<b>Smillas Gespür für Schnee:</b> Die Neuverfilmung mit Elyas M'Barek ist in der ARD Mediathek gestartet, das NDR-Feuilleton findet sie „interessant misslungen“.",
+            "<b>Großbritannien:</b> Die Atomenergiebehörde UKAEA meldet einen Cybervorfall und hat vorsorglich einige Microsoft-Dienste abgeschaltet."
+          ],
+          "bewertung": "plausibel",
+          "lang": ["Kurzmeldungen aus den Nachrichten zu den Trend-Begriffen."],
+          "einschaetzung": "Jeweils nur eine Quelle, ohne Widersprüche.",
+          "quellen": [
+            {"name": "Google Trends", "url": "https://trends.google.com/trending?geo=DE"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Nachtrag:</b> Gestern war UFC 335 offen. Diego Lopes hat Charles Oliveira nach 58 Sekunden k.o. geschlagen, Alex Pereira gewann gegen Sergei Pavlovich.",
+    "<b>Saporischschja:</b> Die Zahl der Toten nach den Busangriffen unterscheidet sich je nach Quelle, ZDF nennt mindestens 25, Euronews mindestens 27.",
+    "<b>Gasspeicher:</b> „So leer wie noch nie“ ist die Einschätzung der Grünen. Die Bundesnetzagentur hält das Risiko einer Mangellage für gering.",
+    "<b>Bundesliga-Tabelle:</b> Eine aktuelle Tabelle nach allen Sonntagsspielen lag uns nicht vor, die Reihenfolge oben haben wir aus den gemeldeten Ergebnissen errechnet."
+  ],
+  "woche": [
+    {"wann": "Mo 14. Dez", "titel": "Regentag, G20 und Urteil", "text": "In Hannover ganztägig Regen bei <b>4 bis 9 Grad</b>, abends am stärksten, kaum Wind. Staatsgerichtshof Bückeburg urteilt zum Geld der Kommunen. In Miami beginnt der <b>G20-Gipfel</b>, Israels Kabinett stimmt über die 7.-Oktober-Kommission ab."},
+    {"wann": "Di 15. Dez", "titel": "Trocken und mild", "text": "Meist bewölkt, kaum Regen, <b>8 bis 11 Grad</b>. Trump und Xi treffen sich zum Abendessen. Maybebop startet die Konzertreihe im Aegi. <b>20.30 Uhr:</b> DHB-Frauen – Kroatien."},
+    {"wann": "Mi 16. bis So 20. Dez", "titel": "Hannovers Teams zum Jahresende", "text": "Mittwoch trocken bei <b>5 bis 9 Grad</b>, danach unsicher. <b>Mi:</b> Kinostart „Avengers: Doomsday“, <b>18 Uhr</b> DHB-Frauen – Niederlande. <b>Do:</b> „Dune: Part Three“. <b>Fr:</b> letzte Bundesratssitzung des Jahres. <b>So 13.30 Uhr:</b> 96 – Kaiserslautern, <b>16.30 Uhr:</b> Recken – Magdeburg, <b>19 Uhr:</b> Indians – Halle."}
+  ]
+}
