@@ -1,0 +1,339 @@
+{
+  "stand": "Stand: Samstag, 5. Dezember, 3 Uhr",
+  "kurz": [
+    "<b>Heute Abend Flutlicht:</b> Hannover 96 empfängt um <b>20:30 Uhr</b> Spitzenreiter Hertha BSC, das Spiel ist <b>ausverkauft</b>. Die Eingänge öffnen um 18:30 Uhr, der Verein bittet um frühe Anreise.",
+    "<b>Keine neuen Bunker:</b> Die Innenminister wollen stattdessen <b>U-Bahnhöfe und Tiefgaragen</b> zu Schutzräumen umrüsten. Ein bundesweites Böllerverbot per Länderklausel fand keine Mehrheit.",
+    "<b>Fünf Tote in Russlands Atomstadt Sarow:</b> Laut Institut explodierte Sprengstoff bei der Produktion <b>konventioneller Munition</b>. Bundesumweltministerium und Niedersachsens Umweltminister sehen keine Gefahr für Deutschland.",
+    "<b>Bus und Carsharing teurer:</b> Ab Januar kostet die Üstra-Einzelfahrt in Zone A <b>3,80 Euro</b>, das Deutschlandticket <b>66,80 Euro</b>. Stadtmobil erhöht seine Preise erstmals seit drei Jahren.",
+    "<b>Sport:</b> Bayern schlägt Paderborn <b>1:0</b>, Ersatzkeeper Ulreich rettet den Sieg. In Abu Dhabi fuhr Norris Bestzeit im zweiten Training, Qualifying heute um <b>15 Uhr</b>. Schach-WM: Partie 9 remis, Sindarov führt <b>5,5:3,5</b>.",
+    "<b>Wetter:</b> Neblig-trüb und frostig, <b>minus 3 bis plus 1 Grad</b>, morgens Glätte möglich. Ab Montagabend Regen, danach deutlich milder."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "meldungen": [
+        {
+          "titel": "Unterwegs wird 2027 teurer: Üstra und Stadtmobil drehen an der Preisschraube",
+          "kurz": "Die Einzelfahrt in Zone A steigt ab <b>1. Januar</b> auf <b>3,80 Euro</b>, das Deutschlandticket auf <b>66,80 Euro</b>. Bei Stadtmobil verteuert sich die Selbstbeteiligungs-Absicherung um bis zu <b>41 Prozent</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Kröpcke", "suche": "Kröpcke Hannover"}],
+          "lang": [
+            "Bei der Üstra geht es um zehn Cent je Einzelfahrt, die Monatskarte für Zone A liegt künftig bei 88 Euro. Der Sprung beim Deutschlandticket von 63 auf 66,80 Euro ist bundesweit beschlossen und trifft alle Abonnenten. Die neuen Tarife stehen noch unter Genehmigungsvorbehalt.",
+            "Beim Carsharing-Anbieter Stadtmobil werden kurze Buchungen um drei bis fünf Prozent teurer, mehrwöchige um rund acht Prozent. Kräftig zulangen will das Unternehmen bei den optionalen Schutzpaketen, die die Selbstbeteiligung auf 300 Euro drücken. Als Gründe nennt Stadtmobil höhere Kosten für Fahrzeuge, Werkstatt, Versicherung und Personal. Gleichzeitig kommen 2027 rund 60 neue Stellplätze dazu, vor allem in Linden, List und Südstadt."
+          ],
+          "einschaetzung": "Preisangaben von t-online Hannover und Radio Hannover; die Üstra-Tarife sind noch nicht endgültig genehmigt.",
+          "quellen": [
+            {"name": "t-online Hannover (Üstra)", "url": "https://hannover.t-online.de/region/hannover/id_101558256/uestra-plant-preiserhoehungen-das-sollen-fahrkarten-in-hannover-2027-kosten.html"},
+            {"name": "Radio Hannover (Stadtmobil)", "url": "https://www.radio-hannover.de/hannover-news/carsharing-wird-2027-teurer-kunden-von-stadtmobil-zahlen-bis-zu-41-prozent-mehr"}
+          ]
+        },
+        {
+          "titel": "Familienbefragung: Jede dritte Familie will raus aus der zu kleinen Wohnung",
+          "kurz": "Rund <b>49.000 Familien</b> haben an der Befragung der Stadt teilgenommen. <b>56 Prozent</b> der Umzugswilligen nennen Platzmangel als Hauptgrund.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Neues Rathaus Hannover", "suche": "Neues Rathaus Hannover"}],
+          "lang": [
+            "Sieben von zehn Familien in Hannover wohnen zur Miete oder im Eigentum in einer Wohnung, nicht im Haus. Ein Drittel dachte zum Zeitpunkt der Befragung über einen Umzug nach, und fast die Hälfte der Suchenden war schon länger als ein Jahr erfolglos unterwegs.",
+            "Oberbürgermeister Belit Onay nennt den Wohnungsbau eine der großen Aufgaben für Großstädte. Das städtische Wohnkonzept peilt bis 2035 rund 16.800 neue Wohnungen an. Wie viele davon für Familien groß genug sind, sagt die Befragung nicht."
+          ],
+          "einschaetzung": "Zahlen aus der städtischen Familienbefragung 2025, wiedergegeben von Radio Hannover.",
+          "quellen": [
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/bezahlbarer-wohnraum-bleibt-baustelle-fuer-stadtverwaltung-ein-drittel-befragter-familien-hat-umzugsabsichten-wegen-platzmangels"}
+          ]
+        },
+        {
+          "titel": "Nebel und Frost: Vorsicht am Morgen",
+          "kurz": "Der Wetterdienst warnte vor Sichtweiten <b>unter 150 Metern</b>. Bis Samstagmittag gilt eine Frostwarnung mit Werten bis <b>minus 3 Grad</b>.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Ein Hoch hält das trübe Wetter fest: Abends und nachts bildet sich Nebel, tagsüber lockert er meist etwas auf. Wer fährt, sollte sich nicht auf die Lichtautomatik verlassen, sondern das Abblendlicht selbst einschalten. Unter 50 Metern Sicht gilt Tempo 50, und nur dann darf die Nebelschlussleuchte an.",
+            "Auf Brücken und Radwegen kann es morgens glatt sein. Das Wochenende bleibt frostig und meist trocken, erst ab Montagabend kommt Regen."
+          ],
+          "einschaetzung": "DWD-Warnungen, berichtet von t-online Hannover, und die Hannover-Prognose von wetterdienst.de.",
+          "quellen": [
+            {"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101560962/dichter-nebel-in-hannover-mit-sichtweiten-unter-150-metern-am-freitag.html"},
+            {"name": "wetterdienst.de", "url": "https://www.wetterdienst.de/Deutschlandwetter/Hannover/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Deister:</b> Im Zechenpark Barsinghausen soll eine Pumptrack- und Allroundstrecke für Mountainbiker entstehen. Die Region will bis zu <b>470.000 Euro</b> zuschießen, Eröffnung frühestens 2028.",
+            "<b>Atomanlage Sarow:</b> Niedersachsens Umweltminister Meyer äußert Sorge über den tödlichen Unfall in Russland und warnt allgemein vor den Risiken solcher Anlagen.",
+            "<b>Kritische Infrastruktur:</b> Innenministerin Behrens drängt den Bund, die Verordnung zum Kritis-Dachgesetz endlich vorzulegen. Abwehrdrohnen in Firmenhand lehnt sie ab.",
+            "<b>Springe-Völksen:</b> Ein Wohnhaus am Waldrand brannte in der Nacht zum Freitag. Ein Mann und ein Hund wurden gerettet, eine weitere Person galt am Morgen noch als vermisst.",
+            "<b>L413 Hämelerwald:</b> Die Vollsperrung ist aufgehoben, die Sanierung ruht bis Ende Februar oder Anfang März.",
+            "<b>Langenhagen:</b> Bei einer Gefahrenbremsung stürzte eine 78-Jährige im Linienbus und wurde schwer verletzt. Die Polizei sucht Zeugen."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Zechenpark Barsinghausen", "suche": "Zechenpark Barsinghausen"}, {"name": "Völksen", "suche": "Völksen Springe"}],
+          "quellen": [
+            {"name": "Radio Hannover (Deister)", "url": "https://www.radio-hannover.de/hannover-news/neue-mountainbike-angebote-am-deister-geplant"},
+            {"name": "Radio Hannover (Sarow)", "url": "https://www.radio-hannover.de/hannover-news/umweltminister-meyer-zu-sarow-sorge-ueber-unfall-an-atomanlage-in-russland"},
+            {"name": "Radio Hannover (Behrens)", "url": "https://www.radio-hannover.de/hannover-news/innenministerin-behrens-mehr-tempo-beim-kritis-dachgesetz-keine-privaten-abwehrdrohnen"},
+            {"name": "Radio Hannover (Übersicht)", "url": "https://www.radio-hannover.de/aktuell/news"},
+            {"name": "Polizeidirektion Hannover (Bus)", "url": "https://www.presseportal.de/blaulicht/pm/66841/6402884"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Innenminister: Schutz in U-Bahnhöfen statt neuer Bunker",
+          "kurz": "Bund und Länder wollen <b>U-Bahnhöfe, Tiefgaragen</b> und ähnliche Bauten als Schutzräume herrichten. Wer das bezahlt, ist offen. Ein Böllerverbot per Länderklausel scheiterte.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Rathaus Hamburg", "suche": "Rathaus Hamburg"}],
+          "lang": [
+            "Zum Abschluss der Innenministerkonferenz in Hamburg stand fest: Neue Bunker baut niemand. Zuerst sollen geeignete Gebäude bundesweit erfasst werden. Wie man im Ernstfall den nächsten Schutzraum findet, ist noch ungeklärt, im Gespräch ist die Warn-App Nina.",
+            "Bei der Drohnenabwehr gibt es einen gemeinsamen Strategieentwurf, die Polizei soll aufrüsten und Technik gemeinsam einkaufen. Betreiber kritischer Infrastruktur sollen Drohnen künftig erkennen und unter Bedingungen auch abwehren können. Außerdem soll der Bund prüfen, wie sich obdachlose EU-Bürger, die in Großstädten auffallen, leichter zurückschicken lassen. Keine Mehrheit fanden ein länderweises Feuerwerksverbot und ein gemeinsamer Kurs zum Umgang mit der AfD."
+          ],
+          "einschaetzung": "dpa-Bericht, übereinstimmend bei t-online und Tagesspiegel; vieles ist Absichtserklärung, Finanzierung offen.",
+          "quellen": [
+            {"name": "t-online / dpa", "url": "https://www.t-online.de/nachrichten/deutschland/id_101561976/innenminister-einigen-sich-zu-drohnenabwehr-und-schutzraeumen.html"},
+            {"name": "Tagesspiegel / dpa", "url": "https://www.tagesspiegel.de/politik/dpa-imk-in-hamburg-innenminister-einigen-sich-zu-drohnenabwehr-und-schutzraumen-16370022.html"}
+          ]
+        },
+        {
+          "titel": "Kanzler Merz an der Hand operiert",
+          "kurz": "Entfernt wurde ein <b>gutartiger Tumor</b> am linken Mittelfinger. Laut Regierungssprecher Kornelius war Merz schon am späten Freitagvormittag wieder arbeitsfähig.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Operation und Narkose habe der Kanzler gut überstanden, teilte Kornelius mit. Wo der Eingriff stattfand, wollte er nicht sagen. Am Donnerstag war Merz noch bei einer Wissenschaftskonferenz in München aufgetreten.",
+            "Abgesagte Termine wurden nicht bekannt. Für kommenden Mittwoch steht eine Regierungsbefragung im Bundestag im Kalender."
+          ],
+          "einschaetzung": "Offizielle Mitteilung des Regierungssprechers, von ZDF und t-online berichtet.",
+          "quellen": [
+            {"name": "t-online", "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101562034/friedrich-merz-an-der-hand-operiert-gutartiger-tumor-entfernt.html"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Krankenkassen:</b> In den ersten neun Monaten ein Überschuss von <b>3,4 Milliarden Euro</b>, vor allem dank höherer Beiträge. Die Ausgaben steigen aber weiter stark.",
+            "<b>Ökostrom-Rekord:</b> Im dritten Quartal kamen <b>65,4 Prozent</b> des Stroms aus erneuerbaren Quellen, so viel wie nie in diesem Zeitraum (Statistisches Bundesamt).",
+            "<b>Ultranet:</b> Die rund 340 Kilometer lange Stromtrasse von NRW nach Baden-Württemberg ist in Betrieb.",
+            "<b>EEG-Reform:</b> Der DGB wirft Wirtschaftsministerin Reiche vor, die Einigung in der Koalition zu blockieren.",
+            "<b>Cannabis:</b> Die WHO-Krebsforschungsagentur IARC stuft Cannabisrauchen als <b>wahrscheinlich krebserregend</b> ein (Gruppe 2A)."
+          ],
+          "bewertung": "gesichert",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "ZDFheute (Cannabis)", "url": "https://www.zdfheute.de/panorama/cannabis-rauchen-gesundheit-schaedlich-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Israel: Eisenkot spielt auf Zeit und droht mit Neuwahl",
+          "kurz": "Die Frist zur Regierungsbildung endet am <b>Sonntag um 23 Uhr</b> (MEZ). Eisenkot will erst nächste Woche liefern und bräuchte dafür eine Verlängerung um <b>14 Tage</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Knesset, Jerusalem", "suche": "Knesset Jerusalem"}],
+          "lang": [
+            "Der Ex-General versucht zunächst eine möglichst breite Koalition. Klappt das nicht, will er dem Parlament eine nationale Notstandsregierung vorlegen und sie nach der Vereidigung schrittweise erweitern. Wer dazugehören soll, lässt er offen. Gelingt die Erweiterung nicht, soll neu gewählt werden.",
+            "Sein Lager hat laut ORF 47 der 120 Sitze, für eine Mehrheit sind 61 nötig. Bis Sonntagabend müsste er bei Präsident Herzog die Verlängerung beantragen."
+          ],
+          "einschaetzung": "dpa-Meldung, gleichlautend bei ORF, Tagesspiegel und Handelsblatt; ob eine Notstandsregierung durchkommt, ist offen.",
+          "quellen": [
+            {"name": "ORF", "url": "https://orf.at/stories/3450129/"},
+            {"name": "Handelsblatt / dpa", "url": "https://www.handelsblatt.com/politik/international/regierungsbildung-in-israel-eisenkot-plant-neue-regierung-in-israel-erst-kommende-woche/100275193.html"}
+          ]
+        },
+        {
+          "titel": "Fünf Tote im russischen Atomzentrum Sarow",
+          "kurz": "Im Forschungszentrum für experimentelle Physik brannte es nach einer Explosion. Laut Institut war <b>Sprengstoff für konventionelle Geschosse</b> die Ursache, erhöhte Strahlung sei nicht gemessen worden.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Sarow", "suche": "Sarow Russland"}],
+          "lang": [
+            "Sarow, rund 400 Kilometer östlich von Moskau, ist das Herz der russischen Atomwaffenentwicklung und für Ausländer gesperrt. Der Unfall geschah am Donnerstagabend in einem Bereich, in dem laut Zivilschutz nicht mit Nuklearmaterial gearbeitet wird. Rosatom kündigte eine Untersuchung an, der Kreml bestätigte Todesopfer.",
+            "Das Bundesumweltministerium sieht derzeit keine Gefahr für Deutschland. Unabhängige Messungen vor Ort gibt es nicht."
+          ],
+          "einschaetzung": "Die Todeszahl ist offiziell bestätigt; Ursache und Strahlungswerte stammen allein von russischen Stellen.",
+          "quellen": [
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/ausland/russland-atomzentrum-nischni-nowgorod-zwischenfall-100.html"},
+            {"name": "ORF", "url": "https://orf.at/stories/3450076/"}
+          ]
+        },
+        {
+          "titel": "G20 in Florida ohne Putin",
+          "kurz": "Trump rechnet nicht mit dem Kremlchef beim Gipfel am <b>14. und 15. Dezember</b> in seinem Resort Doral. Russland schickt Außenminister <b>Lawrow</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Trump National Doral", "suche": "Trump National Doral Miami"}],
+          "lang": [
+            "Eingeladen hatte das Weiße Haus Putin bereits im September, Abgeordnete beider US-Parteien hatten wegen Russlands Hilfe für Iran gefordert, die Einladung zurückzuziehen. Putin war zuletzt 2019 bei einem G20-Gipfel.",
+            "Trump erwartet außerdem 14 bis 15 Gäste von außerhalb der G20, die aber weitgehend zuhören sollen, und will die Staatschefs zu einem Abendessen in Mar-a-Lago bitten. Mit Chinas Präsident Xi plant er ein Einzelgespräch."
+          ],
+          "einschaetzung": "AP-Bericht und Kreml-Angabe zu Lawrow stimmen überein.",
+          "quellen": [
+            {"name": "CBS News / AP", "url": "https://www.cbsnews.com/miami/news/trump-putin-g20-summit-doral-lavrov-russia-delegation-mar-a-lago-dinner/"},
+            {"name": "The Hill", "url": "https://thehill.com/policy/international/6259389-trump-expects-putin-absence-g20/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Lagarde zum WEF:</b> Die scheidende EZB-Präsidentin soll ab der zweiten Märzhälfte 2027 das Weltwirtschaftsforum führen. Sie verlässt die EZB am <b>7. Februar</b>, als Nachfolger ist Pablo Hernández de Cos vorgesehen.",
+            "<b>Straße von Hormus:</b> Iranische Medien melden Explosionen an <b>drei Tankern</b>, zwei weitere Schiffe seien umgekehrt. Unabhängig bestätigt ist das nicht.",
+            "<b>Ukraine:</b> Vertreter der USA, Deutschlands, Großbritanniens und Frankreichs haben in Washington über ein Kriegsende beraten. US-Gesandter Witkoff spricht von einem produktiven Austausch.",
+            "<b>Ostsee:</b> Polen hat zum dritten Mal in dieser Woche ein russisches Aufklärungsflugzeug abgefangen."
+          ],
+          "bewertung": "plausibel",
+          "orte": [{"name": "Straße von Hormus", "suche": "Straße von Hormus"}, {"name": "Davos", "suche": "Davos Schweiz"}],
+          "quellen": [
+            {"name": "ZDFheute (Lagarde)", "url": "https://www.zdfheute.de/wirtschaft/lagarde-chefin-weltwirtschaftsforum-100.html"},
+            {"name": "derStandard (Hormus)", "url": "https://www.derstandard.de/story/3000000352646/iran-meldet-erneut-explosionen-an-tankern-in-strasse-von-hormus"},
+            {"name": "ZDFheute Ukraine-Blog", "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "hinweis": "Das Ergebnis der Hannover Indians vom Freitag in Duisburg und die Termine der Hannover Scorpions ließen sich heute nicht zuverlässig abrufen und fehlen deshalb.",
+      "meldungen": [
+        {
+          "titel": "Ausverkauft: 96 fordert den ungeschlagenen Spitzenreiter",
+          "kurz": "Anpfiff gegen Hertha BSC ist heute um <b>20:30 Uhr</b>, die Tore öffnen um <b>18:30 Uhr</b>. 96 ist mit <b>18 Punkten</b> Achter, Hertha hat 37.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Heinz von Heiden Arena", "suche": "Heinz von Heiden Arena Hannover"}],
+          "lang": [
+            "Die Roten gehen mit zwei Siegen in Folge ins Topspiel: 2:1 gegen Fürth, 1:0 in Osnabrück. Hertha hat in der Liga noch nicht verloren, kassierte unter der Woche aber ein 1:6 im Pokal bei den Bayern. Trainer Sandro Wagner gab sich vor dem Spiel locker und verriet, dass seine Spieler am Spieltag gefühlt Unmengen Nudeln essen.",
+            "Der Verein bittet wegen der vollen Arena und der Einlasskontrollen um frühe Anreise. Bei Frost um den Gefrierpunkt lohnt sich warme Kleidung. Am nächsten Samstag um 13 Uhr geht es nach Kiel, das heute in Karlsruhe spielt."
+          ],
+          "einschaetzung": "Termine und Einlass von Hannover 96, Ergebnisse aus dem hr-Ergebnisdienst.",
+          "quellen": [
+            {"name": "Hannover 96 (Kurznachrichten)", "url": "https://www.hannover96.de/newscenter/news/details/37809-luettjes-vom-tage-die-96-kurznachrichten-vom-freitag.html"},
+            {"name": "hessenschau.de (96-Spielplan)", "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~team_id-14.html"}
+          ]
+        },
+        {
+          "titel": "Ulreich hält Bayern an der Spitze",
+          "kurz": "Der FC Bayern gewinnt zum Auftakt des 12. Spieltags <b>1:0</b> gegen Aufsteiger Paderborn. <b>Olise</b> trifft früh, Ersatztorwart Ulreich verhindert spät den Ausgleich.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Allianz Arena", "suche": "Allianz Arena München"}],
+          "lang": [
+            "Nach elf Minuten traf Michael Olise nach Vorarbeit von Lennart Karl. Danach spielte Paderborn mutig mit, traf die Latte und hatte vor der Pause eine weitere große Chance. Die Münchner vergaben nach dem Seitenwechsel mehrfach die Entscheidung.",
+            "In der Schlussphase parierte Sven Ulreich, der für die verletzten Neuer und Urbig spielte, einen Kopfball und einen Schuss aus fünf Metern. Bayern ist damit vorerst Erster, Dortmund kann mit einem Sieg im Revierderby am Sonntag zurückschlagen."
+          ],
+          "einschaetzung": "Ergebnis und Torschütze von Sportschau und t-online gleich gemeldet.",
+          "quellen": [
+            {"name": "Sportschau", "url": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-die-bayern-gegen-starke-paderborner,spielbericht-bayern-muenchen-sc-paderborn-102.html"},
+            {"name": "t-online", "url": "https://www.t-online.de/sport/fussball/bundesliga/fc-bayern-muenchen/id_101562534/bundesliga-fc-bayern-zittert-sich-zum-sieg-gegen-aufsteiger-paderborn.html"}
+          ]
+        },
+        {
+          "titel": "Formel 1: Norris vorn, Weltmeister Antonelli patzt",
+          "kurz": "Im zweiten Training in Abu Dhabi fuhr Lando Norris Bestzeit, <b>0,141 Sekunden</b> vor Verstappen. Qualifying heute um <b>15 Uhr</b>, Saisonfinale Sonntag um <b>14 Uhr</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Yas Marina Circuit", "suche": "Yas Marina Circuit Abu Dhabi"}],
+          "lang": [
+            "Hinter Norris und Verstappen landeten Russell, Leclerc und Antonelli. Der neue Weltmeister verbremste sich gleich auf seiner ersten schnellen Runde und später noch einmal. Hamilton klagte über ein nervöses Auto und kam auf Platz acht. Im ersten Training hatte Verstappen vorne gelegen.",
+            "Sportlich geht es nur noch um Platz drei der Fahrerwertung, den Russell, Hamilton und Norris unter sich ausmachen. Vor dem Qualifying gibt es um 11:30 Uhr ein letztes Training."
+          ],
+          "einschaetzung": "Zeiten laut formel1.de, Bestzeit Norris auch bei Motorsport XL und motorline.",
+          "quellen": [
+            {"name": "formel1.de", "url": "https://www.formel1.de/news/grand-prix-berichte/2026-12-04/ft2-abu-dhabi-norris-faehrt-bestzeit-doch-wurz-glaubt-an-verstappen"},
+            {"name": "Motorsport XL", "url": "https://www.motorsport-xl.de/news/2026/Formel-1/Lando-Norris-vor-Verstappen-im-2-Freien-Training-der-Formel-1-in-Abu-Dhabi-62021.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Bundesliga heute:</b> Um <b>15:30 Uhr</b> Leipzig – Mainz, Leverkusen – Gladbach, Freiburg – Hoffenheim, Augsburg – Köln und Union – HSV. Um <b>18:30 Uhr</b> Frankfurt – Bremen.",
+            "<b>Sonntag:</b> <b>15:30 Uhr</b> Revierderby Schalke – Dortmund, 17:30 Uhr Elversberg – Stuttgart.",
+            "<b>2. Liga am Freitag:</b> Bielefeld und Dresden trennen sich 0:0, Cottbus schlägt Osnabrück laut Sportschau 2:1.",
+            "<b>Die Recken:</b> Sonntag um <b>16 Uhr</b> gegen die HSG Wetzlar in der ZAG Arena, nach dem 27:35 in Berlin.",
+            "<b>Hannover Indians:</b> Sonntag Heimspiel am Pferdeturm gegen Erfurt."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Veltins-Arena", "suche": "Veltins-Arena Gelsenkirchen"}, {"name": "ZAG Arena", "suche": "ZAG Arena Hannover"}],
+          "quellen": [
+            {"name": "bundesliga.com (12. Spieltag)", "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12"},
+            {"name": "Sportschau (2. Liga)", "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-2-bundesliga/spiele-und-ergebnisse"},
+            {"name": "Die Recken – Spielplan", "url": "https://www.die-recken.de/spielplan/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit (r/hannover, r/de) war gesperrt und wurde nicht über Umwege abgerufen. Der Google-Trends-Feed verknüpfte in der Nacht mehrere Begriffe mit Meldungen aus dem Oktober, die Anlässe sind entsprechend markiert.",
+      "trends": [
+        {"begriff": "gadi eisenkot", "volumen": "200+", "anlass": "Regierungsbildung in Israel"},
+        {"begriff": "neustadt am rübenberge", "volumen": "200+", "anlass": "Auto-Angriff vom Oktober"},
+        {"begriff": "brotli", "volumen": "200+", "anlass": "Sicherheitslücke, seit Oktober bekannt"},
+        {"begriff": "michael traut", "volumen": "200+", "anlass": "Weltraumkommandeur über Aliens"},
+        {"begriff": "leitzins", "volumen": "200+", "anlass": "Pakistan erhöht auf 12 Prozent"},
+        {"begriff": "hasan ismaik", "volumen": "200+", "anlass": "Klage gegen 1860 München"},
+        {"begriff": "color line", "volumen": "100+", "anlass": "Stena kauft Fährreederei"},
+        {"begriff": "psyren", "volumen": "100+", "anlass": "Anime mit englischem Dub"}
+      ],
+      "meldungen": [
+        {
+          "titel": "Bitcoin rutscht unter 50.000 Dollar",
+          "kurz": "Am Freitagabend fiel der Kurs bis auf rund <b>49.300 Dollar</b>, den tiefsten Stand seit Februar 2024. Vom Rekord im Oktober 2025 ist er mehr als <b>60 Prozent</b> entfernt.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Binnen zwei Tagen verlor die Kryptowährung rund 16 Prozent. Als Auslöser gilt eine Warnung der US-Regierung und großer Techkonzerne, dass KI-Werkzeuge und künftige Quantencomputer die Verschlüsselung von Kryptowährungen knacken könnten.",
+            "Ein Analyst spricht von der Angst vor einem Generalschlüssel. Ob die Sorge technisch so akut ist, wie der Markt reagiert, ist unter Fachleuten umstritten."
+          ],
+          "einschaetzung": "Kursdaten laut dpa-AFX, der Fall unter 50.000 Dollar auch bei der WirtschaftsWoche.",
+          "quellen": [
+            {"name": "investing.com / dpa-AFX", "url": "https://de.investing.com/news/economy-news/bitcoin-weiter-auf-talfahrt--kurs-fallt-erstmals-seit-2024-unter-50000-dollar-3799044"},
+            {"name": "WirtschaftsWoche", "url": "https://www.wiwo.de/finanzen/geldanlage/bitcoin-kurs-bitcoin-faellt-unter-50.000-dollar-krypto-ausverkauf-beschleunigt-sich/100274813.html"}
+          ]
+        },
+        {
+          "titel": "Schach-WM: Achterbahn in Partie 9, Sindarov bleibt vorn",
+          "kurz": "Nach einem wilden Spiel einigen sich beide im <b>41. Zug</b> auf Remis. Sindarov führt <b>5,5:3,5</b>, Partie 10 folgt am <b>Sonntag um 15 Uhr</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Fondation Martin Bodmer", "suche": "Fondation Martin Bodmer Cologny"}],
+          "lang": [
+            "Weltmeister Gukesh ging mit einer riskanten Eröffnung voll auf Angriff und brauchte allein für den zehnten Zug 26 Minuten. Beide Seiten hatten ihre Chancen, laut FIDE hätte Sindarov mit einem besseren 32. Zug das Match beinahe entscheiden können.",
+            "Wer zuerst 7,5 Punkte hat, ist Weltmeister. Sindarov fehlen also noch zwei Punkte, Gukesh muss in den letzten fünf Partien mehrfach gewinnen. Am Sonntag hat er die weißen Steine."
+          ],
+          "einschaetzung": "Ergebnis und Termin vom Weltschachbund FIDE, bestätigt von Chess.com.",
+          "quellen": [
+            {"name": "FIDE", "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/"},
+            {"name": "Chess.com", "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-9"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Neustadt am Rübenberge:</b> Der Ort ist wieder ein Suchtrend, die verlinkten Berichte betreffen aber den Auto-Angriff auf eine Menschengruppe vom <b>26. Oktober</b>. Eine neue Entwicklung haben wir nicht gefunden.",
+            "<b>Brotli-Lücke:</b> Die kritische Schwachstelle im Kompressionsformat (CVE-2026-111497) betrifft neben Node.js auch Python, Bun, .NET und weitere Software. Wer Server betreibt, sollte die Patches einspielen.",
+            "<b>Color Line:</b> Die schwedische Stena-Gruppe will die norwegische Fährreederei übernehmen, Abschluss frühestens Ende des ersten Quartals 2027. Bis dahin ändert sich an Fahrplänen und Buchungen nichts.",
+            "<b>Michael Traut:</b> Der Chef des Bundeswehr-Weltraumkommandos hält außerirdisches Leben für sicher, eine Bedrohung sieht er darin aber nicht. Das Interview mit dem Stern stammt aus dem Oktober."
+          ],
+          "bewertung": "plausibel",
+          "orte": [{"name": "Neustadt am Rübenberge", "suche": "Mecklenhorster Straße Neustadt am Rübenberge"}],
+          "quellen": [
+            {"name": "Google Trends (RSS)", "url": "https://trends.google.com/trending/rss?geo=DE"},
+            {"name": "ZDFheute (Neustadt)", "url": "https://www.zdfheute.de/panorama/kriminalitaet/auto-niedersachsen-neustadt-am-ruebenberge-menschengruppe-verletzte-100.html"},
+            {"name": "t3n (Brotli)", "url": "https://t3n.de/news/brotli-sicherheitsluecke-apps-1770029/"},
+            {"name": "Marine Log (Color Line)", "url": "https://www.marinelog.com/news/stena-to-acquire-color-line/"},
+            {"name": "Joyn (Traut)", "url": "https://newstime.joyn.de/themen/weltall/weltraum-kommandeur-michael-traut-ist-fest-von-aliens-ueberzeugt-207450"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Präzisierung:</b> Gestern schrieben wir, das Lager um Eisenkot habe 48 Knesset-Sitze. ORF und dpa nennen jetzt <b>47</b>; die Zählung schwankt je nach Zuordnung einzelner Abgeordneter.",
+    "<b>Sarow:</b> Ursache und Strahlungswerte stammen nur von russischen Stellen. Am selben Tag meldete Moskau ukrainische Drohnenangriffe in der Region Nischni Nowgorod, zu der Sarow gehört. Einen Zusammenhang behauptet niemand offiziell, er ist unbelegt.",
+    "<b>Google Trends:</b> Neustadt am Rübenberge, Brotli und Michael Traut tauchen als Trends auf, die verlinkten Meldungen sind aber Wochen alt. Hohe Suchzahlen bedeuten nicht automatisch eine neue Nachricht.",
+    "<b>Tanker in der Straße von Hormus:</b> Die Explosionen meldet nur die iranische Agentur Tasnim unter Berufung auf die Revolutionsgarden. Unabhängige Bestätigung fehlt."
+  ],
+  "woche": [
+    {"wann": "Sa 5. Dez", "titel": "Frostig, 96 gegen Hertha", "text": "Neblig-trüb, kaum Sonne, <b>minus 3 bis plus 1 Grad</b>, Frostwarnung bis 12 Uhr, Glätte möglich. <b>11:30 Uhr</b> letztes F1-Training, <b>15 Uhr</b> Qualifying in Abu Dhabi. Bundesliga um <b>15:30</b> und <b>18:30 Uhr</b>. <b>20:30 Uhr:</b> Hannover 96 – Hertha BSC, ausverkauft, Einlass ab 18:30 Uhr."},
+    {"wann": "So 6. Dez", "titel": "Nikolaus und Finaltag", "text": "Stark bewölkt, <b>minus 3 bis plus 1 Grad</b>, abends vereinzelt Niederschlag. <b>14 Uhr:</b> F1-Saisonfinale. <b>15 Uhr:</b> Schach-WM Partie 10. <b>15:30 Uhr:</b> Schalke – Dortmund. <b>16 Uhr:</b> Recken – Wetzlar in der ZAG Arena, dazu Indians gegen Erfurt. <b>23 Uhr:</b> Frist für Eisenkot in Israel."},
+    {"wann": "Mo 7. bis Fr 11. Dez", "titel": "Tauwetter mit Regen", "text": "Montag <b>1 bis 4 Grad</b>, ab dem Abend Regen. Dienstag und Mittwoch deutlich milder, bis etwa <b>7 bis 8 Grad</b> mit Regen (Trend für Norddeutschland), zum Donnerstag wieder kühler. Ab Montag neue Folgen der Zoo-Hannover-Serie im NDR. <b>Di 8. Dez:</b> Wahl des Ministerpräsidenten in Sachsen-Anhalt. <b>Mi:</b> Regierungsbefragung mit Kanzler Merz im Bundestag. <b>Sa 12. Dez, 13 Uhr:</b> Holstein Kiel – Hannover 96, Recken in Eisenach."}
+  ]
+}
