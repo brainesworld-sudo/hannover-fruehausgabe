@@ -85,6 +85,7 @@ button:disabled{opacity:.5;cursor:default}
       <h2>Darstellung</h2>
       <label class="chk"><input type="checkbox" id="optCities" checked> Städte als Orientierung im Radar</label>
       <label class="chk"><input type="checkbox" id="optSafe"> Instagram-Safe-Zone einblenden</label>
+      <label class="chk"><input type="checkbox" id="optTT"> TikTok-Variante (Abspann mit Web-Adresse statt „Link in Bio“)</label>
       <label class="chk"><input type="checkbox" id="optSnd" checked> Radar-Sound (Sonar-Pings, Ziel-Signal)</label>
       <p class="hint">Der Radar-Sound ist im exportierten Video mit drin. Legst du in der Instagram-App noch Musik drüber, kannst du dort den Originalton leiser stellen.</p>
     </div>
@@ -473,6 +474,7 @@ function sceneListen(t){
   c.restore();
 }
 
+const TIKTOK=()=>!!$('optTT').checked;
 function sceneEnd(t){
   if(t<T_END)return;
   const k=t-T_END;c.save();c.textAlign='center';const X=520;
@@ -481,7 +483,10 @@ function sceneEnd(t){
   step(1,()=>{font(500,46);c.fillStyle=col(RED,1);spaced('DAS RADAR',X,790,10,'center')});
   step(2,()=>{const ft=fitLines('JEDEN TAG NEU',800,160,100,700);font(700,ft.s);c.fillStyle=col(CREAM,1);c.fillText('JEDEN TAG NEU',X,950)});
   step(3,()=>{font(400,50,'Barlow');c.fillStyle=col(CREAM,.85);c.fillText('inkl. Kalender aller Termine',X,1040)});
-  step(4,()=>{font(500,84);c.fillStyle=col(RED,1);spaced('→ LINK IN BIO',X,1170,6,'center')});
+  if(TIKTOK()){
+    step(4,()=>{font(500,72);c.fillStyle=col(RED,1);spaced('→ KALENDER IM WEB',X,1165,5,'center')});
+    step(5,()=>{font(400,44,'Barlow');c.fillStyle=col(CREAM,.9);c.fillText('fruehausgabe.hilmerjahnke.de/konzerte',X,1250)});
+  }else step(4,()=>{font(500,84);c.fillStyle=col(RED,1);spaced('→ LINK IN BIO',X,1170,6,'center')});
   c.restore();
 }
 
@@ -497,7 +502,11 @@ function draw(t){
   {const lk=eo((t-T_LISTEN)/0.5)*(1-eo((t-T_LISTEN_END)/0.4));ra*=1-lk}
   drawRadar(t,ra,rs);
   header(t);
-  sceneScan(t);sceneCard(t);sceneListen(t);sceneEnd(t);
+  sceneScan(t);
+  // TikTok legt die Bildunterschrift tiefer ins Bild als Instagram: Tipp-Karte 80 px, Hörtipp-Folie 45 px höher
+  c.save();if(TIKTOK())c.translate(0,-80);sceneCard(t);c.restore();
+  c.save();if(TIKTOK())c.translate(0,-45);sceneListen(t);c.restore();
+  sceneEnd(t);
   // grain
   if(!grainPat)grainPat=c.createPattern(grain,'repeat');
   c.save();c.globalAlpha=.045;c.globalCompositeOperation='overlay';
@@ -624,6 +633,7 @@ $('f').addEventListener('input',()=>{read();if(!playing)draw(cur)});
 $('f').addEventListener('submit',e=>e.preventDefault());
 $('optCities').onchange=()=>{read();if(!playing)draw(cur)};
 $('optSafe').onchange=e=>$('safe').classList.toggle('on',e.target.checked);
+$('optTT').onchange=()=>{if(!busy)draw(+$('scrub').value)};
 
 // ---------- saving ----------
 let dlNs;const dlReady=(window.claude&&window.claude.use)?window.claude.use('downloads').then(n=>dlNs=n).catch(()=>dlNs=null):Promise.resolve(null);
@@ -688,8 +698,8 @@ $('png2').onclick=()=>savePng('meter');
 load();read();
 const fontsReady=Promise.all(['700 100px Oswald','500 40px Oswald','400 40px Oswald','400 40px Barlow','italic 400 40px Barlow'].map(f=>document.fonts.load(f).catch(()=>{})));
 Promise.race([fontsReady,new Promise(r=>setTimeout(r,2500))]).then(()=>{setT(0);play()});
-window.__radar={D,draw,read,TITEL,S:()=>S,pause,
-  audioWav:async()=>{const b=await getSound(),u=wavBytes(b);let s2='';for(let i=0;i<u.length;i+=0x8000)s2+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(s2)},set:o=>{pause();F.forEach(k=>{if(o[k]!==undefined&&o[k]!==null)$(k).value=String(o[k])});if(o.cities!==undefined)$('optCities').checked=!!o.cities;read();draw(0);return S.g?{dist:Math.round(S.g.dist),dir:S.g.dir}:null}};
+window.__radar={D,T_CARD,T_END,draw,read,TITEL,S:()=>S,pause,
+  audioWav:async()=>{const b=await getSound(),u=wavBytes(b);let s2='';for(let i=0;i<u.length;i+=0x8000)s2+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(s2)},set:o=>{pause();F.forEach(k=>{if(o[k]!==undefined&&o[k]!==null)$(k).value=String(o[k])});if(o.cities!==undefined)$('optCities').checked=!!o.cities;if(o.tiktok!==undefined)$('optTT').checked=!!o.tiktok;read();draw(0);return S.g?{dist:Math.round(S.g.dist),dir:S.g.dir}:null}};
 })();
 </script>
 </body>

@@ -3,7 +3,11 @@
 
 Aufruf:  python3 werkzeuge/radar_reel.py post.json reel_JJJJ-MM-TT.mp4
          (legt zusätzlich zwei Titelbilder daneben: reel_JJJJ-MM-TT_titel_tipp.png
-          und reel_JJJJ-MM-TT_titel_meter.png – im Profilraster abwechselnd verwenden)
+          und reel_JJJJ-MM-TT_titel_meter.png – im Profilraster abwechselnd verwenden –
+          sowie die TikTok-Variante reel_JJJJ-MM-TT_tiktok.mp4: gleiches Reel, aber im Abspann
+          „Kalender im Web“ + Web-Adresse statt „Link in Bio“, weil der TikTok-Bio-Link erst
+          ab 1.000 Followern klickbar ist; Tipp-Karte (80 px) und Hörtipp-Folie (45 px) sitzen höher,
+          weil TikTok die Bildunterschrift tiefer ins Bild legt. Mit --ohne-tiktok wird sie nicht gebaut.)
 
 Nutzt dieselbe post.json wie insta_post.py, plus den Block "reel":
 {
@@ -61,10 +65,12 @@ def daten(d):
 
 
 def main():
-    if len(sys.argv) < 3:
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    mit_tiktok = "--ohne-tiktok" not in sys.argv
+    if len(args) < 2:
         sys.exit(__doc__)
-    d = json.load(open(sys.argv[1], encoding="utf-8"))
-    ziel = os.path.abspath(sys.argv[2])
+    d = json.load(open(args[0], encoding="utf-8"))
+    ziel = os.path.abspath(args[1])
     basis = os.path.splitext(ziel)[0]
     html = open(os.path.join(HIER, "radar_reel.html"), encoding="utf-8").read()
     html = html.replace("</head>", schriften_css() + "</head>", 1)
@@ -95,19 +101,40 @@ def main():
             url = pg.evaluate(f"(window.__radar.draw({t:.4f}), document.getElementById('cv').toDataURL('image/png'))")
             titel.append(f"{basis}_titel_{art}.png")
             open(titel[-1], "wb").write(base64.b64decode(url.split(",", 1)[1]))
+        bilder_tt = None
+        if mit_tiktok:
+            # TikTok-Variante: ab der Tipp-Karte anders (Karte/Hörtipp-Folie höher, Abspann mit Web-Adresse),
+            # die Bilder davor werden übernommen
+            bilder_tt = os.path.join(arbeit, "tt")
+            os.makedirs(bilder_tt)
+            ab = int(pg.evaluate("window.__radar.T_CARD") * FPS) - 1
+            pg.evaluate("o=>window.__radar.set(o)", dict(daten(d), tiktok=True))
+            for i in range(n + 1):
+                pfad = os.path.join(bilder_tt, f"{i:04d}.png")
+                if i < ab:
+                    os.link(os.path.join(bilder, f"{i:04d}.png"), pfad)
+                    continue
+                url = pg.evaluate(f"(window.__radar.draw({i / FPS:.4f}), document.getElementById('cv').toDataURL('image/png'))")
+                open(pfad, "wb").write(base64.b64decode(url.split(",", 1)[1]))
         ton = os.path.join(arbeit, "ton.wav")
         open(ton, "wb").write(base64.b64decode(pg.evaluate("window.__radar.audioWav()")))
         b.close()
         if fehler:
             sys.exit("Fehler in der Vorlage: " + "; ".join(fehler))
 
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(bilder, "%04d.png"),
-                    "-i", ton, "-map", "0:v", "-map", "1:a",
-                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
-                    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest",
-                    "-movflags", "+faststart", ziel], check=True)
+    def video(ordner, datei):
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(ordner, "%04d.png"),
+                        "-i", ton, "-map", "0:v", "-map", "1:a",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest",
+                        "-movflags", "+faststart", datei], check=True)
+    video(bilder, ziel)
+    tt = basis + "_tiktok.mp4"
+    if bilder_tt:
+        video(bilder_tt, tt)
     shutil.rmtree(arbeit, ignore_errors=True)
-    print(f"Reel: {ziel}  ({geo['dist']} km {geo['dir']} von Hannover)\nTitelbilder: {', '.join(titel)}")
+    print(f"Reel: {ziel}  ({geo['dist']} km {geo['dir']} von Hannover)\nTitelbilder: {', '.join(titel)}"
+          + (f"\nTikTok: {tt}" if bilder_tt else ""))
 
 
 if __name__ == "__main__":
