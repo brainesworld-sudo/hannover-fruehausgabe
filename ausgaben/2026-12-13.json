@@ -1,0 +1,342 @@
+{
+  "stand": "Stand: Sonntag, 13. Dezember, 3 Uhr",
+  "kurz": [
+    "<b>Über 130.000 gegen die AfD-Regierung:</b> So viele Menschen zählte Campact am Samstag bundesweit, in Hannover rund <b>4.400</b>. Die Polizei nennt für einzelne Städte teils deutlich niedrigere Zahlen.",
+    "<b>Explosion in serbischer Sprengstofffabrik:</b> In Barič bei Belgrad starben mindestens <b>elf Menschen</b>, weit über 1.600 wurden verletzt. Die Ursache ist offen, der Verteidigungsminister schließt Sabotage nicht aus.",
+    "<b>Belgiens Regierung ist zurückgetreten:</b> Premier Bart De Wever scheiterte am Haushalt 2027, König Philippe nahm den Rücktritt an. Es geht um ein Sparpaket von rund <b>10 Milliarden Euro</b>.",
+    "<b>Bittere Pleite für 96:</b> Hannover verliert in Kiel <b>0:4</b>, Phil Harres trifft dreimal vor der Pause. Die Recken unterliegen in Eisenach knapp <b>30:31</b>.",
+    "<b>Joshua schlägt Fury:</b> Nach zwölf zähen Runden in Cardiff gewinnt Anthony Joshua nach Punkten und holt den <b>WBA-Titel</b> im Schwergewicht.",
+    "<b>Wetter:</b> Der dritte Advent wird nass und windig, mit bis zu <b>8 Grad</b> und amtlicher Warnung vor Windböen. Ab heute gelten die neuen Fahrpläne bei Bahn und ÜSTRA."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "hinweis": "Reddit war für uns gesperrt, hannover.de lieferte keine Seite. Radio Hannover und die Polizeidirektion haben seit Freitag keine neuen Meldungen veröffentlicht, das Ressort ist deshalb schmaler als sonst.",
+      "meldungen": [
+        {
+          "titel": "Rund 4.400 am Opernplatz",
+          "kurz": "Hannover war am Samstag einer von über 40 Protestorten gegen die erste AfD-geführte Landesregierung. Campact zählte hier gegen halb fünf rund <b>4.400 Teilnehmende</b>.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Opernplatz", "suche": "Opernplatz Hannover"}],
+          "lang": [
+            "Aufgerufen hatte ein Bündnis um die Omas gegen Rechts, gestartet wurde um 14 Uhr am Opernplatz, anschließend zog der Protest durch die Innenstadt. Gefordert wurde, dass die CDU jede Zusammenarbeit mit der AfD ausschließt und ein Verbotsverfahren geprüft wird. Über Zwischenfälle in Hannover lagen uns keine Berichte vor.",
+            "Im Vergleich zu anderen Städten fiel die Beteiligung in Hannover eher mittelgroß aus: Berlin und Hamburg meldeten laut Veranstalter je rund 30.000, München 11.000, Oldenburg immerhin 6.000. Heute um 17.30 Uhr ist am Opernplatz eine Singaktion für Demokratie und Vielfalt angekündigt."
+          ],
+          "einschaetzung": "Die Zahl für Hannover stammt allein vom Veranstalter; eine Polizeiangabe für die Stadt fanden wir nicht.",
+          "quellen": [
+            {"name": "Campact (Pressemitteilung)", "url": "https://www.campact.de/presse/mitteilung/20261212-pm-zeit-zum-handeln/"},
+            {"name": "Radio Hannover (Vorbericht)", "url": "https://www.radio-hannover.de/hannover-news/protest-gegen-rechte-parteien-demo-am-samstag-auf-opernplatz"}
+          ]
+        },
+        {
+          "titel": "Neue Fahrpläne und das Friedenslicht auf Schienen",
+          "kurz": "Ab heute gelten im ÜSTRA-Verkehrsverbund die neuen Jahresfahrpläne. Zum dritten Advent bringen Pfadfinder das Friedenslicht mit <b>fünf historischen Straßenbahnen</b> durch die Stadt.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Messeschnellweg (Pferdeturm)", "suche": "Pferdeturm Hannover"}],
+          "lang": [
+            "Was sich bei Stadtbahn und Bus konkret ändert, fasst die ÜSTRA auf ihrer Seite zusammen; wer regelmäßig fährt, sollte vor der ersten Fahrt kurz nachschauen. Zum 1. Januar steigen außerdem die Preise vieler Tickets und Abos.",
+            "Autofahrer müssen heute zusätzlich umplanen: Der Messeschnellweg ist zwischen Pferdeturm und Zuschlagstraße von etwa <b>7 bis 18 Uhr</b> voll gesperrt, weil in der Eilenriede rund 60 Bäume gefällt werden."
+          ],
+          "einschaetzung": "Fahrplanwechsel und Friedenslicht kündigt die ÜSTRA selbst an, die Sperrung meldete Radio Hannover.",
+          "quellen": [
+            {"name": "ÜSTRA", "url": "https://www.uestra.de/"},
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/aktuell/news"}
+          ]
+        },
+        {
+          "titel": "540 Bestellungen in einem Jahr",
+          "kurz": "Ein einzelnes Lieferando-Konto in Hannover hat binnen zwölf Monaten rund <b>540-mal</b> bestellt, an 327 Tagen. Die größte Einzelbestellung: 40 vegetarische Burger kurz vor Mitternacht.",
+          "bewertung": "plausibel",
+          "lang": [
+            "Die Zahlen stammen aus der Jahresauswertung des Lieferdienstes für Hannover. Danach gehen rund vier von zehn Bestellungen an Pizzerien, Margherita und Salami führen die Hitliste an. Auffällig: Hannover bestellt deutlich mehr spät am Abend als der Bundesschnitt, aber nur etwa halb so oft Döner.",
+            "Der stärkste Tag des Jahres war ausgerechnet der Sonntag nach dem Reformationstag. Eine unabhängige Prüfung der Daten gibt es nicht, es handelt sich um Unternehmensangaben."
+          ],
+          "einschaetzung": "Reine Firmenstatistik, von t-online nach eigener Angabe nicht überprüft.",
+          "quellen": [
+            {"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101573130/lieferando-in-hannover-kuriose-grossbestellung-kurz-vor-mitternacht.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Heute 17.30 Uhr:</b> Singaktion „Eine Stadt, viele Stimmen“ am Opernplatz.",
+            "<b>Hannover-Nord:</b> Ein schwarzer Wagen wechselte unvermittelt die Spur und löste einen Unfall mit <b>vier Fahrzeugen</b> aus, ein Transporterfahrer wurde leicht verletzt. Die Polizei sucht den flüchtigen Fahrer und Zeugen.",
+            "<b>Wunstorf-Großenheidorn:</b> Die Polizei fahndet mit Fotos nach einem gestohlenen <b>beigefarbenen Wohnmobil</b>.",
+            "<b>Langenhagen–Kairo:</b> Air Cairo fliegt ab Juli <b>dreimal pro Woche</b> nach Ägypten.",
+            "<b>Weihnachtsstuben:</b> An Heiligabend öffnen wieder <b>16 Einrichtungen</b> für Menschen, die nicht allein feiern wollen."
+          ],
+          "bewertung": "plausibel",
+          "einschaetzung": "Polizeimeldungen aus dem Presseportal, die übrigen Punkte von Radio Hannover.",
+          "quellen": [
+            {"name": "Polizei Hannover (Unfall)", "url": "https://www.presseportal.de/blaulicht/pm/66841/6408701"},
+            {"name": "Polizei Hannover (Wohnmobil)", "url": "https://www.presseportal.de/blaulicht/pm/66841/6408154"},
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/aktuell/news"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Zehntausende gegen die AfD-Regierung in Magdeburg",
+          "kurz": "Campact spricht von <b>über 130.000</b> Demonstrierenden in mehr als 40 Städten. Die Polizei zählte in Berlin rund 8.000, in Hamburg über 20.000.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Brandenburger Tor", "suche": "Brandenburger Tor Berlin"}],
+          "lang": [
+            "Anlass ist die Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten eines Bundeslandes. Die Demonstrierenden verlangten von der Union eine klare Absage an jede Kooperation mit der AfD und die Prüfung eines Verbotsverfahrens. Klimaaktivistin Luisa Neubauer griff Kanzler Merz direkt an.",
+            "Die Zahlen gehen weit auseinander: Für Berlin meldete der Veranstalter 30.000, die Polizei nur rund 8.000. Dass Proteste dieser Größe an einem einzigen Wochenende zustande kamen, zeigt dennoch, wie stark die Wahl in Magdeburg mobilisiert."
+          ],
+          "einschaetzung": "Die Proteste sind von ZDF und dpa belegt; die Gesamtzahl ist eine Veranstalterangabe, Polizeizahlen liegen teils deutlich darunter.",
+          "quellen": [
+            {"name": "ZDFheute (Newsticker)", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "derStandard", "url": "https://www.derstandard.at/story/3000000353890/zehntausende-protestierten-gegen-afd-regierung"},
+            {"name": "Campact", "url": "https://www.campact.de/presse/mitteilung/20261212-pm-zeit-zum-handeln/"}
+          ]
+        },
+        {
+          "titel": "Fahrplanwechsel mit Lücken",
+          "kurz": "Für rund <b>1.400 Zugverbindungen</b> fehlen der Bahn noch die Baufahrpläne. Brandenburgs Verkehrsminister Crumbach spricht von Versagen.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Heute tritt der neue Jahresfahrplan in Kraft, doch für zahlreiche Fahrten während Bauarbeiten ist noch unklar, wie die Züge tatsächlich fahren. Selbst bis Ende Januar seien erst rund zwei Drittel fertig, kritisiert der Minister. Er verlangt, Baustellen zu streichen, die sich nicht rechtzeitig planen lassen.",
+            "Die Netztochter DB InfraGO entschuldigt sich für die erheblichen Verspätungen und nennt als Grund die Umstellung ihrer Planungssoftware auf einen europäischen Standard. Für Fahrgäste heißt das: Verbindungen in den kommenden Wochen kurz vor Abfahrt noch einmal prüfen."
+          ],
+          "einschaetzung": "dpa-AFX und der ZDF-Ticker berichten übereinstimmend, die Bahn bestätigt die Verzögerung.",
+          "quellen": [
+            {"name": "finanznachrichten.de/dpa-AFX", "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70371927-verkehrsminister-kritisiert-verspaetete-baufahrplaene-der-bahn-016.htm"},
+            {"name": "ZDFheute (Newsticker)", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Frei drängt auf schnelle Entlastung",
+          "kurz": "Unionsfraktionschef Frei will Familien noch <b>in diesem Jahr</b> entlasten, über Grundfreibetrag, Kinderfreibetrag und Kindergeld. Die SPD hält an ihrer Reform mit höherer Reichensteuer fest.",
+          "bewertung": "plausibel",
+          "lang": [
+            "Frei setzt den Koalitionspartner unter Druck, die Entlastung vom Streit über die große Einkommensteuerreform abzukoppeln. Die SPD will die Reform als Paket, in dem Spitzenverdiener stärker belastet werden, beschlossen ist davon noch nichts.",
+            "Der Vorstoß fällt in eine heikle Phase: Die SPD sortiert sich nach Klingbeils Rückzug vom Parteivorsitz neu. Manuela Schwesig soll eine Partnerin oder einen Partner für eine Doppelspitze suchen, die Gremien tagen am 16. Dezember."
+          ],
+          "einschaetzung": "Beide Punkte stehen bislang nur im ZDF-Newsticker, nicht gegengeprüft.",
+          "quellen": [
+            {"name": "ZDFheute (Newsticker)", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Ettenheim:</b> Beim Absturz eines Leichtflugzeugs auf dem Segelflugplatz Altdorf-Wallburg starben <b>zwei Männer</b>. Die Ursache ist unklar, Fremdeinwirkung schließt die Polizei aus.",
+            "<b>Tafeln am Limit:</b> Rund <b>1,5 Millionen</b> Menschen bekommen Hilfe, jede fünfte Tafel ist an der Kapazitätsgrenze.",
+            "<b>ADHS-Medikamente:</b> Laut Techniker Krankenkasse haben sich die verordneten Tagesdosen zwischen 2020 und 2025 <b>mehr als verdoppelt</b>, am stärksten bei jungen Frauen.",
+            "<b>Windkraft:</b> Die Länder wollen die starren Flächenziele früher überprüfen, Thüringens Ministerpräsident Voigt nennt <b>2027</b>.",
+            "<b>Glatteis am Advent:</b> Vor allem in den Mittelgebirgen warnt der Wetterdienst vor Glätte, im Nordosten und in Teilen Bayerns schneit es."
+          ],
+          "bewertung": "plausibel",
+          "einschaetzung": "Alle Punkte aus dem ZDF-Newsticker, nicht einzeln gegengeprüft.",
+          "quellen": [
+            {"name": "ZDFheute (Newsticker)", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Explosionen in Rüstungsfabrik: Elf Tote in Serbien",
+          "kurz": "In der Sprengstofffabrik Prva Iskra in Barič bei Belgrad kam es in der Nacht zu Samstag zu mehreren Explosionen. Mindestens <b>elf Menschen</b> starben, über 1.600 wurden verletzt.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Barič", "suche": "Barič Obrenovac Serbien"}],
+          "lang": [
+            "Die erste Detonation ereignete sich kurz nach 3 Uhr in einer Anlage, in der Sprengstoff getrocknet wird. Das Feuer griff auf ein weiteres Werk und einen Lkw-Parkplatz über. Barič mit gut 6.000 Einwohnern wurde evakuiert, für die Gemeinde Obrenovac gilt der Notstand, das Leitungswasser ist nicht trinkbar.",
+            "Verteidigungsminister Gašić schließt Sabotage nicht aus, nannte aber keine Belege. Die Staatsanwaltschaft für organisiertes Verbrechen ermittelt. Bundespräsident Steinmeier kondolierte, Österreich nimmt Schwerverletzte auf."
+          ],
+          "einschaetzung": "ZDF, ORF und derStandard berichten übereinstimmend; die Verletztenzahl schwankt je nach Stand zwischen 1.600 und fast 1.800.",
+          "quellen": [
+            {"name": "ORF", "url": "https://orf.at/stories/3450860/"},
+            {"name": "derStandard", "url": "https://www.derstandard.de/story/3000000353883/explosion-in-serbischer-ruestungsfabrik-ursache-weiter-unklar-elf-tote-und-ueber-1600-verletzte"},
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html"}
+          ]
+        },
+        {
+          "titel": "Belgien ohne Regierung",
+          "kurz": "Die Fünferkoalition von Bart De Wever ist am Haushalt 2027 zerbrochen. König Philippe nahm den Rücktritt am Samstag an, die Regierung bleibt <b>geschäftsführend</b> im Amt.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Brüssel", "suche": "Brüssel Belgien"}],
+          "lang": [
+            "Die Partner konnten sich nicht auf Steuerreformen und ein Sparpaket einigen, das bis 2029 rund zehn Milliarden Euro bringen sollte. Belgien ist hoch verschuldet und muss die EU-Regeln einhalten, zugleich verlangt die Nato mehr Geld fürs Militär. Gegen die Kürzungen wurde monatelang protestiert.",
+            "Schon im November hatte De Wever seinen Rücktritt angeboten, damals lehnte der König ab. Stimmt eine Mehrheit der Kammer zu, kann sie aufgelöst werden, eine Neuwahl müsste dann binnen 40 Tagen folgen."
+          ],
+          "einschaetzung": "ORF, SRF und dpa-AFX melden den Rücktritt übereinstimmend.",
+          "quellen": [
+            {"name": "ORF", "url": "https://orf.at/stories/3450853/"},
+            {"name": "SRF", "url": "https://srf.ch/news/international/regierungskrise-belgiens-regierung-tritt-nach-haushaltsstreit-zurueck"}
+          ]
+        },
+        {
+          "titel": "G20 in Miami: Trump lädt Xi zum Dinner",
+          "kurz": "Am Rand des Gipfels am Montag und Dienstag empfängt Trump Chinas Staatschef zu einem eigenen Abendessen. Den Handelsfrieden, der bis <b>10. Januar</b> gilt, will er verlängern.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Trump National Doral", "suche": "Trump National Doral Miami"}],
+          "lang": [
+            "Auf die Frage nach einer Verlängerung antwortete Trump knapp mit Ja. Es wäre das nächste Treffen nach Besuchen in Peking und Washington und einem Gespräch beim Apec-Gipfel im November. Kanzler Merz reist ebenfalls nach Miami.",
+            "Wie belastbar die Ruhe im Handelsstreit ist, bleibt umstritten: Wirtschaftsmedien verweisen darauf, dass Zölle und Exportkontrollen jederzeit wieder verschärft werden können. Details einer Verlängerung nannte Trump nicht."
+          ],
+          "einschaetzung": "Das Dinner melden dpa-AFX und der ZDF-Ticker; die Verlängerung ist bislang nur eine Ankündigung Trumps.",
+          "quellen": [
+            {"name": "finanznachrichten.de/dpa-AFX", "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70371926-am-rande-des-g20-gipfels-trump-richtet-dinner-fuer-xi-aus-016.htm"},
+            {"name": "ZDFheute (Newsticker)", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Israel:</b> Außenminister Wadephul gratulierte der neuen Regierung nach einem Telefonat mit <b>Jair Lapid</b> und nannte Gaza und die Siedlergewalt als dringende Themen.",
+            "<b>Ukraine:</b> Nach Trumps Ankündigung von Feuerpausen über Neujahr und das orthodoxe Weihnachtsfest gibt es noch keinen dauerhaften Waffenstillstand, der große Gefangenenaustausch ist für die kommende Woche geplant.",
+            "<b>Hollywood beim Papst:</b> George Clooney war im Vatikan zu Gast."
+          ],
+          "bewertung": "plausibel",
+          "einschaetzung": "Kurzmeldungen aus dem ZDF-Ticker und der dpa, nicht einzeln vertieft.",
+          "quellen": [
+            {"name": "ZDFheute (Newsticker)", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "finanzen.at/dpa-AFX (Ukraine)", "url": "https://www.finanzen.at/nachrichten/aktien/roundup-ukraine-krieg-feuerpausen-ueber-die-feiertage-1036838875"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "hinweis": "Zu den Hannover Scorpions fanden wir keine aktuellen Ergebnisse. UFC 335 in Las Vegas war bei Redaktionsschluss noch nicht entschieden.",
+      "meldungen": [
+        {
+          "titel": "96 geht in Kiel unter",
+          "kurz": "<b>0:4</b> bei Holstein Kiel, alle Tore fielen vor der Pause. Phil Harres traf binnen 13 Minuten <b>dreimal</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Holstein-Stadion", "suche": "Holstein-Stadion Kiel"}],
+          "lang": [
+            "Jonas Therkelsen brachte Kiel nach einer Viertelstunde mit einem Schlenzer in Führung. Dann legte Harres los: ein Lupfer aus fast 30 Metern, ein Abstauber nach einer Parade von Weinkauf und kurz vor dem Halbzeitpfiff das 4:0. Sandro Wagners Warnung vor der „Mannschaft der Stunde“ war berechtigt.",
+            "Statt nach dem späten Remis gegen Hertha nachzulegen, bleibt 96 mit 19 Punkten im Mittelfeld der Tabelle hängen. Kiel zieht mit dem Sieg auf 17 Punkte heran. Aus der Region jubelte dafür Braunschweig: 4:2 gegen den Karlsruher SC."
+          ],
+          "einschaetzung": "Ergebnis und Torschützen bei news.de und ad-hoc-news identisch; den genauen Tabellenplatz nennen die Quellen unterschiedlich.",
+          "quellen": [
+            {"name": "news.de", "url": "https://www.news.de/sport/860266303/holstein-kiel-vs-hannover-96-am-12-12-2026-in-der-2-bundesliga-26-27-tv-spielbericht-tore-aufstellung-und-tabelle-in-der-zusammenfassung/1/"},
+            {"name": "ad-hoc-news", "url": "https://www.ad-hoc-news.de/sport/ueberblick/holstein-kiel-besiegt-hannover-96-mit-4-0/70668050"}
+          ]
+        },
+        {
+          "titel": "Recken verlieren Krimi in Eisenach",
+          "kurz": "<b>30:31</b> beim ThSV, zur Pause stand es 13:13. Leif Tissier war mit <b>neun Toren</b> bester Werfer.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Werner-Aßmann-Halle", "suche": "Werner-Aßmann-Halle Eisenach"}],
+          "lang": [
+            "Das Spiel blieb bis zum Ende auf Messers Schneide, am Ende fehlte ein Tor. Bei Eisenach traf David Moré achtmal. Für die Recken ist es nach dem 29:33 gegen Wetzlar die zweite Niederlage in Folge, sie stehen mit 13:19 Punkten auf Platz elf.",
+            "Zum Jahresabschluss in eigener Halle kommt es dicke: Am kommenden Sonntag um <b>16.30 Uhr</b> ist der SC Magdeburg zu Gast."
+          ],
+          "einschaetzung": "Vereinsbericht und Sportschau melden dasselbe Ergebnis.",
+          "quellen": [
+            {"name": "Die Recken", "url": "https://www.die-recken.de/knappe-auswaertsniederlage-in-eisenach/"},
+            {"name": "Sportschau", "url": "https://www.sportschau.de/regional/mdr/handball-bundesliga-thsv-eisenach-tsv-hannover-burgdorf,spielbericht-thsv-tsv-100.html"}
+          ]
+        },
+        {
+          "titel": "Joshua entthront Fury nach Punkten",
+          "kurz": "In Cardiff gewinnt Anthony Joshua nach Mehrheitsentscheid, die Punktrichter werten <b>114:114, 116:112, 116:112</b>. Er ist nun Inhaber des WBA-Titels im Schwergewicht.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Principality Stadium", "suche": "Principality Stadium Cardiff"}],
+          "lang": [
+            "Spektakulär war der Kampf nicht: Viel Klammern, wenig klare Treffer, der Ringrichter mahnte die beiden sogar, sie langweilten das Publikum. Fury verweigerte vorab den Handschlag. Das Stadion mit rund 80.000 Plätzen war binnen einer Stunde ausverkauft gewesen.",
+            "Joshua reiht sich damit laut ESPN in eine Liste mit Muhammad Ali, Lennox Lewis und Evander Holyfield ein. Wie es für beide weitergeht, ist offen. Im Vorprogramm hatte Martin Bakole Deontay Wilder k.o. geschlagen."
+          ],
+          "einschaetzung": "ESPN und Yahoo Sports nennen dasselbe Ergebnis und dieselben Wertungen.",
+          "quellen": [
+            {"name": "ESPN", "url": "https://www.espn.co.uk/boxing/story/_/id/50750696/tyson-fury-anthony-joshua-live-updates-boxing"},
+            {"name": "Yahoo Sports", "url": "https://sports.yahoo.com/boxing/articles/joshua-beats-fury-points-win-040906330.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Bundesliga:</b> Dortmund schlägt Augsburg <b>4:2</b> und baut die Tabellenführung aus. Köln fegt Leipzig <b>4:1</b> weg, Mikey Moore trifft doppelt. Stuttgart gewinnt 2:1 gegen Union, Gladbach und Frankfurt trennen sich 2:2.",
+            "<b>Handball-EM:</b> Die DHB-Frauen spielen heute um <b>18 Uhr</b> (ARD) gegen Frankreich um Platz eins der Hauptrundengruppe, beide Teams haben 4:0 Punkte. Mehrere Spielerinnen sind angeschlagen.",
+            "<b>Indians:</b> Heute um <b>19 Uhr</b> beim Verfolger in Rostock.",
+            "<b>Heute in der Bundesliga:</b> Hoffenheim – Bayern um 17.30 Uhr, Werder – Leverkusen um 19.30 Uhr."
+          ],
+          "bewertung": "plausibel",
+          "einschaetzung": "Ergebnisse aus ZDF und Sportseiten; die Sonntagstermine haben wir aus Spielplänen übernommen.",
+          "quellen": [
+            {"name": "ZDFheute (Gladbach – Frankfurt)", "url": "https://zdfheute.de/sport/fussball-bundesliga/bundesliga-borussia-moenchengladbach-eintracht-frankfurt-tore-ergebnis-100.html"},
+            {"name": "fussballnationalmannschaft.net", "url": "https://www.fussballnationalmannschaft.net/fussball-news-heute-12-12-2026-1-123353669.html"},
+            {"name": "ZDFheute (Handball)", "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-hauptrunde-deutschland-frankreich-vorschau-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit und heise.de waren für uns gesperrt, Umwege nutzen wir nicht. Die Trends stammen vom späten Samstagabend.",
+      "trends": [
+        {"begriff": "ufc", "volumen": "2000+", "anlass": "UFC 335 in Las Vegas"},
+        {"begriff": "76ers – magic", "volumen": "500+", "anlass": "NBA mit Franz Wagner"},
+        {"begriff": "office christmas party", "volumen": "200+", "anlass": "Komödie nachts auf Sat.1"},
+        {"begriff": "tanja wedhorn", "volumen": "200+", "anlass": "„Praxis mit Meerblick“ im Ersten"},
+        {"begriff": "senators – oilers", "volumen": "200+", "anlass": "NHL-Duell zweier Serien"},
+        {"begriff": "wizards – hornets", "volumen": "200+", "anlass": "NBA am Samstagabend"},
+        {"begriff": "doomsday", "volumen": "100+", "anlass": "Kinostart nächste Woche"}
+      ],
+      "meldungen": [
+        {
+          "titel": "Hackerangriff trifft Hunderttausende Flugkunden",
+          "kurz": "Über den Zahlungsdienstleister Apexx haben Unbekannte Daten von rund <b>575.000</b> Passagieren von Ryanair und Jet2 abgegriffen. Auch Wizz Air meldet einen Vorfall.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Bei Ryanair sind laut Airline etwa 500.000 Menschen betroffen: Namen, Kontaktdaten und Buchungsnummern, aber keine Zahlungsdaten. Bei Jet2 sind es rund 75.000 Kunden, bei 23 von ihnen gelangten auch Zahlungsinformationen in fremde Hände. Wizz Air meldet unabhängig davon Zugriffe auf Kundenkonten, dabei wurden E-Mail-Adressen offengelegt.",
+            "Gefährlich wird das vor allem durch gezielte Betrugsmails: Wer Namen und Buchungsnummer kennt, kann täuschend echte Nachrichten verschicken. Mails mit Bitte um Zahlung oder Login daher nur über die offizielle App oder Website prüfen, Wizz-Air-Kunden sollen ihr Passwort ändern."
+          ],
+          "einschaetzung": "airliners.de, t-online und der ZDF-Ticker berichten übereinstimmend, die Zahlen stammen von den Airlines.",
+          "quellen": [
+            {"name": "airliners.de", "url": "https://www.airliners.de/hacker-passagierdaten-ryanair-jet2-wizz-air-apexx/92130"},
+            {"name": "t-online", "url": "https://www.t-online.de/leben/aktuelles/id_101574094/datenleck-ryanair-nennt-apexx-angriff-.html"}
+          ]
+        },
+        {
+          "titel": "„Dunesday“: Zwei Blockbuster in einer Woche",
+          "kurz": "Am <b>16. Dezember</b> startet „Avengers: Doomsday“, einen Tag später „Dune: Part Three“. Kinos und Fans fragen sich, ob das gut gehen kann.",
+          "bewertung": "plausibel",
+          "lang": [
+            "Robert Downey Jr. kehrt bei Marvel zurück, diesmal als Schurke Doctor Doom. Denis Villeneuve beendet mit Timothée Chalamet seine Wüsten-Trilogie. Beide Filme setzen auf große Leinwände, gerade die begrenzten IMAX-Säle werden zum Nadelöhr.",
+            "Villeneuve hat aus seinem Unmut über die Terminwahl von Disney kein Geheimnis gemacht. Für Kinogänger heißt das: Karten für Premierenwoche und Feiertage früh sichern."
+          ],
+          "einschaetzung": "Starttermine aus deutschen Filmportalen; ob die Termine regional abweichen, haben wir nicht für jedes Kino geprüft.",
+          "quellen": [
+            {"name": "inFranken", "url": "https://www.infranken.de/unterhaltung/digger-dune-doomsday-kino-highlights-bis-zum-fest-art-6395685"},
+            {"name": "Moviepilot", "url": "https://www.moviepilot.de/news/dunesday-4-wochen-countdown-1165571"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>UFC 335:</b> Charles Oliveira verteidigt in Las Vegas den BMF-Gürtel gegen Diego Lopes, im Co-Main-Event trifft Alex Pereira auf Sergei Pavlovich. Ergebnisse reichen wir morgen nach.",
+            "<b>Franz Wagner:</b> Viele Suchanfragen galten dem Spiel seiner Orlando Magic in Philadelphia.",
+            "<b>Weihnachtskomödie:</b> „Office Christmas Party“ lief kurz vor 1 Uhr auf Sat.1 und landete prompt in den Trends."
+          ],
+          "bewertung": "plausibel",
+          "einschaetzung": "Netzthemen aus dem Google-Trends-Feed mit je einer Quelle.",
+          "quellen": [
+            {"name": "Google Trends (RSS)", "url": "https://trends.google.com/trending/rss?geo=DE"},
+            {"name": "CBS Sports (UFC 335)", "url": "https://www.cbssports.com/ufc/news/ufc-335-results-live-updates-charles-oliveira-diego-lopes/live/"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Nachtrag:</b> Gestern hatten wir den Hauptkampf in Cardiff offen gelassen. Anthony Joshua hat ihn nach Punkten gewonnen.",
+    "<b>Demo-Zahlen:</b> Die 130.000 bundesweit und die 4.400 in Hannover sind Angaben von Campact. Die Polizei zählte etwa in Berlin nur rund ein Viertel der Veranstalterzahl.",
+    "<b>Serbien:</b> Die Opferzahlen wurden im Tagesverlauf mehrfach nach oben korrigiert. Für Sabotage gibt es bisher keinen Beleg, nur die Aussage des Ministers, er schließe sie nicht aus.",
+    "<b>Handelsfrieden:</b> Dass die USA die Zollpause mit China verlängern, hat bislang nur Trump mündlich gesagt. Ein Abkommen oder Details gibt es noch nicht."
+  ],
+  "woche": [
+    {"wann": "So 13. Dez", "titel": "Dritter Advent, nass und windig", "text": "Regen bei <b>3 bis 8 Grad</b>, Warnung vor Windböen. Neue Fahrpläne bei Bahn und ÜSTRA, Friedenslicht in Oldtimer-Bahnen. Messeschnellweg <b>7 bis 18 Uhr</b> dicht. <b>17.30 Uhr:</b> Singaktion am Opernplatz, Hoffenheim – Bayern. <b>18 Uhr:</b> DHB-Frauen – Frankreich (ARD). <b>19 Uhr:</b> Rostock – Indians. <b>19.30 Uhr:</b> Werder – Leverkusen."},
+    {"wann": "Mo 14. Dez", "titel": "Grau mit Regen", "text": "Dichte Wolken und zeitweise Regen bei <b>4 bis 8 Grad</b>, kaum Wind. In Miami beginnt der <b>G20-Gipfel</b> mit Kanzler Merz."},
+    {"wann": "Di 15. bis Fr 18. Dez", "titel": "Milder, Kino-Doppel", "text": "Dienstag freundlicher mit bis zu <b>10 Grad</b>, danach unsicher. <b>Di:</b> Trump-Xi-Dinner, EM-Spiel gegen Kroatien. <b>Mi:</b> SPD-Gremien, EM gegen die Niederlande, Kinostart „Avengers: Doomsday“. <b>Do:</b> „Dune: Part Three“. <b>Fr:</b> letzte Bundesratssitzung des Jahres. <b>So 20.:</b> Recken – Magdeburg um 16.30 Uhr."}
+  ]
+}
