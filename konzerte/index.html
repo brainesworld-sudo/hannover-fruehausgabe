@@ -26,10 +26,10 @@ section{margin:30px 0}
 .sec{display:flex;align-items:center;gap:10px;margin-bottom:12px}
 .sec h2{margin:0;font-size:24px}
 .pill{font:800 11px "Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--c);color:var(--paper);border-radius:999px;padding:4px 10px;letter-spacing:.08em}
-.s-new{--c:var(--red)}.s-fest{--c:var(--petrol)}.s-rem{--c:var(--ocker)}.s-tip{--c:var(--violet)}
+.s-new{--c:var(--red)}.s-fest{--c:var(--petrol)}.s-rem{--c:var(--ocker)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:34px}}
-.card{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:14px 16px}
+.card{min-width:0;background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:14px 16px}
 .card h3{margin:0 0 4px;font-size:19px;line-height:1.25}
 .meta{font:600 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted);margin-bottom:6px}
 .card p{margin:6px 0}
@@ -38,7 +38,7 @@ section{margin:30px 0}
 details{margin-top:8px}
 summary{cursor:pointer;font:700 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--c)}
 details p{font-size:15.5px}
-.src{font:12.5px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
+.card .src{font:12.5px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
 .sp{font:700 12px "Helvetica Neue",Helvetica,Arial,sans-serif;color:#1a8f4a;text-decoration:none;white-space:nowrap}.sp:hover{text-decoration:underline}
 .bl{font:12.5px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}.bl a{color:var(--c);font-weight:700;text-decoration:none}.bl a:hover{text-decoration:underline}
 .warnbox{--c:var(--warn)}
@@ -53,19 +53,19 @@ footer a{color:var(--ink)}
 <header>
 <div class="eyebrow">Metal &amp; Rock rund um Hannover · Tägliche Ausgabe</div>
 <h1>Konzert-Radar</h1>
-<div class="dateline">Freitag, 18. Dezember 2026 · Stand: 03:41 Uhr</div>
+<div class="dateline">Samstag, 19. Dezember 2026 · Stand: 03:41 Uhr</div>
 <a class="jump" href="#kalender">→ Kalender der nächsten 14 Tage</a>
 </header>
 
 <div class="box core">
 <div class="label">Das Wichtigste in 60 Sekunden</div>
 <ul>
-<li><b>Heute, 12 Uhr:</b> Eventim startet den Vorverkauf für die Jubiläumstour der <b>Emil Bulls</b>. Sie spielen am <b>30.10.2027 im Capitol Hannover</b>.</li>
-<li><b>Ebenfalls heute, 12 Uhr:</b> Die <b>Grailknights</b> feiern 25 Jahre mit acht Konzerten. Ihre Heimatstadt Hannover ist nicht dabei, dafür Osnabrück und Hamburg.</li>
-<li><b>Heute, 10 Uhr:</b> allgemeiner Vorverkauf für <b>Iggy Pop</b> auf der Gilde Parkbühne Hannover (22.6.2027).</li>
-<li><b>Zweimal neu im MusikZentrum:</b> <b>Siamese</b> kommen am 7.10.2027, <b>Manntra</b> am 18.12.2027.</li>
-<li><b>Pro-Pain</b> holen ihr nach einem Diebstahl ausgefallenes Braunschweig-Konzert am <b>29.6.2027</b> nach.</li>
-<li><b>Ausverkauft:</b> Grailknights morgen im Lux und alle drei Jahresabschluss-Konzerte der Donots in Osnabrück.</li>
+<li><b>Guilt Trip und Nasty</b> spielen am <b>7.6.2027 im Béi Chéz Heinz</b>, drei Tage nach Guilt Trips Auftritt bei Rock am Ring.</li>
+<li><b>Ember Sea</b> beenden ihr Sturmfest am <b>10.4.2027</b> in der Heimat, im Café Glocksee.</li>
+<li><b>Northlane</b> kommen im April nach Hamburg, Berlin und Köln. Der allgemeine Vorverkauf läuft seit gestern.</li>
+<li><b>The Amity Affliction</b> spielen am 17.6.2027 im kleinen Knust in Hamburg.</li>
+<li><b>Montag, 12 Uhr:</b> allgemeiner Vorverkauf für <b>Emil Bulls</b> (Capitol Hannover) und die Jubiläumstour der <b>Grailknights</b>.</li>
+<li><b>Heute Abend in Hannover:</b> The Hirsch Effekt in der Faust, Alex Mofa Gang im MusikZentrum. Grailknights im Lux sind <b>ausverkauft</b>.</li>
 </ul>
 </div>
 
@@ -74,93 +74,114 @@ footer a{color:var(--ink)}
 <div class="grid">
 <article class="card">
 <span class="chip">Bestätigt</span>
-<h3>Headshot – Day of the Dead Vol. II</h3>
-<div class="meta">Sa 19.12.2026, 20 Uhr · KufA Haus, Braunschweig · ca. 65 km · ab 23,69 €</div>
-<p>Schon morgen: Die Thrasher laden zum zweiten Mal zu ihrer eigenen Party ein. Angekündigt sind <b>ältere Songs in neuen Arrangements</b>, frisches Material und ein paar Cover.</p>
-<p><strong>Hörtipp:</strong> „Eyes of the Guardians“ <a class="sp" href="https://open.spotify.com/search/Headshot%20Eyes%20of%20the%20Guardians" target="_blank" rel="noopener">▶ Spotify</a> – Titelstück eines ihrer Alben</p>
-<p class="bl"><a href="https://headshot-kkr.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a></p>
+<h3>Fat Belly</h3>
+<div class="meta">Di 29.12.2026, 20 Uhr · Lux, Hannover · 0 km · VVK 20 € zzgl. Gebühren</div>
+<p>Melodischer Punkrock aus der eigenen Stadt, hörbar geprägt von den Neunzigern und frühen 2000ern. Die Band hat <b>mehr als 300 Konzerte</b> hinter sich und nach 13 Jahren Pause wieder ein ganzes Album.</p>
+<p><strong>Hörtipp:</strong> „Little Boy“ <a class="sp" href="https://open.spotify.com/search/Fat%20Belly%20Little%20Boy" target="_blank" rel="noopener">▶ Spotify</a> – vom aktuellen Album, auch als Video</p>
+<p class="bl"><a href="https://www.facebook.com/fatbellymusic/" target="_blank" rel="noopener">Facebook</a></p>
 <details><summary>Mehr über die Band</summary>
-<p>Headshot sind seit mehr als 30 Jahren im Thrash Metal unterwegs. Zum 30. Geburtstag erschien im November 2023 das Album „…Makes Us Survive“.</p>
-<p>Vorbands nennt die Konzertseite bisher nicht. Wer für das ausverkaufte Grailknights-Konzert in Hannover keine Karte hat, findet hier eine gute Alternative.</p>
-<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/headshot-day-of-the-dead-vol-ii-braunschweig-kufa-haus-2026-12-19-X5d8N3RYHp" target="_blank" rel="noopener">regioactive (Konzertseite)</a> · <a href="https://metalshockfinland.com/2023/09/27/headshot-to-release-30th-anniversary-album-makes-us-survive-on-november-23rd" target="_blank" rel="noopener">Metal Shock Finland (Jubiläumsalbum)</a></p>
+<p>Fat Belly sind seit 2005 in Hannover aktiv. „Stories in Stereo“ ist ihr drittes Album. Es erzählt von Freundschaft, Verlust und Veränderung, oft mit einem Augenzwinkern.</p>
+<p>Am selben Abend spielen Caliban im MusikZentrum. Wer zwischen den Jahren lieber mitsingt als moshen geht, ist im Lux richtig.</p>
+<p class="src">Quellen: <a href="https://www.lux-linden.de/konzerte/fat-belly/" target="_blank" rel="noopener">Lux (Infos &amp; Tickets)</a> · <a href="https://www.rebelnoise.com/reviews/fat-belly-return-with-stories-in-stereo-their-first-album-in-13-years" target="_blank" rel="noopener">Rebel Noise</a></p>
 </details>
 </article>
 <article class="card">
 <span class="chip">Bestätigt</span>
-<h3>Buster Shuffle + Erection</h3>
-<div class="meta">Fr 8.1.2027, 20 Uhr · MusikZentrum, Hannover · 0 km · VVK 30 € zzgl. Gebühren, Abendkasse 35 €</div>
-<p>Piano statt Gitarrenwand: Die Londoner spielen <b>Ska und Punk mit hämmerndem Klavier</b>. Das Köln-Konzert am Tag darauf ist bereits ausverkauft, in Hannover gibt es noch Karten.</p>
-<p><strong>Hörtipp:</strong> „Re-Entry Will Begin“ <a class="sp" href="https://open.spotify.com/search/Buster%20Shuffle%20Re-Entry%20Will%20Begin" target="_blank" rel="noopener">▶ Spotify</a> – die neue Single, heute auch als 7-Zoll</p>
-<p class="bl"><a href="https://bustershufflemusic.shop/" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/bustershuffleofficial/" target="_blank" rel="noopener">Instagram @bustershuffleofficial</a> · Erection: <a href="https://www.instagram.com/erection_band/" target="_blank" rel="noopener">Instagram @erection_band</a></p>
+<h3>Laser Night XI: Night Laser + Unsoulicited</h3>
+<div class="meta">Sa 16.1.2027, 19 Uhr · KufA Haus, Braunschweig · ca. 65 km · 35,77 €</div>
+<p>Die Hamburger Night Laser laden zum elften Mal zu ihrer eigenen Underground-Nacht. Als Gast bestätigt sind <b>Unsoulicited aus Braunschweig</b>, Symphonic Metal mit Zirkus-Thema.</p>
+<p><strong>Hörtipp:</strong> „Heart of the Desert Rose“ <a class="sp" href="https://open.spotify.com/search/Night%20Laser%20Heart%20of%20the%20Desert%20Rose" target="_blank" rel="noopener">▶ Spotify</a> – Ballade mit Johnny Gioeli als Gast</p>
+<p class="bl"><a href="https://nightlaser.de/" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/night_laser_official/" target="_blank" rel="noopener">Instagram @night_laser_official</a></p>
 <details><summary>Mehr über die Bands</summary>
-<p>Sänger und Pianist Jet Baker gründete Buster Shuffle, die Band gibt es seit 2007. Ihre Platten bringt sie auf dem eigenen Label Do Nothing Records heraus. Das aktuelle Album „Together“ von 2025 ist ihr sechstes.</p>
-<p>Erection haben „Plug It In“ im Gepäck und kehren am 20. März für ein eigenes Konzert ins Lux zurück. Zusammen ergibt das den ersten richtigen Tanzabend des neuen Jahres.</p>
-<p class="src">Quellen: <a href="https://www.livingconcerts.de/events/buster-shuffle" target="_blank" rel="noopener">Living Concerts (Infos &amp; Tickets)</a> · <a href="https://www.pressure-magazine.de/news/buster-shuffle-tour-2027-re-entry-will-begin-292561/" target="_blank" rel="noopener">Pressure Magazine</a></p>
+<p>Night Laser spielen Glam und Sleaze Metal. Ihr Album „Rats in the Cradle“ erschien im September 2026, produziert hat es Eike Freese. Im März sind sie mit Brainstorm unterwegs, unter anderem in Bremen.</p>
+<p>Unsoulicited gibt es seit 2021. Nach dem Debüt „Reflections“ arbeitet die Band an „Tales from the Striped Tent“.</p>
+<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/laser-night-xi-braunschweig-kufa-haus-2027-01-16-tickets-69Z7XJZ14R" target="_blank" rel="noopener">regioactive (Infos &amp; Tickets)</a> · <a href="https://nightlaser.de/aktuelle-shows/" target="_blank" rel="noopener">Night Laser</a> · <a href="https://subway.de/zwischen-symphonic-metal-und-zirkuszelt/" target="_blank" rel="noopener">Subway Magazin</a> · <a href="https://www.grande-rock.com/news/night-laser-to-release-new-studio-album-rats-in-the-cradle-on-september-25th-2026/" target="_blank" rel="noopener">Grande Rock</a></p>
 </details>
 </article>
 <article class="card">
 <span class="chip">Bestätigt</span>
-<h3>Hate + A Goat As Our Shepherd</h3>
-<div class="meta">So 10.1.2027 · Helvete Pub, Oberhausen · ca. 270 km · ab 28,40 €</div>
-<p>Death Metal mit schwarzer Schlagseite aus Warschau, dazu eine belgisch-niederländische Vorband mit <b>frischem Album aus dem Februar 2026</b>. Das alles in einem kleinen Club.</p>
-<p><strong>Hörtipp:</strong> „Bellum Regiis“ <a class="sp" href="https://open.spotify.com/search/Hate%20Bellum%20Regiis" target="_blank" rel="noopener">▶ Spotify</a> – Titelstück des aktuellen Albums</p>
-<p class="bl"><a href="https://hateofficial.com" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/hateofficial/" target="_blank" rel="noopener">Instagram @hateofficial</a> · A Goat As Our Shepherd: <a href="https://www.instagram.com/agaosmetal/" target="_blank" rel="noopener">Instagram @agaosmetal</a></p>
+<h3>VØID x Dieversity + Arktis</h3>
+<div class="meta">Sa 16.1.2027, 20 Uhr · Béi Chéz Heinz, Hannover · 0 km · auch 15.1. Göttingen (EXIL)</div>
+<p>Heimspiel auf der gemeinsamen „Hollow IV Tour“: VØID mischen <b>Metalcore, Nu Metal und Elektronik</b>. Mit Arktis steht eine zweite Band aus Hannover auf der Bühne.</p>
+<p><strong>Hörtipp:</strong> „Gears of Society“ <a class="sp" href="https://open.spotify.com/search/Dieversity%20Gears%20of%20Society" target="_blank" rel="noopener">▶ Spotify</a> – erste Single vom Album „IV“</p>
+<p class="bl">Dieversity: <a href="https://www.instagram.com/dieversity_band/" target="_blank" rel="noopener">Instagram @dieversity_band</a></p>
 <details><summary>Mehr über die Bands</summary>
-<p>Adam „ATF Sinner“ Buszko gründete Hate 1990. Die Polen verbinden Death Metal mit der Kälte des Black Metal. Ihr aktuelles Album „Bellum Regiis“ kam im Mai 2025 bei Metal Blade heraus.</p>
-<p>A Goat As Our Shepherd spielen seit 2019 zusammen und stützen sich auf den Death Metal der Neunziger. „Man Proposes, Earth Disposes“ ist ihr zweites Album.</p>
-<p class="src">Quellen: <a href="https://helvete.de/mec-category/konzerte/" target="_blank" rel="noopener">Helvete (Programm)</a> · <a href="https://www.mvp.de/niedersachsen/veranstaltungen/konzert-metal-hard-rock/" target="_blank" rel="noopener">mvp (Tickets)</a> · <a href="https://en.wikipedia.org/wiki/Hate_(band)" target="_blank" rel="noopener">Wikipedia</a> · <a href="https://www.agaos.be/bio" target="_blank" rel="noopener">A Goat As Our Shepherd</a></p>
+<p>Dieversity kommen aus Würzburg und spielen modernen, melodischen Metal. Ihr Album „IV“ erschien im Januar 2026 und rückt näher an den Metalcore.</p>
+<p>Der Vorverkauf läuft. Einen Preis nennt die Clubseite nicht.</p>
+<p class="src">Quellen: <a href="https://www.beichezheinz.de/programm/2027-01-16/6958" target="_blank" rel="noopener">Béi Chéz Heinz (Infos &amp; Tickets)</a> · <a href="https://exil-web.de/" target="_blank" rel="noopener">EXIL Göttingen</a> · <a href="https://metalshockfinland.com/2025/10/25/dieversity-to-release-new-album-iv-on-january-16th-first-details-revealed" target="_blank" rel="noopener">Metal Shock Finland</a></p>
 </details>
 </article>
 <article class="card">
 <span class="chip">Bestätigt</span>
-<h3>Then Comes Silence + Agent Side Grinder</h3>
-<div class="meta">Do 14.1.2027, 20 Uhr · Lux, Hannover · 0 km · VVK 25 € zzgl. Gebühren, Abendkasse 30 € · auch 8.1. Hamburg, 9.1. Detmold</div>
-<p>Ein schwedischer Doppelabend für die dunkle Seite der Szene: <b>Goth-Rock und Post-Punk</b> treffen auf Synthesizer und Industrial. Kein Metal, aber genau richtig für alle mit schwarzem Plattenregal.</p>
-<p><strong>Hörtipp:</strong> „Bye Bye Land“ <a class="sp" href="https://open.spotify.com/search/Then%20Comes%20Silence%20Bye%20Bye%20Land" target="_blank" rel="noopener">▶ Spotify</a> – Single vom neuen Album</p>
-<p class="bl"><a href="http://www.thencomessilence.com/" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/thencomessilence/" target="_blank" rel="noopener">Instagram @thencomessilence</a> · Agent Side Grinder: <a href="http://www.agentsidegrinder.com/" target="_blank" rel="noopener">Website</a></p>
+<h3>h666: Abrogation, Abglanz, Wandar</h3>
+<div class="meta">Sa 23.1.2027, 19:30 Uhr · KufA Haus, Braunschweig · ca. 65 km · 29,37 €</div>
+<p>Ein Abend für Dunkelheit und Doublebass: Abrogation aus Magdeburg bringen ihr <b>neues Album „Widerschein“</b> mit, dazu kommt zweimal Black Metal.</p>
+<p><strong>Hörtipp:</strong> Album „Widerschein“ <a class="sp" href="https://open.spotify.com/search/Abrogation%20Widerschein" target="_blank" rel="noopener">▶ Spotify</a> – zum Einstimmen auf den Headliner</p>
 <details><summary>Mehr über die Bands</summary>
-<p>Then Comes Silence aus Stockholm gibt es seit 2012. Das Trio um Sänger und Bassist Alex Svenson hat im November „Requiem Ballroom“ veröffentlicht, sein achtes Studioalbum.</p>
-<p>Agent Side Grinder entstanden 2005 und setzen stärker auf Elektronik. Beide spielen am 9. Januar auch beim Owls’n’Bats Winterfest in der Stadthalle Detmold, dort zusammen mit Girls Under Glass und VCHEPYVSI BLUD.</p>
-<p class="src">Quellen: <a href="https://www.lux-linden.de/konzerte/then-comes-silence-und-agent-side-grinder/" target="_blank" rel="noopener">Lux</a> · <a href="https://www.livingconcerts.de/events/then-comes-silence-und-agent-side-grinder" target="_blank" rel="noopener">Living Concerts (Tickets)</a> · <a href="https://www.side-line.com/then-comes-silence-2027-tour-agent-side/" target="_blank" rel="noopener">Side-Line</a> · <a href="https://www.stadthalle-detmold.de/veranstaltungen/kalender/veranstaltung/owlsnbats-winterfest-1/" target="_blank" rel="noopener">Stadthalle Detmold</a></p>
+<p>Abrogation stehen für melodischen Death Metal. Abglanz aus Goslar haben das Debüt „Dawn of Eternal Existence“ im Gepäck.</p>
+<p>Wandar aus Halle an der Saale gehören zu den dienstälteren Namen im deutschen Black Metal. Sie setzen auf dichte, atmosphärische Klangflächen.</p>
+<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/h666-abrogation-abglanz-wandar-braunschweig-kufa-haus-2027-01-23-7wXjKhKL2F" target="_blank" rel="noopener">regioactive (Konzertseite)</a> · <a href="https://www.eventim.de/noapp/event/22336382/" target="_blank" rel="noopener">Eventim (Tickets)</a></p>
 </details>
 </article>
 <article class="card">
 <span class="chip">Bestätigt</span>
-<h3>Blitz Union + Distorted Heaven</h3>
-<div class="meta">Sa 16.1.2027, 19:45 Uhr · Lux, Hannover · 0 km · VVK 27 € zzgl. Gebühren, Abendkasse 31 €</div>
-<p>Die Tschechen mischen harte Gitarren mit EDM und Industrial. In Hannover wollen sie <b>erstmals Songs aus dem kommenden Album</b> live spielen.</p>
-<p><strong>Hörtipp:</strong> „Evolution“ <a class="sp" href="https://open.spotify.com/search/Blitz%20Union%20Evolution" target="_blank" rel="noopener">▶ Spotify</a> – Titelstück des aktuellen Albums · „The Sun Always Shines on T.V.“ <a class="sp" href="https://open.spotify.com/search/Blitz%20Union%20The%20Sun%20Always%20Shines%20on%20T.V." target="_blank" rel="noopener">▶ Spotify</a> – a-ha in hart</p>
-<p class="bl"><a href="http://www.blitzunion.com" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/blitzunion/" target="_blank" rel="noopener">Instagram @blitzunion</a> · Distorted Heaven: <a href="https://www.instagram.com/distortedheaven_band/" target="_blank" rel="noopener">Instagram @distortedheaven_band</a></p>
+<h3>Strung Out + Gob</h3>
+<div class="meta">Fr 9.4.2027, 20 Uhr · Béi Chéz Heinz, Hannover · 0 km</div>
+<p>Schneller kalifornischer Melodic Punk mit Metal-Riffs in einem kleinen Keller: <b>Strung Out</b> bringen ihr zehntes Album mit, Gob reisen aus Vancouver an.</p>
+<p><strong>Hörtipp:</strong> Album „Dead Rebellion“ <a class="sp" href="https://open.spotify.com/search/Strung%20Out%20Dead%20Rebellion" target="_blank" rel="noopener">▶ Spotify</a> – schwerer und getragener als früher</p>
+<details><summary>Mehr über die Bands</summary>
+<p>Strung Out um Sänger Jason Cruz verbinden das Tempo des Skatepunk mit der Präzision von Metal-Gitarren. „Dead Rebellion“ handelt von Unruhe, Technik und einer gespaltenen Gesellschaft.</p>
+<p>Gob spielen seit den frühen Neunzigern Punk mit Pop-Gespür. Der Vorverkauf läuft, einen Preis nennt der Club nicht.</p>
+<p class="src">Quellen: <a href="https://www.beichezheinz.de/programm/2027-04-09/7284" target="_blank" rel="noopener">Béi Chéz Heinz (Infos &amp; Tickets)</a> · <a href="https://www.mvp.de/wiesbaden/veranstaltungen/strung-out-special-guests-gob-end-of-pipe/" target="_blank" rel="noopener">mvp (Albuminfos)</a></p>
+</details>
+</article>
+<article class="card">
+<span class="chip">Bestätigt</span>
+<h3>Ember Sea – Sturmfest 2027</h3>
+<div class="meta">Sa 10.4.2027, 19 Uhr · Café Glocksee, Hannover · 0 km · auch 13.2. Goslar, 6.3. Hamburg, 12.3. Göttingen, 20.3. Wolfenbüttel</div>
+<p>Die Hannoveraner ziehen mit ihrem eigenen kleinen Festival durch die Region. <b>Das Finale steigt zu Hause.</b> Es gibt Melodic Metal mit Synthesizern und viel Seeluft.</p>
+<p><strong>Hörtipp:</strong> „Ahab“ <a class="sp" href="https://open.spotify.com/search/Ember%20Sea%20Ahab" target="_blank" rel="noopener">▶ Spotify</a> – Seefahrt mit Wucht · „Shine (My Dying Star)“ <a class="sp" href="https://open.spotify.com/search/Ember%20Sea%20Shine%20My%20Dying%20Star" target="_blank" rel="noopener">▶ Spotify</a> – die große Melodie</p>
+<p class="bl"><a href="https://embersea.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a> · <a href="https://www.instagram.com/emberseaband/" target="_blank" rel="noopener">Instagram @emberseaband</a></p>
 <details><summary>Mehr über die Band</summary>
-<p>Blitz Union standen schon beim M’era Luna und beim Amphi Festival auf der Bühne. Ihre Tour heißt selbstbewusst „Tour of the Century“ und führt durch sechs deutsche Clubs, danach geht es nach Prag.</p>
-<p>Neben neuen Songs kündigt die Band auch eine überarbeitete Bühnenshow an. Wer Rammstein-Wucht und Club-Beats mag, sollte reinhören.</p>
-<p class="src">Quellen: <a href="https://www.livingconcerts.de/events/blitz-union-2" target="_blank" rel="noopener">Living Concerts (Infos &amp; Tickets)</a> · <a href="http://www.blitzunion.com" target="_blank" rel="noopener">Blitz Union (Tourdaten)</a></p>
+<p>Ember Sea gibt es seit 2010. Sängerin Eva Gerland singt über Abenteurer, Natur und Versuchung, Gitarre und Keyboard teilen sich die Hauptrolle.</p>
+<p>Im März 2026 erschien mit „Live at Sturmfest 2025“ das erste Live-Album, aufgenommen im EXIL Göttingen. Auf der neuen Runde wechseln die Gäste: Source of Rage und Unsoulicited in Goslar, Nicotine Gold in Hamburg, Alloycation und Erasement in Göttingen. Für Hannover steht noch kein Gast fest.</p>
+<p class="src">Quellen: <a href="https://linktr.ee/embersea" target="_blank" rel="noopener">Ember Sea (Termine &amp; Tickets)</a> · <a href="https://www.regioactive.de/location/hannover/cafe-glocksee-hc6SrkQlHC" target="_blank" rel="noopener">regioactive (Café Glocksee)</a> · <a href="https://metaldevastationradio.blogspot.com/2026/03/ember-sea-unleash-first-live-album-live.html" target="_blank" rel="noopener">Metal Devastation Radio</a></p>
 </details>
 </article>
 <article class="card">
 <span class="chip">Bestätigt</span>
-<h3>Still Talk x Catapults</h3>
-<div class="meta">Fr 5.2.2027 · B58, Braunschweig · ca. 65 km · ab 28,30 € · auch 4.2. Kassel, 6.2. Bremen</div>
-<p>Zwei deutsche Emo-Bands teilen sich die Hauptrolle. Passend dazu: Von Still Talk erscheint <b>heute die neue Single</b> „The Life I Almost Lived“.</p>
-<p><strong>Hörtipp:</strong> „The Life I Almost Lived“ <a class="sp" href="https://open.spotify.com/search/Still%20Talk%20The%20Life%20I%20Almost%20Lived" target="_blank" rel="noopener">▶ Spotify</a> – ganz frisch · Album „I Hope You Heal“ <a class="sp" href="https://open.spotify.com/search/Catapults%20I%20Hope%20You%20Heal" target="_blank" rel="noopener">▶ Spotify</a> – Catapults von 2025</p>
-<p class="bl">Still Talk: <a href="https://www.instagram.com/stilltalk/" target="_blank" rel="noopener">Instagram @stilltalk</a> · Catapults: <a href="https://catapultsband.com/" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/catapultsband/" target="_blank" rel="noopener">Instagram @catapultsband</a></p>
-<details><summary>Mehr über die Bands</summary>
-<p>Still Talk kommen aus Köln und mischen Emo, Pop-Punk, Post-Hardcore und etwas Nu Metal. Nach dem Debüt „St. Banger“ (2023) folgte mit „Year Of The Cat“ ihr zweites Album.</p>
-<p>Catapults wurden 2017 in Oldenburg gegründet. Aus dem Pop-Punk-Projekt ist eine Band mit Emo und Alternative Rock geworden, 2026 war sie mit Hot Mulligan unterwegs.</p>
-<p class="src">Quellen: <a href="https://www.morecore.de/news/still-talk-und-catapults-gehen-2027-gemeinsam-auf-tour" target="_blank" rel="noopener">MoreCore (Termine)</a> · <a href="https://www.underdog-fanzine.de/2026/12/17/still-talk-the-life-i-almost-lived" target="_blank" rel="noopener">Underdog Fanzine</a> · <a href="https://www.assconcerts.com/artists-details/catapults.html" target="_blank" rel="noopener">a.s.s. concerts</a></p>
-</details>
-</article>
-<article class="card">
-<span class="chip">Bestätigt</span>
-<h3>Pro-Pain (Nachholtermin)</h3>
-<div class="meta">Di 29.6.2027, 20 Uhr · Schön &amp; Frölich, Braunschweig · ca. 65 km</div>
-<p>Im November fiel das Konzert aus, weil Diebe in der Nacht davor <b>Gitarren, Verstärker und Technik</b> aus dem Bandfahrzeug gestohlen hatten. Nun steht der Ersatztermin.</p>
-<p><strong>Hörtipp:</strong> „Make War (Not Love)“ <a class="sp" href="https://open.spotify.com/search/Pro-Pain%20Make%20War%20Not%20Love" target="_blank" rel="noopener">▶ Spotify</a> – Groove und Wut in Reinform</p>
-<p class="bl"><a href="https://www.instagram.com/propain_official/" target="_blank" rel="noopener">Instagram @propain_official</a></p>
+<h3>Space of Variations</h3>
+<div class="meta">So 11.4.2027, 20 Uhr · KufA Haus, Braunschweig · ca. 65 km · 19,15 €</div>
+<p>Moderner Metalcore aus der Ukraine für <b>unter 20 Euro</b>. Die Band kombiniert Hardcore-Wucht mit Elektronik und großen Melodien.</p>
+<p><strong>Hörtipp:</strong> Album „Poisoned Art“ <a class="sp" href="https://open.spotify.com/search/Space%20of%20Variations%20Poisoned%20Art" target="_blank" rel="noopener">▶ Spotify</a> – seit Februar 2026 draußen</p>
 <details><summary>Mehr über die Band</summary>
-<p>Bassist und Sänger Gary Meskil und Schlagzeuger Dan Richardson gründeten Pro-Pain 1991 in New York, beide kamen von den Crumbsuckers. Die Band steht für Hardcore mit dickem Metal-Groove.</p>
-<p>Auf der Seite der Booking-Agentur ist Braunschweig bisher der einzige Termin für 2027. Ticketinhaber sollten beim Veranstalter nachfragen, ob ihre Karten weiter gelten.</p>
-<p class="src">Quellen: <a href="https://braunschweig.t-online.de/region/braunschweig/id_101539952/konzert-in-braunschweig-abgesagt-kurioser-grund.html" target="_blank" rel="noopener">t-online Braunschweig</a> · <a href="https://mad-tourbooking.de/artist/propain/" target="_blank" rel="noopener">M.A.D. Tourbooking</a></p>
+<p>„Poisoned Art“ ist das dritte Album und erschien bei Napalm Records. Viele kennen die Band als Tourbegleitung von Jinjer.</p>
+<p>Außer Braunschweig sind bisher Frankfurt (14.4.) und Köln (16.4.) gelistet. Eine Vorband ist noch nicht genannt.</p>
+<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/space-of-variations-braunschweig-kufa-haus-2027-04-11-4VSKR75xLN" target="_blank" rel="noopener">regioactive (Infos &amp; Tickets)</a> · <a href="https://label.napalmrecords.com/space-of-variations" target="_blank" rel="noopener">Napalm Records</a></p>
+</details>
+</article>
+<article class="card">
+<span class="chip">Bestätigt</span>
+<h3>Unzucht – Monsterfreilaufgehege + Lacrimas Profundere, The Original Sin</h3>
+<div class="meta">Sa 1.5.2027, 18:40 Uhr · Sumpfblume, Hameln · ca. 45 km · 39,20 €</div>
+<p>Drei Bands zwischen Dark Rock, Industrial und Metal: Unzucht machen den Maifeiertag zum <b>kleinen Szenefestival an der Weser</b>.</p>
+<p><strong>Hörtipp:</strong> Album „Neon Dom“ <a class="sp" href="https://open.spotify.com/search/Unzucht%20Neon%20Dom" target="_blank" rel="noopener">▶ Spotify</a> – das aktuelle Material mit neuem Sänger</p>
+<details><summary>Mehr über die Band</summary>
+<p>Unzucht bringen es auf mehr als 15 Jahre und sechs Studioalben, „Jenseits der Welt“ kam in die Top Ten. Inzwischen steht Timm Hindorff am Mikrofon.</p>
+<p>Erst am 12. Dezember spielte die Band im MusikZentrum Hannover. Hameln ist bislang ihr einziger gelisteter Termin für 2027.</p>
+<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/unzucht-monsterfreilaufgehege-2027-hameln-sumpfblume-2027-05-01-PW2LyNnjJj" target="_blank" rel="noopener">regioactive (Infos &amp; Tickets)</a> · <a href="https://www.regioactive.de/unzucht/tour-termine-tickets" target="_blank" rel="noopener">regioactive (Band)</a></p>
+</details>
+</article>
+<article class="card">
+<span class="chip">Bestätigt</span>
+<h3>Guilt Trip + Nasty</h3>
+<div class="meta">Mo 7.6.2027 · Béi Chéz Heinz, Hannover · 0 km · ab 39,20 €</div>
+<p>Freitag noch Rock am Ring, Montag im Heinz: Guilt Trip aus Manchester kommen direkt nach dem <b>Festivalwochenende in den Club</b>. Nasty liefern den Beatdown dazu.</p>
+<p><strong>Hörtipp:</strong> „One By One“ <a class="sp" href="https://open.spotify.com/search/Guilt%20Trip%20One%20By%20One" target="_blank" rel="noopener">▶ Spotify</a> – eröffnet das aktuelle Album</p>
+<details><summary>Mehr über die Bands</summary>
+<p>Guilt Trip mischen Hardcore mit Thrash und Groove. „Armour of Angels“ erschien im Juni 2026 bei Roadrunner Records, produziert von Adam „Nolly“ Getgood.</p>
+<p>Nasty aus Belgien gehören zu den härtesten Namen im europäischen Beatdown. Gemeinsam spielen beide auch am 9. Juni in Rostock.</p>
+<p class="src">Quellen: <a href="https://chaoszine.net/guilt-trip-plot-european-summer-2027-run-with-festival-appearances-and-club-shows/" target="_blank" rel="noopener">Chaoszine (Termine)</a> · <a href="https://www.mvp.de/hannover/veranstaltungen/konzert-metal-hard-rock/" target="_blank" rel="noopener">mvp (Preis &amp; Tickets)</a> · <a href="https://breakingandentering.net/2026/07/28/guilt-trip-armour-of-angels-one-by-one-video/" target="_blank" rel="noopener">Breaking And Entering</a></p>
 </details>
 </article>
 </div>
@@ -170,56 +191,47 @@ footer a{color:var(--ink)}
 <div class="sec"><span class="pill">TOUR</span><h2>Festivals &amp; Tour-Ankündigungen</h2></div>
 <div class="grid">
 <article class="card">
-<span class="chip">Bestätigt</span>
-<h3>Siamese – The Dissolution Tour</h3>
-<div class="meta">Do 7.10.2027, 20 Uhr · MusikZentrum, Hannover · 0 km · VVK 30 € zzgl. Gebühren · auch 6.10. Münster, 8.10. Bremen, 10.10. Hamburg</div>
-<p>Die Dänen gehen auf ihre <b>bisher größte Headliner-Tour</b> und versprechen die längste Setlist ihrer Laufbahn. Der Vorverkauf läuft.</p>
-<p><strong>Hörtipp:</strong> Album „dissolution“ <a class="sp" href="https://open.spotify.com/search/Siamese%20dissolution" target="_blank" rel="noopener">▶ Spotify</a> – seit Juni 2026 draußen</p>
-<p class="bl"><a href="https://www.instagram.com/siamese_band/" target="_blank" rel="noopener">Instagram @siamese_band</a></p>
+<span class="chip vvk">Vorverkauf läuft</span>
+<h3>Northlane + Vana, Cenobia, Reliqa</h3>
+<div class="meta">Fr 16.4.2027 Huxleys, Berlin (ca. 285 km) · Sa 17.4. Große Freiheit 36, Hamburg (ca. 150 km) · So 18.4. Carlswerk Victoria, Köln (ca. 290 km)</div>
+<p>Die Australier kommen mit <b>drei Vorbands</b> und ihrem siebten Album „Anemoia“. Der allgemeine Verkauf läuft seit gestern, 11 Uhr.</p>
+<p><strong>Hörtipp:</strong> „CUT_it“ <a class="sp" href="https://open.spotify.com/search/Northlane%20CUT_it" target="_blank" rel="noopener">▶ Spotify</a> – erste Single, es geht um Burnout · „Anemoia“ <a class="sp" href="https://open.spotify.com/search/Northlane%20Anemoia" target="_blank" rel="noopener">▶ Spotify</a> – mit Rory Rodriguez von Dayseeker</p>
+<p class="bl"><a href="https://au.northlaneband.com/" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/northlane/" target="_blank" rel="noopener">Instagram @northlane</a></p>
 <details><summary>Mehr über die Band</summary>
-<p>Siamese starteten 2011 als Siamese Fighting Fish und kürzten den Namen 2014. Heute verbinden sie Metalcore mit Alternative Rock und eingängigen Refrains.</p>
-<p>„dissolution“ erschien bei Long Branch Records. Das Album fällt härter aus als die Vorgänger und dreht sich um ein schwieriges Verhältnis zwischen Vater und Sohn.</p>
-<p class="src">Quellen: <a href="https://www.morecore.de/news/siamese-haben-ihre-bislang-groesste-headliner-tour-angekuendigt" target="_blank" rel="noopener">MoreCore (16.12.2026)</a> · <a href="https://www.livingconcerts.de/events/siamese" target="_blank" rel="noopener">Living Concerts (Tickets)</a> · <a href="https://en.wikipedia.org/wiki/Siamese_(band)" target="_blank" rel="noopener">Wikipedia</a></p>
+<p>Northlane haben den Metalcore früh mit Techno und Trance verkabelt. Am Mikrofon steht Marcus Bridge, der Sound lebt von Breakdowns und Synthesizern.</p>
+<p>„Anemoia“ erschien am 27. November, rund vier Wochen später als geplant. Mitproduziert hat Jordan Fish, früher bei Bring Me The Horizon.</p>
+<p class="src">Quellen: <a href="https://www.morecore.de/news/northlane-kommen-2027-auf-headliner-europatour" target="_blank" rel="noopener">MoreCore (16.12.2026)</a> · <a href="https://rock-journal.de/index.php/2026/12/17/northlane-auf-tour-2027/" target="_blank" rel="noopener">Rock Journal</a> · <a href="https://www.livenation.de/northlane-tickets-adp432946" target="_blank" rel="noopener">Live Nation (Tickets)</a></p>
 </details>
 </article>
 <article class="card">
-<span class="chip vvk">Vorverkauf startet</span>
-<h3>Grailknights – 25th Anniversary Tour</h3>
-<div class="meta">Fr 15.10.2027 Westwerk, Osnabrück (ca. 140 km) · Mi 20.10. Knust, Hamburg · Do 21.10. Lido, Berlin · Fr 22.10. Hellraiser, Leipzig · Eventim-VVK heute, 12 Uhr</div>
-<p>Hannovers Superhelden feiern 25 Jahre Kampf gegen Dr. Skull. <b>Ausgerechnet Hannover fehlt</b> auf dem Tourplan, am nächsten liegt Osnabrück. Der allgemeine Verkauf beginnt am Montag, 21.12., um 12 Uhr.</p>
-<p><strong>Hörtipp:</strong> „Pumping Iron Power“ <a class="sp" href="https://open.spotify.com/search/Grailknights%20Pumping%20Iron%20Power" target="_blank" rel="noopener">▶ Spotify</a> – ihr Hit für die Hantelbank</p>
-<p class="bl"><a href="https://grailknights.de/" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/grailknights_official/" target="_blank" rel="noopener">Instagram @grailknights_official</a></p>
+<span class="chip vvk">Vorverkauf läuft</span>
+<h3>The Amity Affliction + Lost in Hollywood</h3>
+<div class="meta">Do 17.6.2027 · Knust, Hamburg · ca. 150 km · auch 16.6. Rostock mit Paledusk</div>
+<p>Eine Band, die sonst größere Säle füllt, spielt im Sommer <b>im kleinen Knust</b>. Im September stand für Hamburg noch die Große Freiheit 36 auf dem Plan.</p>
+<p><strong>Hörtipp:</strong> „House of Cards“ <a class="sp" href="https://open.spotify.com/search/The%20Amity%20Affliction%20House%20of%20Cards" target="_blank" rel="noopener">▶ Spotify</a> – Titelstück des aktuellen Albums</p>
 <details><summary>Mehr über die Band</summary>
-<p>Seit 2002 verkleiden sich die Grailknights als Superhelden und spielen Power Metal mit Growls und viel Humor. Das Publikum kämpft als „Battlechoir“ mit.</p>
-<p>Ihr siebtes Album „Forever“ kam im Oktober 2025 heraus. Vor der Jubiläumstour spielen sie morgen im ausverkauften Lux und laut Bandseite am 23. Dezember beim Heavy Christmas in Osterode.</p>
-<p class="src">Quellen: <a href="https://grailknights.de/" target="_blank" rel="noopener">Grailknights</a> · <a href="https://www.medienkonverter.de/artikel/grailknights-feiern-25-jahre-mit-deutschland-tour-im-oktober-2027" target="_blank" rel="noopener">Medienkonverter (17.12.2026)</a></p>
+<p>Die Australier leben vom Wechsel zwischen den Schreien von Joel Birch und klarem Gesang. Letzteren übernimmt seit 2025 Jonny Reeves.</p>
+<p>„House of Cards“ ist ihr neuntes Album und das erste mit Reeves. Im Titelstück verarbeitet Birch die Beziehung zu seiner verstorbenen Mutter.</p>
+<p class="src">Quellen: <a href="https://www.morecore.de/news/the-amity-affliction-zwei-deutschlandkonzerte-im-juni-2027" target="_blank" rel="noopener">MoreCore (17.12.2026)</a> · <a href="https://beehive-pr.com.au/blog-posts/the-amity-affliction-announce-ninth-studio-album-release-title-track-house-of-cards" target="_blank" rel="noopener">Beehive PR (Album)</a> · <a href="https://www.regioactive.de/konzert/the-amity-affliction-album-eu-tour-hamburg-grosse-freiheit-36-2026-09-20-tickets-92XKX6gF8p" target="_blank" rel="noopener">regioactive (Hamburg 2026)</a></p>
 </details>
 </article>
 <article class="card">
-<span class="chip vvk">Vorverkauf startet</span>
-<h3>Emil Bulls – Thirty Years Anniversary Tour</h3>
-<div class="meta">Sa 30.10.2027 · Capitol, Hannover · 0 km · ab 49,90 € · auch 4.11. Berlin, 6.11. Hamburg, 26.11. Osnabrück, 27.11. Leipzig · Eventim-VVK heute, 12 Uhr</div>
-<p>Drei Jahrzehnte Emil Bulls in einem Abend: Geplant ist ein <b>Best-of-Programm quer durch alle Alben</b>. 17 Konzerte stehen fest, Hannover ist gleich das dritte. Der allgemeine Verkauf beginnt am Montag, 21.12., um 12 Uhr.</p>
-<p><strong>Hörtipp:</strong> „When God Was Sleeping“ <a class="sp" href="https://open.spotify.com/search/Emil%20Bulls%20When%20God%20Was%20Sleeping" target="_blank" rel="noopener">▶ Spotify</a> – von „Phoenix“ (2009) · „The Most Evil Spell“ <a class="sp" href="https://open.spotify.com/search/Emil%20Bulls%20The%20Most%20Evil%20Spell" target="_blank" rel="noopener">▶ Spotify</a> – von „The Black Path“ (2008)</p>
-<p class="bl"><a href="https://www.emilbulls.de/" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/emilbullsofficial/" target="_blank" rel="noopener">Instagram @emilbullsofficial</a></p>
-<details><summary>Mehr über die Band</summary>
-<p>Emil Bulls fanden 1995 in Hohenschäftlarn bei München zusammen. Bekannt wurden sie 2001 mit „Angel Delivery Service“, seitdem pendeln sie zwischen Alternative Metal, Metalcore und großen Melodien.</p>
-<p>Das jüngste Studioalbum „Love Will Fix It“ (2024) erreichte Platz drei der deutschen Charts. Vor der Tour stehen unter anderem Rockharz und Summer Breeze an. Vorbands sind noch nicht bekannt.</p>
-<p class="src">Quellen: <a href="https://www.morecore.de/news/emil-bulls-feiern-30-jahre-mit-grosser-tour" target="_blank" rel="noopener">MoreCore</a> · <a href="https://www.emilbulls.de/" target="_blank" rel="noopener">Emil Bulls</a> · <a href="https://ms-aktuell.de/welt/emil-bulls-jubilaeumstour-17-12-2026/" target="_blank" rel="noopener">ms-aktuell (17.12.2026)</a> · <a href="https://www.mvp.de/hannover/veranstaltungen/konzert-metal-hard-rock/" target="_blank" rel="noopener">mvp (Preis)</a></p>
+<span class="chip open">Details offen</span>
+<h3>Monsters of Heinz 2027</h3>
+<div class="meta">Fr 23. + Sa 24.4.2027 · Béi Chéz Heinz, Hannover · 0 km · Tagesticket 15 €, Kombiticket 25 €</div>
+<p><b>30 Bands an zwei Tagen</b>, alle aus der Stadt und der Region: Das Aprilfestival geht in die elfte Runde, von Classic Rock über Punk bis Heavy Metal.</p>
+<details><summary>Mehr zum Festival</summary>
+<p>Die Bandnamen stehen noch nicht fest, Gruppen können sich beim Club bewerben. Der Vorverkauf hat trotzdem schon begonnen.</p>
+<p>Das Heinz spricht selbst vom ersten Abgesang auf seine Zeit im Fössebad-Keller. Ein Grund mehr, dort noch einmal vorbeizuschauen.</p>
+<p class="src">Quelle: <a href="https://www.beichezheinz.de/programm/2027-04-23/6949" target="_blank" rel="noopener">Béi Chéz Heinz (Infos &amp; Tickets)</a></p>
 </details>
 </article>
 <article class="card">
-<span class="chip">Bestätigt</span>
-<h3>Manntra – Wild Hunt Tour</h3>
-<div class="meta">Sa 18.12.2027, 20 Uhr · MusikZentrum, Hannover · 0 km · VVK 30 € zzgl. Gebühren · auch 2.12. Hamburg, 3.12. Oberhausen</div>
-<p>Heute in genau einem Jahr: Die Kroaten bringen Folk Metal mit Balkan-Melodien nach Hannover. Das Album zur Tour, <b>„Wild Hunt“, erscheint am 25. Dezember</b>.</p>
-<p><strong>Hörtipp:</strong> „Watcher Watcher“ <a class="sp" href="https://open.spotify.com/search/Manntra%20Watcher%20Watcher" target="_blank" rel="noopener">▶ Spotify</a> – erste Single · „Name The Liar“ <a class="sp" href="https://open.spotify.com/search/Manntra%20In%20Extremo%20Name%20The%20Liar" target="_blank" rel="noopener">▶ Spotify</a> – mit In Extremo</p>
-<p class="bl"><a href="http://www.manntra.hr" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/manntra_official/" target="_blank" rel="noopener">Instagram @manntra_official</a></p>
-<details><summary>Mehr über die Band</summary>
-<p>„Wild Hunt“ kommt bei Napalm Records heraus und folgt auf „Titans“. Elf Songs sind angekündigt, zu Gast sind unter anderem In Extremo und Fabienne Erni von Eluveitie.</p>
-<p>So lange warten muss niemand: Manntra gehören zum Programm der Eisheiligen Nacht und spielen am 26. Dezember in Braunschweig, am 28. in Bielefeld und am 29. in Bremen.</p>
-<p class="src">Quellen: <a href="https://www.livingconcerts.de/events/manntra-3" target="_blank" rel="noopener">Living Concerts (Infos &amp; Tickets)</a> · <a href="https://paranoyd-magazin.de/tourdaten/manntra-wild-hunt-tour-2027-2028/" target="_blank" rel="noopener">Paranoyd Magazin</a> · <a href="https://www.pressure-magazine.de/news/konzerte-zwischen-den-jahren-2026-293504/" target="_blank" rel="noopener">Pressure Magazine (Eisheilige Nacht)</a></p>
-</details>
+<span class="chip open">Details offen</span>
+<h3>Corrupted Blood Open Air</h3>
+<div class="meta">Sa 14.8.2027 · Zentraler Festplatz, Berlin · ca. 285 km</div>
+<p>Berlin bekommt ein <b>neues eintägiges Metal-Festival</b>. Bands sind noch keine bestätigt. Am selben Wochenende läuft das Reload in Sulingen.</p>
+<p class="src">Quelle: <a href="https://www.festivalhopper.de/news/" target="_blank" rel="noopener">Festivalhopper (11.12.2026)</a></p>
 </article>
 </div>
 </section>
@@ -229,61 +241,62 @@ footer a{color:var(--ink)}
 <div class="grid">
 <article class="card">
 <span class="chip">Bestätigt</span>
-<h3>Terry Hoax – Terry Christmas + Support</h3>
-<div class="meta">Fr 18.12.2026 · Capitol, Hannover</div>
-<p>Heute Abend: das Weihnachtskonzert der Hannover-Band vor eigenem Publikum.</p>
-<p><strong>Hörtipp:</strong> „Policy of Truth“ <a class="sp" href="https://open.spotify.com/search/Terry%20Hoax%20Policy%20of%20Truth" target="_blank" rel="noopener">▶ Spotify</a> – zum Einstimmen</p>
-<p class="src">Quelle: <a href="https://www.eventim.de/event/terry-hoax-capitol-21297341/" target="_blank" rel="noopener">Eventim</a></p>
+<h3>Headshot – Day of the Dead Vol. II</h3>
+<div class="meta">Sa 19.12.2026, 20 Uhr · KufA Haus, Braunschweig · ab 23,69 €</div>
+<p><b>Heute Abend:</b> Thrash mit neu arrangierten alten Songs und ein paar Covern.</p>
+<p><strong>Hörtipp:</strong> „Eyes of the Guardians“ <a class="sp" href="https://open.spotify.com/search/Headshot%20Eyes%20of%20the%20Guardians" target="_blank" rel="noopener">▶ Spotify</a> – Titelstück eines ihrer Alben</p>
+<p class="bl"><a href="https://headshot-kkr.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a></p>
+<p class="src">Quelle: <a href="https://www.regioactive.de/konzert/headshot-day-of-the-dead-vol-ii-braunschweig-kufa-haus-2026-12-19-X5d8N3RYHp" target="_blank" rel="noopener">regioactive</a></p>
 </article>
 <article class="card">
-<span class="chip">Bestätigt</span>
-<h3>Slime – Grobes Fest + Rantanplan, Knochenfabrik, focus.</h3>
-<div class="meta">Sa 26.12.2026, 17 Uhr · Große Freiheit 36, Hamburg · ab 54,15 €</div>
-<p>Die Gäste stehen inzwischen fest: ein <b>kompletter Punk-Nachmittag</b> am zweiten Weihnachtstag.</p>
-<p><strong>Hörtipp:</strong> „Störtebeker“ <a class="sp" href="https://open.spotify.com/search/Slime%20St%C3%B6rtebeker" target="_blank" rel="noopener">▶ Spotify</a> – Hamburger Klassiker</p>
-<p class="bl"><a href="https://www.slime.de/" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/slime_band_official/" target="_blank" rel="noopener">Instagram @slime_band_official</a></p>
-<p class="src">Quelle: <a href="https://www.slime.de/events/hamburg-grosse-freiheit-36-grobes-fest-2026/" target="_blank" rel="noopener">Slime</a></p>
+<span class="chip vvk">Vorverkauf startet</span>
+<h3>Emil Bulls – 30 Jahre</h3>
+<div class="meta">Sa 30.10.2027 · Capitol, Hannover · ab 49,90 €</div>
+<p>Der <b>allgemeine Vorverkauf beginnt am Montag, 21.12., um 12 Uhr</b>. Bei Eventim gibt es schon seit gestern Karten.</p>
+<p><strong>Hörtipp:</strong> „When God Was Sleeping“ <a class="sp" href="https://open.spotify.com/search/Emil%20Bulls%20When%20God%20Was%20Sleeping" target="_blank" rel="noopener">▶ Spotify</a> – von „Phoenix“</p>
+<p class="bl"><a href="https://www.emilbulls.de/" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/emilbullsofficial/" target="_blank" rel="noopener">Instagram @emilbullsofficial</a></p>
+<p class="src">Quelle: <a href="https://www.morecore.de/news/emil-bulls-feiern-30-jahre-mit-grosser-tour" target="_blank" rel="noopener">MoreCore</a></p>
 </article>
 <article class="card">
-<span class="chip">Bestätigt</span>
-<h3>Orden Ogan + Ensiferum</h3>
-<div class="meta">Mo 11.1.2027 Aladin, Bremen · Di 12.1. Kesselhaus, Berlin · Mi 13.1. Hellraiser, Leipzig · Fr 15.1. Markthalle, Hamburg</div>
-<p><b>Neue Säle:</b> Hamburg steigt jetzt in der Markthalle, Leipzig im Hellraiser. Das Album „Lords of the Grave“ erscheint am 8. Januar.</p>
-<p><strong>Hörtipp:</strong> „Gunman“ <a class="sp" href="https://open.spotify.com/search/Orden%20Ogan%20Gunman" target="_blank" rel="noopener">▶ Spotify</a> – Power Metal im Wilden Westen</p>
-<p class="bl"><a href="http://www.ordenogan.de/" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/ordenoganofficial/" target="_blank" rel="noopener">Instagram @ordenoganofficial</a></p>
-<p class="src">Quelle: <a href="https://www.metal-hammer.de/metal-hammer-praesentiert-orden-ogan-3-2502441/" target="_blank" rel="noopener">Metal Hammer (16.12.2026)</a></p>
+<span class="chip vvk">Vorverkauf startet</span>
+<h3>Grailknights – 25 Jahre</h3>
+<div class="meta">Fr 15.10.2027 · Westwerk, Osnabrück · auch 20.10. Hamburg, 21.10. Berlin, 22.10. Leipzig</div>
+<p>Auch hier startet der <b>allgemeine Verkauf am Montag um 12 Uhr</b>. Das Konzert heute im Lux ist ausverkauft.</p>
+<p><strong>Hörtipp:</strong> „Pumping Iron Power“ <a class="sp" href="https://open.spotify.com/search/Grailknights%20Pumping%20Iron%20Power" target="_blank" rel="noopener">▶ Spotify</a> – ihr Hit für die Hantelbank</p>
+<p class="bl"><a href="https://grailknights.de/" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/grailknights_official/" target="_blank" rel="noopener">Instagram @grailknights_official</a></p>
+<p class="src">Quelle: <a href="https://www.medienkonverter.de/artikel/grailknights-feiern-25-jahre-mit-deutschland-tour-im-oktober-2027" target="_blank" rel="noopener">Medienkonverter</a></p>
 </article>
 </div>
 </section>
 
 <div class="box tipbox">
 <div class="label">Tipp des Tages</div>
-<h2>Emil Bulls · Sa 30.10.2027, Capitol Hannover</h2>
-<p>Ein Samstagabend, das Capitol und eine Band, die <b>30 Jahre Alternative Metal</b> in ein Best-of-Programm packt: Das passt. Zwischen „Angel Delivery Service“ und „Love Will Fix It“ liegen genug Songs zum Mitsingen und Durchdrehen. Bis zum Konzert sind es noch gut zehn Monate, der Vorverkauf startet aber schon <b>heute um 12 Uhr bei Eventim</b> und am Montag, 21.12., um 12 Uhr allgemein. <a href="https://www.emilbulls.de/" target="_blank" rel="noopener">Details</a></p>
+<h2>Ember Sea – Sturmfest · Sa 10.4.2027, Café Glocksee Hannover</h2>
+<p>Eine Band aus Hannover stellt seit Jahren ihr eigenes kleines Festival auf die Beine und nimmt dabei <b>Bands aus der Region</b> mit. Das verdient ein volles Haus. Musikalisch passt es für alle, die große Melodien mögen und trotzdem Riffs brauchen. Wer nicht bis April warten will, erwischt Ember Sea schon am 13. Februar in Goslar, am 12. März in Göttingen oder am 20. März in Wolfenbüttel. <a href="https://linktr.ee/embersea" target="_blank" rel="noopener">Termine und Tickets</a></p>
 </div>
 
 <div class="box warnbox">
 <div class="label">Hier genau hinschauen</div>
 <ul>
-<li><b>Vier Vorverkäufe an einem Tag (Iggy Pop, Marilyn Manson, Emil Bulls, Grailknights):</b> Tickets nur bei den offiziellen Stellen kaufen. Angebote auf Zweitmärkten vor dem Verkaufsstart sind Spekulation oder Fake.</li>
-<li><b>Orden Ogan verlegt:</b> Wer Karten für Hamburg oder Leipzig hat, sollte den Saal prüfen. Aktuell gelten Markthalle und Hellraiser. <a href="https://www.metal-hammer.de/metal-hammer-praesentiert-orden-ogan-3-2502441/" target="_blank" rel="noopener">Quelle</a></li>
-<li><b>Donots in Osnabrück:</b> Manche Kalender führen für den 27.12. noch Karten, die Band selbst meldet alle drei Abende als ausverkauft. <a href="https://www.donots.com/" target="_blank" rel="noopener">Quelle</a></li>
-<li><b>Heavy Christmas in Osterode (23.12.):</b> Der Termin steht auf der Seite der Grailknights. Halle, Uhrzeit und weitere Bands ließen sich nicht bestätigen, also vor der Fahrt nachfragen. <a href="https://grailknights.de/" target="_blank" rel="noopener">Quelle</a></li>
-<li><b>Family Values Vol. 1 (B58 Braunschweig):</b> Die Ticketseite nannte zuletzt den <b>18.12.2027</b> und nicht den heutigen Freitag. Deshalb fehlt der Abend im Kalender. <a href="https://www.mvp.de/braunschweig/veranstaltungen/family-values-vol-1/" target="_blank" rel="noopener">Quelle</a></li>
+<li><b>One Step Closer ist nicht gleich One Step Closer:</b> Am 16.1. spielt im Pavillon Hannover eine <b>Linkin-Park-Tribute-Band</b>. Die gleichnamige Hardcore-Band aus den USA kommt am 8.2. nach Hamburg. <a href="https://www.livingconcerts.de/events/one-step-closer-2" target="_blank" rel="noopener">Quelle</a></li>
+<li><b>Laser Night XI:</b> Auf der Ticketseite fehlen die Bandnamen. Sicher bestätigt sind Night Laser und Unsoulicited, weitere Gäste bitte beim Veranstalter erfragen. <a href="https://www.regioactive.de/konzert/laser-night-xi-braunschweig-kufa-haus-2027-01-16-tickets-69Z7XJZ14R" target="_blank" rel="noopener">Quelle</a></li>
+<li><b>The Amity Affliction:</b> Die Ankündigung spricht von sechs Konzerten, aufgelistet sind aber nur vier. Möglicherweise kommen noch Termine dazu. <a href="https://www.morecore.de/news/the-amity-affliction-zwei-deutschlandkonzerte-im-juni-2027" target="_blank" rel="noopener">Quelle</a></li>
+<li><b>Bad Manners abgesagt:</b> Das Konzert am 21.1. im Lux Hannover fällt aus. <a href="https://www.lux-linden.de/programm/" target="_blank" rel="noopener">Quelle</a></li>
+<li><b>Grailknights heute im Lux:</b> Ausverkauft heißt auch, dass auf Zweitmärkten überteuerte oder falsche Tickets auftauchen können. Besser die Finger davon lassen.</li>
 </ul>
 </div>
 
 <section class="s-cal" id="kalender"><div class="sec"><span class="pill">KAL</span><h2>Kalender: die nächsten 14 Tage</h2></div><div class="cal">
-<div class="day"><div class="dh">Fr 18.12. <span>heute</span></div><ul><li><b>Terry Hoax + Support · Capitol, Hannover</b></li><li><b>Unheilig + Alexander Eder · ZAG Arena, Hannover</b></li><li><b>Peter and the Test Tube Babies · Béi Chéz Heinz, Hannover</b></li><li>Heavysaurus · Halle 10, Celle</li><li>Skassapunka · Karo, Bremen</li><li>Why Amnesia · machwerk, Magdeburg</li><li>Lordfest: Lord of the Lost + Nachtblut, Velvet Rush · Große Freiheit 36, Hamburg</li><li>Kadavar · Sputnikhalle, Münster</li><li>V8 Wankers · Rare Guitar, Münster</li><li>Vargfest · Hellraiser, Leipzig</li><li>Eisheilige Nacht: Subway to Sally + Fiddler’s Green · Turbinenhalle, Oberhausen</li><li>Vorverkauf: Iggy Pop (allgemein), 10 Uhr</li><li>Vorverkauf: Marilyn Manson (Eventim), 10 Uhr</li><li>Vorverkauf: Emil Bulls (Eventim), 12 Uhr <span class="tag">Tipp des Tages</span></li><li>Vorverkauf: Grailknights (Eventim), 12 Uhr</li></ul></div>
-<div class="day"><div class="dh">Sa 19.12. <span>morgen</span></div><ul><li><b>The Hirsch Effekt · Faust, Hannover</b></li><li><b>Grailknights · Lux, Hannover <span class="tag">ausverkauft</span></b></li><li>Headshot – Day of the Dead Vol. II · KufA Haus, Braunschweig</li><li>Swiss &amp; Die Andern · Inselpark, Hamburg</li><li>Lordfest: Lord of the Lost + Nothgard, Wisborg · Große Freiheit 36, Hamburg</li><li>The Ocean + Hypno5e · Gruenspan, Hamburg</li><li>Greenleaf · Knust, Hamburg</li><li>Skassapunka · AJZ, Neumünster</li><li>Feuerschwanz Metfest + Brothers Of Metal · Grugahalle, Essen</li><li>Toxpack + Born From Pain · Astra, Berlin</li><li>New Model Army Weihnachtskonzert · Palladium, Köln</li></ul></div>
-<div class="day"><div class="dh">So 20.12.</div><ul><li>Half Me · Tower, Bremen</li><li>The Ocean + Hypno5e · Kesselhaus, Berlin</li></ul></div>
+<div class="day"><div class="dh">Sa 19.12. <span>heute</span></div><ul><li><b>The Hirsch Effekt · Faust, Hannover</b></li><li><b>Alex Mofa Gang · MusikZentrum, Hannover</b></li><li><b>Grailknights · Lux, Hannover <span class="tag">ausverkauft</span></b></li><li>Headshot – Day of the Dead Vol. II · KufA Haus, Braunschweig</li><li>Swiss &amp; Die Andern · Inselpark, Hamburg</li><li>Lordfest: Lord of the Lost + Nothgard, Wisborg · Große Freiheit 36, Hamburg</li><li>The Ocean + Hypno5e, Pothamus · Gruenspan, Hamburg</li><li>Greenleaf · Knust, Hamburg</li><li>Skassapunka · AJZ, Neumünster</li><li>Feuerschwanz Metfest + Brothers Of Metal · Grugahalle, Essen</li><li>Toxpack + Born From Pain · Astra, Berlin</li><li>New Model Army Weihnachtskonzert · Palladium, Köln</li></ul></div>
+<div class="day"><div class="dh">So 20.12. <span>morgen</span></div><ul><li>Half Me · Tower, Bremen</li><li>The Ocean + Hypno5e · Kesselhaus, Berlin</li></ul></div>
 <div class="day"><div class="dh">Mo 21.12.</div><ul><li>Heavysaurus · Große Freiheit 36, Hamburg</li><li>Vorverkauf: Emil Bulls (allgemein), 12 Uhr</li><li>Vorverkauf: Grailknights (allgemein), 12 Uhr</li></ul></div>
+<div class="day"><div class="dh">Di 22.12.</div><ul><li><b>Captain Kaiser (Eintritt frei) · Café Glocksee, Hannover</b></li></ul></div>
 <div class="day"><div class="dh">Mi 23.12.</div><ul><li>Heavy Christmas mit Grailknights · Osterode am Harz</li></ul></div>
 <details><summary>Die Woche danach</summary>
-<div class="day"><div class="dh">Sa 26.12.</div><ul><li>Eisheilige Nacht: Subway to Sally + Fiddler’s Green, Manntra · Millenium Event Center, Braunschweig</li><li>Slime – Grobes Fest · Große Freiheit 36, Hamburg</li><li>Masters of Cassel X-Mas Festival (Tag 1) · Goldgrube, Kassel</li></ul></div>
-<div class="day"><div class="dh">So 27.12.</div><ul><li>Donots · Hyde Park, Osnabrück <span class="tag">ausverkauft</span></li><li>Masters of Cassel X-Mas Festival (Tag 2) · Goldgrube, Kassel</li></ul></div>
-<div class="day"><div class="dh">Mo 28.12.</div><ul><li><b>Extrabreit · Capitol, Hannover</b></li><li>Eisheilige Nacht: Subway to Sally + Fiddler’s Green · Lokschuppen, Bielefeld</li><li>The Busters · Schlachthof, Bremen</li><li>Donots · Rosenhof, Osnabrück <span class="tag">ausverkauft</span></li><li>Lemmyversary Vol. X · Markthalle, Hamburg</li><li>Slime – Grobes Fest · Astra, Berlin</li></ul></div>
-<div class="day"><div class="dh">Di 29.12.</div><ul><li><b>Caliban – Darkness Over Xmas · MusikZentrum, Hannover</b></li><li>Torfrock · Halle 10, Celle</li><li>The Busters · Forum, Bielefeld</li><li>Eisheilige Nacht: Subway to Sally + Fiddler’s Green · Pier 2, Bremen</li><li>Donots · Rosenhof, Osnabrück <span class="tag">ausverkauft</span></li><li>Jaya The Cat · Skaters Palace, Münster</li></ul></div>
+<div class="day"><div class="dh">Sa 26.12.</div><ul><li>Eisheilige Nacht: Subway to Sally + Fiddler’s Green, Manntra · Millenium Event Center, Braunschweig</li><li>Motörhead CZ Revival (Tribute) · EXIL, Göttingen</li><li>Masters of Cassel X-Mas Festival (Tag 1) · Goldgrube, Kassel</li><li>Slime – Grobes Fest + Rantanplan, Knochenfabrik · Große Freiheit 36, Hamburg</li></ul></div>
+<div class="day"><div class="dh">So 27.12.</div><ul><li>Masters of Cassel X-Mas Festival (Tag 2) · Goldgrube, Kassel</li><li>Donots · Hyde Park, Osnabrück <span class="tag">ausverkauft</span></li></ul></div>
+<div class="day"><div class="dh">Mo 28.12.</div><ul><li><b>Extrabreit · Capitol, Hannover</b></li><li><b>Hammerhai + Kaak · Béi Chéz Heinz, Hannover</b></li><li><b>Biertoifel + Underdogz, Smart Attitude · Lux, Hannover</b></li><li>Eisheilige Nacht: Subway to Sally + Fiddler’s Green · Lokschuppen, Bielefeld</li><li>The Busters · Schlachthof, Bremen</li><li>Donots · Rosenhof, Osnabrück <span class="tag">ausverkauft</span></li><li>Lemmyversary Vol. X · Markthalle, Hamburg</li><li>Slime – Grobes Fest · Astra, Berlin</li></ul></div>
+<div class="day"><div class="dh">Di 29.12.</div><ul><li><b>Caliban – Darkness Over Xmas · MusikZentrum, Hannover</b></li><li><b>Fat Belly · Lux, Hannover</b></li><li>Torfrock · Halle 10, Celle</li><li>The Busters · Forum, Bielefeld</li><li>Eisheilige Nacht: Subway to Sally + Fiddler’s Green · Pier 2, Bremen</li><li>Donots · Rosenhof, Osnabrück <span class="tag">ausverkauft</span></li><li>Jaya The Cat · Skaters Palace, Münster</li></ul></div>
 <div class="day"><div class="dh">Mi 30.12.</div><ul><li>Torfrock · Westand, Braunschweig</li><li>Extrabreit · Markthalle, Hamburg</li><li>Jaya The Cat · Fabrik, Hamburg</li><li>Caliban – Darkness Over Xmas · Kulttempel, Oberhausen</li><li>Die Apokalyptischen Reiter + Robse, Disillusion · Essigfabrik, Köln</li></ul></div>
 </details>
 </div></section>

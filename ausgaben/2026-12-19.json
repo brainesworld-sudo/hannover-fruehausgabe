@@ -1,0 +1,401 @@
+{
+ "stand": "Stand: Samstag, 19. Dezember, 3 Uhr",
+ "kurz": [
+  "<b>Groß-Buchholz:</b> Wegen Bombenverdachts müssen am <b>Sonntag, 24. Januar</b>, rund <b>21.500 Menschen</b> ihre Wohnungen verlassen. Ob dort wirklich eine Bombe liegt, ist offen.",
+  "<b>AfD-Prüfung:</b> Der Bundesrat verlangt eine Arbeitsgruppe, die ein Verbot und andere Schritte auslotet. <b>Zwölf Länder</b> stimmen zu, auch Niedersachsen. Ein Verbotsantrag ist das nicht.",
+  "<b>Spritpreisdeckel kommt:</b> Ab Januar gilt an Tankstellen eine Obergrenze. Die <b>12-Uhr-Regel</b> für Preiserhöhungen fällt weg.",
+  "<b>Organspende:</b> Wer nicht widerspricht, kommt ab <b>2030</b> grundsätzlich als Spender infrage. Auch der Bundesrat hat das Gesetz nun gebilligt.",
+  "<b>Öl wird teurer:</b> Binnen 24 Stunden wurden am Golf mindestens <b>acht Tanker</b> getroffen. Brent kletterte am Donnerstag um vier Prozent auf fast <b>90 Dollar</b>.",
+  "<b>Sport:</b> Die DHB-Frauen schlagen Ungarn <b>29:25</b> und spielen am <b>Sonntag um 18 Uhr</b> gegen Frankreich um EM-Gold. Die Scorpions gewinnen das Derby gegen die Indians <b>5:2</b>."
+ ],
+ "ressorts": [
+  {
+   "id": "hannover",
+   "hinweis": "Reddit (r/hannover) war für uns gesperrt. Zur Leinebrücke am Südschnellweg fanden wir bis zum Redaktionsschluss keinen neuen Stand.",
+   "meldungen": [
+    {
+     "titel": "Bombenverdacht: 21.500 Menschen müssen im Januar raus",
+     "kurz": "Auf dem Gelände des Bundessortenamts in Groß-Buchholz könnte ein Blindgänger liegen. Am <b>Sonntag, 24. Januar, ab 9 Uhr</b> wird im Umkreis von einem Kilometer geräumt.",
+     "bewertung": "gesichert",
+     "orte": [
+      {"name": "Bundessortenamt", "suche": "Bundessortenamt Osterfelddamm Hannover"},
+      {"name": "Betreuungsstelle Schulzentrum Misburg", "suche": "Ludwig-Jahn-Straße 3, 30629 Hannover"}
+     ],
+     "lang": [
+      "Noch ist es nur ein Verdacht. Erst am Einsatztag wird der Punkt untersucht und, falls nötig, entschärft. Zurück nach Hause geht es wohl erst <b>am Abend</b>. Ob die eigene Adresse betroffen ist, zeigen eine Liste und eine Karte auf hannover.de.",
+      "Wer nirgends unterkommt, kann ab 9 Uhr ins Schulzentrum Misburg, dorthin fahren kostenlose Busse. Das Bürgertelefon <b>0800 7313131</b> ist am 22. und 23. Januar von 10 bis 16 Uhr besetzt, am Sonntag ab 7 Uhr. Wer schlecht zu Fuß ist, bestellt den Krankentransport unter <b>19222</b>."
+     ],
+     "einschaetzung": "Stadt und Feuerwehr haben Termin und Ablauf selbst veröffentlicht. Nur ob es eine Bombe gibt, weiß noch niemand.",
+     "quellen": [
+      {"name": "hannover.de / Feuerwehr", "url": "https://www.hannover.de/Leben-in-der-Region-Hannover/Sicherheit-Ordnung/Feuerwehr-Hannover/Presse-und-%C3%96ffentlichkeitsarbeit/Aktuelle-Meldungen/Kampfmittelverdacht-in-Hannover-Gro%C3%9F-Buchholz"},
+      {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/bombenverdacht-in-gross-buchholz-evakuierung-am-24-januar"}
+     ]
+    },
+    {
+     "titel": "Davenstedt: 80-Jähriger tot, Polizei vermutet Verbrechen",
+     "kurz": "Ein Angehöriger fand den Mann am <b>Donnerstagnachmittag</b> leblos in seiner Wohnung am Davenstedter Markt. Seine Verletzungen deuten laut Polizei auf ein Tötungsdelikt hin.",
+     "bewertung": "plausibel",
+     "orte": [{"name": "Davenstedter Markt", "suche": "Davenstedter Markt Hannover"}],
+     "lang": [
+      "Die Rettungskräfte konnten nur noch den Tod feststellen. Zu einem möglichen Täter oder Motiv gibt es bisher <b>keine Erkenntnisse</b>. Weil die Ermittlungen gerade erst begonnen haben, hält sich die Polizei mit Einzelheiten zurück."
+     ],
+     "einschaetzung": "Der Fund ist bestätigt. Das Tötungsdelikt ist ein begründeter Verdacht, kein Ergebnis.",
+     "quellen": [
+      {"name": "Polizeidirektion Hannover", "url": "https://www.presseportal.de/blaulicht/pm/66841/6413083"},
+      {"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101584302/senior-tot-in-wohnung-in-hannover-entdeckt-polizei-vermutet-verbrechen.html"}
+     ]
+    },
+    {
+     "titel": "S-Bahn: Drei Linien fallen Anfang Januar aus",
+     "kurz": "Die Bahn baut vom <b>2. bis 8. Januar</b>. In dieser Zeit fahren die <b>S6</b> und die Verstärker <b>S21 und S51</b> nicht.",
+     "bewertung": "gesichert",
+     "orte": [
+      {"name": "Hauptbahnhof", "suche": "Hannover Hauptbahnhof"},
+      {"name": "Bahnhof Lehrte", "suche": "Bahnhof Lehrte"}
+     ],
+     "lang": [
+      "Auch zwischen Lehrte und Hannover wird es dünner: Der zusätzliche Pendelverkehr auf der <b>S3</b> entfällt. Wer gleich nach Neujahr wieder zur Arbeit muss, schaut besser vorher in die Fahrplanauskunft."
+     ],
+     "einschaetzung": "Klare Angaben zu Linien und Zeitraum, allerdings bisher nur aus einer Quelle.",
+     "quellen": [
+      {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/bauarbeiten-mehrere-s-bahnlinien-fallen-anfang-januar-aus"}
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "Weitere Meldungen aus Stadt und Region.",
+     "liste": [
+      "<b>Müll kommt heute:</b> Nicht nur die Gelbe Tonne, auch die aha-Touren vom <b>Montag</b> sind auf heute vorgezogen. Alle weiteren Touren bis Heiligabend rücken einen Tag vor.",
+      "<b>Nachtcafés:</b> Café Mensch, Café Nachtlicht und das Café Luna für Frauen öffnen ab <b>24. Dezember</b> rund um die Uhr für Obdachlose, mindestens bis Silvester.",
+      "<b>Alkohol:</b> Gesundheitsminister Philippi ist dafür, den Verkauf zum Mitnehmen von <b>22 bis 5 Uhr</b> zu verbieten. Für die Gastronomie soll es Ausnahmen geben.",
+      "<b>Bothfeld:</b> Spatenstich für den neuen IGS-Campus. Er kostet rund <b>113 Millionen Euro</b> und soll Ende 2031 fertig sein.",
+      "<b>Langenhagen:</b> Behörden holten <b>zehn Hundewelpen</b>, ihre Eltern und weitere Tiere aus einer verdreckten Wohnung. Sie kamen ins Tierheim Burgdorf."
+     ],
+     "bewertung": "gesichert",
+     "orte": [{"name": "IGS Bothfeld", "suche": "IGS Bothfeld Hannover"}],
+     "einschaetzung": "Termine und Zahlen stammen aus lokalen Berichten. Das Alkoholverbot ist ein Vorschlag, noch kein Gesetz.",
+     "quellen": [
+      {"name": "Netz-Trends (Müllabfuhr)", "url": "https://www.netz-trends.de/muellabfuhr-hannover-weihnachten-dezember-2026/"},
+      {"name": "Radio Hannover (Nachtcafés)", "url": "https://www.radio-hannover.de/hannover-news/auch-an-weihnachten-nicht-allein-hannover-oeffnet-nachtcafes-durchgehend"},
+      {"name": "Radio Hannover (Alkohol)", "url": "https://www.radio-hannover.de/hannover-news/minister-philippi-fuer-naechtliches-verkaufsverbot-fuer-alkohol"},
+      {"name": "Radio Hannover (IGS)", "url": "https://www.radio-hannover.de/hannover-news/spatenstich-fuer-neubau-der-igs-bothfeld"},
+      {"name": "t-online Hannover (Welpen)", "url": "https://hannover.t-online.de/region/hannover/id_101583748/hannover-langenhagen-zehn-hundewelpen-aus-verdreckter-wohnung-geholt.html"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deutschland",
+   "meldungen": [
+    {
+     "titel": "Bundesrat will AfD-Verbot prüfen lassen",
+     "kurz": "Zwölf von 16 Ländern stimmen für eine <b>Bund-Länder-Arbeitsgruppe</b>. Sie soll bis <b>1. November 2027</b> klären, welche rechtlichen Schritte möglich sind.",
+     "bewertung": "gesichert",
+     "orte": [{"name": "Bundesrat", "suche": "Bundesrat Leipziger Straße Berlin"}],
+     "lang": [
+      "Bayern und Sachsen-Anhalt lehnten ab, Hessen und Sachsen enthielten sich. <b>Niedersachsen war dafür</b>. Geprüft werden nicht nur ein Verbot, sondern auch der Ausschluss von staatlichem Geld und der Umgang mit AfD-Mitgliedern im öffentlichen Dienst. Erstmals saß mit Ulrich Siegmund ein AfD-Ministerpräsident mit am Tisch.",
+      "Der Beschluss ist ein politischer Auftrag und <b>bindet die Bundesregierung nicht</b>. Innenminister Dobrindt ist zurückhaltend und wirbt für ein unabhängiges Gremium aus Richtern. Über ein Verbot könnte am Ende allein das Bundesverfassungsgericht entscheiden."
+     ],
+     "einschaetzung": "Mehrere Medien berichten übereinstimmend über Beschluss und Zeitplan. Wie jedes einzelne Land stimmte, steht nur in einer unserer Quellen.",
+     "quellen": [
+      {"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html"},
+      {"name": "taz", "url": "https://taz.de/Debatte-um-Parteiverbot/!6239849/"},
+      {"name": "lokalo.de", "url": "https://lokalo.de/artikel/441621/bundesrat-beschliesst-pruefung-eines-moeglichen-afd-verbots-zwoelf-bundeslaender-stimmen-dafuer/"}
+     ]
+    },
+    {
+     "titel": "Spritpreisdeckel kommt, Niedersachsen murrt",
+     "kurz": "Der Bundesrat macht den Weg für <b>Höchstpreise</b> an Tankstellen frei. Niedersachsens Wirtschaftsminister Tonne hält das für unzureichend.",
+     "bewertung": "gesichert",
+     "lang": [
+      "Die Obergrenze wird laufend neu berechnet: aus Einkaufspreis, fester Marge für die Tankstellen, Steuern und Abgaben. Das Bundeskartellamt wacht darüber. Länder dürfen eigene Höchstpreise setzen, bei Verstößen drohen dort bis zu <b>100.000 Euro</b> Bußgeld. Die Regelung ist bis <b>Ende 2027</b> befristet.",
+      "Niedersachsen stimmte laut Tonne nur zu, weil sonst zum Jahreswechsel gar keine Regel mehr gegolten hätte. Er bezweifelt, dass Autofahrer viel sparen. Auch der Bundesrat will nachbessern und die <b>Sonderpreise der Länder</b> wieder streichen."
+     ],
+     "einschaetzung": "Der Beschluss steht. Ob das Tanken dadurch billiger wird, ist offen.",
+     "quellen": [
+      {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/spritpreisdeckel-kommt-niedersachsen-fordert-nachbesserungen"},
+      {"name": "BSAktuell", "url": "https://bsaktuell.de/deutschland-und-welt/bundesrat-stimmt-spritpreisbremse-zu-hoechstpreise-fuer-kraftstoffe-und-ende-der-bonpflicht/378550"}
+     ]
+    },
+    {
+     "titel": "Organspende: Ab 2030 zählt der Widerspruch",
+     "kurz": "Künftig gilt jeder Erwachsene als möglicher Spender, der <b>nicht widersprochen</b> hat. Der Bundesrat ließ das Gesetz am Freitag passieren.",
+     "bewertung": "gesichert",
+     "lang": [
+      "Ein Nein braucht <b>keine Begründung</b> und lässt sich schon heute im Online-Register eintragen. Angehörige werden weiter gefragt, ob sie eine Erklärung des Verstorbenen kennen. Bei Minderjährigen ohne eigene Erklärung müssen sie wie bisher zustimmen.",
+      "Der Bedarf ist groß: <b>985 Spendern</b> standen 2025 laut Bericht <b>8199 Menschen</b> auf der Warteliste gegenüber."
+     ],
+     "einschaetzung": "Zwei Berichte decken sich bei Beschluss und Startjahr.",
+     "quellen": [
+      {"name": "Deutsches Ärzteblatt", "url": "https://www.aerzteblatt.de/news/bundesrat-gibt-grunes-licht-fur-gesundheitsgesetze-1a2ea263-887c-4ea6-9c66-c81968d75143"},
+      {"name": "BSAktuell", "url": "https://bsaktuell.de/deutschland-und-welt/widerspruchsloesung-bei-organspenden-bundesrat-billigt-gesetz/378538"}
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "Was der Bundesrat sonst noch durchwinkte, und ein Blick auf die Gasspeicher.",
+     "liste": [
+      "<b>Zuckersteuer:</b> Ab <b>2028</b> kosten gesüßte Getränke je nach Zuckergehalt 25 bis 35 Cent Steuer pro Liter. Getränke mit Süßstoff bleiben außen vor.",
+      "<b>K.-o.-Tropfen:</b> Wer sie für Sexual- oder Raubtaten einsetzt, muss mit mindestens <b>fünf Jahren</b> Haft rechnen.",
+      "<b>Kassenbon:</b> Die Pflicht zum Papierbeleg endet <b>2028</b>. Dann reicht zum Beispiel ein QR-Code.",
+      "<b>Gas:</b> Wirtschaftsministerin Reiche rechnet trotz sehr niedriger Speicher mit genug Gas für den Winter, allerdings zu <b>hohen Preisen</b>."
+     ],
+     "bewertung": "gesichert",
+     "einschaetzung": "Die Beschlüsse sind gefasst. Die Aussage zum Gas ist die Einschätzung der Ministerin.",
+     "quellen": [
+      {"name": "Deutsches Ärzteblatt", "url": "https://www.aerzteblatt.de/news/bundesrat-gibt-grunes-licht-fur-gesundheitsgesetze-1a2ea263-887c-4ea6-9c66-c81968d75143"},
+      {"name": "BSAktuell", "url": "https://bsaktuell.de/deutschland-und-welt/bundesrat-stimmt-spritpreisbremse-zu-hoechstpreise-fuer-kraftstoffe-und-ende-der-bonpflicht/378550"},
+      {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "welt",
+   "meldungen": [
+    {
+     "titel": "Acht Tanker an einem Tag getroffen, Öl wird teurer",
+     "kurz": "So viele Angriffe binnen 24 Stunden gab es seit Beginn des Irankriegs noch nie. Brent stieg am Donnerstag auf <b>89,66 Dollar</b>.",
+     "bewertung": "plausibel",
+     "orte": [
+      {"name": "Straße von Hormus", "suche": "Straße von Hormus"},
+      {"name": "Fudschaira", "suche": "Port of Fujairah"},
+      {"name": "Basra", "suche": "Basra Oil Terminal"}
+     ],
+     "lang": [
+      "Getroffen wurden unter anderem Schiffe vor Basra, vor Fudschaira und vor der saudischen Küste. Reuters beruft sich auf Sicherheitskreise der Schifffahrt und sieht <b>Iran</b> hinter der Serie, als Antwort auf die US-Blockade iranischer Ölexporte. Auf einem Tanker werden drei Seeleute vermisst.",
+      "Teheran äußerte sich zunächst nicht. Iraks Armee spricht bei den Angriffen vor Basra nur von <b>Drohnen unbekannter Herkunft</b>. Für Autofahrer und Heizölkunden hierzulande ist das keine gute Nachricht."
+     ],
+     "einschaetzung": "Die Angriffe sind gut belegt. Wer dahintersteckt, stützt sich auf ungenannte Quellen und ist nicht in jedem Fall geklärt.",
+     "quellen": [
+      {"name": "Al Jazeera / Reuters", "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"},
+      {"name": "BeInCrypto (Ölpreise)", "url": "https://beincrypto.com/oil-prices-above-80-iran-tankers/"}
+     ]
+    },
+    {
+     "titel": "Lampedusa: 15 Tote nach Bootsunglück",
+     "kurz": "In der Nacht zum Freitag prallte ein Schlauchboot gegen die Felsen der Insel. Unter den Toten sind viele <b>Frauen und Kinder</b>.",
+     "bewertung": "gesichert",
+     "orte": [{"name": "Lampedusa", "suche": "Cala Maluk Lampedusa"}],
+     "lang": [
+      "Das Boot war nach ersten Erkenntnissen mit <b>49 Menschen</b> im libyschen Zuwara gestartet. 32 überlebten, zwei galten am Freitag noch als vermisst. Das Aufnahmezentrum der Insel ist überfüllt: Allein am Donnerstag kamen dort neun Boote mit 337 Menschen an."
+     ],
+     "einschaetzung": "Das Unglück ist bestätigt, die Zahlen sind ausdrücklich vorläufig.",
+     "quellen": [
+      {"name": "Euronews", "url": "https://de.euronews.com/2026/12/18/lampedusa-fluchtlings-schlauchboot-prallt-gegen-felsen-15-tote"}
+     ]
+    },
+    {
+     "titel": "EU-Beitritt: Ungarn gibt nach, alle Themen auf dem Tisch",
+     "kurz": "Mit der Ukraine und Moldau verhandelt die EU nun über <b>sämtliche Bereiche</b>. Moldau will schon Ende 2028 fertig sein.",
+     "bewertung": "gesichert",
+     "orte": [{"name": "Brüssel", "suche": "Europäischer Rat Brüssel"}],
+     "lang": [
+      "Ungarns Regierungschef Péter Magyar hat die jahrelange Blockade Schritt für Schritt beendet. Am Freitag wurden die letzten zwei Verhandlungsblöcke eröffnet. Für die Ukraine bleibt der Weg lang: Die Kommission sieht erst <b>15 Prozent</b> der nötigen Reformen umgesetzt, ein Diplomat rechnet mit etwa zehn Jahren bis zum Beitritt. Polen und Frankreich pochen auf Schutz für ihre Landwirte."
+     ],
+     "einschaetzung": "Zwei Redaktionen melden den Schritt. Alle Jahreszahlen zum Beitritt sind Ziele oder Schätzungen.",
+     "quellen": [
+      {"name": "Euronews", "url": "https://de.euronews.com/2026/12/18/ungarn-hebt-veto-auf-moldau-uberholt-ukraine-auf-dem-weg-in-die-eu"},
+      {"name": "ZDFheute Liveblog", "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html"}
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "Weitere Meldungen aus aller Welt.",
+     "liste": [
+      "<b>Krim-Brücke:</b> Nach einem ukrainischen Angriff stand der Verkehr laut russischer Seite zeitweise still. Der Kreml will rasch reparieren.",
+      "<b>Luhansk:</b> Prorussische Behörden melden <b>drei Tote</b> nach einem Angriff auf einen Minibus. Unabhängig geprüft ist das nicht.",
+      "<b>Japan:</b> Die Notenbank hebt den Leitzins auf <b>1,5 Prozent</b>, so hoch war er seit 31 Jahren nicht.",
+      "<b>Philippinen:</b> Der Senat enthebt Vizepräsidentin Sara Duterte des Amtes. Ihre Kandidatur für 2028 ist damit vom Tisch, sie spricht von Verfolgung.",
+      "<b>Peru:</b> Ein Erdrutsch nach Starkregen tötet mindestens <b>13 Menschen</b> in der Region Huancavelica."
+     ],
+     "bewertung": "vorsicht",
+     "orte": [
+      {"name": "Krim-Brücke", "suche": "Krim-Brücke Kertsch"},
+      {"name": "Huancavelica", "suche": "Huancavelica Peru"}
+     ],
+     "einschaetzung": "Die Vorsicht gilt den beiden Meldungen von der Krim und aus Luhansk: Sie beruhen allein auf russischen Angaben.",
+     "quellen": [
+      {"name": "ZDFheute Liveblog", "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html"},
+      {"name": "Euronews (Japan)", "url": "https://de.euronews.com/2026/12/18/bank-von-japan-hebt-leitzins-auf-15-prozent-hochster-stand-seit-31-jahren"},
+      {"name": "10 Things (Philippinen)", "url": "https://www.10things.news/p/10-things-global-news-18th-december-8d2"},
+      {"name": "Euronews (Peru)", "url": "https://de.euronews.com/video/2026/12/18/peru-region-huancavelica-erdrutsch-nach-starkregen-totet-mindestens-13-menschen"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "hinweis": "Das MLS-Finale mit Thomas Müller begann erst um 3 Uhr, das Ergebnis fehlt deshalb. Auch die Freitagsspiele der 2. Liga konnten wir nicht mehr abrufen.",
+   "meldungen": [
+    {
+     "titel": "29:25! DHB-Frauen greifen nach EM-Gold",
+     "kurz": "Viola Leuchter wirft Ungarn mit <b>acht Toren</b> ab. Am <b>Sonntag um 18 Uhr</b> wartet Frankreich, die ARD überträgt.",
+     "bewertung": "gesichert",
+     "orte": [{"name": "Spodek Kattowitz", "suche": "Spodek Katowice"}],
+     "lang": [
+      "Schon zur Pause lag Deutschland mit 16:13 vorn und gab die Führung danach nicht mehr her. Es war der <b>achte Sieg im achten Spiel</b>. In einem EM-Finale stand das Team zuletzt vor 32 Jahren.",
+      "Frankreich musste deutlich länger arbeiten: 33:32 nach Verlängerung gegen Titelverteidiger Norwegen, für den Henny Reistad <b>13 Mal</b> traf. In der Hauptrunde hatte Deutschland die Französinnen knapp mit <b>23:22</b> geschlagen."
+     ],
+     "einschaetzung": "Beide Halbfinal-Ergebnisse sind mit mehreren Quellen abgeglichen.",
+     "quellen": [
+      {"name": "ZDFheute", "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-halbfinale-deutschland-ungarn-100.html"},
+      {"name": "Sportschau", "url": "https://www.sportschau.de/handball/frauen-em/dhb-frauen-im-em-finale-gegen-frankreich,norwegen-frankreich-deutscher-finalgegner-100.html"},
+      {"name": "ran", "url": "https://ran.joyn.de/sports/handball/em-frauen/handball-em-deutschland-gegner-im-finale-fix-norwegen-vs-frankreich-wird-zum-overtime-krimi-234424"}
+     ]
+    },
+    {
+     "titel": "Derby an die Scorpions: 5:2 gegen die Indians",
+     "kurz": "Vor <b>2800 Zuschauern</b> in Mellendorf bleiben die Indians lange dran. Im Schlussdrittel zieht der Tabellenführer davon.",
+     "bewertung": "gesichert",
+     "orte": [
+      {"name": "Eisstadion Mellendorf", "suche": "ARS Arena Mellendorf Wedemark"},
+      {"name": "Eisstadion am Pferdeturm", "suche": "Eisstadion am Pferdeturm Hannover"}
+     ],
+     "lang": [
+      "Miglio und C. Smith brachten die Scorpions 2:0 in Führung, Pompei verkürzte kurz vor der ersten Pause und noch einmal zum 2:3. Dann entschied Miglio mit seinem zweiten Treffer das Spiel praktisch, sechs Minuten später stand es <b>5:2</b>.",
+      "Am Sonntag warten schwere Aufgaben: Die Scorpions treten um <b>15 Uhr</b> beim Verfolger Tilburg an. Die Indians empfangen um <b>19 Uhr</b> Halle, dabei fliegen beim Teddy Toss Kuscheltiere aufs Eis."
+     ],
+     "einschaetzung": "Ergebnis bei zwei Portalen gleich.",
+     "quellen": [
+      {"name": "Eishockey NEWS", "url": "https://www.eishockeynews.de/artikel/oberliga-nord-herford-und-duisburg-setzen-ausrufezeichen-rostock-mit-spaetem-comeback-1281754"},
+      {"name": "Flashscore", "url": "https://www.flashscore.de/spiel/eishockey/ec-hannover-indians-n1xIgE6f/hannover-scorpions-rmicKBLC/"},
+      {"name": "Hannover Scorpions", "url": "https://www.hannoverscorpions.com/"},
+      {"name": "Hannover Indians", "url": "https://www.hannover-indians.de/"}
+     ]
+    },
+    {
+     "titel": "96 zum Jahresabschluss: 40.000 gegen Lautern",
+     "kurz": "Am <b>Sonntag um 13.30 Uhr</b> kommt der Tabellenvierte. Franz Roggow fehlt wegen der <b>fünften Gelben Karte</b>.",
+     "bewertung": "gesichert",
+     "orte": [{"name": "Heinz von Heiden Arena", "suche": "Heinz von Heiden Arena Hannover"}],
+     "lang": [
+      "Der Verein rechnet mit rund 40.000 Fans, etwa <b>3800</b> davon aus Kaiserslautern. Vor dem Spieltag lag 96 mit 19 Punkten auf Rang elf, der FCK hat sieben Zähler mehr. Nach dem 0:4 in Kiel will Trainer Sandro Wagner volle Energie sehen. Eine Rechnung ist auch noch offen: Im <b>DFB-Pokal</b> war für Hannover gegen Kaiserslautern Schluss."
+     ],
+     "einschaetzung": "Angaben direkt vom Verein. Die Tabelle zeigt den Stand vor den Freitagsspielen.",
+     "quellen": [
+      {"name": "Hannover 96", "url": "https://www.hannover96.de/newscenter/news/details/37877-luettjes-vom-tage-die-96-kurznachrichten-vom-freitag.html"},
+      {"name": "hessenschau (Tabelle)", "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100.html"},
+      {"name": "leinetal24 (Pokal)", "url": "https://www.leinetal24.de/sport/hannover96/hannover-96-verliert-im-pokal-gegen-liga-konkurrent-fc-kaiserslautern-94565022.html"}
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "Bundesliga, Darts, Recken und Thomas Müller.",
+     "liste": [
+      "<b>Bundesliga:</b> Der FC Bayern schlägt Bremen <b>2:0</b>. Díaz (13.) und Upamecano (66.) treffen, München ist mit 29 Punkten vorerst Zweiter, einen Punkt hinter Dortmund.",
+      "<b>Darts-WM:</b> Martin Schindler steht nach einem <b>3:1</b> gegen Vandenbogaerde in Runde zwei. Leon Weber führt 2:0 gegen Joyce, vergibt zwei Matchdarts und verliert <b>2:3</b>. Auch Ex-Weltmeister Peter Wright ist raus.",
+      "<b>Recken:</b> Der schwedische Nationalspieler Edwin Aspenbäck kommt im Sommer von den Rhein-Neckar Löwen, Vertrag bis <b>2030</b>.",
+      "<b>MLS-Finale:</b> Thomas Müller spielt seit <b>3 Uhr</b> mit Vancouver gegen New England um den Titel."
+     ],
+     "bewertung": "gesichert",
+     "orte": [
+      {"name": "Allianz Arena", "suche": "Allianz Arena München"},
+      {"name": "BC Place", "suche": "BC Place Vancouver"}
+     ],
+     "einschaetzung": "Ergebnisse aus Spielberichten und Spielplan.",
+     "quellen": [
+      {"name": "buten un binnen", "url": "https://www.butenunbinnen.de/sport/werder-bremen-bayern-muenchen-bundesliga-spielbericht-100.html"},
+      {"name": "Sportschau (Darts)", "url": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html"},
+      {"name": "dartsnews.de", "url": "https://dartsnews.de/pdc/live-darts-wm-martin-schindler-startet-seine-titelmission-leon-weber-hofft-auf-uberraschung-gegen-ryan-joyce"},
+      {"name": "Radio Hannover (Recken)", "url": "https://www.radio-hannover.de/hannover-news/schwedischer-nationalspieler-verstaerkt-die-recken-ab-sommer"},
+      {"name": "ran (MLS)", "url": "https://ran.joyn.de/sports/fussball/mls-finale2026-mit-thomas-mueller-heute-nacht-live-vancouver-whitecaps-vs-new-england-im-free-tv-kostenlosen-stream-und-ticker-uhrzeit-und-uebertragung-233830"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "netz",
+   "hinweis": "Reddit war für uns gesperrt, heise.de lieferte nur veraltete Inhalte. Die Trends stammen aus der Nacht zum Samstag.",
+   "trends": [
+    {"begriff": "wdr kölner treff", "volumen": "5000+", "anlass": "Talkshow am Freitagabend"},
+    {"begriff": "meg ryan", "volumen": "500+", "anlass": "Streit mit früherer Assistentin"},
+    {"begriff": "eurojackpot ziehung", "volumen": "200+", "anlass": "Jackpot nicht geknackt"},
+    {"begriff": "christine lagarde", "volumen": "200+", "anlass": "RTL-Interview nach der Zinserhöhung"},
+    {"begriff": "tom hanks", "volumen": "200+", "anlass": "„Greyhound 2“ hat ein Startdatum"},
+    {"begriff": "raptors – warriors", "volumen": "200+", "anlass": "NBA-Spiel in der Nacht"},
+    {"begriff": "mls finale", "volumen": "100+", "anlass": "Thomas Müller greift nach dem Titel"},
+    {"begriff": "geneviève bujold", "volumen": "100+", "anlass": "Schauspielerin mit 84 gestorben"}
+   ],
+   "meldungen": [
+    {
+     "titel": "IP-Adressen werden drei Monate gespeichert",
+     "kurz": "Der Bundestag verpflichtet Internetanbieter, vergebene IP-Adressen <b>ohne Anlass</b> aufzubewahren. Union und SPD stimmten dafür, die Opposition dagegen.",
+     "bewertung": "gesichert",
+     "lang": [
+      "Mit einer IP-Adresse lässt sich herausfinden, von welchem Anschluss jemand im Netz unterwegs war. Die Daten bleiben bei den Anbietern. Strafverfolger dürfen nur bei <b>konkretem Verdacht</b> zugreifen. Der Kreis der Behörden wurde zuletzt erweitert, auch Zoll, Verfassungsschutz und BND gehören dazu.",
+      "Das Thema hat eine lange Vorgeschichte: Frühere Regeln zur Vorratsdatenspeicherung scheiterten <b>2010</b> in Karlsruhe und <b>2022</b> vor dem Europäischen Gerichtshof. Wann das neue Gesetz in Kraft tritt, geht aus den Berichten nicht hervor."
+     ],
+     "einschaetzung": "Zwei Medien berichten gleichlautend über den Beschluss.",
+     "quellen": [
+      {"name": "Handelsblatt", "url": "https://www.handelsblatt.com/politik/deutschland/werkzeug-fuer-ermittler-bundestag-beschliesst-speicherpflicht-fuer-ip-adressen/100278937.html"},
+      {"name": "t-online", "url": "https://www.t-online.de/nachrichten/deutschland/id_101584142/bundestag-beschliesst-speicherpflicht-fuer-ip-adressen.html"}
+     ]
+    },
+    {
+     "titel": "Vorsicht bei Signal: Falscher Support will ins Konto",
+     "kurz": "Finnlands Sicherheitsdienst warnt vor <b>russischen Geheimdiensten</b>, die Signal-Konten kapern. Der Trick: ein Link oder ein QR-Code.",
+     "bewertung": "plausibel",
+     "orte": [{"name": "Helsinki", "suche": "Helsinki Finnland"}],
+     "lang": [
+      "Die Angreifer geben sich als Signal-Support oder als Bekannte aus. Im Visier stehen vor allem Regierungsleute, aber auch Firmen. Mit ähnlichen Tricks arbeiten gewöhnliche Betrüger: Die Polizei in Offenbach warnte am Freitag vor <b>gekaperten WhatsApp-Konten</b>. Unser Rat: Keine QR-Codes scannen, die unaufgefordert per Nachricht kommen, und niemals Codes weitergeben."
+     ],
+     "einschaetzung": "Die Warnung ist offiziell. Dass Russland dahintersteckt, ist die Bewertung des finnischen Dienstes.",
+     "quellen": [
+      {"name": "Euronews", "url": "https://de.euronews.com/2026/12/18/finnland-warnt-russischer-geheimdienst-greift-signal-konten-von-regierungsbeamten-an"},
+      {"name": "Polizei Offenbach", "url": "https://www.presseportal.de/blaulicht/pm/43561/6413408"}
+     ]
+    },
+    {
+     "titel": "Eurojackpot: 134.959 Euro gehen nach Niedersachsen",
+     "kurz": "Den Hauptgewinn holte niemand, am Dienstag liegen <b>56 Millionen Euro</b> im Topf. Sieben größere Gewinne gehen nach Deutschland.",
+     "bewertung": "gesichert",
+     "lang": [
+      "Gezogen wurden <b>2, 17, 26, 40 und 46</b>, dazu die Eurozahlen <b>4 und 6</b> (ohne Gewähr). Am meisten Glück hatte jemand aus Berlin mit knapp 718.000 Euro. Einer der neun Gewinne in Klasse drei fiel nach Niedersachsen."
+     ],
+     "einschaetzung": "Zahlen aus dem Bericht zur Ziehung. Verbindlich ist allein die Lottogesellschaft.",
+     "quellen": [
+      {"name": "t-online", "url": "https://www.t-online.de/nachrichten/panorama/lottozahlen/id_101584988/eurojackpot-am-freitag-nicht-geknackt-grossgewinne-gehen-nach-deutschland-.html"}
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "Zwei Namen aus den Trends.",
+     "liste": [
+      "<b>„Greyhound 2“:</b> Tom Hanks geht am <b>28. Mai 2027</b> wieder auf See. Die Fortsetzung läuft nur bei Apple TV.",
+      "<b>Geneviève Bujold:</b> Die kanadische Schauspielerin, bekannt aus „Coma“ und „Die Unzertrennlichen“, ist mit <b>84 Jahren</b> gestorben."
+     ],
+     "bewertung": "gesichert",
+     "einschaetzung": "Der Filmstart ist offiziell angekündigt, über den Todesfall berichten mehrere große Medien.",
+     "quellen": [
+      {"name": "9to5Mac", "url": "https://9to5mac.com/2026/12/18/apple-tv-hit-greyhound-sequel-release-date/"},
+      {"name": "Variety", "url": "https://variety.com/2026/film/news/genevieve-bujold-dead-coma-dead-ringers-1236978982/"}
+     ]
+    }
+   ]
+  }
+ ],
+ "faktencheck": [
+  "<b>AfD-Beschluss:</b> Der Bundesrat hat <b>kein Verbotsverfahren</b> gestartet. Er fordert eine Prüfung, und die Bundesregierung muss dem nicht folgen.",
+  "<b>Tanker am Golf:</b> Reuters zählt mindestens acht getroffene Schiffe und verweist auf Iran. Al Jazeera kommt auf neun Vorfälle, rechnet aber die ganze Region ein. Beim gesunkenen Tanker „Lilac“ vor Dschibuti fällt der Verdacht auf die <b>Huthi</b>, bekannt haben sie sich nicht.",
+  "<b>Groß-Buchholz:</b> Es gibt einen Verdachtspunkt, aber noch <b>keinen Bombenfund</b>. Geräumt wird vorsorglich, bevor der Punkt untersucht wird.",
+  "<b>Wetter heute:</b> wetter.com und wetterdienst.de erwarten leichten Regen, vor allem mittags. Andere Modelle sehen nur 20 Prozent Risiko. Für den 96-Sonntag sind sich die Dienste jetzt einig: <b>trocken</b>."
+ ],
+ "woche": [
+  {
+   "wann": "Sa 19. Dez",
+   "titel": "Etwas Regen, Müllabfuhr, Topspiel",
+   "text": "Viele Wolken, mittags leichter Regen möglich, <b>5 bis 9 Grad</b>. Die Montagstouren der Müllabfuhr sind heute dran. <b>13 Uhr:</b> 2. Liga mit St. Pauli – Hertha. <b>15.30 Uhr:</b> u. a. Leverkusen – Frankfurt und Elversberg – HSV. <b>18.30 Uhr:</b> Leipzig – Dortmund. <b>21.15 Uhr:</b> deutsches Darts-Duell Pietreczko – Klose."
+  },
+  {
+   "wann": "So 20. Dez",
+   "titel": "Vierter Advent und EM-Finale",
+   "text": "Trocken, zeitweise Sonne, <b>3 bis 10 Grad</b>. <b>13.30 Uhr:</b> 96 – Kaiserslautern. <b>15 Uhr:</b> Tilburg – Scorpions. <b>16.30 Uhr:</b> Recken – Magdeburg. <b>18 Uhr:</b> Handball-EM-Finale Deutschland – Frankreich (ARD). <b>19 Uhr:</b> Indians – Halle mit Teddy Toss."
+  },
+  {
+   "wann": "Mo 21. bis Fr 25. Dez",
+   "titel": "Grau bis Weihnachten",
+   "text": "Viele Wolken, kaum Regen, <b>2 bis 8 Grad</b>, Heiligabend windig. Schnee ist nicht in Sicht. Anfang der Woche: Ergebnis zur <b>Leinebrücke</b>. <b>Di:</b> 19 Uhr HC Hamburg – Recken. <b>Mi:</b> 20 Uhr Scorpions – Rostock. Die Wertstoffhöfe sind vom <b>24. bis 26.</b> geschlossen."
+  }
+ ]
+}
