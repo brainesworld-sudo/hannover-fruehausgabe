@@ -1,0 +1,561 @@
+{
+  "stand": "Stand: Sonntag, 6. Dezember (Nikolaus), 3 Uhr",
+  "kurz": [
+    "<b>Torwart-Tor in der 95. Minute:</b> Hannover 96 holt gegen Spitzenreiter Hertha BSC ein <b>3:3</b>, nachdem es schon 1:3 stand. Keeper Leo Weinkauf köpft den Ausgleich vor <b>45.200 Fans</b>.",
+    "<b>Mercedes behält alle deutschen Werke:</b> Im Gegenzug sollen Beschäftigte <b>2,5 Stunden pro Woche</b> ohne Lohnausgleich mehr arbeiten. Der Konzern sagt über <b>7 Milliarden Euro</b> Investitionen zu, die Gremien müssen noch zustimmen.",
+    "<b>Linie 16 kommt erst 2028:</b> Der Üstra fehlen vier Stadtbahnwagen, unter anderem weil Unfälle die Werkstatt auslasten. Geplant war der Start zum Fahrplanwechsel am <b>13. Dezember</b>.",
+    "<b>Israel:</b> Heute um <b>23 Uhr</b> unserer Zeit läuft Eisenkots Frist zur Regierungsbildung ab. Ihm fehlen weiter Stimmen für eine eigene Mehrheit.",
+    "<b>Sport heute:</b> F1-Finale in Abu Dhabi um <b>14 Uhr</b>, Isack Hadjar startet von seiner ersten Pole. Recken gegen Wetzlar um <b>16 Uhr</b> in der ZAG Arena, Schalke gegen Dortmund um <b>15:30 Uhr</b>.",
+    "<b>Wetter:</b> Nebel bis zum Morgen, dann grau bei <b>minus 2 bis plus 1 Grad</b>. Ab Montagnacht Regen und milder, am Dienstag bis <b>6 Grad</b>."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "meldungen": [
+        {
+          "titel": "Stadtbahn-Mangel: Neue Linie 16 verschiebt sich auf 2028",
+          "kurz": "Die Verbindung vom <b>Braunschweiger Platz</b> zur <b>Messe/Ost</b> sollte am 13. Dezember starten. Jetzt ist frühestens <b>Anfang 2028</b> realistisch.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Braunschweiger Platz",
+              "suche": "Braunschweiger Platz Hannover"
+            },
+            {
+              "name": "Messe/Ost (EXPO-Plaza)",
+              "suche": "Stadtbahn Messe/Ost Hannover"
+            }
+          ],
+          "lang": [
+            "Für die neue Linie braucht die Üstra vier zusätzliche Stadtbahnwagen, und die hat sie nicht. Ein Grund sind Unfälle: Abbiegende Autos und Lkw rammen immer wieder Fahrerkabinen, die Werkstatt arbeitet seit Monaten am Limit. Außerdem hat die Region die Linie bislang nicht bestellt, offenbar auch aus Kostengründen. Die 16 sollte auf einem Teilstück die volle Linie 6 entlasten.",
+            "Abhilfe soll der neue Wagentyp TW 4000 bringen. 42 Fahrzeuge sind bestellt, 17 weitere sollen folgen. Das erste soll im Frühjahr 2027 eintreffen, im Fahrgastbetrieb wird es erst ab Anfang 2028 erwartet."
+          ],
+          "einschaetzung": "Zahlen und Zeitplan aus einem HAZ-Bericht, wiedergegeben von t-online Hannover; eine eigene Mitteilung der Üstra dazu lag nicht vor.",
+          "quellen": [
+            {
+              "name": "t-online Hannover",
+              "url": "https://hannover.t-online.de/region/hannover/id_101561280/uestra-gehen-stadtbahnen-in-hannover-aus-neue-linie-16-verzoegert-sich.html"
+            }
+          ]
+        },
+        {
+          "titel": "VW-Tarifstreit: Warnstreiks ab Januar möglich, Verhandlung in Hannover vorgeschlagen",
+          "kurz": "Die Friedenspflicht endet am <b>31. Dezember</b>. Die IG Metall schlägt für den <b>7. Januar</b> eine Runde in Hannover vor, nahe dem Werk von VW Nutzfahrzeuge.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "VW Nutzfahrzeuge Stöcken",
+              "suche": "Volkswagen Nutzfahrzeuge Werk Hannover Stöcken"
+            }
+          ],
+          "lang": [
+            "Volkswagen will laut IG Metall die 35-Stunden-Woche kippen, zwei Nullrunden durchsetzen und eine für 2031 vereinbarte Lohnerhöhung von 5,5 Prozent streichen. Auch Zulagen, die bezahlte Pause im Dreischichtbetrieb und die freien Tage an Heiligabend und Silvester stehen zur Disposition. Zehn Tarifverträge hat der Konzern gekündigt.",
+            "Der Haustarif gilt für rund 120.000 Beschäftigte an neun Standorten, darunter Hannover. Die zweite Runde ist am 15. Dezember in Zwickau, eine Einigung vor Jahresende hält die Gewerkschaft für unrealistisch. Für das Werk in Stöcken ist die Zukunft ab 2030 ohnehin offen."
+          ],
+          "einschaetzung": "Die Forderungen stammen aus Angaben der IG Metall; eine Stellungnahme von VW dazu enthält der Bericht nicht.",
+          "quellen": [
+            {
+              "name": "t-online Hannover",
+              "url": "https://hannover.t-online.de/region/hannover/id_101562434/vw-tarifkonflikt-warnstreiks-drohen-verhandlungen-in-hannover.html"
+            }
+          ]
+        },
+        {
+          "titel": "Gasspeicher Empelde fast voll, bundesweit sieht es dünner aus",
+          "kurz": "Der Speicher bei Ronnenberg meldete am 1. Dezember <b>97,2 Prozent</b>. Deutschlandweit waren es nur <b>46,8 Prozent</b>.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Gasspeicher Empelde",
+              "suche": "Gasspeicher Empelde Ronnenberg"
+            }
+          ],
+          "lang": [
+            "Vor einem Jahr lagen die deutschen Speicher um diese Zeit noch deutlich höher. Der größte Speicher in Rehden im Landkreis Diepholz ist nur zu gut einem Fünftel gefüllt. Das DIW sieht einen Teil der Ursache im Iran-Krieg und den hohen Gaspreisen.",
+            "Die Bundesnetzagentur nimmt die Lage nach eigenen Worten sehr ernst, hält die Versorgung aber für stabil. Gesetzlich müssen die meisten Speicher am 1. Februar noch 30 Prozent haben. Ein milder Winter würde helfen, längere Kälte ist aber nicht ausgeschlossen."
+          ],
+          "einschaetzung": "Füllstände aus der europäischen Speicher-Datenbank AGSI+, aufbereitet von t-online Hannover.",
+          "quellen": [
+            {
+              "name": "t-online Hannover",
+              "url": "https://hannover.t-online.de/region/hannover/id_101561254/gasspeicher-bei-hannover-so-voll-sind-die-gasreserven-in-empelde.html"
+            }
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Nebel:</b> Für die Region galt in der Nacht eine amtliche Warnung vor Sichtweiten unter 150 Metern bis etwa <b>7 Uhr</b>.",
+            "<b>ZooLights:</b> Der Erlebnis-Zoo leuchtet an ausgewählten Abenden bis in den Februar hinein.",
+            "<b>Oper und Theater:</b> Seit dem 4. Dezember läuft „Hänsel und Gretel“ im Opernhaus, im Ballhof Eins „Der Sandmann“.",
+            "<b>Wintervarieté:</b> „Flow“ in der Orangerie Herrenhausen ist noch bis zum <b>20. Dezember</b> zu sehen.",
+            "<b>Böhse Onkelz 2027:</b> Für das Konzert im 96-Stadion gelten beim Vorverkauf neue Kaufregeln."
+          ],
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Erlebnis-Zoo",
+              "suche": "Erlebnis-Zoo Hannover"
+            },
+            {
+              "name": "Orangerie Herrenhausen",
+              "suche": "Orangerie Herrenhausen Hannover"
+            }
+          ],
+          "quellen": [
+            {
+              "name": "wetterdienst.de (Hannover)",
+              "url": "https://www.wetterdienst.de/Deutschlandwetter/Hannover/"
+            },
+            {
+              "name": "hannover.de (Tipps fürs Wochenende)",
+              "url": "https://www.hannover.de/Service/Presse-Medien/Hannover.de/Aktuelles/Tipps-f%C3%BCrs-Wochenende"
+            },
+            {
+              "name": "t-online Hannover (Onkelz)",
+              "url": "https://hannover.t-online.de/region/hannover/id_101559470/boehse-onkelz-in-hannover-2027-tickets-vorverkauf-und-neue-kauf-regeln.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Mercedes: Werksgarantie gegen Mehrarbeit",
+          "kurz": "Konzern, Gesamtbetriebsrat, IG Metall und Südwestmetall einigen sich: <b>2,5 Stunden</b> mehr pro Woche ohne Lohnausgleich, dafür bleiben alle deutschen Produktionsstandorte. Laufzeit bis höchstens <b>Ende 2031</b>.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Mercedes-Benz Werk Untertürkheim",
+              "suche": "Mercedes-Benz Werk Untertürkheim Stuttgart"
+            }
+          ],
+          "lang": [
+            "Grundlage ist der neue Metall-Tarifvertrag „Investition und Beschäftigung“, der Ausnahmen von der 35-Stunden-Woche erlaubt. Mercedes verpflichtet sich zu mehr als sieben Milliarden Euro Investitionen in die deutschen Werke und zu verbindlichen Zukunftsplänen für Aufbau- und Komponentenwerke. Gleichzeitig sinkt ab 2027 ein tarifliches Zusatzgeld, ein zweites fällt ganz weg.",
+            "Für den Betriebsrat war das Ende von Werksschließungen das wichtigste Ziel. Das Ergebnis ist aber noch vorläufig: Alle Seiten empfehlen die Annahme, die Gremien müssen noch zustimmen. Der Fall dürfte für andere Autobauer zum Maßstab werden, auch für die laufenden VW-Gespräche."
+          ],
+          "einschaetzung": "Details aus der Pressemitteilung der IG Metall Baden-Württemberg; Tagesschau und Deutschlandfunk berichten übereinstimmend.",
+          "quellen": [
+            {
+              "name": "IG Metall Baden-Württemberg",
+              "url": "https://baden-wuerttemberg.igmetall.de/2026/2026-12-05-pressemitteilung-54-2026"
+            },
+            {
+              "name": "tagesschau.de",
+              "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Sachsen-Anhalt: Neuer CDU-Chef, am Dienstag die Wahl des Ministerpräsidenten",
+          "kurz": "Sepp Müller setzt sich mit <b>53,1 Prozent</b> knapp gegen Artjom Pusch durch. Am <b>Dienstag</b> will AfD-Kandidat Ulrich Siegmund Regierungschef werden.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Landtag Magdeburg",
+              "suche": "Landtag Sachsen-Anhalt Magdeburg"
+            }
+          ],
+          "lang": [
+            "Die CDU wählte ihren neuen Landesvorsitzenden auf einem Parteitag in Zerbst. Der bisherige Chef und amtierende Ministerpräsident Sven Schulze trat nicht mehr an. Seit der Landtagswahl im September ist die CDU-Fraktion von 40 auf 15 Sitze geschrumpft, in der Partei wird über den Umgang mit der AfD gestritten.",
+            "Siegmund fehlen für die ersten beiden Wahlgänge drei Stimmen, im dritten reicht die einfache Mehrheit. SPD und Grüne schicken Petra Grimm-Benne ins Rennen, die selbst von einer Kandidatur mangels Alternativen spricht. In Magdeburg werden Proteste erwartet, über mögliche Abweichler in der CDU wird spekuliert."
+          ],
+          "einschaetzung": "Wahlergebnis und Ausgangslage laut ZDFheute; wie die Abstimmung am Dienstag ausgeht, ist offen.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/politik/deutschland/sepp-mueller-cdu-vorsitz-sachsen-anhalt-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>BSW:</b> Zwei Großspender kehren der Partei den Rücken, weil sie sich der AfD annähere.",
+            "<b>Rente:</b> Die Union verlangt Nachbesserungen am Reformentwurf von Arbeitsminister Schweitzer.",
+            "<b>Kein Handy unterm Baum:</b> Bildungsministerin Prien rät Eltern, Grundschulkindern kein Smartphone zu schenken.",
+            "<b>Blutspenden:</b> Das DRK warnt vor knappen Reserven über die Feiertage.",
+            "<b>Bayreuth:</b> Ein Vater soll seinen vierjährigen Sohn entführt haben, gesucht wird in mehreren Bundesländern.",
+            "<b>Samstagabend im ZDF:</b> Bill und Tom Kaulitz moderierten „Wetten, dass..?“."
+          ],
+          "bewertung": "gesichert",
+          "quellen": [
+            {
+              "name": "ZDFheute Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Israel: Heute Nacht läuft Eisenkots Frist ab",
+          "kurz": "Das Mandat zur Regierungsbildung endet um Mitternacht Ortszeit, also um <b>23 Uhr</b> bei uns. Für eine eigene Mehrheit von <b>61 Sitzen</b> fehlen Eisenkot noch Partner.",
+          "bewertung": "plausibel",
+          "orte": [
+            {
+              "name": "Knesset",
+              "suche": "Knesset Jerusalem"
+            }
+          ],
+          "lang": [
+            "Eisenkot will Präsident Herzog vor Ablauf mitteilen, dass er eine Regierung hat, und sie dann binnen einer Woche dem Parlament vorstellen. Im Gespräch sind die ultraorthodoxe UTJ oder die arabische Ra'am. Scheitert das, plant er eine Notstandsregierung seines Lagers, die nur mehr Ja- als Nein-Stimmen braucht. Enthaltungen anderer Parteien könnten sie also tragen.",
+            "Klappt auch das nicht, kann Herzog einen anderen Abgeordneten beauftragen, als wahrscheinlichster Kandidat gilt Netanjahu. Am Ende der Kette stünden Neuwahlen. Bis dahin bleibt Netanjahu geschäftsführend im Amt."
+          ],
+          "einschaetzung": "Fristen und Mechanik sind gesichert; ob Eisenkot heute tatsächlich eine Regierung meldet, ist offen, Sitzzahlen je Lager schwanken je nach Zählung.",
+          "quellen": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+            },
+            {
+              "name": "t-online (dpa)",
+              "url": "https://www.t-online.de/nachrichten/ausland/id_101562304/eisenkot-plant-neue-regierung-in-israel-erst-kommende-woche.html"
+            }
+          ]
+        },
+        {
+          "titel": "Ukraine: Nächtliche Angriffe auf Kiew und den Dnipro-Damm bei Kaniw",
+          "kurz": "Russland griff mit <b>25 Marschflugkörpern</b> und <b>123 Drohnen</b> an. Selenskyj spricht von mindestens vier Toten und bittet dringend um <b>Patriot-Raketen</b>.",
+          "bewertung": "plausibel",
+          "orte": [
+            {
+              "name": "Kiew",
+              "suche": "Kyiv Ukraine"
+            },
+            {
+              "name": "Kaniw",
+              "suche": "Kaniv Ukraine"
+            }
+          ],
+          "lang": [
+            "Die Angriffe begannen am Freitagabend und dauerten bis Samstagfrüh. In Kaniw wurde Infrastruktur am Staudamm getroffen, der Verkehr über den Damm ist unterbrochen. Nach ukrainischen Angaben wurden alle Marschflugkörper abgefangen, gegen ballistische Raketen fehlt es aber an Abwehrmunition.",
+            "Gleichzeitig drängen Nato, EU und Ukraine Russland zu baldigen Gesprächen. Nach einer Schätzung des britischen Auslandsgeheimdienstes sind in dem Krieg bereits mehr als 600.000 russische Soldaten getötet worden."
+          ],
+          "einschaetzung": "Opferzahlen stammen von ukrainischer Seite und unterscheiden sich je nach Quelle; die britische Schätzung ist nicht unabhängig überprüfbar.",
+          "quellen": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+            },
+            {
+              "name": "ZDFheute Ukraine-Ticker",
+              "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html"
+            }
+          ]
+        },
+        {
+          "titel": "Gambia wählt: Barrow will die dritte Amtszeit",
+          "kurz": "Präsident Adama Barrow tritt gegen <b>sechs Herausforderer</b> an, darunter Isatou Touray als erste Frau im Rennen. Das offizielle Ergebnis wird für <b>heute</b> erwartet.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Banjul",
+              "suche": "Banjul Gambia"
+            }
+          ],
+          "lang": [
+            "Gewählt wird nach einfacher Mehrheit: Wer die meisten gültigen Stimmen hat, gewinnt, auch ohne absolute Mehrheit. Rund 1,14 Millionen Menschen waren wahlberechtigt, erste Berichte sprachen von hoher Beteiligung. Hauptrivale ist der langjährige Oppositionsführer Ousainou Darboe.",
+            "Barrow hatte 2016 den Langzeitherrscher Jammeh abgelöst und versprochen, Amtszeitbegrenzungen wieder anzustoßen. Die Wahl verlief nach ersten Berichten friedlich."
+          ],
+          "einschaetzung": "Ablauf und Kandidaten laut Al Jazeera und Anadolu; Ergebnisse lagen bei Redaktionsschluss noch nicht vor.",
+          "quellen": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term"
+            },
+            {
+              "name": "Anadolu",
+              "url": "https://aa.com.tr/en/world/gambia-awaits-results-after-presidential-polls-as-barrow-seeks-3rd-term/4148854"
+            }
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Iran-Krieg:</b> Die Revolutionsgarden melden <b>fünf brennende Tanker</b> in der Straße von Hormus, unabhängig bestätigt ist das nicht. Ein US-Kampfjet stürzte nahe Hormus ab, der Pilot ist laut Trump wohlauf.",
+            "<b>Weißes Haus:</b> UN-Botschafter Mike Waltz soll ab <b>1. Januar</b> Trumps Pressesprecher werden.",
+            "<b>Pakistan:</b> Nach dem Überfall auf ein Bergbauprojekt von Barrick in Belutschistan wurden über 950 Menschen befreit, rund zwei Dutzend Geiseln sind noch in der Gewalt der Angreifer.",
+            "<b>Karlspreis 2027:</b> Kanadas Premier Mark Carney wird in Aachen ausgezeichnet.",
+            "<b>Venezuela:</b> Steinwürfe auf den Konvoi von Oppositionsführerin María Corina Machado."
+          ],
+          "bewertung": "plausibel",
+          "orte": [
+            {
+              "name": "Straße von Hormus",
+              "suche": "Strait of Hormuz"
+            }
+          ],
+          "quellen": [
+            {
+              "name": "Al Jazeera (Übersicht)",
+              "url": "https://www.aljazeera.com/news/"
+            },
+            {
+              "name": "Al Jazeera (Waltz)",
+              "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
+            },
+            {
+              "name": "ZDFheute Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "hinweis": "Die Ergebnisse der Hannover Indians und Hannover Scorpions vom Wochenende ließen sich heute nicht zuverlässig abrufen und fehlen deshalb.",
+      "meldungen": [
+        {
+          "titel": "Weinkauf-Wahnsinn: Torwart köpft 96 zum 3:3 gegen Hertha",
+          "kurz": "Nach <b>1:3</b> in der 75. Minute dreht 96 noch auf. Thordarson trifft in der 86., Keeper <b>Leo Weinkauf</b> in der <b>95. Minute</b> zum Ausgleich gegen den ungeschlagenen Spitzenreiter.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Heinz-von-Heiden-Arena",
+              "suche": "Heinz von Heiden Arena Hannover"
+            }
+          ],
+          "lang": [
+            "Hertha führte nach einem Doppelschlag von Brekalo und Thorsteinsson schon nach 18 Minuten 2:0. Okon verkürzte nach einem Abpraller und einem Patzer von Herthas Torwart Gersbeck, doch Adewumi stellte nur eine Minute später den alten Abstand wieder her. Dann begann die Aufholjagd vor 45.200 Zuschauern im ausverkauften Stadion.",
+            "Für Hertha endet damit der Traum von einer Saison mit lauter Siegen, die Berliner bleiben klar Erster. 96 hat jetzt 19 Punkte und zuletzt drei Siege und ein Remis aus vier Spielen. Weiter geht es am Samstag um 13 Uhr bei Holstein Kiel."
+          ],
+          "einschaetzung": "Ergebnis und Torfolge stimmen bei Hannover 96 und Sportschau überein.",
+          "quellen": [
+            {
+              "name": "Hannover 96",
+              "url": "https://www.hannover96.de/newscenter/news/details/spielbericht-hertha.html"
+            },
+            {
+              "name": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga2/hannovers-keeper-weinkauf-sorgt-fuer-irres-finale-gegen-hertha,spielbericht-hannover-96-hertha-bsc-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Recken gegen Wetzlar unter Zugzwang",
+          "kurz": "Heute um <b>16 Uhr</b> kommt der Tabellenvorletzte in die ZAG Arena. Die Recken sind nur <b>Zehnter</b> und haben aus den letzten acht Ligaspielen nur eines gewonnen.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "ZAG Arena",
+              "suche": "ZAG Arena Hannover"
+            }
+          ],
+          "lang": [
+            "Nach dem 27:35 am Montag bei den Füchsen Berlin fordert Trainer Pastor eine Reaktion, er nennt die Partie „super-wichtig“. Erwartet werden über 9.000 Zuschauer. Die Statistik spricht für Hannover: Die letzten vier Duelle gegen Wetzlar gingen an die Recken.",
+            "Unterschätzen sollte man die Gäste trotzdem nicht. Wetzlar hat seit der Länderspielpause zwei von drei Spielen gewonnen, zuletzt am Freitag 33:26 gegen Göppingen. Das Spiel läuft bei Dyn."
+          ],
+          "einschaetzung": "Tabellenstand und Termin vom Verein und von leinetal24 übereinstimmend.",
+          "quellen": [
+            {
+              "name": "Die Recken",
+              "url": "https://www.die-recken.de/recken-empfangen-formstarkes-wetzlar/"
+            },
+            {
+              "name": "leinetal24",
+              "url": "https://www.leinetal24.de/sport/handball/recken-vor-9400-fans-gegen-hsg-wetzlar-unter-zugzwang-94624083.html"
+            }
+          ]
+        },
+        {
+          "titel": "F1-Finale: Hadjar überrascht mit erster Pole",
+          "kurz": "Der Red-Bull-Fahrer ist in Abu Dhabi <b>0,117 Sekunden</b> schneller als Weltmeister Antonelli. Verstappen startet als Vierter, Norris nur als Siebter. Start: <b>14 Uhr</b>.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Yas Marina Circuit",
+              "suche": "Yas Marina Circuit Abu Dhabi"
+            }
+          ],
+          "lang": [
+            "Antonelli wurde auf seiner schnellsten Runde in Kurve 5 von Rauch abgelenkt und verpasste den Scheitelpunkt, das kostete ihn wohl die Pole. Dahinter lagen Russell und Verstappen nur vier Tausendstel auseinander. McLaren fand im Qualifying keinen Grip mehr und fiel zurück.",
+            "Spannend bleibt die Konstrukteurswertung: Red Bull und McLaren liegen vor dem Rennen punktgleich mit je 456 Punkten im Kampf um Platz drei."
+          ],
+          "einschaetzung": "Startaufstellung bei grandprix.com und RaceFans identisch.",
+          "quellen": [
+            {
+              "name": "grandprix.com",
+              "url": "https://www.grandprix.com/races/abu-dhabi-gp-2026-qualifying-report.html"
+            },
+            {
+              "name": "RaceFans",
+              "url": "https://www.racefans.net/2026/12/05/2026-abu-dhabi-grand-prix-grid/"
+            }
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Bundesliga am Samstag:</b> Frankfurt – Bremen 2:1, Leverkusen – Gladbach 3:1 (Dreierpack Schick), Leipzig – Mainz 1:3, Union – HSV 1:2, Augsburg – Köln 2:0, Freiburg – Hoffenheim 1:1.",
+            "<b>Heute:</b> Schalke – Dortmund um <b>15:30 Uhr</b>, Elversberg – Stuttgart um <b>17:30 Uhr</b>.",
+            "<b>DOSB:</b> Michael Mronz ist neuer Präsident, mit 413 zu 92 Stimmen gegen Martin Engelhardt.",
+            "<b>Biathlon:</b> Janina Hettich-Walz wird Dritte in der Verfolgung von Hochfilzen."
+          ],
+          "bewertung": "gesichert",
+          "quellen": [
+            {
+              "name": "Flashscore (Spieltag)",
+              "url": "https://www.flashscore.de/news/fu-ball-bundesliga-live-spieltag-12-mit-bayern-dortmund/jcN78443/"
+            },
+            {
+              "name": "Werder Bremen",
+              "url": "https://www.werder.de/news/maenner/2026-2027/spielbericht-frankfurt-05122026"
+            },
+            {
+              "name": "ZDFheute (Mronz)",
+              "url": "https://www.zdfheute.de/sport/dosb-praesident-michael-mronz-100.html"
+            },
+            {
+              "name": "ZDFheute (Biathlon)",
+              "url": "https://www.zdfheute.de/sport/wintersport/biathlon-verfolgung-weltcup-hochfilzen-hettich-walz-dritte-100.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit (r/hannover, r/de) wurde nicht abgerufen, weil die Seiten für uns gesperrt sind; Umwege nutzen wir nicht.",
+      "trends": [
+        {
+          "begriff": "mercedes benz ig metall",
+          "volumen": "2000+",
+          "anlass": "Werke bleiben, Mehrarbeit kommt"
+        },
+        {
+          "begriff": "johannes liebmann",
+          "volumen": "1000+",
+          "anlass": "Weltrekord-Schwimmer startet in Saison"
+        },
+        {
+          "begriff": "marlon",
+          "volumen": "500+",
+          "anlass": "Streamer wehrt sich gegen Fake-Todesmeldung"
+        },
+        {
+          "begriff": "brensbach",
+          "volumen": "500+",
+          "anlass": "Tödlicher E-Scooter-Unfall in Hessen"
+        },
+        {
+          "begriff": "neundarter",
+          "volumen": "200+",
+          "anlass": "Darts-Talent Lawrie mit Rekord"
+        },
+        {
+          "begriff": "fortnite item shop",
+          "volumen": "200+",
+          "anlass": "Neue Saison „Infinite“"
+        },
+        {
+          "begriff": "pistons – celtics",
+          "volumen": "200+",
+          "anlass": "NBA Cup ohne Cunningham"
+        },
+        {
+          "begriff": "margot robbie",
+          "volumen": "100+",
+          "anlass": "Neue Filmrolle angekündigt"
+        }
+      ],
+      "meldungen": [
+        {
+          "titel": "Bitcoin fällt unter 42.000 Dollar: Angst um die Verschlüsselung",
+          "kurz": "Zeitweise rutschte der Kurs auf rund <b>41.950 Dollar</b>, den tiefsten Stand seit Januar 2024. Seit dem Rekord im Oktober 2025 hat Bitcoin etwa <b>zwei Drittel</b> verloren.",
+          "bewertung": "plausibel",
+          "lang": [
+            "Auslöser der Panik sind Warnungen zur Sicherheit heutiger Verschlüsselung. Die NSA meldete, US-KI-Firmen hätten Schwachstellen entdeckt, ohne Details zu nennen. Mehrere Tech-Konzerne, darunter OpenAI, Anthropic, Google, Microsoft und Apple, riefen dazu auf, schnell auf quantensichere Verfahren umzusteigen. Am Samstag erholte sich der Kurs leicht auf knapp 45.000 Dollar.",
+            "Fachleute sehen viel Psychologie im Spiel. Die NSA, die US-Cybersicherheitsbehörde CISA und das deutsche BSI erklärten, es gebe keine unmittelbare, breite Gefahr. Die Börse Binance legt trotzdem ein Programm über zehn Millionen Dollar auf, um die Branche gegen KI-Risiken zu wappnen."
+          ],
+          "einschaetzung": "Kurse sind gesichert, der Zusammenhang mit den KI-Warnungen ist eine Deutung der Analysten; ob Bitcoins Verfahren überhaupt betroffen ist, ist umstritten.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/wirtschaft/bitcoin-finanzmarkt-kryptowaehrung-verfall-auswirkung-100.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-verliert-weiter-und-rutscht-zeitweise-unter-42.000-dollar/100275002.html"
+            },
+            {
+              "name": "Berliner Zeitung",
+              "url": "https://www.berliner-zeitung.de/article/bitcoin-stuerzt-unter-45000-dollar-wegen-einer-ki-studie-die-bitcoin-gar-nicht-betrifft-10668804"
+            }
+          ]
+        },
+        {
+          "titel": "MI6-Chefin warnt in Doha vor KI-Risiken",
+          "kurz": "Blaise Metreweli nennt die Gefahren <b>„potenziell katastrophal“</b> und fordert die Staaten auf, jetzt zu handeln. Ihr Dienst beobachte auch, ob KI beim Bau chemischer oder biologischer Waffen hilft.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Doha",
+              "suche": "Doha Qatar"
+            }
+          ],
+          "lang": [
+            "Die Leiterin des britischen Auslandsgeheimdienstes sprach auf dem Doha Forum. Sie rechnet mit komplexen Cyberstörungen und glaubt, dass nur ein weltweites Vorgehen die Risiken eindämmen kann.",
+            "Der Auftritt fällt in eine Woche, in der KI und Verschlüsselung ohnehin die Märkte bewegen. Konkrete Maßnahmen schlug Metreweli laut Bericht nicht vor."
+          ],
+          "einschaetzung": "Rede öffentlich, berichtet von Al Jazeera.",
+          "quellen": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai"
+            }
+          ]
+        },
+        {
+          "titel": "Neundarter-Suche: 16-jähriger Schotte wirft Rekord",
+          "kurz": "Mitchell Lawrie spielte bei der WDF-WM der Junioren einen Average von <b>108,65</b>, Turnierrekord. Sein Viertelfinale war nach knapp <b>zehn Minuten</b> vorbei.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Lawrie fegte Jack Nankervis mit 2:0 Sätzen vom Board. Eine Video-Überschrift von Sport1 deutet an, dass er auch bei den Herren ein Halbfinale erreicht hat; Details dazu fehlen.",
+            "Viele suchten nach dem Stichwort Neundarter, also einem perfekten Leg mit neun Pfeilen. Ein solches Leg wird in den Berichten zu Lawrie allerdings nicht erwähnt, gesucht wird offenbar wegen des Rekordtempos."
+          ],
+          "einschaetzung": "Rekordwert bei Sport1 und ran übereinstimmend; der Bezug zum Suchbegriff Neundarter ist unsere Deutung.",
+          "quellen": [
+            {
+              "name": "Sport1",
+              "url": "https://www.sport1.de/news/darts-sport/2026/12/wdf-wm-wunderkind-lawrie-spielt-rekord-average"
+            },
+            {
+              "name": "ran",
+              "url": "https://ran.joyn.de/sports/darts/darts-megatalent-mitchell-lawrie-duepiert-die-konkurrenz-mit-rekord-average-227633"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Bitcoin und KI:</b> Die Anthropic-Studie vom Montag betrifft laut Berliner Zeitung ein quantensicheres Verfahren, das Bitcoin gar nicht nutzt. Die NSA-Warnung ist vager und nennt keine Methode. Offenlegung: Diese Zeitung wird mit Claude von Anthropic erstellt.",
+    "<b>Tanker in Hormus:</b> Die fünf brennenden Schiffe meldet nur die iranische Seite. Eine unabhängige Bestätigung fehlt weiter.",
+    "<b>Ukraine:</b> Die Zahl der Toten schwankt je nach Quelle zwischen vier (Kiew und Kaniw) und mindestens zwölf (landesweit). Die britische Schätzung von über 600.000 getöteten russischen Soldaten lässt sich nicht unabhängig prüfen.",
+    "<b>Darts-Halbfinale:</b> Dass Lawrie auch bei den Herren im Halbfinale steht, stützt sich nur auf eine Videoüberschrift von Sport1."
+  ],
+  "woche": [
+    {
+      "wann": "So 6. Dez",
+      "titel": "Nikolaus und Finaltag",
+      "text": "Nebel bis etwa 7 Uhr, dann stark bewölkt, <b>minus 2 bis plus 1 Grad</b>, trocken. <b>14 Uhr:</b> F1-Finale in Abu Dhabi. <b>15 Uhr:</b> Schach-WM Partie 10. <b>15:30 Uhr:</b> Schalke – Dortmund. <b>16 Uhr:</b> Recken – Wetzlar in der ZAG Arena. <b>17:30 Uhr:</b> Elversberg – Stuttgart. <b>23 Uhr:</b> Frist für Eisenkot in Israel."
+    },
+    {
+      "wann": "Mo 7. Dez",
+      "titel": "Grau, nachts Regen",
+      "text": "Viele Wolken, kaum Sonne, <b>1 bis 4 Grad</b>, schwacher Südwestwind. Regenrisiko steigt am Abend und in der Nacht."
+    },
+    {
+      "wann": "Di 8. bis Sa 12. Dez",
+      "titel": "Milder und nass",
+      "text": "Dienstag Regenschauer, bis <b>6 Grad</b>, böiger Westwind. <b>Di 8. Dez:</b> Wahl des Ministerpräsidenten in Sachsen-Anhalt. <b>Mi 9. Dez:</b> Regierungsbefragung mit Kanzler Merz im Bundestag. <b>Sa 12. Dez, 13 Uhr:</b> Holstein Kiel – Hannover 96. <b>So 13. Dez:</b> Fahrplanwechsel bei der Üstra, ohne die neue Linie 16."
+    }
+  ]
+}
