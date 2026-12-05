@@ -1,0 +1,329 @@
+{
+  "stand": "Stand: Montag, 7. Dezember, 3 Uhr",
+  "kurz": [
+    "<b>Israel vor dem Machtwechsel:</b> Kurz vor Ablauf der Frist meldet Gadi Eisenkot eine Regierung. Sie hätte nur <b>47 von 120 Sitzen</b> und braucht im Parlament Duldung von außen. Die Vertrauensabstimmung steht noch aus.",
+    "<b>Recken verlieren erneut:</b> 29:33 gegen Abstiegskandidat Wetzlar, obwohl Hannover zur Pause führte. Wetzlars Torwart trifft <b>dreimal</b>. Es ist das vierte Bundesligaspiel ohne Sieg.",
+    "<b>Verstappen gewinnt das F1-Finale</b> in Abu Dhabi mit einem Überholmanöver in der vorletzten Runde. Pole-Mann Hadjar wird nur Achter, Weltmeister Antonelli Dritter.",
+    "<b>Sachsen-Anhalt:</b> Am Dienstag stellt sich AfD-Kandidat Siegmund zur Wahl als Ministerpräsident. Die CDU hat einen neuen Landeschef und prüft einen <b>eigenen Gegenkandidaten</b>.",
+    "<b>Üstra wird teurer:</b> Ab 1. Januar soll das Einzelticket für eine Zone <b>3,80 Euro</b> kosten, das Deutschlandticket <b>66,80 Euro</b> im Monat. Endgültig beschlossen ist das noch nicht.",
+    "<b>Wetter:</b> Heute grau bei <b>2 bis 4 Grad</b>, ab Abend Regen. Danach wird es milder, nass und windig, am Mittwoch bis <b>8 Grad</b>."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "hinweis": "Die Polizeidirektion Hannover hatte bis zum Recherchezeitpunkt keine neuen Meldungen vom Wochenende veröffentlicht.",
+      "meldungen": [
+        {
+          "titel": "Üstra-Tickets sollen ab Januar teurer werden",
+          "kurz": "Das Einzelticket für eine Zone steigt laut Plan von 3,70 auf <b>3,80 Euro</b>, der Sechserpack für zwei Zonen sogar von 24,50 auf <b>27 Euro</b>. Das Deutschlandticket kostet künftig <b>66,80 Euro</b>.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Hannover", "suche": "Üstra Kundenzentrum Hannover"}],
+          "lang": [
+            "Zum 1. Januar 2027 sollen im Großraum Hannover fast alle Fahrkarten mehr kosten. Bei Einzeltickets sind es meist 10 bis 20 Cent, deutlich stärker trifft es die Mehrfahrtenkarten: Beim Sechserpack für zwei Zonen liegt das Plus bei rund zehn Prozent. Die Tageskarte für eine Zone geht von 7,40 auf 7,60 Euro.",
+            "Der Preis für das Deutschlandticket steigt bundesweit, das hat Hannover nicht selbst entschieden. Die übrigen Tarife stehen nach dem Bericht noch unter dem Vorbehalt der endgültigen Zustimmung."
+          ],
+          "einschaetzung": "Die Zahlen stammen aus einer Preisübersicht mit Stand 1. Dezember; die finale Genehmigung fehlt noch, daher nur plausibel.",
+          "quellen": [{"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101558256/uestra-in-hannover-plant-preiserhoehungen-das-sollen-fahrkarten-2027-kosten.html"}]
+        },
+        {
+          "titel": "Flaschenpost von 1968 im Keller des Kaiserhofs",
+          "kurz": "Bei Bauarbeiten am <b>Central-Hotel Kaiserhof</b> gegenüber dem Hauptbahnhof öffnete ein Polier einen zugemauerten Lichtschacht. Darin: eine <b>Halbliterflasche Lindener Pils</b> mit einer Botschaft von drei Handwerkern.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Central-Hotel Kaiserhof", "suche": "Central-Hotel Kaiserhof Hannover"}],
+          "lang": [
+            "Ein Maurer, ein Hausmeister und ein Schlosser hatten im Juli 1968 einen Zettel in die Bierflasche gesteckt. Sinngemäß schrieben sie, dass sie im Hotelkeller hart gearbeitet und kräftig getrunken hätten, und schlossen mit einem „Prost“.",
+            "Gefunden hat die Flasche ein Polier, der am Gehweg vor dem Hotel Aushubarbeiten leitete. Eine kleine Zeitkapsel aus einer Zeit, als das Viertel am Bahnhof noch ganz anders aussah."
+          ],
+          "einschaetzung": "Ein Fundbericht mit Namen und Ort, ohne Anlass zum Zweifel; bisher nur eine Quelle.",
+          "quellen": [{"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101563324/flaschenpost-aus-1968-taucht-in-hannover-im-hotelkeller-auf-inhalt.html"}]
+        },
+        {
+          "titel": "Carsharing bei Stadtmobil wird teurer",
+          "kurz": "Zum Jahreswechsel erhöht Stadtmobil erstmals seit drei Jahren die Preise. Kurze Fahrten werden <b>3 bis 5 Prozent</b> teurer, die Absenkung der Selbstbeteiligung auf 300 Euro um rund <b>41 Prozent</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Linden-Nord", "suche": "Linden-Nord Hannover"}],
+          "lang": [
+            "Als Gründe nennt der Anbieter höhere Kosten für Autos, Reparaturen, Versicherung und Personal. Wer ein Auto mehrere Wochen bucht, zahlt etwa acht Prozent mehr. Am stärksten steigt das optionale Sicherheitspaket.",
+            "Gleichzeitig wächst das Angebot: 2027 kommen 62 Stellplätze an 29 Stationen hinzu, vor allem in Linden, der List und der Südstadt."
+          ],
+          "einschaetzung": "Konkrete Angaben des Anbieters, von Radio Hannover berichtet.",
+          "quellen": [{"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/carsharing-wird-2027-teurer-kunden-von-stadtmobil-zahlen-bis-zu-41-prozent-mehr"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Atomunfall in Russland:</b> Nach einem tödlichen Brand in der Forschungsanlage Sarow warnt Niedersachsens Umweltminister Meyer vor den Gefahren der atomaren Aufrüstung. Russland spricht von einem nicht-nuklearen Bereich.",
+            "<b>Zu wenig Platz:</b> Laut einer städtischen Befragung denkt rund ein Drittel der Familien wegen zu kleiner Wohnungen über einen Umzug nach.",
+            "<b>Rathaus:</b> SPD und Grüne wollen ihre Ratskoalition noch vor Weihnachten unter Dach und Fach bringen.",
+            "<b>Fahrradstation:</b> Im früheren Zivilschutzbunker am Hauptbahnhof sollen rund <b>1.200 Stellplätze</b> entstehen."
+          ],
+          "bewertung": "gesichert",
+          "quellen": [
+            {"name": "Radio Hannover (Atomanlage)", "url": "https://www.radio-hannover.de/hannover-news/umweltminister-meyer-zu-sarow-sorge-ueber-unfall-an-atomanlage-in-russland"},
+            {"name": "Radio Hannover (Wohnraum)", "url": "https://www.radio-hannover.de/hannover-news/bezahlbarer-wohnraum-bleibt-baustelle-fuer-stadtverwaltung-ein-drittel-befragter-familien-hat-umzugsabsichten-wegen-platzmangels"},
+            {"name": "Radio Hannover (Rat)", "url": "https://www.radio-hannover.de/hannover-news/rat-in-hannover-koalition-zwischen-spd-und-gruenen-soll-vor-weihnachten-stehen"},
+            {"name": "Radio Hannover (Fahrradstation)", "url": "https://www.radio-hannover.de/hannover-news/rund-1-200-stellplaetze-stadt-konkretisiert-plaene-fuer-fahrradstation-im-ehemaligen-zivilschutzbunker-am-bahnhof"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Sachsen-Anhalt: Wer stellt sich gegen Siegmund?",
+          "kurz": "Am <b>Dienstag</b> will sich AfD-Mann Ulrich Siegmund im Landtag zum Ministerpräsidenten wählen lassen. Die CDU, seit Samstag unter dem neuen Landeschef <b>Sepp Müller</b>, erwägt einen eigenen Kandidaten.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Landtag Sachsen-Anhalt", "suche": "Landtag Sachsen-Anhalt Magdeburg"}],
+          "lang": [
+            "Drei Monate nach der Landtagswahl, bei der die AfD 43,8 Prozent holte und die CDU auf 17,2 Prozent abstürzte, hat das Land noch keine neue Regierung. Müller setzte sich beim Parteitag knapp mit 110 zu 97 Stimmen gegen Artjom Pusch durch. Ob die Fraktion wirklich jemanden aufstellt, entscheidet sie selbst.",
+            "Neben Siegmund treten bisher Linken-Fraktionschefin Eva von Angern und die geschäftsführende Sozialministerin Petra Grimm-Benne an, die SPD und Grüne unterstützen. Möglich ist, dass sich Fraktionen noch auf eine gemeinsame Person einigen und andere zurückziehen."
+          ],
+          "einschaetzung": "Termin, Kandidaten und Wahlergebnisse übereinstimmend bei ZDFheute und in der Vortagsberichterstattung; offen bleibt die CDU-Entscheidung.",
+          "quellen": [
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-kandidat-wahl-ministerpraesident-100.html"},
+            {"name": "ZDFheute (FAQ)", "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html"}
+          ]
+        },
+        {
+          "titel": "Grüne setzen auf Wachstum und europäische KI",
+          "kurz": "Der Parteitag in Berlin bestätigte <b>Franziska Brantner (80,3 %)</b> und <b>Felix Banaszak (81,8 %)</b> als Vorsitzende. Die Vermögensteuer soll nach dem Willen der Delegierten schon ab <b>100 Millionen Euro</b> greifen.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Berlin", "suche": "Berlin"}],
+          "lang": [
+            "Der Leitantrag trägt Brantners Handschrift: Die Partei will nicht als Wachstumsbremse dastehen. Wer stärker die Grenzen des Wachstums betonen wollte, setzte sich nicht durch. Dafür senkten die Delegierten die Schwelle für die geplante Vermögensteuer von 500 auf 100 Millionen Euro.",
+            "Bei KI wollen die Grünen mehr EU-Geld für europäische Modelle und den Staat als Großkunden für heimische Anbieter. Laut ZDF-Ticker fordern sie zugleich eine Pause bei den stärksten Modellen. Die Frage nach einer Spitzenkandidatur blieb offen."
+          ],
+          "einschaetzung": "Wahlergebnisse und Beschlüsse laut dpa-Bericht im Handelsblatt; die KI-Pause steht nur im ZDF-Ticker, nicht im dpa-Text.",
+          "quellen": [
+            {"name": "Handelsblatt (dpa)", "url": "https://www.handelsblatt.com/politik/deutschland/bundesparteitag-in-berlin-gruene-wollen-bei-wachstum-und-ki-nicht-auf-der-bremse-stehen/100275456.html"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Rente mit 63: Junge Union nennt Kompromiss einen „Witz“",
+          "kurz": "Union und SPD wollen die abschlagsfreie Rente nach 45 Beitragsjahren stufenweise zurückfahren. JU-Chef <b>Johannes Winkel</b> kritisiert, dass die großen Reformpunkte erst <b>2027</b> kommen sollen.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Nach dem Koalitionsplan wäre der Ausstieg ohne Abschläge nach einer Übergangszeit bis 2047 nur noch ein Jahr vor der Regelaltersgrenze möglich statt zwei. Die Rentenkommission hatte die komplette Abschaffung empfohlen.",
+            "Unionsabgeordnete vermissen eine verpflichtende Kapitalrente und einen stärkeren Nachhaltigkeitsfaktor. Sie wollen, dass Arbeitsminister Schweitzer das noch in den aktuellen Entwurf schreibt."
+          ],
+          "einschaetzung": "dpa-AFX-Meldung, Kritik deckt sich mit Berichten über Widerstand aus der Union.",
+          "quellen": [
+            {"name": "ariva (dpa-AFX)", "url": "https://www.ariva.de/news/junge-union-nennt-rentenkompromiss-einen-witz-12231822"},
+            {"name": "echo24", "url": "https://www.echo24.de/welt/rentenreform-unionspolitiker-stellen-sich-gegen-koalition-zr-94624808.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Steinmeier in Israel:</b> Der Bundespräsident legte mit Präsident Herzog in Yad Vashem einen Kranz nieder.",
+            "<b>Weihnachtsgeschäft:</b> In einer Umfrage unter 275 Händlern sind <b>59 Prozent</b> bisher unzufrieden.",
+            "<b>Glätte:</b> Am Dienstag und Mittwoch droht wieder Glatteis, vor allem in der Mitte und im Süden Deutschlands.",
+            "<b>Frankfurt:</b> Nach einem Streit vor einer Bar wurde ein 35-Jähriger erstochen."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Yad Vashem", "suche": "Yad Vashem Jerusalem"}],
+          "quellen": [{"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Israel: Eisenkot meldet Minderheitsregierung",
+          "kurz": "Kurz vor Fristende teilte Gadi Eisenkot Präsident Herzog mit, er habe eine Koalition gebildet. Sie kommt aber nur auf <b>47 von 120 Sitzen</b>, nötig sind 61.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Knesset", "suche": "Knesset Jerusalem"}],
+          "lang": [
+            "Dabei sind Eisenkots Partei Jaschar, die rechte Israel Beitenu, die linksliberalen Demokraten und Jair Lapids Jesch Atid, dazu sechs Überläufer aus dem Bündnis von Naftali Bennett. Für eine Mehrheit braucht Eisenkot entweder die Duldung der arabischen Abgeordneten oder Stimmen der ultraorthodoxen Partei Vereinigtes Thora-Judentum. Mit ihr wurde bis zuletzt verhandelt, Streitpunkt ist die Wehrpflicht für Ultraorthodoxe.",
+            "Gelingt die Vertrauensabstimmung, wäre die Ära Netanjahu beendet. Ein Termin für das Votum in der Knesset ist noch nicht bekannt."
+          ],
+          "einschaetzung": "Die Meldung selbst ist von dpa und Jüdischer Allgemeiner bestätigt; ob die Regierung im Parlament besteht, ist offen.",
+          "quellen": [
+            {"name": "Handelsblatt (dpa)", "url": "https://www.handelsblatt.com/politik/international/israel-eisenkot-meldet-regierungsbildung-schritt-zur-abloesung-netanjahus/100275484.html"},
+            {"name": "Jüdische Allgemeine", "url": "https://www.juedische-allgemeine.de/israel/machtwechsel-in-israel-eisenkot-meldet-regierungsbildung"}
+          ]
+        },
+        {
+          "titel": "Gaza: Israel tötet Hamas-Militärchef",
+          "kurz": "Bei einem Luftangriff auf ein Wohnhaus in <b>Gaza-Stadt</b> starb <b>Nafez Sabih</b>, Chef des militärischen Arms der Hamas. Die Hamas bestätigte seinen Tod.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Gaza-Stadt", "suche": "Gaza City"}],
+          "lang": [
+            "Nach Angaben der Hamas wurden drei weitere ranghohe Mitglieder getötet. Die palästinensische Agentur Wafa meldet sechs Tote und zehn Verletzte, darunter Frauen und Kinder. Netanjahu und der Verteidigungsminister haben den Angriff nach eigener Aussage angeordnet.",
+            "Seit der von den USA vermittelten Waffenruhe im Oktober 2025 greift Israel fast täglich im Gazastreifen an. Beide Seiten werfen sich gegenseitig Verstöße vor."
+          ],
+          "einschaetzung": "Tod von beiden Seiten bestätigt; Opferzahlen stammen von palästinensischer Seite.",
+          "quellen": [{"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/ausland/gazastreifen-hamas-militaerchef-israel-nahost-100.html"}]
+        },
+        {
+          "titel": "Selenskyj warnt vor landesweitem Blackout",
+          "kurz": "Russland bereite neue Angriffe auf Strom- und Verkehrsnetz vor, so der ukrainische Präsident. Zum <b>G20-Gipfel in Miami</b> am 14. und 15. Dezember ist er nicht eingeladen, Putin schon – der schickt aber Lawrow.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Saporischschja", "suche": "Zaporizhzhia Ukraine"}],
+          "lang": [
+            "Schon in der Nacht zum Sonntag wurden laut Selenskyj Kraftwerke und Umspannwerke in den Regionen Kiew, Dnipropetrowsk, Charkiw und Sumy getroffen. In Saporischschja wurden bei Bombenangriffen auf Wohnhäuser 29 Menschen verletzt, in Kramatorsk starben zwei Menschen durch Drohnen.",
+            "Dass er nicht zum Gipfel nach Miami eingeladen ist, sagte Selenskyj einem US-Sender. Er wäre bereit gewesen, Putin dort zu treffen. Der Kremlchef hat die Einladung von Donald Trump jedoch abgelehnt."
+          ],
+          "einschaetzung": "Die Warnung ist belegt, ob und wann die Angriffe kommen, nicht. Die Opferzahlen stammen von ukrainischen Behörden.",
+          "quellen": [
+            {"name": "Ukrinform", "url": "https://www.ukrinform.de/rubric-ato/4192334-selenskyj-russland-bereitet-neue-angriffe-vor-um-ukrainische-logistik-und-energieversorgung-zu-zerstoren-und-blackout-zu-verursachen.html"},
+            {"name": "swissinfo (G20)", "url": "https://www.swissinfo.ch/ger/selenskyj-nicht-zu-g20-gipfel-in-den-usa-eingeladen/92495701"},
+            {"name": "March-Anzeiger", "url": "https://www.marchanzeiger.ch/2026/12/06/selenskyj-russland-nimmt-im-winter-wieder-stromversorgung-ins-visier/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Gambia:</b> Präsident Adama Barrow gewinnt mit rund <b>39 Prozent</b> eine dritte Amtszeit, Herausforderer Ousainou Darboe kommt auf etwa 34 Prozent.",
+            "<b>USA:</b> Der demokratische Senator Chuck Schumer will 2028 nicht erneut antreten.",
+            "<b>Ärmelkanal:</b> Großbritannien zählt <b>823</b> Ankünfte in kleinen Booten an einem Tag, so viele wie noch nie in diesem Jahr. Zwei Menschen starben.",
+            "<b>Österreich:</b> Ein deutscher Skitourengeher kam bei Gargellen in einer Lawine ums Leben."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Banjul", "suche": "Banjul Gambia"}],
+          "quellen": [
+            {"name": "Al Jazeera (Gambia)", "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "meldungen": [
+        {
+          "titel": "Recken verspielen Führung gegen Wetzlar",
+          "kurz": "Vor <b>9.608 Fans</b> unterliegt Hannover-Burgdorf dem Tabellenvorletzten mit <b>29:33</b>, nach 16:14 zur Pause. Wetzlars Keeper <b>Bart Ravensbergen</b> pariert stark und wirft selbst drei Tore.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "ZAG Arena", "suche": "ZAG Arena Hannover"}],
+          "lang": [
+            "Der Start war vielversprechend, die Recken lagen schnell 5:1 vorn. Nach dem Wechsel kippte das Spiel: Aus einem Vier-Tore-Vorsprung wurde ein Rückstand, ab der 44. Minute führte Wetzlar. Den Schlusspunkt setzte Ravensbergen mit einem Wurf ins leere Tor. Beste Werfer waren Pedersen für Hannover und Soler für Wetzlar mit je neun Toren.",
+            "Für die Mannschaft von Juan Carlos Pastor ist es das vierte Ligaspiel in Folge ohne Sieg. Weiter geht es am Samstag um 19 Uhr in Eisenach, am 20. Dezember kommt Magdeburg."
+          ],
+          "einschaetzung": "Ergebnis und Spielverlauf bei Sportschau/NDR und handball-world identisch.",
+          "quellen": [
+            {"name": "Sportschau (NDR)", "url": "https://www.sportschau.de/regional/ndr/Handball-TSV-Hannover-Burgdorf-HSG-Wetzlar,recken-hannover-272.html"},
+            {"name": "handball-world", "url": "https://www.handball-world.news/spiel/tsv-hannover-burgdorf-gegen-hsg-wetzlar-5213876/bericht"}
+          ]
+        },
+        {
+          "titel": "F1-Finale: Verstappen siegt, Hadjar fällt zurück",
+          "kurz": "Max Verstappen holt in Abu Dhabi seinen <b>76. Grand-Prix-Sieg</b>, vor Piastri und Weltmeister Antonelli. Pole-Setter Isack Hadjar landet nur auf <b>Platz acht</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Yas Marina Circuit", "suche": "Yas Marina Circuit Abu Dhabi"}],
+          "lang": [
+            "Die Entscheidung fiel in der vorletzten Runde: Verstappen ging an Oscar Piastri vorbei, die Autos berührten sich dabei. Am Ende lagen nur 1,7 Sekunden zwischen den beiden. Hadjar verlor schon am Start Platz eins an Antonelli, ein Boxenstopp in Runde 15 half ihm nicht.",
+            "Mercedes holt mit Antonelli, dem jüngsten Weltmeister der Geschichte, auch die Teamwertung. Nico Hülkenberg blieb im Audi im letzten Saisonrennen ohne Punkte."
+          ],
+          "einschaetzung": "Reihenfolge bei The Race und Sportschau gleich; zur Überholszene ist der Sportschau-Text in sich widersprüchlich.",
+          "quellen": [
+            {"name": "The Race", "url": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-grand-prix-race-result/"},
+            {"name": "Sportschau", "url": "https://www.sportschau.de/motorsport/formel1/max-verstappen-gewinnt-formel-1-saisonfinale,rennen-abu-dhabi-108.html"}
+          ]
+        },
+        {
+          "titel": "Derby an den BVB, Dortmund wieder vorn",
+          "kurz": "Borussia Dortmund gewinnt auf Schalke <b>1:0</b>. <b>Serhou Guirassy</b> trifft in der 19. Minute, der BVB übernimmt wieder die Tabellenführung.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Veltins-Arena", "suche": "Veltins-Arena Gelsenkirchen"}],
+          "lang": [
+            "Das Tor entstand aus einer Seitenverlagerung von Nico Schlotterbeck: Maximilian Beier legte quer, Guirassy musste nur noch ins leere Tor schieben. Danach verteidigte Dortmund den knappen Vorsprung.",
+            "Mit dem Sieg im Revierderby schiebt sich der BVB nach dem 12. Spieltag wieder an die Spitze der Bundesliga."
+          ],
+          "einschaetzung": "Ergebnis laut DFB-Datencenter, BVB und Flashscore.",
+          "quellen": [
+            {"name": "DFB-Datencenter", "url": "https://datencenter.dfb.de/datencenter/bundesliga/2026-2027/12-spieltag/fc-schalke-04-borussia-dortmund-2419468"},
+            {"name": "Flashscore", "url": "https://www.flashscore.com/news/schalke-dortmund-match-report-december-06-2026/0x0iETd4/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Hannover 96</b> ist nach dem 3:3 gegen Hertha <b>Neunter</b> mit 19 Punkten. Am Samstag um 13 Uhr geht es nach Kiel.",
+            "<b>Scorpions:</b> 8:3 gegen Herford, der elfte Heimsieg im elften Heimspiel. Am Sonntag folgte ein <b>3:2</b> in Leipzig.",
+            "<b>Indians:</b> Am Wochenende 3:6 in Duisburg und ein <b>6:5 nach Verlängerung</b> gegen Erfurt, Alec Zawatsky trifft viermal.",
+            "<b>Elversberg</b> gewinnt deutlich gegen Stuttgart und beendet damit eine Niederlagenserie."
+          ],
+          "bewertung": "plausibel",
+          "orte": [{"name": "Eisstadion am Pferdeturm", "suche": "Eisstadion am Pferdeturm Hannover"}],
+          "quellen": [
+            {"name": "hessenschau (Tabelle)", "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~_matchday-15.html"},
+            {"name": "Eishockey News (Scorpions)", "url": "https://eishockeynews.de/artikel/oberliga-nord-scorpions-und-trappers-geben-sich-keine-bloesse-shutout-fuer-halle-1277426"},
+            {"name": "Eishockey News (Indians)", "url": "https://www.eishockeynews.de/artikel/oberliga-nord-herne-siegt-im-kellerduell-punkteteilung-in-herford-und-bei-den-indians-1277423"},
+            {"name": "Flashscore (Derby/Elversberg)", "url": "https://www.flashscore.com/news/schalke-dortmund-match-report-december-06-2026/0x0iETd4/"},
+            {"name": "Flashscore (Leipzig – Scorpions)", "url": "https://www.flashscore.de/spiel/eishockey/hannover-scorpions-rmicKBLC/icefighters-leipzig-K6PiiuB0/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit (r/hannover, r/de) ist für uns gesperrt; Umwege nutzen wir nicht. Die deutschen Google-Trends waren in der Nacht stark von US-Sport geprägt.",
+      "trends": [
+        {"begriff": "gta vi wetter", "volumen": "2000+", "anlass": "Schnee-Clips aus Leonida"},
+        {"begriff": "fortnite item shop", "volumen": "100+", "anlass": "Drake-Konzert und neue Saison"},
+        {"begriff": "thunder – lakers", "volumen": "200+", "anlass": "NBA: Dončić in Oklahoma City"},
+        {"begriff": "tom holland", "volumen": "200+", "anlass": "Zendaya spricht über die Ehe"},
+        {"begriff": "alperen şengün", "volumen": "100+", "anlass": "Rockets schlagen Suns 121:110"},
+        {"begriff": "cavaliers – magic", "volumen": "200+", "anlass": "NBA am Sonntagabend"},
+        {"begriff": "aktienrückkauf", "volumen": "200+", "anlass": "ohne erkennbaren Anlass"}
+      ],
+      "meldungen": [
+        {
+          "titel": "Drake bricht Fortnite-Rekord mit 19 Millionen Zuschauern",
+          "kurz": "Zum Konzert-Event <b>„Out of Time“</b> am Samstag kamen laut Berichten über <b>19 Millionen</b> Spielerinnen und Spieler. Der alte Rekord von Snoop Dogg und Eminem lag bei 14 Millionen.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Das virtuelle Konzert war zugleich der Auftakt für das Update „Fortnite Infinite“ mit neuer Karte, neuen Waffen und einem zeitlich begrenzten Ego-Perspektiven-Modus. Dazu gibt es Outfits im Drake-Stil im Item-Shop, was die Suchanfragen erklärt."
+          ],
+          "einschaetzung": "Die Zahl berichten t3n, Hollywood Reporter und Billboard übereinstimmend, sie stammt aber vom Veranstalter.",
+          "quellen": [
+            {"name": "t3n", "url": "https://t3n.de/news/konzert-drake-fortnite-1777205/"},
+            {"name": "Hollywood Reporter", "url": "https://www.hollywoodreporter.com/music/music-news/drake-fortnite-concert-global-record-digital-concert-1236770171/"}
+          ]
+        },
+        {
+          "titel": "Schnee in GTA 6? Modder lösen Winterwetter aus",
+          "kurz": "Clips zeigen das sonnige <b>Leonida</b> unter einer Schneedecke, mit Reifenspuren und verschneiten Bäumen. Das Wetter ist im Spiel offenbar angelegt, aber noch <b>nicht freigeschaltet</b>.",
+          "bewertung": "vorsicht",
+          "lang": [
+            "GTA 6 ist seit dem 19. November auf dem Markt. Modder haben nun mit Werkzeugen im Spiel Schneefall ausgelöst. Fans spekulieren über ein Winter-Event im Online-Modus, ein Radiospot im Spiel soll Andeutungen machen.",
+            "Rockstar selbst hat sich nicht geäußert. Ob und wann der Schnee offiziell kommt, ist reine Spekulation."
+          ],
+          "einschaetzung": "Die Clips sind echt dokumentiert, alle Aussagen zu einem Winter-Update sind Fan-Spekulation ohne Bestätigung.",
+          "quellen": [
+            {"name": "VGTimes", "url": "https://vgtimes.com/gaming-news/176906-gta-6-clips-show-modders-triggering-snow-in-the-florida-set-game.html"},
+            {"name": "play3", "url": "https://www.play3.de/2026/12/02/gta-6-verknuepfung-mit-der-realen-welt-radiospots-liefern-hinweis-auf-saisonale-ueberraschungen/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>NBA:</b> Alperen Şengün verpasst knapp ein Triple-Double, Houston gewinnt <b>121:110</b> gegen Phoenix.",
+            "<b>Zendaya</b> sagt, sie sei auf ihren Mann Tom Holland noch nie so stolz gewesen wie über seinen Verzicht auf Alkohol.",
+            "<b>KI-Debatte:</b> Die Grünen wollen bei der KI-Regulierung vorangehen und europäische Modelle stärker fördern (siehe Deutschland)."
+          ],
+          "bewertung": "gesichert",
+          "quellen": [
+            {"name": "ESPN", "url": "https://www.espn.com/nba/game/_/gameId/401937096"},
+            {"name": "PA Media", "url": "https://pressassociation.com/wire/tom-holland-quitting-alcohol-is-most-proud-i-have-been-of-3ed4cd47-dccf-4718-ba4b-25767d8861cb"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Formel 1:</b> Der Sportschau-Bericht schreibt Verstappen einen Sieg per Überholmanöver zu, nennt ihn im selben Absatz aber Zweiten. Die offizielle Reihenfolge bei The Race bestätigt den Sieg.",
+    "<b>Israel:</b> Eisenkot hat eine Regierung „gemeldet“, gewählt ist sie nicht. Ohne Duldung durch arabische oder ultraorthodoxe Abgeordnete fehlt ihr die Mehrheit.",
+    "<b>Eishockey:</b> Die Spieldaten der Indians und Scorpions vom Wochenende stammen aus Berichten ohne klares Datum und aus Ergebnisdiensten. Die Zuordnung zu Freitag und Sonntag ist wahrscheinlich, aber nicht amtlich bestätigt.",
+    "<b>Grüne und KI-Pause:</b> Die Forderung nach einer Pause für die stärksten KI-Modelle steht im ZDF-Ticker, nicht aber im ausführlichen dpa-Bericht. Offenlegung: Diese Zeitung wird mit Claude von Anthropic erstellt."
+  ],
+  "woche": [
+    {"wann": "Mo 7. Dez", "titel": "Grau, abends Regen", "text": "Stark bewölkt bei <b>2 bis 4 Grad</b>, schwacher Südwestwind. Tagsüber meist trocken, ab dem Abend und in der Nacht Regen."},
+    {"wann": "Di 8. Dez", "titel": "Wahltag in Magdeburg", "text": "Zeitweise leichter Regen, <b>4 bis 6 Grad</b>, böiger Westwind bis <b>40 km/h</b>. Im Landtag Sachsen-Anhalt wird der <b>Ministerpräsident</b> gewählt. In der Mitte und im Süden Deutschlands Glättegefahr."},
+    {"wann": "Mi 9. bis So 13. Dez", "titel": "Mild, nass, windig", "text": "Mittwoch Regen bei bis zu <b>8 Grad</b>, Donnerstag und Freitag weiter nass, am Freitag kräftiger Wind. <b>Sa 12. Dez, 13 Uhr:</b> Holstein Kiel – Hannover 96. <b>Sa 12. Dez, 19 Uhr:</b> Eisenach – Recken. <b>So 13. Dez:</b> Fahrplanwechsel bei der Üstra. Am 14./15. Dezember folgt der G20-Gipfel in Miami."}
+  ]
+}
