@@ -1,0 +1,334 @@
+{
+  "stand": "Stand: Dienstag, 8. Dezember, 3 Uhr",
+  "kurz": [
+    "<b>Showdown in Magdeburg:</b> Heute wählt der Landtag Sachsen-Anhalts den Ministerpräsidenten. Gegen AfD-Mann Siegmund tritt nun <b>CDU-Innenministerin Tamara Zieschang</b> an, SPD und Grüne stellen sich hinter sie. Der AfD fehlen <b>drei Stimmen</b> zur absoluten Mehrheit.",
+    "<b>Iran-Krieg:</b> Die F-16, die am Freitag bei Hormus abstürzte, wurde laut US-Militär von einem <b>eigenen Flugzeug</b> getroffen. Das Pentagon will das Wort „Friendly Fire“ künftig nicht mehr benutzen.",
+    "<b>Audi-Schock:</b> Der Betriebsrat spricht von <b>12.500 weiteren Stellen</b>, die wegfallen sollen, und von Lohnkürzungen bis zu 20 Prozent. Audi bestätigt die Zahl nicht.",
+    "<b>Sportabend:</b> Die DHB-Frauen spielen um <b>18 Uhr</b> als EM-Gruppensieger gegen die Slowakei, ab <b>21 Uhr</b> sind Bayern und Leipzig in der Champions League gefordert.",
+    "<b>KI knackt an der Kryptografie:</b> OpenAI und Anthropic melden Schwächen in gängigen Verschlüsselungsstandards. Laut NSA keine akute Gefahr, aber der Umstieg auf <b>Post-Quanten-Verfahren</b> soll schneller kommen.",
+    "<b>Wetter:</b> Heute Regen bei <b>6 bis 9 Grad</b>, auch Mittwoch und Donnerstag nass und mild. Zum Wochenende wird es frostig, Samstag nur noch um <b>1 Grad</b>."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "hinweis": "Die Polizeidirektion Hannover hatte bis zum Recherchezeitpunkt seit dem 3. Dezember keine neuen Meldungen veröffentlicht. hannover.de und NDR waren für uns nicht erreichbar.",
+      "meldungen": [
+        {
+          "titel": "Ammoniak-Alarm: Hotel in der Südstadt nachts geräumt",
+          "kurz": "Ein stechender Geruch weckte ein Ehepaar, die Feuerwehr maß <b>erhöhte Ammoniakwerte</b>. Die komplette dritte Etage wurde geräumt, <b>16 Gäste</b> warteten in der Lobby.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Willy-Brandt-Allee", "suche": "Willy-Brandt-Allee Hannover"}],
+          "lang": [
+            "Der Notruf kam in der Nacht zu Montag gegen 1.30 Uhr aus einem Hotel an der Willy-Brandt-Allee. Einsatzkräfte unter Atemschutz fanden die Ursache im betroffenen Zimmer: Ein defekter Kühlschrank hatte sein Kühlmittel verloren.",
+            "25 Kräfte von Feuerwehr und Rettungsdienst mit elf Fahrzeugen waren bis etwa 4 Uhr im Einsatz. Verletzt wurde niemand, nach dem Lüften durften alle Gäste zurück in ihre Zimmer."
+          ],
+          "einschaetzung": "Detaillierter Einsatzbericht mit Uhrzeiten und Zahlen, typischerweise auf Basis der Feuerwehrangaben.",
+          "quellen": [{"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101564438/alarm-in-hannover-defekter-kuehlschrank-loest-grosseinsatz-in-hotel-aus.html"}]
+        },
+        {
+          "titel": "Weihnachten: aha holt die Müllabfuhr einen Tag vor",
+          "kurz": "Ab dem 19. Dezember rücken die Touren in der Region jeweils <b>einen Tag nach vorn</b>: Wer sonst montags dran ist, wird schon am Samstag, 19. Dezember, geleert. Die Neujahrsabfuhr folgt am <b>2. Januar</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Region Hannover", "suche": "aha Zentrale Hannover Karl-Wiechert-Allee"}],
+          "lang": [
+            "Die Verschiebung zieht sich durch die ganze Festwoche: Dienstag wird zu Montag, Mittwoch zu Dienstag, Heiligabend-Donnerstag zu Mittwoch und der erste Feiertag zu Heiligabend. Die Tonnen sollten also am Vortag bereitstehen.",
+            "Wertstoffhöfe, Deponien und die Service-Hotline bleiben am 24., 25., 26. und 31. Dezember sowie an Neujahr geschlossen."
+          ],
+          "einschaetzung": "Servicemeldung mit konkretem Terminplan, der direkt auf die Angaben der Abfallwirtschaft zurückgeht.",
+          "quellen": [{"name": "Citynews Hannover", "url": "https://hannover.citynews-online.de/aktuelles/geaenderte-muellabfuhr-in-der-region-aha-verschiebt-touren-rund-um-weihnachten/"}]
+        },
+        {
+          "titel": "Gasspeicher Empelde randvoll, Deutschland nur halb",
+          "kurz": "Der Speicher in <b>Empelde</b> bei Ronnenberg ist zu <b>97 Prozent</b> gefüllt. Bundesweit liegt der Stand bei rund der Hälfte, Rehden im Kreis Diepholz sogar nur bei <b>21 Prozent</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Gasspeicher Empelde", "suche": "Gasspeicher Empelde Ronnenberg"}],
+          "lang": [
+            "Ein Jahr zuvor waren die deutschen Speicher Anfang Dezember noch zu rund zwei Dritteln voll. Als Grund nennt der Bericht den Iran-Krieg: Die hohen Gaspreise machen das Einlagern teuer.",
+            "Die Bundesnetzagentur hält die Versorgung trotzdem für stabil, rechnet aber mit niedrigen Ständen zum Winterende. Auch das DIW sieht keine akute Krise, mahnt aber Vorsorge an."
+          ],
+          "einschaetzung": "Füllstände nach den offiziellen Speicherdaten vom 1. Dezember; die Einordnung stützt sich auf Bundesnetzagentur und DIW.",
+          "quellen": [{"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101561254/gasspeicher-bei-hannover-so-voll-sind-die-gasreserven-zum-winterstart.html"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Winterausblick:</b> Meteorologe Dominik Jung hält einen eher milden Dezember für wahrscheinlich. Gefährlich werde es, wenn feuchte Atlantikluft auf Kaltluft aus Osten trifft: Dann drohen <b>Schnee oder Glatteis</b>.",
+            "<b>Lüneburg:</b> Die Bundeswehr hat dort die Heeresflugabwehr neu aufgestellt, Verteidigungsminister Pistorius war dabei. Die Truppe soll vor Drohnen und Flugkörpern schützen.",
+            "<b>Rathaus:</b> Am Mittwoch um <b>15 Uhr</b> tagt der Ausschuss für Haushalt, Finanzen, Feuerwehr und öffentliche Ordnung öffentlich."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Neues Rathaus", "suche": "Neues Rathaus Hannover"}],
+          "quellen": [
+            {"name": "t-online Hannover (Wetter)", "url": "https://hannover.t-online.de/region/hannover/id_101564694/wetter-in-hannover-experte-sieht-risiko-fuer-schneechaos-im-winter.html"},
+            {"name": "ZDFheute Newsticker (Lüneburg)", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Presseservice Stadt Hannover", "url": "https://presse.hannover-stadt.de/pmDetail.cfm?pmid=30591"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Sachsen-Anhalt: Zieschang gegen Siegmund",
+          "kurz": "Vor der heutigen Ministerpräsidentenwahl zieht SPD-Kandidatin Grimm-Benne zurück. SPD und Grüne unterstützen nun <b>CDU-Innenministerin Tamara Zieschang</b>, die Linke schließt Stimmen für sie nicht aus.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Landtag Sachsen-Anhalt", "suche": "Landtag Sachsen-Anhalt Magdeburg"}],
+          "lang": [
+            "Im Landtag sitzen 83 Abgeordnete: AfD 39, CDU 15, SPD, Grüne und Linke je 8, BSW 5. In den ersten beiden Wahlgängen braucht man 42 Stimmen, im dritten reicht die einfache Mehrheit. Weil das BSW sich enthalten will, könnte es dort eng werden. Das Landesverfassungsgericht hat per Eilentscheid verfügt, dass im dritten Wahlgang auch ein <b>Nein</b> auf dem Stimmzettel stehen muss.",
+            "Ob die Linke mit Eva von Angern selbst antritt oder zugunsten Zieschangs verzichtet, war am Abend nicht endgültig klar. Das Bündnis „widersetzen“ hat Proteste vor dem Landtag angekündigt, falls Siegmund gewählt wird."
+          ],
+          "einschaetzung": "Kandidaten, Sitzverteilung und Gerichtsentscheid übereinstimmend bei dpa (taz), t-online und ZDFheute; offen ist nur die Linken-Kandidatur.",
+          "quellen": [
+            {"name": "t-online", "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101565184/sachsen-anhalt-spd-und-gruene-stuetzen-cdu-kandidatin-gegen-siegmund.html"},
+            {"name": "taz (dpa)", "url": "https://taz.de/Auch-CDU-Kandidatin-tritt-gegen-Siegmund-an/!6236643/"},
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-petra-grimm-benne-ministerpraesidentin-kandidatur-rueckzug-100.html"}
+          ]
+        },
+        {
+          "titel": "Audi: Betriebsrat meldet 12.500 weitere Stellen",
+          "kurz": "Zusätzlich zu den bereits vereinbarten 7.500 Jobs sollen laut Gesamtbetriebsrat <b>12.500 Stellen</b> wegfallen. Ein Forderungskatalog sieht Grundgehälter bis zu <b>20 Prozent</b> niedriger vor.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Audi Ingolstadt", "suche": "Audi Werk Ingolstadt"}],
+          "lang": [
+            "Bekannt wurde das auf einer Betriebsversammlung in Ingolstadt. Neben Lohnkürzungen stehen ein Stopp der Tariferhöhungen, kürzere Arbeitszeiten und der Wegfall von Ergebnisbeteiligung und Betriebsrente auf der Liste. Betriebsratschef Jörg Schlagbauer reagierte scharf.",
+            "Gleichzeitig hat der Aufsichtsrat ein eigenes Audi-Werk in den USA genehmigt, Volkswagen muss noch zustimmen. Neckarsulm soll ein E-Auto bekommen, aber nur bei deutlich sinkenden Kosten."
+          ],
+          "einschaetzung": "Die Zahl stammt vom Betriebsrat, Audi hat sie weder bestätigt noch dementiert.",
+          "quellen": [{"name": "ZDFheute", "url": "https://www.zdfheute.de/wirtschaft/unternehmen/audi-stellenabbau-gehalt-reduzierung-100.html"}]
+        },
+        {
+          "titel": "Niedriglohnsektor schrumpft deutlich",
+          "kurz": "Im April lagen nur noch rund <b>13 Prozent</b> aller Jobs im Niedriglohnbereich, ein Jahr zuvor waren es <b>16 Prozent</b>. Das Statistische Bundesamt sieht den Grund im höheren Mindestlohn.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Als Niedriglohn gilt, was unter zwei Dritteln des mittleren Stundenlohns liegt. Der Rückgang um drei Prozentpunkte binnen eines Jahres ist für diese Statistik ungewöhnlich stark."
+          ],
+          "einschaetzung": "Amtliche Zahl des Statistischen Bundesamts, gemeldet im ZDF-Ticker.",
+          "quellen": [{"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Industrie:</b> Die Aufträge sanken im Oktober um <b>3,1 Prozent</b>, ohne Großaufträge sogar um 5,9 Prozent.",
+            "<b>Tanken:</b> 2026 ist laut dpa-Berechnung mit ADAC-Daten bisher das <b>teuerste Tankjahr</b> überhaupt.",
+            "<b>Verkehrstote:</b> Das Statistische Bundesamt schätzt rund <b>2.670</b> für 2026, nach 2.832 im Vorjahr.",
+            "<b>BGH:</b> Das Mordurteil gegen einen früheren Stasi-Offizier wegen eines Schusses am Grenzübergang 1974 ist rechtskräftig, es bleibt bei zehn Jahren Haft.",
+            "<b>Glatteis:</b> Der Wetterdienst warnt in weiten Teilen Deutschlands, am Montag gab es schon erste Unfälle."
+          ],
+          "bewertung": "gesichert",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "ZDFheute (Glätte)", "url": "https://www.zdfheute.de/panorama/wetter-glaette-warnung-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Hormus: US-Jet traf eigene F-16",
+          "kurz": "Der Absturz vom Freitag geht laut US-Zentralkommando auf eine <b>„fehlerhafte Zielerfassung“</b> durch ein anderes US-Flugzeug zurück. Der Pilot wurde aus dem Meer gerettet und ist wohlauf.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Straße von Hormus", "suche": "Strait of Hormuz"}],
+          "lang": [
+            "Zuvor hatten die Revolutionsgarden Handelsschiffe und US-Truppen mit Drohnen und Raketen angegriffen. Iranische Medien sprachen anfangs von eigener Luftabwehr, später auch von einem versehentlichen Abschuss. Pentagon-Sprecher Sean Parnell kündigte an, den Begriff „Friendly Fire“ abzuschaffen, abgestimmt mit Präsident Trump.",
+            "Der Krieg der USA und Israels gegen den Iran läuft seit über neun Monaten, die USA blockieren weiterhin iranische Häfen. Schon im März waren drei US-Jets versehentlich von kuwaitischer Flugabwehr getroffen worden."
+          ],
+          "einschaetzung": "Ursache vom US-Militär selbst genannt und in mehreren Berichten identisch; die Untersuchung läuft noch.",
+          "quellen": [
+            {"name": "Berliner Zeitung", "url": "https://www.berliner-zeitung.de/article/usa-f16-kampfjet-abschuss-friendly-fire-strasse-von-hormus-10674881"},
+            {"name": "webnachrichten", "url": "https://www.webnachrichten.de/politik/eigene-16-wohl-abgeschossen-pentagon-streicht-friendly-fire-zr-94625910.html"}
+          ]
+        },
+        {
+          "titel": "Israel: Vertrauensvotum für Eisenkot bis Sonntag",
+          "kurz": "Spätestens am <b>Sonntag</b> muss die Knesset über Eisenkots Regierung abstimmen. Seine Partei erklärte, er würde einen <b>gemeinsamen Angriff mit den USA</b> auf den Iran unterstützen.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Knesset", "suche": "Knesset Jerusalem"}],
+          "lang": [
+            "Bis zur Abstimmung bleibt Netanjahu geschäftsführend im Amt. Eisenkots Lager fehlen weiterhin Stimmen zur Mehrheit von 61. Die arabische Partei Ra'am soll nicht in die Regierung, die sieben Sitze der ultraorthodoxen UTJ gelten als Zünglein an der Waage.",
+            "Ein Analyst hält eine Abstimmung schon am Mittwoch für möglich. Gelingt sie, würde Eisenkot sofort vereidigt."
+          ],
+          "einschaetzung": "Fristen und Lage bei Al Jazeera, Iran-Aussage im ZDF-Ticker; die Mehrheit im Parlament bleibt offen.",
+          "quellen": [
+            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Nigeria: 98 Tote nach Angriffen auf Dörfer",
+          "kurz": "Bei Überfällen im Bezirk <b>Barkin Ladi</b> im Bundesstaat Plateau sind laut einem lokalen Jugendverband mindestens <b>98 Menschen</b> getötet worden, elf werden vermisst.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Barkin Ladi", "suche": "Barkin Ladi Plateau Nigeria"}],
+          "lang": [
+            "Die Angriffe zogen sich von Donnerstag bis Freitag hin, betroffen war vor allem die Volksgruppe der Berom. Über tausend Häuser, Kirchen und Vorratsspeicher sollen zerstört sein. Wer dahintersteckt, ist unklar.",
+            "Der Gouverneur verhängte ein Motorradverbot ab 17 Uhr und untersagte den Benzinverkauf in Kanistern. Plateau erlebt seit Jahren Gewalt im Streit um Land zwischen Bauern und Hirten."
+          ],
+          "einschaetzung": "Die Behörden nannten zunächst mindestens 80 Tote; die höhere Zahl stammt von einem Interessenverband der Berom.",
+          "quellen": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>MH370:</b> Die Firma Ocean Infinity sucht wieder im südlichen Indischen Ozean nach der 2014 verschwundenen Boeing. Bezahlt wird nur bei Fund: <b>70 Millionen Dollar</b>.",
+            "<b>Rotterdam:</b> Ein Brand an einer Wasserstoff-Pipeline sorgte für eine weiträumige Sperrung im Hafen, verletzt wurde niemand.",
+            "<b>EU-Kritik:</b> Außenbeauftragte Kallas rügt Trump für seinen Empfang Putins in Shenzhen.",
+            "<b>Indien:</b> Im Bundesstaat Telangana gilt nach neuen <b>Nipah-Infektionen</b> eine Warnung."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Hafen Rotterdam", "suche": "Port of Rotterdam"}],
+          "quellen": [
+            {"name": "Al Jazeera (MH370)", "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Al Jazeera (Nipah)", "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "meldungen": [
+        {
+          "titel": "DHB-Frauen als Gruppensieger gegen die Slowakei",
+          "kurz": "Nach dem <b>33:13</b> gegen Serbien steht Deutschland vorzeitig in der EM-Hauptrunde. Heute um <b>18 Uhr</b> folgt in Bratislava das letzte Gruppenspiel gegen Gastgeber Slowakei.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Bratislava", "suche": "Bratislava"}],
+          "lang": [
+            "Gegen Serbien führte das Team schon zur Pause 19:9. Beste Werferin war Rechtsaußen <b>Farrelle Njinkeu</b> mit neun Toren, sie wurde auch Spielerin des Spiels. Zum Auftakt hatte die Mannschaft bereits Schweden geschlagen.",
+            "Ab Freitag geht es in der Hauptrunde im polnischen Kattowitz weiter. Das Spiel heute ist für die Platzierung ohne Bedeutung, aber eine Gelegenheit, Kräfte zu verteilen."
+          ],
+          "einschaetzung": "Ergebnis und Spielplan bei Sport1 und handball.nationalmannschaft.net identisch.",
+          "quellen": [
+            {"name": "Sport1", "url": "https://www.sport1.de/news/handball/frauen-em/2026/12/handball-em-der-frauen-deutschland-serbien-live-im-free-tv-livestream-ticker"},
+            {"name": "handball.nationalmannschaft.net", "url": "https://handball.nationalmannschaft.net/frauen-em-2026-deutschland-serbien-liveticker/"}
+          ]
+        },
+        {
+          "titel": "Champions League: Bayern und Leipzig legen vor",
+          "kurz": "Heute um <b>21 Uhr</b> empfängt der FC Bayern Slavia Prag, Leipzig spielt bei <b>Manchester United</b>. Am Mittwoch folgen Dortmund gegen Inter und Stuttgart gegen Lille.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Allianz Arena", "suche": "Allianz Arena München"}, {"name": "Old Trafford", "suche": "Old Trafford Manchester"}],
+          "lang": [
+            "Die Bayern sind in den letzten 40 Heimspielen der Ligaphase ungeschlagen, ein Rekord im Wettbewerb. Leipzig hat gute Erinnerungen an United: 2020/21 gewann RB im direkten Duell 3:2 und warf die Engländer raus.",
+            "Das Bayern-Spiel läuft bei Prime Video, alle anderen Partien bei DAZN. Zum Topspiel des Abends gehört Barcelona gegen Manchester City."
+          ],
+          "einschaetzung": "Ansetzungen und Fakten von der UEFA, TV-Zuordnung aus einer Programmübersicht.",
+          "quellen": [
+            {"name": "UEFA", "url": "https://de.uefa.com/uefachampionsleague/news/02ac-223a0f491bf2-471ae512e3ab-1000--6-spieltag-der-champions-league-zahlen-und-fakten-zu-all/"},
+            {"name": "wetttippsheute (TV)", "url": "https://www.wetttippsheute.net/champions-league-6-spieltag-live-im-tv-stream-alle-spiele-am-08-und-09-12-2026/"}
+          ]
+        },
+        {
+          "titel": "Weinkauf: Ein Torwart rettet 96 den Punkt",
+          "kurz": "Beim 3:3 gegen Hertha traf Keeper <b>Leo Weinkauf</b> in der <b>90.+5 Minute</b> zum Ausgleich. Es war die letzte Aktion des Spiels und sein erstes Tor für die Roten.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Heinz-von-Heiden-Arena", "suche": "Heinz von Heiden Arena Hannover"}],
+          "lang": [
+            "Hertha führte zur Pause 2:0 und zwischenzeitlich 3:1. Beim späten Freistoß ging Weinkauf mit nach vorn, Herthas Torwart Gersbeck wehrte zur Seite ab, und der 96-Keeper staubte ab.",
+            "96 ist damit Neunter. Am Samstag um 13 Uhr geht es nach Kiel."
+          ],
+          "einschaetzung": "Spielszene und Ergebnis laut t-online-Spielbericht, Tabellenplatz aus der Vortagsausgabe mit hessenschau-Tabelle.",
+          "quellen": [
+            {"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101563824/hannover-96-gegen-hertha-bsc-torwart-weinkauf-trifft-und-wird-zum-helden-.html"},
+            {"name": "hessenschau (Tabelle)", "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~_matchday-15.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Recken:</b> Nach vier sieglosen Spielen geht es am Samstag um <b>19 Uhr</b> in Eisenach weiter.",
+            "<b>Darts:</b> Der frühere WM-Teilnehmer Jason Heaver ist kurz vor seinem 52. Geburtstag gestorben, die PDC würdigte ihn.",
+            "<b>Mittwoch:</b> Dortmund – Inter und Stuttgart – Lille, jeweils <b>21 Uhr</b>."
+          ],
+          "bewertung": "plausibel",
+          "quellen": [
+            {"name": "Sportschau (Recken)", "url": "https://www.sportschau.de/regional/ndr/Handball-TSV-Hannover-Burgdorf-HSG-Wetzlar,recken-hannover-272.html"},
+            {"name": "Daily Star (Heaver)", "url": "https://www.dailystar.co.uk/sport/darts/world-darts-championship-jason-heaver-37954492"},
+            {"name": "UEFA", "url": "https://de.uefa.com/uefachampionsleague/news/02ac-223a0f491bf2-471ae512e3ab-1000--6-spieltag-der-champions-league-zahlen-und-fakten-zu-all/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit (r/hannover, r/de) ist für uns gesperrt; Umwege nutzen wir nicht. heise.de lieferte keine aktuellen Meldungen.",
+      "trends": [
+        {"begriff": "messerangriff", "volumen": "1000+", "anlass": "Bamberg: 31-Jähriger in U-Haft"},
+        {"begriff": "rebecca mir", "volumen": "500+", "anlass": "Nackt-Look bei Fashion Awards"},
+        {"begriff": "quentin tarantino", "volumen": "200+", "anlass": "Streit um KI im Cliff-Booth-Film"},
+        {"begriff": "marine le pen", "volumen": "200+", "anlass": "Selenskyj besorgt über Wahlsieg"},
+        {"begriff": "fortnite shop", "volumen": "200+", "anlass": "Nach dem Drake-Konzert"},
+        {"begriff": "seahawks – cowboys", "volumen": "200+", "anlass": "NFL Monday Night Football"},
+        {"begriff": "vollmond dezember 2026", "volumen": "100+", "anlass": "Supermond an Heiligabend"},
+        {"begriff": "nathan fielder", "volumen": "100+", "anlass": "TIME-Entertainer des Jahres"}
+      ],
+      "meldungen": [
+        {
+          "titel": "KI findet Schwächen in der Internet-Verschlüsselung",
+          "kurz": "OpenAI und Anthropic melden, ihre Forscher hätten unabhängig voneinander <b>Schwachstellen in Kryptografie-Standards</b> gefunden. Die NSA sieht keine akute Bedrohung, drängt aber auf <b>Post-Quanten-Verfahren</b>.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Welche Verfahren betroffen sind, sagen die Firmen nicht. Experten vermuten verbreitete 256-Bit-Elliptische-Kurven, wie sie bei TLS, Messengern und SSH stecken; RSA-2048 soll laut Financial Times nicht geknackt sein. Google will ab März Zertifizierungsstellen mit P-256-Schlüsseln nicht mehr vertrauen.",
+            "Beide Unternehmen haben die Funde nach eigenen Angaben zuerst der US-Regierung gemeldet und den Zugang zu Details stark begrenzt. Ihre eigenen Systeme wollen sie bis Mitte 2027 umstellen."
+          ],
+          "einschaetzung": "Die gemeinsame Erklärung ist offiziell; welche Standards genau betroffen sind, ist Expertenspekulation. Offenlegung: Diese Zeitung wird mit Claude von Anthropic erstellt.",
+          "quellen": [
+            {"name": "OpenAI (gemeinsame Erklärung)", "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"},
+            {"name": "ComputerBase", "url": "https://www.computerbase.de/news/apps/kryptografie-beben-die-schwaeche-steckt-laut-anthropic-und-openai-in-der-mathematik.100693/"}
+          ]
+        },
+        {
+          "titel": "Altman: Wir stehen am Vorabend der Singularität",
+          "kurz": "Im Podcast <b>a16z Show</b> sagte der OpenAI-Chef, kommende Modelle könnten Dinge wie <b>Nanobots oder einen Weltraumlift</b> möglich machen.",
+          "bewertung": "vorsicht",
+          "lang": [
+            "In 20 oder 30 Jahren würden Menschen kaum glauben, wie schlecht wir es heute hatten, so Altman. Er erwartet zudem, dass die US-Regierung Kryptografie-Forschung in den großen KI-Labors regulieren wird."
+          ],
+          "einschaetzung": "Das Zitat ist belegt, die Aussage selbst ist eine Prognose eines Firmenchefs mit eigenem Interesse.",
+          "quellen": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity"}]
+        },
+        {
+          "titel": "Nathan Fielder ist TIME-Entertainer des Jahres",
+          "kurz": "Das Magazin ehrt den Komiker vor allem für die Doku <b>„You Can See Everything“</b> über Elizabeth Holmes, die weltweit rund <b>100 Millionen Dollar</b> einspielte.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Der fast dreistündige Film zeigt die verurteilte Theranos-Gründerin mit ihrer Familie kurz vor dem Haftantritt, ergänzt um nachgestellte Szenen mit Amanda Seyfried. Besonders junge Leute strömten ins Kino und stritten online über einzelne Szenen. Kritiker werfen dem Film dagegen vor, eine Promi-Realityshow ohne Ethik zu sein."
+          ],
+          "einschaetzung": "Auszeichnung direkt von TIME, die Kritik ist ein namentlich zugeordneter Kommentar.",
+          "quellen": [
+            {"name": "TIME", "url": "https://time.com/article/2026/12/07/entertainer-of-the-year-2026-nathan-fielder/"},
+            {"name": "World of Reel", "url": "https://www.worldofreel.com/blog/2026/12/7/you-can-see-everything-slammed-as-an-ethics-free-celebrity-reality-show-by-award-winning-doc-director"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>KI im Kino:</b> David Fincher hat in „Cliff Booth“ per KI Lippenbewegungen angepasst und Schauspieler verjüngt. Laut US-Berichten kritisiert nun auch Drehbuchautor Tarantino das Ergebnis. Auf Netflix kommt der Film am <b>23. Dezember</b>.",
+            "<b>Supermond:</b> An Heiligabend steht ein besonders großer Vollmond am Himmel.",
+            "<b>Bamberg:</b> Nach einer Messerattacke an der Kettenbrücke sitzt ein 31-Jähriger wegen versuchten Totschlags in U-Haft."
+          ],
+          "bewertung": "plausibel",
+          "orte": [{"name": "Kettenbrücke Bamberg", "suche": "Kettenbrücke Bamberg"}],
+          "quellen": [
+            {"name": "CineD (Fincher)", "url": "https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/"},
+            {"name": "inFranken (Supermond)", "url": "https://www.infranken.de/ratgeber/supermond-2026-in-bayern-groesster-vollmond-heiligabend-uhrzeit-sicht-mondaufgang-art-6413532"},
+            {"name": "SZ (Bamberg)", "url": "https://www.sueddeutsche.de/bayern/bamberg-messerangriff-untersuchungshaft-kettenbruecke-polizei-li.3592496"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Präzisierung zu gestern:</b> Wir schrieben, Eisenkots Regierung komme auf 47 Sitze. Al Jazeera nennt 46 Abgeordnete, die sie stützen. Klar ist bei beiden Zahlen: Zur Mehrheit von 61 fehlt viel.",
+    "<b>Sachsen-Anhalt:</b> Ob die Linke mit eigener Kandidatin antritt, blieb bis zuletzt offen. Wichtig für den dritten Wahlgang: Dank Eilbeschluss steht dort auch „Nein“ auf dem Zettel; die Hauptverhandlung dazu folgt erst nächste Woche.",
+    "<b>Kryptografie:</b> Viele Berichte sprechen von „geknackter Verschlüsselung“. Belegt ist nur, dass es Schwächen gibt. Welche Verfahren betroffen sind, haben weder OpenAI noch Anthropic gesagt.",
+    "<b>Tarantino gegen Fincher:</b> Die Kritik Tarantinos kennen wir nur aus Überschriften US-amerikanischer Medien, den Wortlaut konnten wir nicht prüfen."
+  ],
+  "woche": [
+    {"wann": "Di 8. Dez", "titel": "Regen und Wahltag", "text": "Stark bewölkt mit Regen, <b>6 bis 9 Grad</b>, mäßiger Westwind. Im Landtag Magdeburg wird der <b>Ministerpräsident</b> gewählt. <b>18 Uhr:</b> Slowakei – Deutschland (Handball-EM Frauen). <b>21 Uhr:</b> Bayern – Slavia Prag, Manchester United – Leipzig."},
+    {"wann": "Mi 9. Dez", "titel": "Nass und mild", "text": "Weiter zeitweise Regen, etwas milder. <b>15 Uhr:</b> Ratsausschuss für Haushalt und Feuerwehr im Rathaus. <b>21 Uhr:</b> Dortmund – Inter, Stuttgart – Lille. Mögliche Vertrauensabstimmung in der Knesset."},
+    {"wann": "Do 10. bis So 13. Dez", "titel": "Erst Wind, dann Frost", "text": "Donnerstag nass und windig, ab Freitag kühler. Samstag und Sonntag um <b>1 Grad</b>, nachts <b>leichter Frost</b>. <b>Fr:</b> EM-Hauptrunde der DHB-Frauen in Kattowitz. <b>Sa 13 Uhr:</b> Holstein Kiel – Hannover 96. <b>Sa 19 Uhr:</b> Eisenach – Recken. <b>So 13. Dez:</b> Fahrplanwechsel bei der Üstra."}
+  ]
+}
