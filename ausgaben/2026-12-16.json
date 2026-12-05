@@ -1,0 +1,334 @@
+{
+  "stand": "Stand: Mittwoch, 16. Dezember, 3 Uhr",
+  "kurz": [
+    "<b>G20 ohne Klima und Ukraine:</b> Die Abschlusserklärung von Doral erwähnt erstmals weder den Klimawandel noch den Krieg. Brasilien legte ein Veto ein, deshalb fehlt sogar „G20“ im Titel. Merz nennt das Papier den <b>kleinsten gemeinsamen Nenner</b>.",
+    "<b>Größter Gefangenenaustausch läuft:</b> An der belarussischen Grenze kamen am Dienstag die ersten <b>1000 Gefangene</b> frei, je 500 pro Seite. Insgesamt sollen es <b>3404</b> werden, heute soll die Endzahl feststehen.",
+    "<b>Sachsen-Anhalt:</b> Ministerpräsident Siegmund (AfD) richtet eine <b>„Koordinierungsstelle Remigration“</b> in der Staatskanzlei ein. Heute stimmt der Landtag über die Kündigung der Medienstaatsverträge ab.",
+    "<b>Handball-Rausch:</b> Die DHB-Frauen fegen Kroatien mit <b>38:20</b> vom Feld und stehen erstmals seit 18 Jahren im EM-Halbfinale. Heute um <b>18 Uhr</b> geht es gegen die Niederlande um den Gruppensieg.",
+    "<b>Maschsee:</b> Ab 2027 gibt es am Ostufer nur noch <b>sechs feste Plätze</b> für mobile Verkaufsstände, Tische und Musik sind tabu.",
+    "<b>Wetter:</b> In Hannover lockert es auf, kaum Regen, <b>6 bis 10 Grad</b>. Freitag kommen Schauer zurück."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "hinweis": "Reddit (r/hannover) war für uns gesperrt. hannover.de war nicht erreichbar.",
+      "meldungen": [
+        {
+          "titel": "Maschsee: Schluss mit den Pingelscheinen",
+          "kurz": "Am Ostufer dürfen ab 2027 nur noch <b>sechs mobile Stände</b> verkaufen, vier mit Getränken, zwei mit Essen. Alle bisherigen Erlaubnisse enden am <b>31. Dezember</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Rudolf-von-Bennigsen-Ufer", "suche": "Rudolf-von-Bennigsen-Ufer Hannover"}, {"name": "Löwenbastion", "suche": "Löwenbastion Maschsee Hannover"}],
+          "lang": [
+            "Die Stadt ordnet den Straßenverkauf am Maschsee neu. Die festen Plätze liegen zwischen dem NDR-Funkhaus und der Löwenbastion. Erlaubt sind nur Stände, die sich ohne Auto bewegen lassen, etwa Verkaufsräder, mit höchstens <b>sieben Quadratmetern</b> Fläche. Verkauft werden darf von 9 bis 22 Uhr, abends muss alles wieder weg.",
+            "Tische, Stühle, Schirme und Musik sind untersagt. Während des Maschseefests (28. Juli bis 15. August 2027) und bei anderen Großveranstaltungen ruhen die Plätze ohne Ersatz. Die Stadt begründet den Schritt mit der wachsenden Nachfrage, die sich mit dem alten System kaum steuern ließ."
+          ],
+          "einschaetzung": "Die Regeln hat die Stadt selbst veröffentlicht, der Bericht gibt sie detailliert wieder.",
+          "quellen": [{"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101575338/maschsee-in-hannover-diese-strengen-vorgaben-gelten-ab-2027-am-ostufer.html"}]
+        },
+        {
+          "titel": "Hannover verdient über dem Bundesschnitt",
+          "kurz": "Vollzeitkräfte in Hannover kommen laut einer kununu-Auswertung im Schnitt auf <b>55.220 Euro brutto</b> im Jahr, gut 2600 Euro mehr als der Bundesschnitt.",
+          "bewertung": "plausibel",
+          "lang": [
+            "Das Plus gegenüber dem Vorjahr liegt bei rund <b>4,2 Prozent</b>, deutlich mehr als bundesweit (2,5 Prozent). Unter 20 untersuchten Städten landet Hannover damit auf Platz acht, knapp hinter Hamburg und Köln. Spitze sind München, Frankfurt und Stuttgart mit jeweils gut 60.000 Euro.",
+            "Niedersachsen insgesamt liegt mit gut 49.000 Euro klar darunter: Die Landeshauptstadt zieht den Schnitt nach oben."
+          ],
+          "einschaetzung": "Grundlage sind freiwillige Gehaltsangaben auf einer Bewertungsplattform, keine amtliche Statistik.",
+          "quellen": [{"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101577498/hannover-gehalt-2026-neue-auswertung-zeigt-den-durchschnittslohn.html"}]
+        },
+        {
+          "titel": "Zwei schwere Unfälle mit Fußgänger und Radfahrerin",
+          "kurz": "In Seelze-Letter ist ein <b>63-jähriger Fußgänger</b> an den Folgen eines Unfalls gestorben. In Linden-Süd stürzte eine Radfahrerin beim Abbiegen eines Autos und wurde schwer verletzt.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Seelze-Letter", "suche": "Letter Seelze"}, {"name": "Deisterstraße/Posthornstraße", "suche": "Deisterstraße Posthornstraße Hannover"}],
+          "lang": [
+            "Der Mann in Letter war schon am 8. Dezember von einem abbiegenden Transporter erfasst worden, am Samstag starb er im Krankenhaus. In Linden-Süd kam es am Sonntag an der Kreuzung Deisterstraße/Posthornstraße zur Kollision, die <b>50-jährige</b> Radfahrerin kam ins Krankenhaus.",
+            "Für Linden sucht die Polizei Zeugen. Beide Fälle zeigen, wie gefährlich Abbiegesituationen für Fußgänger und Radler in der dunklen Jahreszeit sind."
+          ],
+          "einschaetzung": "Beides stammt direkt aus Meldungen der Polizeidirektion Hannover.",
+          "quellen": [
+            {"name": "Polizei Hannover (Seelze)", "url": "https://www.presseportal.de/blaulicht/pm/66841/6410857"},
+            {"name": "Polizei Hannover (Linden-Süd)", "url": "https://www.presseportal.de/blaulicht/pm/66841/6410948"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Weitere Meldungen aus Stadt und Region.",
+          "liste": [
+            "<b>Blitzer:</b> Die Stadt hat 2025 mit ihren 38 Geräten rund <b>5,77 Millionen Euro</b> eingenommen, etwas mehr als im Jahr davor.",
+            "<b>Konzert verschoben:</b> Der Hamburger Musiker Jaschu verlegt seinen Auftritt im Lux in Linden vom Februar auf den <b>9. November 2027</b>. Er gibt offen zu, zu wenig für die Tour geworben zu haben.",
+            "<b>Spenden:</b> Die Landeskirche Hannovers gibt <b>120.000 Euro</b> für Hilfsprojekte in der Ukraine und im Sudan, unter anderem für mobile Heizanlagen.",
+            "<b>VW-Tarifstreit:</b> Die IG Metall schlägt Hannover als Ort der dritten Verhandlungsrunde am <b>7. Januar</b> vor, in der Nähe des Nutzfahrzeugwerks."
+          ],
+          "bewertung": "gesichert",
+          "einschaetzung": "Alle Punkte stammen aus Regionalmedien bzw. Fachpresse mit klaren Angaben.",
+          "quellen": [
+            {"name": "t-online Hannover (Blitzer)", "url": "https://hannover.t-online.de/region/hannover/id_101576112/blitzer-in-hannover-so-viel-geld-nimmt-die-stadt-durch-raser-ein.html"},
+            {"name": "t-online Hannover (Konzert)", "url": "https://hannover.t-online.de/region/hannover/id_101577178/musiker-verschiebt-konzert-in-hannover-zu-wenig-tickets-verkauft.html"},
+            {"name": "Antenne Niedersachsen", "url": "https://www.antenne.com/niedersachsen/nachrichten/der_tag_in_eurer_region/Die-wichtigsten-Niedersachsen-News-des-Tages-15.-Dezember-2026-id1776013.html"},
+            {"name": "autohaus.de", "url": "https://www.autohaus.de/nachrichten/autohersteller/vw-tarifstreit-ig-metall-schlaegt-fortsetzung-im-januar-vor-3946451"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Siegmund will „Remigration“ zur Chefsache machen",
+          "kurz": "In seiner ersten Regierungserklärung kündigt Sachsen-Anhalts AfD-Ministerpräsident eine <b>Koordinierungsstelle Remigration</b> in der Staatskanzlei an. Heute stimmt der Landtag über den Ausstieg aus den Medienstaatsverträgen ab.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Landtag Sachsen-Anhalt", "suche": "Landtag Sachsen-Anhalt Magdeburg"}],
+          "lang": [
+            "Die neue Stabsstelle soll über alle Ministerien hinweg sogenannte Fehlanreize für illegale Migration aufspüren und freiwillige Ausreisen fördern. Siegmund fasst unter den Begriff auch, abgewanderte deutsche Fachkräfte zurückzuholen. Die AfD betont, gemeint sei nur die Rückkehr ausreisepflichtiger Ausländer, keine deutschen Staatsbürger.",
+            "Parallel steht die Kündigung der Medienstaatsverträge zum Ende 2029 an, die AfD hat dafür mit dem BSW eine Mehrheit in Aussicht. ARD, ZDF und Deutschlandradio reagierten mit einer gemeinsamen Erklärung: Sie wollen in jedem Fall weiter aus dem Land berichten, Motto <b>„Wir bleiben. Für Sachsen-Anhalt.“</b>"
+          ],
+          "einschaetzung": "Die Ankündigung ist durch die Regierungserklärung und dpa belegt, was die Stelle konkret darf, ist noch offen.",
+          "quellen": [
+            {"name": "finanzen.net (dpa-AFX)", "url": "https://www.finanzen.net/nachricht/aktien/roundup-siegmund-will-koordinierungsstelle-remigration-einrichten-16118369"},
+            {"name": "Regierungserklärung (Land Sachsen-Anhalt)", "url": "https://sachsen-anhalt.de/api/media/12-15-Regierungserkla%CC%88rung-00005ca0.pdf?collection=document"},
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/deutschland/intendanten-medien-sachsen-anhalt-staatsvertrag-100.html"}
+          ]
+        },
+        {
+          "titel": "VW-Tarifstreit: Ab Januar drohen Warnstreiks",
+          "kurz": "Nach der zweiten Runde in Zwickau zeichnet sich keine Einigung ab. Die IG Metall droht mit <b>Warnstreiks ab Anfang Januar</b>, wenn die Friedenspflicht endet.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "VW-Werk Zwickau", "suche": "Volkswagen Werk Zwickau"}],
+          "lang": [
+            "Die Positionen liegen weit auseinander: Die Gewerkschaft will <b>5 Prozent</b> mehr Geld, Volkswagen fordert Nullrunden für 2027 und 2028, Kürzungen bei Zulagen und einen Abbau von 12.000 Stellen in Deutschland. Die Friedenspflicht läuft am 31. Dezember aus.",
+            "Betriebsratschefin Cavallo verlangt zusätzlich einen Umbau des Konzernvorstands. Für die dritte Runde hat die IG Metall den 7. Januar in Hannover vorgeschlagen, VW wollte eigentlich noch vor Jahresende fertig werden."
+          ],
+          "einschaetzung": "Forderungen und Drohung sind von mehreren Medien übereinstimmend berichtet.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "autohaus.de", "url": "https://www.autohaus.de/nachrichten/autohersteller/vw-tarifstreit-ig-metall-schlaegt-fortsetzung-im-januar-vor-3946451"}
+          ]
+        },
+        {
+          "titel": "EU-Parlament weicht das Verbrenner-Aus auf",
+          "kurz": "Das Plenum hat für lockerere CO2-Regeln gestimmt: Neue Verbrenner sollen auch nach <b>2035</b> zugelassen werden können. Jetzt verhandeln die Mitgliedstaaten.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Europäisches Parlament", "suche": "Europäisches Parlament Straßburg"}],
+          "lang": [
+            "Statt 100 Prozent sollen Hersteller den CO2-Ausstoß ihrer Neuwagenflotte bis 2035 nur noch um <b>87,5 Prozent</b> senken müssen, mit Bonus für grünen EU-Stahl bis zu 95 Prozent. Autos, die nur mit bestimmten klimafreundlichen Kraftstoffen fahren, sollen als emissionsfrei gelten. Kleine E-Autos aus EU-Produktion zählen in der Bilanz mehrfach.",
+            "Das sind die Eckpunkte, die der Umweltausschuss im November beschlossen hatte. Ob das Plenum sie unverändert übernommen hat, ist in den frühen Meldungen noch nicht im Detail belegt."
+          ],
+          "einschaetzung": "Die Abstimmung selbst ist gesichert, die Details stammen aus dem Ausschussbeschluss und können sich verschoben haben.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Auto Bild (Ausschussbeschluss)", "url": "https://www.autobild.de/artikel/eu-parlament-lockert-verbrenner-aus-2035---co2-ziele-gesenkt-44e5e1d-28889465.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was am Dienstag sonst in Deutschland passierte.",
+          "liste": [
+            "<b>Saturn:</b> Die letzte reguläre Innenstadtfiliale in Karlsruhe schließt im Frühjahr 2027, dann bleibt nur noch der Markt am <b>Berliner Alexanderplatz</b>.",
+            "<b>Steuerreform:</b> Im Bundestag rechnet niemand mit einer schnellen Einigung. Die Union bietet an, Kinder- und Grundfreibetrag vorzuziehen.",
+            "<b>AfD:</b> Co-Chef Chrupalla weist neue Erkenntnisse des Verfassungsschutzes zurück und kündigt rechtliche Schritte an.",
+            "<b>Altgeräte:</b> Die EU-Kommission will, dass alte Elektrogeräte künftig <b>kostenlos</b> etwa im Supermarkt zurückgegeben werden können."
+          ],
+          "bewertung": "gesichert",
+          "einschaetzung": "Kurzmeldungen aus dem ZDF-Newsticker vom Dienstag.",
+          "quellen": [{"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "G20 in Doral: Erklärung ohne Klima und Ukraine",
+          "kurz": "Zum ersten Mal in der G20-Geschichte fehlt der Klimawandel im Abschlusstext, die Ukraine zum ersten Mal seit 2022. Brasilien blockierte, deshalb trägt das Papier nicht einmal den Namen <b>G20</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Trump National Doral", "suche": "Trump National Doral Miami"}],
+          "lang": [
+            "Die „Doral-Erklärung“ lobt die US-Präsidentschaft, betont eine sichere Ölversorgung und spricht in einer Fußnote von „Superintelligenz“ statt von KI. Zölle, die WTO und das Verbot gewaltsamer Grenzverschiebungen kommen nicht vor, China wird beim Thema Überkapazitäten nicht genannt. Polen soll bis 2030 als Gast dabei bleiben, gegen den Willen Russlands.",
+            "Merz spielte die Bedeutung des Papiers herunter, die Stimmung gegenüber Russland habe sich jenseits davon verschoben. Macron bedauerte das Fehlen der Ukraine. Zum abschließenden Dinner von Trump und Xi lagen bis Redaktionsschluss keine Ergebnisse vor."
+          ],
+          "einschaetzung": "Inhalt und Lücken der Erklärung sind von mehreren Medien übereinstimmend beschrieben.",
+          "quellen": [
+            {"name": "t-online", "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101578652/trumps-g20-abschlusserklaerung-ohne-worte-zum-klimawandel-oder-zur-ukraine.html"},
+            {"name": "Handelsblatt", "url": "https://www.handelsblatt.com/politik/international/gipfel-in-miami-trumps-prunk-dinner-und-was-am-zweiten-g20-tag-ansteht/100277758.html"}
+          ]
+        },
+        {
+          "titel": "Austausch beginnt, Lawrow legt nach",
+          "kurz": "Russland und die Ukraine haben am Dienstag die ersten <b>1000 Gefangenen</b> getauscht. Am Rande des G20 eskaliert derweil der Wortwechsel zwischen Lawrow und Merz.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Gomel, Belarus", "suche": "Gomel Belarus"}],
+          "lang": [
+            "Die Übergabe läuft in Etappen an der Grenze in der belarussischen Region Gomel, vermittelt von den USA und den Emiraten. Je Seite sollen <b>1702</b> Menschen freikommen, Trump will sie vor Weihnachten zu Hause sehen. Ob alle Übergaben wie geplant klappen, ist noch offen.",
+            "Merz hatte Lawrow am Montag entgegengehalten, Russland kämpfe in der Ukraine nicht gegen Nazis und Deutschland sei auch keins. Lawrow kündigte am Dienstag an, dem Kanzleramt angebliches Beweismaterial zu schicken. Merz nannte den Vorwurf absurd."
+          ],
+          "einschaetzung": "Zahlen und Ablauf sind von beiden Seiten und mehreren Medien bestätigt, die Endzahl soll heute kommen.",
+          "quellen": [
+            {"name": "Tagesspiegel Liveblog", "url": "https://tagesspiegel.de/internationales/liveblog/grosster-austausch-des-laufenden-krieges-ukraine-und-russland-tauschen-zunachst-1000-gefangene-aus-16206302.html"},
+            {"name": "heute.at", "url": "https://www.heute.at/s/ukraine-und-russland-starten-groessten-gefangenentausch-120297085"}
+          ]
+        },
+        {
+          "titel": "Spanier soll Lagarde bei der EZB beerben",
+          "kurz": "Das EU-Parlament hat für <b>Pablo Hernández de Cos</b> als nächsten EZB-Präsidenten gestimmt. Die formale Ernennung folgt beim EU-Gipfel.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "EZB Frankfurt", "suche": "Europäische Zentralbank Frankfurt"}],
+          "lang": [
+            "Der frühere Chef der spanischen Notenbank gilt als Verfechter strikter Preisstabilität. Die Staats- und Regierungschefs hatten sich bereits Ende November auf ihn verständigt, der Wirtschaftsausschuss des Parlaments gab Anfang Dezember grünes Licht.",
+            "Das Parlament hat bei der Besetzung nur eine beratende Stimme, ein Votum gegen den Kandidaten wäre aber ein schwerer Makel gewesen."
+          ],
+          "einschaetzung": "Mehrere Quellen berichten das Votum übereinstimmend.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Brussels Signal", "url": "https://brusselssignal.eu/2026/12/european-parliament-backs-hernandez-de-cos-as-next-ecb-president/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Weitere Meldungen aus aller Welt.",
+          "liste": [
+            "<b>Lettland:</b> Alle Fahrzeuge aus Russland werden an der Grenze ab sofort <b>durchleuchtet</b>.",
+            "<b>Sacharow-Preis:</b> Das EU-Parlament ehrt den Internationalen Strafgerichtshof, obwohl die USA dessen Spitze mit Sanktionen belegt haben.",
+            "<b>UN-Bericht:</b> Russland soll in den besetzten Gebieten Hunderttausende ukrainische Kinder <b>militärisch ausgebildet</b> haben.",
+            "<b>Ungarn:</b> Nach der Abwahl Orbáns fordert das EU-Parlament, das Rechtsstaatsverfahren einzustellen.",
+            "<b>Moskau:</b> Ein Gericht verurteilt einen US-Bürger wegen Drogendelikten zu <b>siebeneinhalb Jahren</b> Straflager."
+          ],
+          "bewertung": "plausibel",
+          "einschaetzung": "Kurzmeldungen aus dem ZDF-Newsticker, Details des UN-Berichts haben wir nicht selbst eingesehen.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "UNN (Lettland)", "url": "https://unn.ua/en/news/latvia-has-introduced-100percent-scanning-of-vehicles-at-the-border-with-russia"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "hinweis": "Von 96, Recken und Indians gab es seit Sonntag keine Spiele. Alle Termine stehen unten.",
+      "meldungen": [
+        {
+          "titel": "38:20! DHB-Frauen stürmen ins Halbfinale",
+          "kurz": "Sechs Spiele, sechs Siege: Gegen Kroatien führte Deutschland zur Pause schon <b>22:10</b>. Es ist das erste EM-Halbfinale seit 18 Jahren und die höchste Torausbeute einer DHB-Frauenauswahl bei einer EM.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Beste Werferin war <b>Annika Lott</b> mit sieben Toren, Torhüterin <b>Sarah Wachter</b> hielt rund 42 Prozent der Würfe und wurde zur Spielerin des Spiels gewählt. Der Kader zeigte seine Breite, das Spiel war nie in Gefahr.",
+            "Heute um <b>18 Uhr</b> (ZDF) geht es gegen die Niederlande um Platz eins der Hauptrundengruppe. Ein Remis reicht für den Gruppensieg, damit würde Deutschland Topfavorit Norwegen im Halbfinale aus dem Weg gehen. Die Halbfinals steigen am Freitag, das Finale am Sonntag in Kattowitz."
+          ],
+          "einschaetzung": "Ergebnis von Sportschau und ZDF übereinstimmend gemeldet.",
+          "quellen": [
+            {"name": "Sportschau", "url": "https://www.sportschau.de/handball/frauen-em/halbfinale-perfekt-deutschland-fliegt-weiter-durch-die-handball-em,spielbericht-kroatien-deutschland-106.html"},
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-kroatien-deutschland-halbfinal-einzug-tore-ergebnis-100.html"}
+          ]
+        },
+        {
+          "titel": "Havelse fehlt eine Viertelmillion",
+          "kurz": "Der Drittligist aus Garbsen braucht noch rund <b>250.000 Euro</b>, um die Saison zu sichern. Dafür bleiben laut Vereinschef vier bis acht Wochen.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Wilhelm-Langrehr-Stadion", "suche": "Wilhelm-Langrehr-Stadion Garbsen"}],
+          "lang": [
+            "Ursprünglich klaffte eine Lücke von <b>850.000 Euro</b>, rund 600.000 sind durch Zusagen gedeckt. Der Spielbetrieb sei derzeit nicht gefährdet, sagt der Vorsitzende. Weil der Profifußball nicht ausgegliedert ist, hängen auch Jugend, Tennis und Turnen am Ausgang. Einen Trikotsponsor hat der Klub aktuell nicht.",
+            "Ein Rückzug hätte Folgen für die ganze Liga: Alle Havelse-Spiele würden annulliert, Jahn Regensburg fiele dadurch auf einen Abstiegsplatz. Sportlich gab es zuletzt ein 1:0 gegen Hoffenheim II, vor nur 319 Zuschauern."
+          ],
+          "einschaetzung": "Die Zahlen nennt der Verein selbst, ob die Rettung gelingt, ist offen.",
+          "quellen": [{"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101578362/tsv-havelse-bei-hannover-in-finanznot-klub-bleiben-wenige-wochen.html"}]
+        },
+        {
+          "titel": "Scorpions: Erster Heimpunktverlust, Derby am Freitag",
+          "kurz": "Nach zehn Siegen in Folge verloren die Scorpions gegen die Saale Bulls Halle <b>2:3 nach Verlängerung</b>, die erste Punktabgabe zu Hause in dieser Saison. Tabellenführer bleiben sie klar.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Eisstadion Mellendorf", "suche": "Eisstadion Mellendorf Wedemark"}],
+          "lang": [
+            "Mit <b>58 Punkten aus 24 Spielen</b> und einer Tordifferenz von plus 65 stehen die Wedemärker an der Spitze der Oberliga Nord. Am Freitag um <b>20 Uhr</b> kommen die Indians zum Stadtderby, am Sonntag geht es nach Tilburg."
+          ],
+          "einschaetzung": "Angaben stammen von der Vereinsseite, eine unabhängige Zweitquelle fanden wir nicht.",
+          "quellen": [{"name": "Hannover Scorpions", "url": "https://www.hannoverscorpions.com/"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Die nächsten Termine und heutige Spiele.",
+          "liste": [
+            "<b>Heute 17 Uhr:</b> Finale des Interkontinental-Pokals, Paris Saint-Germain gegen Mamelodi Sundowns.",
+            "<b>Heute 21 Uhr:</b> Frauen-Champions-League, <b>Bayern gegen Barcelona</b>.",
+            "<b>Hannover 96:</b> Sonntag <b>13.30 Uhr</b> gegen Kaiserslautern, Wiedergutmachung nach dem 0:4 in Kiel gefragt.",
+            "<b>Recken:</b> Sonntag <b>16.30 Uhr</b> in der ZAG Arena gegen den SC Magdeburg.",
+            "<b>Indians:</b> Freitag Derby bei den Scorpions, Sonntag <b>19 Uhr</b> am Pferdeturm gegen Halle."
+          ],
+          "bewertung": "gesichert",
+          "einschaetzung": "Termine aus Spielplänen der Vereine und Sportdatenseiten.",
+          "quellen": [
+            {"name": "kicker", "url": "https://www.kicker.de/fussball/heute-live/16-12-2026"},
+            {"name": "Die Recken", "url": "https://www.die-recken.de/spielplan/"},
+            {"name": "Hannover Scorpions", "url": "https://www.hannoverscorpions.com/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit war für uns gesperrt, heise.de lieferte wieder nur eine veraltete Seite. Die Trends stammen vom Dienstagabend.",
+      "trends": [
+        {"begriff": "siegmund tesla cybertruck", "volumen": "5000+", "anlass": "Pick-up als Dienstwagen?"},
+        {"begriff": "kyle anderson", "volumen": "1000+", "anlass": "NBA: Hornets schlagen Raptors"},
+        {"begriff": "rotten tomatoes", "volumen": "500+", "anlass": "Kritiken zu „Avengers: Doomsday“"},
+        {"begriff": "melina bauer sucht frau", "volumen": "500+", "anlass": "Kritik nach der Hofwoche"},
+        {"begriff": "hamid mossadegh", "volumen": "500+", "anlass": "ARD-Doku über Luxusauto-Star"},
+        {"begriff": "markus lanz heute", "volumen": "500+", "anlass": "Wagenknecht zu Sachsen-Anhalt"},
+        {"begriff": "mindestlohn 2027", "volumen": "200+", "anlass": "Erhöhung zum 1. Januar"},
+        {"begriff": "maik meuser", "volumen": "200+", "anlass": "Nachfolgerin im RTL-Nachtjournal"}
+      ],
+      "meldungen": [
+        {
+          "titel": "Ein Cybertruck für die Staatskanzlei?",
+          "kurz": "Sachsen-Anhalts Ministerpräsident Siegmund kann sich den Tesla-Pick-up als <b>Dienstwagen</b> vorstellen. Der größte Trend des Abends mit über 5000 Suchanfragen.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Staatskanzlei Magdeburg", "suche": "Staatskanzlei Sachsen-Anhalt Magdeburg"}],
+          "lang": [
+            "Siegmund schwärmte, er habe das Auto in den USA mehrfach gesehen und finde es sehr gut. Das Problem: Der Cybertruck hat in Deutschland keine reguläre Zulassung, die Landesregierung will Ausnahmen prüfen. Dahinter steht Siegmunds Werben um Tesla-Investitionen im Land.",
+            "Die Äußerung fiel schon am Freitag, nimmt aber erst jetzt Fahrt auf, auch weil Medien darüber streiten, wie viel Aufmerksamkeit solche Ankündigungen verdienen."
+          ],
+          "einschaetzung": "Die Aussage ist belegt, ob daraus mehr als eine Idee wird, ist völlig offen.",
+          "quellen": [
+            {"name": "Handelsblatt", "url": "https://www.handelsblatt.com/politik/deutschland/afd-siegmund-erwaegt-cybertruck-von-tesla-als-dienstwagen/100277190.html"},
+            {"name": "MDR Altpapier", "url": "https://www.mdr.de/altpapier/das-altpapier-afd-berichterstattung-normalisierung-im-journalismus-100.html"}
+          ]
+        },
+        {
+          "titel": "„Avengers: Doomsday“ startet heute",
+          "kurz": "Der neue Marvel-Gipfel läuft ab heute in den deutschen Kinos. Die ersten US-Kritiken fallen <b>gemischt</b> aus, die Suche nach den Rotten-Tomatoes-Werten schnellte hoch.",
+          "bewertung": "plausibel",
+          "lang": [
+            "Robert Downey Jr. kehrt als Bösewicht Doctor Doom zurück, der Vorverkauf brach schon Monate vor Start Rekorde. Die Rezensionen am Dienstag reichen vom freundlichen Familientreffen der Helden bis zum Vorwurf, der Film sei vor allem überdimensionierter Fanservice.",
+            "Einen Tag später, am Donnerstag, folgt mit „Dune: Part Three“ schon der nächste Großfilm."
+          ],
+          "einschaetzung": "Starttermin gesichert, den Tenor der Kritiken kennen wir nur aus Überschriften.",
+          "quellen": [
+            {"name": "Filmstarts", "url": "https://www.filmstarts.de/nachrichten/1000222086.html"},
+            {"name": "Rolling Stone", "url": "https://www.rollingstone.com/tv-movies/tv-movie-reviews/avengers-doomsday-review-robert-downey-jr-1235659060/"}
+          ]
+        },
+        {
+          "titel": "Mindestlohn: 14,60 Euro ab Januar",
+          "kurz": "Zum 1. Januar steigt der Mindestlohn von 13,90 auf <b>14,60 Euro</b> pro Stunde, ein Plus von rund 5 Prozent. Bis zu <b>8,3 Millionen</b> Jobs könnten betroffen sein.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Die Erhöhung geht auf den Beschluss der Mindestlohnkommission zurück und ist per Verordnung festgelegt. Über zwei Jahre summiert sie sich auf knapp 14 Prozent. Arbeitgeber sollten Verträge und Lohnabrechnungen prüfen, rät die IHK Hannover.",
+            "Mit dem Mindestlohn steigt auch die Grenze für Minijobs, die an ihn gekoppelt ist."
+          ],
+          "einschaetzung": "Offizielle Zahlen, von IHK und Bundesregierung bestätigt.",
+          "quellen": [{"name": "IHK Hannover", "url": "https://www.ihk.de/hannover/hauptnavigation/recht/aktuell3/mindestlohn-steigt-zum-1-januar-2027-auf-14-60-euro-7253232"}]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Halbfinalgegner der DHB-Frauen:</b> Laut ZDF träfe Deutschland als Gruppenzweiter auf Ungarn, laut Sportschau ginge es dann gegen Norwegen. Klar ist nur: Mit einem Remis oder Sieg heute ist Norwegen vermieden.",
+    "<b>Gefangenenaustausch:</b> „3404“ ist die Zahl von Trump, Belarus nennt 1702 pro Seite. Beides passt zusammen, die offizielle Endzahl soll erst heute kommen.",
+    "<b>Verbrenner-Aus:</b> Die Prozentzahlen stammen aus dem Ausschussbeschluss vom November. Ob das Plenum etwas geändert hat, prüfen wir nach.",
+    "<b>Gehaltsvergleich:</b> Die kununu-Zahlen beruhen auf freiwilligen Angaben, Gutverdiener sind dort erfahrungsgemäß eher überrepräsentiert."
+  ],
+  "woche": [
+    {"wann": "Mi 16. Dez", "titel": "Freundlicher, Handball, Kinostart", "text": "Auflockerungen, kaum Regen, <b>6 bis 10 Grad</b>, schwacher Südwestwind. Landtag Sachsen-Anhalt stimmt über die Medienstaatsverträge ab. Kinostart „Avengers: Doomsday“. <b>17 Uhr:</b> PSG – Sundowns. <b>18 Uhr:</b> DHB-Frauen – Niederlande (ZDF). <b>21 Uhr:</b> Bayern-Frauen – Barcelona."},
+    {"wann": "Do 17. Dez", "titel": "Teils heiter, kühler", "text": "Wechselnd bewölkt, zeitweise heiter, <b>5 bis 8 Grad</b>, meist trocken. Kinostart „Dune: Part Three“."},
+    {"wann": "Fr 18. bis So 20. Dez", "titel": "Schauer, Derby, Heimspiel-Sonntag", "text": "Freitag einzelne Schauer bei <b>5 bis 9 Grad</b>, danach grau und mild, Prognose fürs Wochenende noch unsicher. <b>Fr:</b> EM-Halbfinals, Bundesrat, <b>20 Uhr</b> Scorpions – Indians. <b>So 13.30 Uhr:</b> 96 – Kaiserslautern, <b>16.30 Uhr:</b> Recken – Magdeburg, <b>19 Uhr:</b> Indians – Halle, EM-Finale in Kattowitz."}
+  ]
+}
