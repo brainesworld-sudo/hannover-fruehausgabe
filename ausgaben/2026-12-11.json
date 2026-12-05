@@ -1,0 +1,352 @@
+{
+  "stand": "Stand: Freitag, 11. Dezember, 3 Uhr",
+  "kurz": [
+    "<b>Netanjahu ist abgelöst:</b> Die Knesset hat Gadi Eisenkot mit <b>58 zu 50 Stimmen</b> zum Regierungschef gewählt. Weil er nur eine Minderheitsregierung führt, muss er sich auf Stimmen von außerhalb der Koalition verlassen.",
+    "<b>Organspende neu geregelt:</b> Wer nicht widerspricht, gilt ab <b>2030</b> als Spender. Der Bundestag beschloss die Widerspruchslösung mit 355 Ja-Stimmen.",
+    "<b>Angriff an der Hochschule Hannover:</b> Ein <b>37-Jähriger</b> sitzt in Untersuchungshaft. Er soll Ende November einen Professor mit einem Messer lebensgefährlich verletzt haben, das Motiv ist weiter unklar.",
+    "<b>EU vertagt den Haushalt:</b> Weil Spaniens abgewählter Regierungschef Sánchez nicht mehr verhandeln kann, rutschen Mehrjahresbudget und ein <b>45-Milliarden-Kredit</b> für die Ukraine in den Januar.",
+    "<b>Deutsche Siege in Europa:</b> Leverkusen fegt Beşiktaş mit <b>4:0</b> weg, Hoffenheim gewinnt 4:1 in Anderlecht, Freiburg dreht das Spiel gegen Panathinaikos. 96 muss am Samstag um <b>13 Uhr</b> nach Kiel.",
+    "<b>Wetter:</b> Heute Schauer bei <b>0 bis 5 Grad</b>, morgens kann es glatt sein. Samstag früh um den Gefrierpunkt, Sonntag Regen und bis zu <b>8 Grad</b>."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "hinweis": "NDR war für uns gesperrt, hannover.de lieferte keine Seite. Die Polizeidirektion Hannover hat seit Mittwoch keine neue Meldung veröffentlicht. Mehrere Regionalmeldungen stützen sich daher allein auf Radio Hannover.",
+      "meldungen": [
+        {
+          "titel": "Angriff auf Professor: Verdächtiger in U-Haft",
+          "kurz": "Elf Tage nach der Messerattacke am Campus Linden hat die Polizei einen <b>37-Jährigen</b> festgenommen. Seit Mittwoch sitzt er in Untersuchungshaft.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Hochschule Hannover, Ricklinger Stadtweg", "suche": "Hochschule Hannover Ricklinger Stadtweg 120 Hannover"}],
+          "lang": [
+            "Der 65 Jahre alte Professor war am Abend des 30. November im Gebäude am Ricklinger Stadtweg mit mehreren Stichen schwer verletzt worden. Er schwebte zunächst in Lebensgefahr, laut ZDF ist er inzwischen außer Lebensgefahr. Festgenommen wurde der Verdächtige am Dienstag, seine Wohnung hatten die Ermittler schon in der Vorwoche durchsucht.",
+            "Ein Motiv nennt die Polizei weiterhin nicht. Einen Raub schließt sie aus, ein Zufallsopfer passe nicht zum Bild. Weil die mutmaßliche Tatkleidung fehlt, bittet sie um Hinweise: Wer hat gesehen, wie jemand eine Maske oder Jacke an- oder auszog oder wegwarf?"
+          ],
+          "einschaetzung": "Festnahme und U-Haft melden ZDF, dpa (über den Tagesspiegel) und Radio Hannover übereinstimmend.",
+          "quellen": [
+            {"name": "ZDFheute (Newsticker)", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Tagesspiegel/dpa", "url": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-polizei-nimmt-tatverdachtigen-fest--uhaft-angeordnet-16393568.html"},
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/aktuell/news"}
+          ]
+        },
+        {
+          "titel": "Deister: Die Trails müssen weg",
+          "kurz": "Auch in zweiter Instanz verlieren die Mountainbiker: Das <b>Oberverwaltungsgericht</b> hat die Beschwerde des Vereins Deisterfreunde abgewiesen.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Norddeister", "suche": "Deister Barsinghausen Nordmannsturm"}],
+          "lang": [
+            "Es geht um die Strecken „Ladies Only“, „Ü30“ und einen BMX-Trail im Landschaftsschutzgebiet am Norddeister. Die Region Hannover hatte die Ausnahmegenehmigung Ende 2025 auslaufen lassen und den Rückbau verlangt. Schon im August gab das Verwaltungsgericht Hannover der Region im Eilverfahren weitgehend recht, nur die angedrohten Zwangsgelder kippte es.",
+            "Jetzt hat das OVG die Beschwerde des Vereins mit über 1.200 Mitgliedern zurückgewiesen. Offen bleibt, wo im Deister künftig legal gefahren werden kann. Die Region verspricht naturverträgliche Angebote, ein Singletrail-Konzept hatte der Verein aber 2025 verlassen."
+          ],
+          "einschaetzung": "Die OVG-Entscheidung kennen wir nur aus der Kurzmeldung von Radio Hannover, die Vorgeschichte ist gut belegt.",
+          "quellen": [
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/aktuell/news"},
+            {"name": "MTB-News (Hintergrund August)", "url": "https://www.mtb-news.de/?p=396219"}
+          ]
+        },
+        {
+          "titel": "Ab Hannover direkt nach Kairo",
+          "kurz": "Air Cairo nimmt den Flughafen Langenhagen ins Programm: <b>dreimal pro Woche</b> nonstop in die ägyptische Hauptstadt.",
+          "bewertung": "vorsicht",
+          "orte": [{"name": "Hannover Airport", "suche": "Flughafen Hannover-Langenhagen"}],
+          "lang": [
+            "Die Verbindung soll mit einem Airbus A320 geflogen werden. Für Hannover ist das eine Lücke weniger: Bisher ging es nach Kairo nur mit Umsteigen.",
+            "Beim Starttermin gehen die Angaben auseinander. Radio Hannover nennt Juli, das Luftfahrtportal Aerotelegraph schon den 28. März mit Beginn des Sommerflugplans 2027."
+          ],
+          "einschaetzung": "Die Strecke selbst ist doppelt belegt, der Starttermin widerspricht sich. Vor dem Buchen beim Anbieter nachsehen.",
+          "quellen": [
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/aktuell/news"},
+            {"name": "Aerotelegraph", "url": "https://www.aerotelegraph.com/ticker/air-cairo-verbindet-hannover-mit-kairo/8r5ejrk"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Klinik-Affäre Lehrte:</b> Die Staatsanwaltschaft will den Cloud-Speicher des SPD-Landtagsabgeordneten Stefan Politze sichern lassen.",
+            "<b>Großburgwedel:</b> Im Bauausschuss wurden Pläne für ein neues Klinikum mit <b>285 Betten</b> und Hubschrauberlandeplatz vorgestellt.",
+            "<b>Heiligabend:</b> <b>16 Weihnachtsstuben</b> öffnen wieder für Menschen, die nicht allein feiern wollen, mit Gesprächen, Getränken und Programm.",
+            "<b>Fahrplanwechsel:</b> Ab Sonntag gelten bei der ÜSTRA die neuen Jahresfahrpläne. Am selben Tag bringen historische Straßenbahnen das Friedenslicht durch die Stadt, ab 1. Januar steigen viele Ticketpreise.",
+            "<b>Northen:</b> Wegen Leitungsarbeiten ist die Mittelstraße an einer Einmündung bis <b>Ende Januar</b> voll gesperrt.",
+            "<b>Spur nach Hannover?</b> Nach einem Bankraub in Gelsenkirchen sucht die Polizei einen schwarzen Audi RS 6 mit Hannover-Kennzeichen.",
+            "<b>Leibniz Uni:</b> Die wirtschaftswissenschaftlichen Master landen in einem bundesweiten Ranking auf Spitzenplätzen."
+          ],
+          "bewertung": "plausibel",
+          "einschaetzung": "Kurzmeldungen, die wir überwiegend nur aus einer Quelle kennen.",
+          "quellen": [
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/aktuell/news"},
+            {"name": "ÜSTRA", "url": "https://www.uestra.de/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Organspende: Schweigen heißt künftig Ja",
+          "kurz": "Der Bundestag hat die <b>Widerspruchslösung</b> beschlossen: 355 Ja-, 211 Nein-Stimmen, 14 Enthaltungen. Voll gelten soll sie ab dem <b>1. Januar 2030</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Reichstagsgebäude", "suche": "Reichstagsgebäude Berlin"}],
+          "lang": [
+            "Jeder Erwachsene mit Wohnsitz in Deutschland gilt dann als Organspender, solange er nicht zu Lebzeiten widersprochen hat. Bis dahin soll jede Person ab 14 Jahren schriftlich informiert werden. Widersprechen geht jederzeit und ohne Begründung im Online-Register des BfArM.",
+            "Der Hintergrund: Zuletzt standen rund 985 Spendern etwa 8.200 Menschen auf der Warteliste. Das Register haben seit 2024 erst gut eine halbe Million Menschen genutzt. Die Ärztekammer Niedersachsen begrüßt den Beschluss, Kritiker hatten für mehr Aufklärung statt eines Automatismus geworben."
+          ],
+          "einschaetzung": "Ergebnis und Eckpunkte stehen übereinstimmend bei Beck-Aktuell, ZDF und Radio Hannover; der genaue Abstimmungstag wird in den Berichten unterschiedlich angegeben.",
+          "quellen": [
+            {"name": "Beck-Aktuell", "url": "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/bundestag-fuehrt-widerspruchsloesung-ein-organspende-2026-12-10"},
+            {"name": "Ärzteblatt", "url": "https://www.aerzteblatt.de/news/organspende-bundestag-stimmt-fur-widerspruchslosung-f54dae70-63aa-4937-9611-a583e6958f65"}
+          ]
+        },
+        {
+          "titel": "Siegmund bleibt in der Länderrunde allein",
+          "kurz": "Erste Ministerpräsidentenkonferenz mit einem AfD-Regierungschef: Sachsen-Anhalts <b>Ulrich Siegmund</b> durfte weder bei den SPD- noch bei den Unionsländern mit vorbesprechen.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Bundeskanzleramt", "suche": "Bundeskanzleramt Berlin"}],
+          "lang": [
+            "Die getrennten Vorrunden der A- und B-Länder dauerten fast zwei Stunden länger als geplant, für die große Runde blieb entsprechend weniger Zeit. Siegmund verlangte mehrfach Zusammenarbeit auf Augenhöhe. Niedersachsens Olaf Lies sprach von reiner Sachzusammenarbeit ohne politische Gemeinsamkeit, Manuela Schwesig erklärte, sie sei auf Siegmund nicht angewiesen.",
+            "Für zusätzlichen Ärger sorgt der Rundfunk: Die AfD-Fraktion in Magdeburg will die Staatsverträge zum Ende 2029 kündigen, der Antrag kommt nächste Woche in den Landtag. Laut ZDF-Liveblog gab es mit Kanzler Merz zudem Streit über die Ukraine-Hilfen."
+          ],
+          "einschaetzung": "Die Isolation Siegmunds beschreiben dpa und ZDF gleichlautend. Konkrete Beschlüsse der Runde lagen uns nicht vor.",
+          "quellen": [
+            {"name": "dpa über Ariva", "url": "https://www.ariva.de/news/roundup-siegmund-im-kreis-der-ministerpraesidenten-isoliert-12237124"},
+            {"name": "ZDFheute (Liveblog)", "url": "https://www.zdfheute.de/politik/deutschland/liveblog-sachsen-anhalt-ulrich-siegmund-ministerpraesidentenkonferenz-berlin-100.html"}
+          ]
+        },
+        {
+          "titel": "Wirecard: Anklage fordert 13 Jahre für Braun",
+          "kurz": "Im Münchner Wirecard-Prozess hat die Staatsanwaltschaft für Ex-Chef <b>Markus Braun</b> 13 Jahre Haft gefordert. Das Urteil ist für den <b>14. Januar</b> geplant.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Justizvollzugsanstalt Stadelheim (Gerichtssaal)", "suche": "JVA Stadelheim München"}],
+          "lang": [
+            "Braun und zwei Mitangeklagten wird vorgeworfen, die Bilanzen mit erfundenen Umsätzen aufgebläht und Banken so um Kredite gebracht zu haben. Die Anklage beziffert den Schaden auf rund drei Milliarden Euro. 2020 brach der Konzern zusammen, nachdem 1,7 Milliarden Euro auf Treuhandkonten nicht auffindbar waren.",
+            "Braun bestreitet alles und sieht den flüchtigen Jan Marsalek als Drahtzieher. Er sitzt seit fast sechseinhalb Jahren in U-Haft. Ein Freispruch gilt nach dem bisherigen Verlauf als unwahrscheinlich."
+          ],
+          "einschaetzung": "Die Strafforderung meldet das ZDF, Urteilstermin und Vorwürfe bestätigt t-online.",
+          "quellen": [
+            {"name": "ZDFheute (Newsticker)", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "t-online", "url": "https://www.t-online.de/finanzen/aktuelles/id_101559698/wirecard-urteil-soll-am-14-januar-fallen.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Energie und Bauen:</b> Der Bundestag hat die EEG-Reform beschlossen, kleine Solaranlagen bleiben gefördert. Ein neues Baurecht soll Wohnungsbau beschleunigen und kann ihm Vorrang vor Naturschutz geben. Der Mieterbund ist dafür, Umweltverbände und Grüne kritisieren es.",
+            "<b>Landwirte in der Krise:</b> Laut Bauernverband sanken die Gewinne im Wirtschaftsjahr 2025/26 um <b>17,5 Prozent</b> auf durchschnittlich 67.100 Euro.",
+            "<b>Corona als Arbeitsunfall:</b> Das Bundessozialgericht verlangt den Nachweis, dass die Ansteckung bei der Arbeit passiert ist. Ein Mann mit Long Covid scheiterte damit.",
+            "<b>Sammelklage gegen 1&1:</b> Die Verbraucherzentralen wollen Geld für Preiserhöhungen bei Festnetz-Verträgen zurückholen. Anmelden kann man sich voraussichtlich ab Frühjahr 2027.",
+            "<b>SPD-Vorsitz:</b> Niedersachsens SPD und Olaf Lies stellen sich hinter eine Kandidatur von <b>Manuela Schwesig</b> als Bundesvorsitzende."
+          ],
+          "bewertung": "plausibel",
+          "einschaetzung": "Kurzmeldungen aus dem ZDF-Ticker und von Radio Hannover, nicht einzeln gegengeprüft.",
+          "quellen": [
+            {"name": "ZDFheute (Newsticker)", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/aktuell/news"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Eisenkot ist Israels neuer Regierungschef",
+          "kurz": "Mit <b>58 zu 50 Stimmen</b> hat die Knesset die Regierung von Gadi Eisenkot bestätigt. Benjamin Netanjahu muss in die Opposition.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Knesset", "suche": "Knesset Jerusalem"}],
+          "lang": [
+            "Der frühere Generalstabschef führt eine Minderheitsregierung: Die arabische Partei Ra'am stützt ihn, die Gemeinsame Liste enthielt sich. Ultraorthodoxe Abgeordnete stimmten nach einem Last-Minute-Deal ebenfalls mit. Avigdor Lieberman wird Verteidigungsminister, Yair Lapid Außenminister, Yair Golan übernimmt die nationale Sicherheit von Ben-Gvir.",
+            "Eisenkot kündigte für die erste Woche eine Untersuchungskommission zum 7. Oktober 2023 an. Neue Angriffe auf Iran hält er derzeit nicht für nötig, einen Palästinenserstaat lehnt er ab. Netanjahus Lager verließ vor der Verkündung singend den Saal, er selbst kündigte an, täglich gegen die neue Regierung zu kämpfen."
+          ],
+          "einschaetzung": "Ergebnis von Al Jazeera und AP (über PBS) übereinstimmend gemeldet.",
+          "quellen": [
+            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"},
+            {"name": "PBS/AP", "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"}
+          ]
+        },
+        {
+          "titel": "EU-Gipfel vertagt Haushalt und Ukraine-Kredit",
+          "kurz": "Die Verhandlungen über das EU-Budget 2028 bis 2034 und ein Darlehen über <b>45 Milliarden Euro</b> für Kiew rutschen in die zweite Januarhälfte.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Europa-Gebäude Brüssel", "suche": "Europa building Brussels"}],
+          "lang": [
+            "Auslöser ist Spanien: Der nur noch geschäftsführende Regierungschef Pedro Sánchez schrieb Ratspräsident António Costa, dass er nach seiner Wahlniederlage Ende November keine verbindlichen Zusagen mehr machen könne. Weil mehrere Staaten den Ukraine-Kredit an den Haushalt gekoppelt hatten, hängt beides nun in der Luft.",
+            "Für die Ukraine bedeutet das Wochen der Ungewissheit mitten im Winter. Ein Sondergipfel ist für Januar geplant."
+          ],
+          "einschaetzung": "ZDF und Berliner Zeitung (mit Bezug auf Reuters) berichten gleichlautend.",
+          "quellen": [
+            {"name": "Berliner Zeitung", "url": "https://www.berliner-zeitung.de/article/eu-verschiebt-entscheidung-ueber-haushalt-und-neuen-ukraine-kredit-auf-januar-10688037"},
+            {"name": "ZDFheute (Newsticker)", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Putins Jahresshow: Klagen und Atom-Prahlerei",
+          "kurz": "In seiner jährlichen TV-Fragestunde behauptete Wladimir Putin, Russland verfüge über mehr Atomwaffen als die ganze Nato. Er nannte rund <b>650 Abschussrampen</b>, die USA kämen auf 800.",
+          "bewertung": "vorsicht",
+          "orte": ["Kreml Moskau"],
+          "lang": [
+            "Zugleich nutzten viele Anrufer die Sendung, um Missstände anzusprechen. Die Mutter eines gefallenen Soldaten beklagte ausbleibende Zahlungen, Putin sagte Hilfe zu. Solche Szenen gehören zum festen Ritual der Show.",
+            "Die Zahlenangaben Putins lassen sich nicht unabhängig prüfen, und sie passen nicht ohne Weiteres zu seiner eigenen Aussage über die USA."
+          ],
+          "einschaetzung": "Was Putin sagte, ist belegt; ob es stimmt, nicht. Seine Atomwaffen-Zahlen sind Propaganda-verdächtig.",
+          "quellen": [
+            {"name": "ZDFheute (Newsticker)", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Friedensnobelpreis:</b> Die 85-jährige Juristin <b>Navi Pillay</b> hat den Preis in Oslo entgegengenommen und vor der Missachtung des Völkerrechts gewarnt.",
+            "<b>USA–China:</b> Trump will die Zollpause verlängern, die offiziell bis zum 10. Januar läuft. Ein Treffen mit Xi beim G20-Gipfel ist geplant.",
+            "<b>Pakete aus Drittstaaten:</b> Die EU-Kommission schlägt eine zusätzliche Gebühr vor, um Kontrollen auf gefährliche Waren zu bezahlen. Die Höhe ist offen.",
+            "<b>Militärtransporte:</b> Im Krisenfall sollen sie auf Europas Verkehrsnetzen Vorrang bekommen, das letzte Wort behalten die Staaten.",
+            "<b>Russland:</b> Ein Journalist der eingestellten „Nowaja Gaseta“ wurde hinter verschlossenen Türen zu fast sechs Jahren Haft verurteilt.",
+            "<b>Türkei:</b> Zwei abgesetzte kurdische Bürgermeister dürfen im Zuge des PKK-Friedensprozesses zurück ins Amt."
+          ],
+          "bewertung": "gesichert",
+          "einschaetzung": "Alle Punkte aus dem ZDF-Newsticker vom Donnerstag.",
+          "quellen": [
+            {"name": "ZDFheute (Newsticker)", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "hinweis": "Zu den Hannover Scorpions fanden wir keine aktuellen Ergebnisse. Die Sieger der Game Awards standen bei Redaktionsschluss noch nicht fest (siehe Netz).",
+      "meldungen": [
+        {
+          "titel": "96 in Kiel: Wagner warnt vor dem Aufschwung",
+          "kurz": "Nach dem wilden <b>3:3 gegen Hertha</b> mit Torwart-Tor in letzter Sekunde reist Hannover 96 als Tabellenneunter an die Förde. Anpfiff ist Samstag um <b>13 Uhr</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Holstein-Stadion", "suche": "Holstein-Stadion Kiel"}],
+          "lang": [
+            "Trainer Sandro Wagner erwartet ein sehr schweres Spiel: Kiel hat nach dem Trainerwechsel Selbstvertrauen, läuft viel und spielt gern hinter die Abwehr. Dazu kommen Wetter und Stadionbaustelle. Bis zur Winterpause gelte All-in, fordert Wagner. Unter ihm holte 96 elf Punkte aus den letzten fünf Spielen.",
+            "Der neue Sportdirektor Gabor Ruhr plant schon den Januar: Gesucht werden ein defensiver Mittelfeldspieler und ein Stürmer, möglichst langfristig statt geliehen. Am 20. Dezember folgt das Heimspiel gegen Kaiserslautern."
+          ],
+          "einschaetzung": "Anstoßzeit und Trainerstimmen vom Klub, Tabelle und Transferpläne vom Kicker.",
+          "quellen": [
+            {"name": "Hannover 96", "url": "https://www.hannover96.de/newscenter/news/details/37836-ab-11-uhr-live-die-pressekonferenz-vor-unserem-auswaertsspiel-bei-holstein-kiel.html"},
+            {"name": "Kicker", "url": "https://kicker.de/wir-wollen-erlebnisse-schaffen-ruhr-von-seinem-einstand-in-hannover-begeistert-1279537/artikel"}
+          ]
+        },
+        {
+          "titel": "Leverkusen und Hoffenheim feiern Kantersiege",
+          "kurz": "Europa League am Donnerstag: Bayer schlägt <b>Beşiktaş 4:0</b>, Hoffenheim gewinnt <b>4:1 in Anderlecht</b>. In der Conference League dreht Freiburg ein 0:1 gegen Panathinaikos.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "BayArena", "suche": "BayArena Leverkusen"}, {"name": "Lotto Park", "suche": "Lotto Park Anderlecht Brüssel"}, {"name": "Europa-Park Stadion", "suche": "Europa-Park Stadion Freiburg"}],
+          "lang": [
+            "In Leverkusen traf Afonso Moreira früh, danach sorgten Joker Christian Kofané und Doppeltorschütze Jarrell Quansah für klare Verhältnisse. Bayer klettert auf Rang zwei der Ligaphase. Für Hoffenheim war Adam Hložek mit drei Toren der Mann des Abends.",
+            "Freiburg lag zur Pause hinten. Matthias Ginter glich per Volley nach einer Ecke aus, wenige Minuten später köpfte Igor Matanović das 2:1."
+          ],
+          "einschaetzung": "Ergebnisse und Torschützen von der UEFA, Leverkusen zusätzlich von der Sportschau bestätigt.",
+          "quellen": [
+            {"name": "UEFA (Europa League)", "url": "https://de.uefa.com/uefaeuropaleague/news/02ac-2246b66a2ce5-26c9bf2870f7-1000--europa-league-roundup-leverkusen-und-hoffenheim-mit-deutlic/"},
+            {"name": "UEFA (Conference League)", "url": "https://de.uefa.com/uefaconferenceleague/news/02ac-2246b992115a-2b7ff1bb130f-1000--5-spieltag-der-uefa-conference-league-freiburg-weiter-auf-e"},
+            {"name": "Sportschau", "url": "https://www.sportschau.de/regional/wdr/wdr-europa-league-102.html"}
+          ]
+        },
+        {
+          "titel": "Recken holen Österreichs Nationaltorwart",
+          "kurz": "<b>Leon Bergmann</b> kommt im Sommer 2027 aus Schaffhausen und unterschreibt bis 2030. Vorher wartet am Samstag um <b>19 Uhr</b> Eisenach.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Werner-Aßmann-Halle", "suche": "Werner-Aßmann-Halle Eisenach"}],
+          "lang": [
+            "Bergmann ist der erste Neuzugang für die kommende Saison. Kurzfristig zählt aber die Liga: Zuletzt verloren die Recken zu Hause 29:33 gegen Wetzlar, obwohl sie zur Pause noch führten.",
+            "In Eisenach steht der 16. Spieltag an. Nach der Wetzlar-Pleite ist eine Reaktion gefragt."
+          ],
+          "einschaetzung": "Transfer und Spieltermin bestätigen der Verein und Radio Hannover.",
+          "quellen": [
+            {"name": "Die Recken", "url": "https://www.die-recken.de/"},
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/aktuell/news"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Handball-EM:</b> Die ungeschlagenen DHB-Frauen starten heute um <b>18 Uhr</b> in Kattowitz gegen Co-Gastgeber Polen in die Hauptrunde, Sonntag folgt Frankreich, beide Spiele live im Ersten.",
+            "<b>Indians:</b> Heute um <b>20 Uhr</b> gegen die Herne Miners am Pferdeturm.",
+            "<b>Bundesliga:</b> Der 13. Spieltag beginnt heute um <b>20.30 Uhr</b> mit HSV gegen Schalke. In der 2. Liga spielen um 18.30 Uhr Bielefeld gegen Kaiserslautern und Magdeburg gegen Nürnberg.",
+            "<b>Nachtrag Champions League:</b> Bayern verlor bereits am Dienstag zu Hause <b>3:5 gegen Slavia Prag</b>, eine historische Heimpleite.",
+            "<b>Skicross:</b> Daniela Maier startet mit einem Podestplatz in den Weltcup-Winter."
+          ],
+          "bewertung": "gesichert",
+          "einschaetzung": "Termine von ARD, Kicker und Ticketanbieter, Bayern-Ergebnis von mehreren Sportportalen.",
+          "quellen": [
+            {"name": "ARD-Pressemitteilung", "url": "https://www.presseportal.de/pm/6694/6407758"},
+            {"name": "Kicker", "url": "https://kicker.de/fussball/heute-live"},
+            {"name": "MVP (Indians-Termin)", "url": "https://www.mvp.de/hannover/veranstaltungen/ec-hannover-indians-herne-miners-eissporthalle-pferdeturm/"},
+            {"name": "theScore", "url": "https://www.thescore.com/bund/news/3679082/bayern-munich-humiliated-5-3-in-historic-ucl-home-loss-to-slavia-prague"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit (r/hannover, r/de) haben wir nicht abgerufen, NDR war gesperrt, heise.de lieferte nur eine veraltete Seite. Umwege nutzen wir nicht. Die Trends stammen vom Donnerstagabend.",
+      "trends": [
+        {"begriff": "twitch", "volumen": "1000+", "anlass": "Amazon bindet Kai Cenat"},
+        {"begriff": "patriots – vikings", "volumen": "500+", "anlass": "NFL am Donnerstagabend"},
+        {"begriff": "yatoro", "volumen": "500+", "anlass": "Dota-Star rund um die Game Awards"},
+        {"begriff": "lady gaga witcher 4", "volumen": "200+", "anlass": "Überraschung bei den Game Awards"},
+        {"begriff": "tales of the abyss", "volumen": "200+", "anlass": "Neuauflage für 2027"},
+        {"begriff": "dead rising", "volumen": "200+", "anlass": "Neuer Teil 2028"},
+        {"begriff": "manni l perez", "volumen": "100+", "anlass": "Preis für GTA-6-Rolle"},
+        {"begriff": "doomsday", "volumen": "100+", "anlass": "Erste Szenen aus „Avengers“"}
+      ],
+      "meldungen": [
+        {
+          "titel": "Game Awards: Witcher 4 mit Lady Gaga",
+          "kurz": "Bei der Spiele-Gala in Los Angeles soll CD Projekt <b>The Witcher 4</b> für <b>2028</b> angekündigt haben, mit Lady Gaga im Team. GTA VI holte den ersten Preis.",
+          "bewertung": "plausibel",
+                    "lang": [
+            "Den Preis für die beste Darstellung bekam laut mehreren Gaming-Portalen Manni L. Perez, die in GTA VI die Hauptfigur Lucia spielt. Außerdem gab es neue Trailer: Capcom zeigt mit „Dead Rising: Wreckoning“ eine Rückkehr von Frank West für 2028, Bandai Namco legt „Tales of the Abyss“ 2027 neu auf.",
+            "Wer Spiel des Jahres wird, stand bei Redaktionsschluss noch nicht fest. Nominiert sind unter anderem GTA VI, Resident Evil Requiem und 007 First Light."
+          ],
+          "einschaetzung": "Die Ankündigungen kennen wir aus Schlagzeilen von Variety, Nintendo Life und GAMINGbible im Google-Trends-Feed, die Live-Listen waren bei Redaktionsschluss noch leer.",
+          "quellen": [
+            {"name": "Google Trends (mit Schlagzeilen)", "url": "https://trends.google.com/trending?geo=DE"},
+            {"name": "TheGamer (Live-Liste)", "url": "https://www.thegamer.com/every-winner-at-the-game-awards-2026/"}
+          ]
+        },
+        {
+          "titel": "Amazon kauft sich den größten Streamer",
+          "kurz": "Kai Cenat hat einen <b>mehrjährigen Deal</b> mit Amazon unterschrieben. Ausgewählte Streams laufen künftig zuerst exklusiv auf Twitch und Prime Video.",
+          "bewertung": "vorsicht",
+          "lang": [
+            "Nach einer Woche wandern die Streams als Video auch auf YouTube. Amazons Podcast-Firma Wondery vermarktet Werbung und Sponsoring rund um Cenat, Amazon MGM Studios sichert sich ein Erstzugriffsrecht für Serien und Shows.",
+            "Bei der Summe gehen die Berichte auseinander: Bild nennt 115 Millionen Euro, ein US-Musikportal 125 Millionen Dollar. Axios schreibt dagegen, die Finanzdetails seien nicht öffentlich."
+          ],
+          "einschaetzung": "Der Deal ist belegt, die kursierende Summe nicht.",
+          "quellen": [
+            {"name": "Axios", "url": "https://axios.com/2026/12/08/amazon-kai-cenat-creator-deal"},
+            {"name": "About Amazon", "url": "https://aboutamazon.com/news/entertainment/kai-cenat-amazon-prime-video-twitch-wondery"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Avengers: Doomsday:</b> Erste Journalisten durften gut <b>16 Minuten</b> sehen, die Regisseure bitten um Stillschweigen über Details.",
+            "<b>NFL:</b> Patriots gegen Vikings war das Donnerstagsspiel der 14. Woche und trendete auch in Deutschland."
+          ],
+          "bewertung": "plausibel",
+          "einschaetzung": "Aus Schlagzeilen und Teasern, Details nicht gegengeprüft.",
+          "quellen": [
+            {"name": "Google Trends", "url": "https://trends.google.com/trending?geo=DE"},
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/nachrichten/"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Korrektur:</b> Gestern meldeten wir HSV gegen Schalke für 19.30 Uhr. Richtig ist <b>20.30 Uhr</b>. Außerdem lagen wir mit unserer Vorsicht beim Spielort daneben: Laut ARD spielen die DHB-Frauen ihre Hauptrunde tatsächlich in <b>Kattowitz</b>.",
+    "<b>Air Cairo:</b> Radio Hannover nennt Juli als Start, Aerotelegraph den 28. März. Einer der beiden Termine stimmt nicht.",
+    "<b>Israel:</b> Eisenkots Regierung hat keine eigene Mehrheit von 61 Sitzen. Wer genau sie toleriert, schildern Al Jazeera (Ra'am, Enthaltung der Gemeinsamen Liste) und AP (arabische und ultraorthodoxe Abgeordnete) unterschiedlich ausführlich.",
+    "<b>Zahlen ohne Beleg:</b> Putins Atomwaffen-Vergleich und die Summe des Kai-Cenat-Deals sind nicht unabhängig bestätigt."
+  ],
+  "woche": [
+    {"wann": "Fr 11. Dez", "titel": "Schauer und Handball", "text": "Vormittags Schauer, später trockener, <b>0 bis 5 Grad</b>, früh Glättegefahr. <b>18 Uhr:</b> DHB-Frauen gegen Polen (ARD). <b>18.30 Uhr:</b> 2. Liga, Bielefeld – Kaiserslautern. <b>20 Uhr:</b> Indians – Herne am Pferdeturm. <b>20.30 Uhr:</b> HSV – Schalke."},
+    {"wann": "Sa 12. Dez", "titel": "Frostiger Start, 96 in Kiel", "text": "Morgens um <b>0 Grad</b>, Glätte möglich, tagsüber Schauer bei höchstens 4 bis 5 Grad. <b>13 Uhr:</b> Holstein Kiel – Hannover 96. <b>19 Uhr:</b> Eisenach – Recken. BVB empfängt Augsburg."},
+    {"wann": "So 13. bis Do 17. Dez", "titel": "Nass und milder", "text": "Sonntag Regen bei bis zu <b>8 Grad</b>, Anfang der Woche windig mit Regen und 5 bis 11 Grad, ab Mittwoch trockener und kühler. <b>So:</b> Fahrplanwechsel bei Bahn und ÜSTRA, Friedenslicht in historischen Straßenbahnen, <b>16.30 Uhr</b> Hoffenheim – Bayern, <b>18 Uhr</b> DHB-Frauen – Frankreich. <b>Di/Mi:</b> EM-Hauptrunde gegen Kroatien und die Niederlande. <b>Do:</b> Kinostart „Dune: Part Three“."}
+  ]
+}
