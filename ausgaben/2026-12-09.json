@@ -1,0 +1,384 @@
+{
+  "stand": "Stand: Mittwoch, 9. Dezember, 3 Uhr",
+  "kurz": [
+    "<b>Zäsur in Magdeburg:</b> Ulrich Siegmund ist der erste Ministerpräsident der AfD. Im zweiten Wahlgang bekam er <b>44 Stimmen</b>, mindestens fünf davon aus anderen Fraktionen. Abends zogen Hunderte mit Laternen durch Magdeburg.",
+    "<b>CDU zieht die Notbremse:</b> Mike Mohring wird Staatssekretär unter Siegmund, der CDU-Bundesvorstand leitet <b>einstimmig</b> seinen Parteiausschluss ein.",
+    "<b>Bayern-Blamage:</b> <b>3:5 gegen Slavia Prag</b> in der Champions League. Leipzig holt in Manchester ein 1:1, die DHB-Frauen ziehen mit <b>29:18</b> gegen die Slowakei als makelloser Gruppensieger in die EM-Hauptrunde.",
+    "<b>Südschnellweg heute dicht:</b> Zwischen Landwehrkreisel und Seelhorster Kreuz ist die B3 von <b>10 bis etwa 13 Uhr</b> in beide Richtungen gesperrt, die Leinebrücke wird wieder geprüft.",
+    "<b>Frankreich setzt auf Atom:</b> Macron kündigt <b>acht weitere Reaktoren</b> an, zusätzlich zu den sechs schon beschlossenen.",
+    "<b>Wetter:</b> Heute Dauerregen bei <b>4 bis 8 Grad</b>, Donnerstag ähnlich. Ab Freitag kühler mit Schneeregen-Schauern, nachts um den Gefrierpunkt."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "hinweis": "Die Polizeidirektion Hannover hat seit dem 3. Dezember nur eine neue Meldung veröffentlicht (Völksen). hannover.de lieferte keine datierten Meldungen, NDR war für uns gesperrt.",
+      "meldungen": [
+        {
+          "titel": "Südschnellweg heute Vormittag gesperrt",
+          "kurz": "Die B3 zwischen <b>Landwehrkreisel und Seelhorster Kreuz</b> ist ab <b>10 Uhr</b> für rund drei Stunden in beiden Richtungen zu. Gegen 13 Uhr soll der Verkehr wieder rollen.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Leinebrücke Südschnellweg", "suche": "Südschnellweg Leinebrücke Hannover"},
+            {"name": "Seelhorster Kreuz", "suche": "Seelhorster Kreuz Hannover"}
+          ],
+          "lang": [
+            "Grund ist die beschädigte Leinebrücke: Sie muss inzwischen alle drei Monate kontrolliert werden, und das Spezialfahrzeug dafür braucht die ganze Fahrbahn. Umgeleitet wird großräumig über Pattensen und Laatzen.",
+            "Offen bleibt die Auffahrt von der Hildesheimer Straße in Richtung Seelhorster Kreuz. Wer am späten Vormittag Richtung Süden oder Messe muss, sollte mehr Zeit einplanen."
+          ],
+          "einschaetzung": "Konkrete Sperrzeiten und Umleitung, die auf Angaben der Straßenbaubehörde beruhen.",
+          "quellen": [
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/suedschnellweg-kurzfristige-sperrung-am-mittwoch"}
+          ]
+        },
+        {
+          "titel": "Bahn-Baustellen: Tonne verliert die Geduld",
+          "kurz": "Die <b>S4 nach Hildesheim</b> soll 2027 das ganze Jahr ausfallen, die Strecke nach <b>Nienburg</b> wird Mitte Dezember zeitweise gesperrt. Verkehrsminister Tonne fordert bessere Planung.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Hauptbahnhof Hannover", "suche": "Hannover Hauptbahnhof"},
+            {"name": "Bahnhof Hildesheim", "suche": "Hildesheim Hauptbahnhof"}
+          ],
+          "lang": [
+            "Niedersachsens Verkehrsminister hält die Sanierung der Schienen für dringend nötig, kritisiert aber, dass die Bahn ihre Baustellen kaum bündelt und schlecht mit den Ländern abstimmt. Für Pendler in der Region kommen gleich mehrere Einschränkungen zusammen.",
+            "Auf der Linie Hannover–Nienburg drohen schon in den nächsten Tagen Umleitungen und Zugausfälle. Genaue Termine sollten Fahrgäste kurzfristig in der Bahn-Auskunft prüfen."
+          ],
+          "einschaetzung": "Ministerkritik und geplante Sperrungen sind klar zugeordnet; konkrete Ausfallzahlen nennt die Meldung nicht.",
+          "quellen": [
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/tonne-kritisiert-bahn-wegen-massiver-einschraenkungen"}
+          ]
+        },
+        {
+          "titel": "MHH kündigt Entlastung für Pflegekräfte",
+          "kurz": "Die Medizinische Hochschule hat die Vereinbarung zu Mindestbesetzung und Freizeitausgleich gekündigt. Über <b>1.800 Unterschriften</b> wurden dagegen gesammelt.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "MHH", "suche": "Medizinische Hochschule Hannover"}
+          ],
+          "lang": [
+            "Die Regelung legt fest, wie viele Pflegekräfte pro Schicht mindestens da sein müssen, und gibt bei Überlastung zusätzliche freie Tage. Die MHH beziffert die Mehrkosten auf rund <b>20 Millionen Euro im Jahr</b> und will neu verhandeln.",
+            "Verdi befürchtet spürbare Verschlechterungen, für die Beschäftigten ebenso wie für die Patientinnen und Patienten. Am Dienstag protestierten Pflegekräfte vor Ort."
+          ],
+          "einschaetzung": "Kündigung, Kostenargument und Protest sind belegt; wann die Regelung konkret ausläuft, ist offen.",
+          "quellen": [
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/mhh-pflegekraefte-protestieren-gegen-kuendigung-der-entlastungsvereinbarung"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Völksen:</b> Die seit dem Hausbrand vom 4. Dezember vermisste <b>84-Jährige</b> ist tot in dem stark beschädigten Gebäude gefunden worden. Brandursache und Todesursache werden noch ermittelt.",
+            "<b>Nordstadt:</b> Spezialkräfte haben am Montagabend einen <b>30-Jährigen</b> festgenommen, der in Marl (NRW) auf einen Mann geschossen haben soll. Auch in Lehrte wurde durchsucht.",
+            "<b>Landesregierung:</b> Ministerpräsident Olaf Lies nennt die Wahl Siegmunds eine <b>Zäsur</b> und schließt eine Zusammenarbeit der SPD mit der AfD erneut aus."
+          ],
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Völksen", "suche": "Völksen Springe"},
+            {"name": "Lehrte", "suche": "Lehrte"}
+          ],
+          "quellen": [
+            {"name": "Radio Hannover (Völksen)", "url": "https://www.radio-hannover.de/hannover-news/vermisste-84-jaehrige-nach-hausbrand-in-voelksen-tot-aufgefunden"},
+            {"name": "Polizeidirektion Hannover (Völksen)", "url": "https://www.presseportal.de/blaulicht/pm/66841/6405260"},
+            {"name": "Radio Hannover (Lehrte)", "url": "https://www.radio-hannover.de/hannover-news/nach-schuessen-in-nrw-durchsuchung-in-lehrte"},
+            {"name": "Radio Hannover (Lies)", "url": "https://www.radio-hannover.de/hannover-news/lies-nennt-wahl-von-afd-ministerpraesident-siegmund-eine-zaesur"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Siegmund ist erster AfD-Ministerpräsident",
+          "kurz": "Im zweiten Wahlgang erhielt Ulrich Siegmund <b>44 von 83 Stimmen</b>. Weil die AfD nur 39 Sitze hat, kamen mindestens <b>fünf Stimmen</b> aus anderen Fraktionen.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Landtag Sachsen-Anhalt", "suche": "Landtag Sachsen-Anhalt Magdeburg"}
+          ],
+          "lang": [
+            "Im ersten Durchgang fehlte Siegmund mit 41 Stimmen noch eine. Danach kam er auf 44, CDU-Kandidatin Tamara Zieschang auf 25, Linken-Fraktionschefin Eva von Angern auf 9, fünf enthielten sich. Wer aus den anderen Fraktionen für ihn stimmte, bleibt wegen der geheimen Wahl offen. CDU-Fraktionschef Sven Schulze zeigte sich erschüttert.",
+            "Die Sitzung war turbulent: Linke und Grüne verließen vor der Vereidigung den Saal, ein Feueralarm unterbrach die Debatte, vor dem Landtag demonstrierten laut ORF rund 2.000 Menschen. Siegmund stellte noch am Nachmittag sein Kabinett vor, mit <b>Matthias Büttner</b> als Innenminister und dem früheren Berliner Finanzsenator <b>Peter Kurth</b> für Finanzen und Wirtschaft. Kanzler Merz gratulierte."
+          ],
+          "einschaetzung": "Stimmenzahlen und Ablauf übereinstimmend bei Handelsblatt, Berliner Zeitung, ORF und ZDFheute.",
+          "quellen": [
+            {"name": "Berliner Zeitung", "url": "https://www.berliner-zeitung.de/article/sachsen-anhalt-ulrich-siegmund-ist-erster-afd-ministerpraesident-deutschlands-10674540"},
+            {"name": "Handelsblatt", "url": "https://www.handelsblatt.com/politik/deutschland/ministerpraesidentenwahl-siegmund-zum-ersten-afd-ministerpraesidenten-gewaehlt/100275839.html"},
+            {"name": "ORF", "url": "https://orf.at/stories/3450445/"}
+          ]
+        },
+        {
+          "titel": "Mohring geht zu Siegmund, CDU will ihn loswerden",
+          "kurz": "Der Thüringer CDU-Politiker <b>Mike Mohring</b> wird Staatssekretär im Finanz- und Wirtschaftsministerium der neuen Regierung. Der CDU-Bundesvorstand leitet <b>einstimmig</b> den Parteiausschluss ein.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Staatskanzlei Magdeburg", "suche": "Staatskanzlei Sachsen-Anhalt Magdeburg"}
+          ],
+          "lang": [
+            "Mohring soll sich um Effizienz und Umbau der Verwaltung kümmern. Er selbst sagt, er bleibe CDU-Mitglied und arbeite für das Land, nicht für die AfD. Die Unionsfinanzpolitiker entzogen ihm bereits eine Ehrenmitgliedschaft.",
+            "Für die CDU ist der Fall heikel: Mit Kurth und Mohring sitzen zwei Männer mit CDU-Vergangenheit im Umfeld der ersten AfD-Regierung. Am Abend zogen Hunderte mit Laternen vom Landtag zur Staatskanzlei, weitere Mahnwachen sind angemeldet."
+          ],
+          "einschaetzung": "Ausschlussverfahren und Personalie im ZDF-Ticker und bei der Berliner Zeitung belegt.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Berliner Zeitung", "url": "https://www.berliner-zeitung.de/article/sachsen-anhalt-ulrich-siegmund-ist-erster-afd-ministerpraesident-deutschlands-10674540"}
+          ]
+        },
+        {
+          "titel": "Energiepaket: Koalition meldet Einigung",
+          "kurz": "Union und SPD sind sich laut ZDF bei den Energiegesetzen einig, der Bundestag soll <b>noch diese Woche</b> abstimmen. Kleine Solaranlagen behalten die feste Vergütung zunächst für <b>fünf Jahre</b>.",
+          "bewertung": "plausibel",
+          "orte": [
+            {"name": "Bundestag", "suche": "Reichstagsgebäude Berlin"}
+          ],
+          "lang": [
+            "Zum Paket gehören EEG-Reform und Netzpaket. Neue Wind- und Solarparks sollen in überlasteten Regionen zeitweise gedrosselt angeschlossen werden, für Windkraft im Süden ist eine Quote geplant. Ohne neues Gesetz droht ab Januar eine Förderlücke, weil die EU-Genehmigung Ende 2026 ausläuft.",
+            "Noch vor wenigen Tagen hieß es, der Unionsfraktion fehle die Mehrheit für den Kompromiss. Der Bundesrat müsste am <b>18. Dezember</b> zustimmen."
+          ],
+          "einschaetzung": "Die Einigung ist frisch gemeldet, die Lage hatte sich zuvor mehrfach gedreht; die Abstimmung abwarten.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Volksstimme (dpa, Inhalte)", "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/union-und-spd-verkunden-einigung-bei-energiereformen-4365622"},
+            {"name": "ZDFheute (Vorgeschichte)", "url": "https://www.zdfheute.de/politik/deutschland/energiepaket-reiche-koalition-einigung-eeg-netzpaket-100.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Kommunen:</b> Nach über zwei Stunden mit Kanzler Merz gibt es laut Städtetag keine konkreten Finanzzusagen. Der Verband nennt das Ergebnis „desaströs“.",
+            "<b>Sauerland:</b> Ein seit August inhaftierter rechtsextremer Schüler soll laut Ermittlern einen Anschlag auf eine Moschee mit mindestens <b>16 Toten</b> geplant haben.",
+            "<b>Oer-Erkenschwick:</b> Bei einer Explosion in einem Mehrfamilienhaus wurde ein Mann schwer verletzt, drei weitere leicht. Eine Person gilt als vermisst.",
+            "<b>Bezahlen auf Pump:</b> Laut Schufa-Umfrage nutzten <b>38 Prozent</b> in den letzten sechs Monaten „Buy now, pay later“, fast jeder Dritte zahlte schon Mahngebühren.",
+            "<b>Abschied:</b> Schauspielerin und Sängerin Cornelia Froboess ist mit <b>83 Jahren</b> gestorben."
+          ],
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Oer-Erkenschwick", "suche": "Oer-Erkenschwick"}
+          ],
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Frankreich: 14 neue Atomreaktoren",
+          "kurz": "Präsident Macron kündigt <b>acht weitere Reaktoren</b> an. Zusammen mit den sechs bereits beschlossenen EPR-Anlagen sind es nun 14.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Élysée-Palast", "suche": "Élysée-Palast Paris"},
+            {"name": "AKW Penly", "suche": "Centrale nucléaire de Penly"}
+          ],
+          "lang": [
+            "Die acht neuen Reaktoren sollen größer werden als die ersten sechs. Als Standorte waren zuletzt unter anderem Golfech, Tricastin und Chinon im Gespräch. In Penly laufen für die erste Serie schon Vorarbeiten.",
+            "Teuer wird es trotzdem: Für die ersten sechs Reaktoren schätzt der Rechnungshof inzwischen rund <b>84 Milliarden Euro</b>. Parallel peitscht Premier Lecornu den Haushalt per Sonderartikel 49.3 ohne Abstimmung durchs Parlament, die Linke kündigt ein Misstrauensvotum an."
+          ],
+          "einschaetzung": "Ankündigung im ZDF-Ticker, Vorbericht der Börsen-Zeitung nannte genau diesen Termin und diese Zahl.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Börsen-Zeitung", "url": "https://www.boersen-zeitung.de/konjunktur-politik/frankreich-stockt-plaene-fuer-neue-atomreaktoren-auf"}
+          ]
+        },
+        {
+          "titel": "Iran legt wegen Grippewelle das Land still",
+          "kurz": "Am heutigen Mittwoch bleiben <b>alle Behörden</b> landesweit geschlossen. Schulen in allen <b>31 Provinzen</b> sind zu, unterrichtet wird online.",
+          "bewertung": "plausibel",
+          "orte": [
+            {"name": "Teheran", "suche": "Teheran Iran"}
+          ],
+          "lang": [
+            "Al Jazeera hatte schon Ende vergangener Woche gewarnt, dass die Influenza in diesem Winter besonders gefährlich werden könnte, weil der Krieg und der US-Druck auf die Wirtschaft die Versorgung verschärfen.",
+            "Gleichzeitig hat das US-Finanzministerium neue Sanktionen gegen ein Firmennetzwerk verhängt, das iranisches Öl transportiert haben soll. Im Libanon ruft die Hisbollah für heute zu Generalstreik und Protesten auf."
+          ],
+          "einschaetzung": "Die Schließung meldet bisher vor allem der ZDF-Ticker; der Hintergrund zur Grippewelle ist durch Al Jazeera gedeckt.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites"},
+            {"name": "ZDFheute Iran-Liveblog", "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html"}
+          ]
+        },
+        {
+          "titel": "Selenskyj bittet um Kampfjets, Washington droht",
+          "kurz": "Der ukrainische Präsident fordert westliche Jets gegen russische Drohnen und Raketen. In den USA soll Verteidigungsminister Hegseth mit dem <b>Ende der Ukraine-Hilfe</b> drohen, falls bis Freitag kein Haushaltsdeal steht.",
+          "bewertung": "vorsicht",
+          "orte": [
+            {"name": "Kiew", "suche": "Kiew Ukraine"},
+            {"name": "Pentagon", "suche": "Pentagon Arlington"}
+          ],
+          "lang": [
+            "Die eigenen Abwehrmittel reichen laut Selenskyj nicht mehr. Am Dienstag reiste er nach Finnland zu einem Gipfel über Schutzräume für die Zivilbevölkerung.",
+            "Die Drohung aus dem Pentagon stammt aus einem Memo-Entwurf, über den Politico berichtete. Neben dem Hilfsstopp ist darin auch von einem Truppenabzug aus Europa die Rede. Es geht um Druck im Streit über den US-Haushalt, beschlossen ist nichts."
+          ],
+          "einschaetzung": "Selenskyjs Bitte ist belegt; das Hegseth-Memo kennen wir nur aus Zusammenfassungen eines Entwurfs, Politico selbst war für uns gesperrt.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Just Security (Presseschau)", "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Westjordanland:</b> US-Botschafter Huckabee verlangt von Israel, gewalttätige Siedler zu bestrafen, und spricht von Terrorismus.",
+            "<b>Gaza:</b> Ärzte ohne Grenzen warnt vor dem Zusammenbruch der Wasserversorgung.",
+            "<b>UN:</b> Für humanitäre Hilfe 2027 werden <b>37 Milliarden Dollar</b> gebraucht.",
+            "<b>Serbien:</b> Die Europäische Volkspartei suspendiert die Regierungspartei SNS wegen Medienfreiheit und Nähe zu Russland und China.",
+            "<b>Australien:</b> Nach einem Cyberangriff sind die Online-Dienste von Woolworths den zweiten Tag offline, Bestellungen werden storniert."
+          ],
+          "bewertung": "gesichert",
+          "quellen": [
+            {"name": "ZDFheute Iran-Liveblog", "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "AP (UN-Aufruf)", "url": "https://apnews.com/article/united-nations-humanitarian-aid-sudan-ukraine-mideast-df5392c63844cf4a093c9cecbf2b07aa"},
+            {"name": "ABC News (Woolworths)", "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "hinweis": "Aktuelle Ergebnisse der Hannover Scorpions und Indians konnten wir nicht verlässlich prüfen.",
+      "meldungen": [
+        {
+          "titel": "3:5! Slavia Prag zerlegt den FC Bayern",
+          "kurz": "Der Rekordmeister verliert daheim gegen einen Gegner, der vorher <b>einen Punkt</b> hatte. Slavia-Linksverteidiger <b>David Jurasek</b> trifft doppelt.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Allianz Arena", "suche": "Allianz Arena München"}
+          ],
+          "lang": [
+            "Hiroki Ito brachte Bayern früh in Führung, doch zur Pause stand es 1:3. Lennart Karl und Michael Olise verkürzten zweimal, Oskar Kubiak (zwei Tore) und Mubarak Suleiman entschieden das Spiel für die Tschechen.",
+            "Es ist die zweite Champions-League-Pleite in Folge nach dem 1:2 in Lille. Mit <b>acht Punkten</b> aus sechs Spielen stehen die Münchner vor den letzten beiden Spieltagen nur im Mittelfeld. Leipzig holte bei Manchester United ein <b>1:1</b>."
+          ],
+          "einschaetzung": "Ergebnis und Torfolge bei ZDFheute, DFB-Datencenter und ESPN identisch.",
+          "quellen": [
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/sport/fussball-champions-league/fussball-champions-league-bayern-muenchen-slavia-prag-tore-ergebnis-100.html"},
+            {"name": "DFB-Datencenter", "url": "https://datencenter.dfb.de/datencenter/champions-league/2026-2027/spieltag/fc-bayern-muenchen-slavia-prag-2429525"},
+            {"name": "ESPN (ManUnited – Leipzig)", "url": "https://www.espn.com/soccer/report/_/gameId/401915371"}
+          ]
+        },
+        {
+          "titel": "DHB-Frauen: Sechs Punkte wie zuletzt 2008",
+          "kurz": "<b>29:18</b> gegen die Slowakei: Deutschland gewinnt auch das dritte Gruppenspiel deutlich und geht als Gruppensieger mit voller Punktzahl in die Hauptrunde.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Bratislava", "suche": "Bratislava"},
+            {"name": "Spodek Kattowitz", "suche": "Spodek Katowice"}
+          ],
+          "lang": [
+            "Schon zur Pause führte die DHB-Auswahl 13:8. Herausragend war Rückraumspielerin <b>Viola Leuchter</b>, die kaum zu stoppen war. Mit sechs Punkten startete Deutschland zuletzt 2008 in eine EM-Hauptrunde.",
+            "Weiter geht es am <b>Freitag</b> in Kattowitz. Drei klare Siege zum Auftakt, darunter das 33:13 gegen Serbien, nähren die Hoffnung auf mehr."
+          ],
+          "einschaetzung": "Ergebnis bei Sportschau und sport.de übereinstimmend.",
+          "quellen": [
+            {"name": "Sportschau", "url": "https://www.sportschau.de/handball/frauen-em/deutschland-kocht-auch-die-slowakei-ab,spielbericht-slowakei-deutschland-100.html"},
+            {"name": "sport.de", "url": "https://www.sport.de/handball/ehf-em-frauen/ma12000302/slowakei_deutschland/liveticker/"}
+          ]
+        },
+        {
+          "titel": "96 reist mit Torwart-Held nach Kiel",
+          "kurz": "Nach dem späten 3:3 gegen Hertha, bei dem Keeper <b>Leo Weinkauf</b> traf, wartet am Samstag um <b>13 Uhr</b> Holstein Kiel.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Holstein-Stadion", "suche": "Holstein-Stadion Kiel"}
+          ],
+          "lang": [
+            "Weinkaufs Treffer in der Nachspielzeit ist in Hannover noch immer Gesprächsthema, die Lokalpresse sammelt schon Torhüter, die vor ihm für 96 getroffen haben.",
+            "In Kiel geht es am 15. Spieltag darum, aus dem Punkt-Gewinn einen Lauf zu machen. Die Partie läuft am Samstagmittag."
+          ],
+          "einschaetzung": "Anstoßzeit laut Bundesliga-Spielplan, Spielbericht vom Wochenende in mehreren Medien.",
+          "quellen": [
+            {"name": "bundesliga.com", "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/15/holstein-kiel-vs-hannover-96/lineup"},
+            {"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101565636/hannover-96-diese-torhueter-trafen-schon-vor-leo-weinkauf.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Heute, 21 Uhr:</b> Dortmund – Inter Mailand und Stuttgart – Lille in der Champions League.",
+            "<b>Istanbul:</b> Galatasaray – AEK Athen endete <b>3:3</b>, danach Rudelbildung: AEK-Spieler Lazaros Rota brachte Galatasaray-Trainer Buruk zu Fall, zwei Platzverweise.",
+            "<b>Recken:</b> Samstag um <b>19 Uhr</b> in Eisenach, am 20. Dezember kommt Magdeburg nach Hannover."
+          ],
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Signal Iduna Park", "suche": "Signal Iduna Park Dortmund"}
+          ],
+          "quellen": [
+            {"name": "Goal.com (Galatasaray – AEK)", "url": "https://www.goal.com/en/news/coach-assaulted-and-two-sent-off-violent-clashes-at-the-end-of-galatasaray-vs-aek-athens/blt3d99d6650f618c39"},
+            {"name": "Die Recken (Spielplan)", "url": "https://www.die-recken.de/spielplan/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit (r/hannover, r/de) und heise.de sind für uns gesperrt; Umwege nutzen wir nicht.",
+      "trends": [
+        {"begriff": "bea fiedler armes deutschland", "volumen": "10000+", "anlass": "RTLZWEI-Doku über Ex-Filmstar"},
+        {"begriff": "lazaros rota", "volumen": "500+", "anlass": "Tumult bei Galatasaray – AEK"},
+        {"begriff": "cloudflare", "volumen": "200+", "anlass": "Post-Quanten-Umstieg bis 2027"},
+        {"begriff": "gyhum", "volumen": "200+", "anlass": "Knochenfund an der A1 aufgeklärt"},
+        {"begriff": "tabea kemme", "volumen": "200+", "anlass": "Ex-Nationalspielerin in Delmenhorst"},
+        {"begriff": "game awards 2026", "volumen": "100+", "anlass": "Gala in der Nacht zu Freitag"},
+        {"begriff": "woolworth", "volumen": "100+", "anlass": "Cyberangriff in Australien"},
+        {"begriff": "bayern münih", "volumen": "100+", "anlass": "Türkischer Spott über Bayern-Pleite"}
+      ],
+      "meldungen": [
+        {
+          "titel": "Cloudflare zieht Quanten-Schutz auf 2027 vor",
+          "kurz": "Der Netzdienstleister will alle Produkte bis <b>Ende 2027</b> komplett post-quantensicher machen, zwei Jahre früher als geplant. Grund sind KI-beschleunigte Angriffsforschung und eine Warnung der US-Behörden.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Verschlüsselt ist schon viel: Laut Cloudflare laufen rund <b>73 Prozent</b> der Browser-Verbindungen bereits mit Post-Quanten-Verfahren. Die Lücke liegt bei der Authentifizierung, also Zertifikaten und Tokens, die noch auf RSA oder elliptischen Kurven beruhen.",
+            "Der Schritt passt zur Debatte dieser Woche, nachdem KI-Labore Schwächen in Kryptografie-Standards gemeldet hatten. Cloudflare will auch wichtige Zulieferer zum Umstieg verpflichten."
+          ],
+          "einschaetzung": "Angaben direkt aus dem Firmenblog; die Prozentzahl ist eine eigene Messung des Unternehmens.",
+          "quellen": [
+            {"name": "Cloudflare Blog", "url": "https://blog.cloudflare.com/project-quantum-leap"}
+          ]
+        },
+        {
+          "titel": "Game Awards: GTA VI als großer Favorit",
+          "kurz": "Die Spiele-Gala beginnt nach deutscher Zeit in der Nacht zu Freitag um <b>1.30 Uhr</b>. <b>GTA VI</b> ist in acht Kategorien nominiert.",
+          "bewertung": "plausibel",
+          "lang": [
+            "Neben den Preisen ist die Show traditionell die größte Bühne für Neuankündigungen von Spielen und Trailern.",
+            "Wer nicht wach bleiben will: Zusammenfassungen und Trailer stehen am Freitagmorgen auf den großen Spieleportalen."
+          ],
+          "einschaetzung": "Termin mehrfach bestätigt; Nominierungszahl aus einem Fachportal, das wir nicht zusätzlich prüfen konnten.",
+          "quellen": [
+            {"name": "GamingBolt", "url": "https://gamingbolt.com/the-game-awards-2026-confirmed-for-december-10th/amp"},
+            {"name": "Digital Citizen", "url": "https://www.digitalcitizen.life/the-game-awards-2026-time-how-to-watch-game-of-the-year-nominees/"}
+          ]
+        },
+        {
+          "titel": "Gyhum: Knochenfund an der A1 geklärt",
+          "kurz": "Die Anfang November in einem Graben an der A1 entdeckten Knochen stammen von einem <b>Senior</b>, der im Sommer in Gyhum vermisst gemeldet worden war. Hinweise auf eine Straftat gibt es nicht.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Gyhum", "suche": "Gyhum Landkreis Rotenburg"}
+          ],
+          "lang": [
+            "Die Polizei hatte alte Vermisstenfälle abgeglichen, endgültige Gewissheit brachte ein DNA-Test. Der Fall beschäftigte die Region um Rotenburg seit Wochen.",
+            "Schon nach dem Fund hatten die Ermittler kein Fremdverschulden erkennen können, daran hat sich nichts geändert."
+          ],
+          "einschaetzung": "Polizeiangaben laut Tageblatt; auch der NDR meldet die Identifizierung.",
+          "quellen": [
+            {"name": "Tageblatt", "url": "https://www.tageblatt.de/Lokales/Traurige-Gewissheit-Identitaet-des-Toten-aus-Gyhum-steht-fest-794964.html"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Korrektur:</b> Gestern schrieben wir, der AfD fehlten drei Stimmen zur absoluten Mehrheit. Das stimmte für die Ausgangslage. Am Ende reichte schon der zweite Wahlgang, ein dritter mit dem umstrittenen „Nein“ auf dem Zettel war nicht nötig.",
+    "<b>Woher die fünf Stimmen kamen,</b> ist unbekannt. Die Wahl war geheim, AfD-Chefin Weidel dankte nur pauschal Abgeordneten anderer Fraktionen. Spekulationen über einzelne Namen sind nicht belegt.",
+    "<b>Energiepaket:</b> Ende vergangener Woche galt die Einigung als geplatzt, am Dienstagabend wurde sie neu gemeldet. Erst die Abstimmung im Bundestag zeigt, ob sie hält.",
+    "<b>Hegseth-Memo:</b> Es handelt sich um einen Entwurf, den wir nur aus Zusammenfassungen kennen. Eine offizielle Entscheidung zur Ukraine-Hilfe gibt es nicht."
+  ],
+  "woche": [
+    {"wann": "Mi 9. Dez", "titel": "Regen und Sperrung", "text": "Dauerregen, <b>4 bis 8 Grad</b>, Südwestwind. <b>10 bis 13 Uhr:</b> Südschnellweg zwischen Landwehrkreisel und Seelhorster Kreuz gesperrt. <b>15 Uhr:</b> Ratsausschuss für Haushalt und Feuerwehr. <b>21 Uhr:</b> Dortmund – Inter, Stuttgart – Lille. Generalstreik im Libanon."},
+    {"wann": "Do 10. Dez", "titel": "Nass, abends kühler", "text": "Weiter Regen, tagsüber <b>7 bis 9 Grad</b>, abends nur noch 4 Grad. Mögliche Bundestagsabstimmung über das Energiepaket. Nachts um <b>1.30 Uhr</b> (zu Freitag) starten die Game Awards."},
+    {"wann": "Fr 11. bis So 13. Dez", "titel": "Schneeregen und Frostgefahr", "text": "Freitag Schauer, morgens teils <b>Schneeregen</b>, 2 bis 5 Grad. Am Wochenende kalt, nachts um den <b>Gefrierpunkt</b>. <b>Fr:</b> EM-Hauptrunde der DHB-Frauen in Kattowitz, Shutdown-Frist in den USA. <b>Sa 13 Uhr:</b> Holstein Kiel – Hannover 96. <b>Sa 19 Uhr:</b> Eisenach – Recken. <b>So:</b> Fahrplanwechsel bei der Üstra."}
+  ]
+}
