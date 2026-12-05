@@ -1,0 +1,392 @@
+{
+  "stand": "Stand: Donnerstag, 10. Dezember, 3 Uhr",
+  "kurz": [
+    "<b>Fed dreht an der Zinsschraube:</b> Die US-Notenbank hebt den Leitzins auf <b>4 bis 4,25 Prozent</b> und stellt sich damit gegen Trump. Treiber ist die Inflation, angeheizt durch Ölpreise aus dem Iran-Krieg und Zölle.",
+    "<b>Heute im Bundestag:</b> Abstimmung über EEG-Novelle und Netzpaket. Kleine Solaranlagen bekommen bis <b>Ende 2030</b> weiter eine feste Vergütung, der umstrittene Redispatch-Vorbehalt ist gestrichen.",
+    "<b>Niedersachsen zieht die Reißleine:</b> Der Verfassungsschutz schützt seine Daten vor Sachsen-Anhalt, das Kabinett unterstützt eine Prüfung eines <b>AfD-Verbots</b> im Bundesrat am 18. Dezember.",
+    "<b>Last-Minute-Jubel in Dortmund:</b> Maximilian Beier trifft in der <b>Nachspielzeit</b> zum 2:1 gegen Inter Mailand. Stuttgart verliert dagegen 0:1 gegen Lille, das Tor fiel nach <b>drei Minuten</b>.",
+    "<b>Israel vor dem Machtwechsel:</b> Um <b>16.30 Uhr</b> deutscher Zeit stimmt die Knesset über die Regierung von Gadi Eisenkot ab. Kommt sie durch, ist Netanjahu abgelöst.",
+    "<b>Wetter:</b> Heute Regen und Wind bei <b>7 bis 9 Grad</b>. Freitag Schauer und nur noch 2 bis 5 Grad, Samstag trocken und nachts um <b>0 Grad</b>."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "hinweis": "Die Polizeidirektion Hannover hat seit Montag keine neue Meldung veröffentlicht. NDR und hannover.de lieferten uns keine aktuellen Meldungen.",
+      "meldungen": [
+        {
+          "titel": "Niedersachsen schottet Geheimdienst-Daten ab",
+          "kurz": "Nach der Wahl von Ulrich Siegmund gibt Niedersachsens Verfassungsschutz <b>keine sensiblen Daten</b> mehr an Sachsen-Anhalt. Zugleich unterstützt das Kabinett eine Bundesrats-Initiative zur Prüfung eines <b>AfD-Verbots</b>.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Niedersächsischer Landtag", "suche": "Niedersächsischer Landtag Hannover"}
+          ],
+          "lang": [
+            "Innenministerin Daniela Behrens sieht in einer AfD-geführten Landesregierung ein Sicherheitsrisiko: Vertrauliche Erkenntnisse könnten in falsche Hände geraten. Der Verfassungsschutz hat deshalb gemeinsam mit dem Bundesamt Vorkehrungen getroffen. Ministerpräsident Olaf Lies will die Zusammenarbeit auf dieser Ebene begrenzen, die fachliche Kooperation, etwa bei Fragen rund um Pendler, soll aber weiterlaufen.",
+            "Beim AfD-Verbot setzt Lies auf eine ergebnisoffene juristische Prüfung. Sind die Voraussetzungen erfüllt, solle ein Verfahren folgen. Entscheiden kann darüber nur das Bundesverfassungsgericht. Der Bundesrat berät die Initiative am <b>18. Dezember</b>."
+          ],
+          "einschaetzung": "Kabinettsbeschluss und Ministeräußerungen sind bei Radio Hannover und ZDFheute übereinstimmend belegt.",
+          "quellen": [
+            {"name": "Radio Hannover (Behrens)", "url": "https://www.radio-hannover.de/hannover-news/behrens-sieht-sicherheitsrisiko-in-afd-gefuehrter-landesregierung"},
+            {"name": "Radio Hannover (AfD-Verbot)", "url": "https://www.radio-hannover.de/hannover-news/niedersachsen-will-afd-verbotsverfahren-pruefen-lassen"},
+            {"name": "Radio Hannover (Lies)", "url": "https://www.radio-hannover.de/hannover-news/lies-geben-keine-sensiblen-daten-an-sachsen-anhalt"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Ricklingen: Markurth bleibt Bezirksbürgermeister",
+          "kurz": "Im vierten Anlauf ist die Posse vorbei: <b>Andreas Markurth (SPD)</b> bleibt im Amt, die Grünen verzichteten auf eine eigene Kandidatur.",
+          "bewertung": "plausibel",
+          "orte": [
+            {"name": "Stadtbezirk Ricklingen", "suche": "Ricklingen Hannover"}
+          ],
+          "lang": [
+            "Im November hatte zunächst die Grünen-Kandidatin mit Stimmen der AfD gewonnen und das Amt danach abgegeben. Markurths anschließende Wahl im dritten Durchgang war wegen eines Formfehlers ungültig, deshalb wurde am Mittwochabend neu gewählt.",
+            "Oberbürgermeister Belit Onay hatte SPD, Grüne und CDU vorab zum Kompromiss aufgefordert und auf die Lage in Sachsen-Anhalt verwiesen. Laut HAZ wiederholte sich das Szenario mit AfD-Stimmen diesmal nicht."
+          ],
+          "einschaetzung": "Hintergrund gut belegt; das Ergebnis kennen wir nur aus einer HAZ-Zusammenfassung, Stimmenzahlen fehlen.",
+          "quellen": [
+            {"name": "HAZ", "url": "https://www.haz.de/lokales/hannover/buergermeisterwahl-ricklingen-markurth-gewinnt-gruene-verzichten-auf-kandidatur-BAS3J6VXT5CJNB3IF7DVAOWEVM.html"},
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/bezirksbuergermeisterwahl-in-ricklingen-onay-fordert-kompromiss"}
+          ]
+        },
+        {
+          "titel": "Bothfeld: Feuerwehrleute stoppen Übergriff",
+          "kurz": "Vier Feuerwehrleute haben an der <b>Burgwedeler Straße</b> einen 25-Jährigen überwältigt, der seine Ex-Partnerin gegen ihren Willen in ein Auto gezogen haben soll.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Burgwedeler Straße", "suche": "Burgwedeler Straße Hannover Bothfeld"}
+          ],
+          "lang": [
+            "Die Einsatzkräfte bemerkten den Vorfall am Montag, hielten den Mann am Boden fest und übergaben ihn der Polizei. Die 21-Jährige blieb unverletzt. Im Auto fanden die Beamten ein <b>Messer</b>.",
+            "Gegen den Mann wird wegen versuchter Freiheitsberaubung ermittelt. Er darf sich der Wohnung und dem Arbeitsplatz der Frau vorerst nicht nähern."
+          ],
+          "einschaetzung": "Polizeiangaben, von mehreren Lokalmedien gleichlautend wiedergegeben.",
+          "quellen": [
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/bothfeld-feuerwehrleute-verhindern-entfuehrung"},
+            {"name": "news.de", "url": "https://www.news.de/lokales/860256961/blaulicht-news-polizei-einsatz-hannover-09-12-26-feuerwehreinsatz-heute/1/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>SoVD-Schwarzbuch:</b> Der Sozialverband dokumentiert Härtefälle durch Behördenfehler und fordert, dass das Land wieder die Investitionskosten von Pflegeheimen trägt. Das brächte Bewohnern rund <b>500 Euro im Monat</b>.",
+            "<b>Ihme-Zentrum:</b> In <b>13 Wohnungen</b> kommt seit Mitte Oktober nur heißes Wasser aus der Leitung, betroffen sind rund 50 Menschen. Die Reparatur soll erst im Januar starten.",
+            "<b>S-Bahn:</b> Weil die S4 ausfällt, fahren zwischen Hannover und Hildesheim bis <b>Ende Januar</b> zusätzliche Züge der S3.",
+            "<b>Schulen:</b> Land und Kommunen einigen sich auf rund <b>10 Millionen Euro</b> mehr pro Jahr für Inklusion, vor allem für Barrierefreiheit.",
+            "<b>Hämelerwald:</b> Eine 65-Jährige überraschte abends einen Einbrecher im Obergeschoss. Er floh mit Bargeld, die Polizei sucht Zeugen.",
+            "<b>List:</b> An der Kreuzung Celler Straße/Herschelstraße wurde am Montag eine <b>46-jährige Radfahrerin</b> beim Abbiegeunfall schwer verletzt. Zeugen gesucht."
+          ],
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Ihme-Zentrum", "suche": "Ihme-Zentrum Hannover"},
+            {"name": "Celler Straße/Herschelstraße", "suche": "Celler Straße Herschelstraße Hannover"},
+            {"name": "Hämelerwald", "suche": "Hämelerwald Lehrte"}
+          ],
+          "quellen": [
+            {"name": "Radio Hannover (SoVD)", "url": "https://www.radio-hannover.de/hannover-news/sovd-schwarzbuch-zeigt-soziale-haertefaelle"},
+            {"name": "Radio Hannover (Nachrichten)", "url": "https://www.radio-hannover.de/aktuell/news"},
+            {"name": "Polizeidirektion Hannover (Celler Straße)", "url": "https://www.presseportal.de/blaulicht/pm/66841/6406334"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Energiepaket: Heute fällt die Entscheidung",
+          "kurz": "Der Bundestag stimmt über <b>EEG-Novelle und Netzpaket</b> ab. Der Redispatch-Vorbehalt, der Betreibern neuer Ökostromanlagen Entschädigungen streichen sollte, ist vom Tisch.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Reichstagsgebäude", "suche": "Reichstagsgebäude Berlin"}
+          ],
+          "lang": [
+            "Für private Dächer wichtig: Wer bis <b>Ende 2030</b> eine kleine Solaranlage in Betrieb nimmt, bekommt weiter eine feste Einspeisevergütung. Ab 2031 gibt es für Neuanlagen nur noch den Marktwert des Stroms. Statt des Vorbehalts soll ein Modell greifen, das Speicher am Netzanschluss belohnt.",
+            "Ganz durch ist das Paket damit nicht: Der Bundesrat ist am 18. Dezember dran, und für die Förderung braucht es noch das Okay der EU-Kommission. Der Start zum 1. Januar ist also möglich, aber nicht sicher. Die Deutsche Umwelthilfe kritisiert, dass die Übergangsfrist für kleine Dachanlagen kürzer ausfällt."
+          ],
+          "einschaetzung": "Termin und Eckpunkte durch Bundestag und Fachpresse belegt; Details können sich bis zur Abstimmung noch verschieben.",
+          "quellen": [
+            {"name": "Erneuerbare Energien", "url": "https://www.erneuerbareenergien.de/energiemarkt/energierecht/redispatchvorbehalt-vom-tisch-eeg-und-netzanschlusspaket"},
+            {"name": "Deutscher Bundestag", "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-energiepolitik-1243970"}
+          ]
+        },
+        {
+          "titel": "Die 12-Uhr-Regel beim Tanken soll fallen",
+          "kurz": "Union und SPD wollen die Vorgabe, dass Tankstellen Preise nur <b>mittags</b> erhöhen dürfen, zum Jahresende abschaffen. Der geplante Spritpreisdeckel soll dafür einen Monat länger gelten.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Die Regel gilt seit dem 1. April. Studien fanden keinen preissenkenden Effekt, eine ZEW-Untersuchung sah sogar höhere Margen bei Benzin von rund <b>6 Cent pro Liter</b>. Für die Länder war die Kontrolle aufwendig, tausende Verstöße wurden verfolgt. Der ADAC begrüßt das Aus.",
+            "Die Änderung hängt an einem Gesetz, das der Bundestag noch diese Woche beschließen könnte, danach muss der Bundesrat zustimmen. Der Tankrabatt von 17 Cent läuft Ende Dezember aus, der Preisdeckel soll ab Januar greifen."
+          ],
+          "einschaetzung": "dpa-Meldung, von WirtschaftsWoche und ZDF gleichlautend berichtet; formell beschlossen ist noch nichts.",
+          "quellen": [
+            {"name": "WirtschaftsWoche", "url": "https://www.wiwo.de/politik/deutschland/12-uhr-regel-beim-tanken-koalition-will-aus-zum-jahreswechsel/100276330.html"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Siegmund nimmt den MDR ins Visier",
+          "kurz": "Der neue AfD-Ministerpräsident will die <b>Rundfunkstaatsverträge</b> Sachsen-Anhalts kündigen. Juristen halten das frühestens 2027 für machbar, beim MDR sogar erst <b>2030</b>.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Landtag Sachsen-Anhalt", "suche": "Landtag Sachsen-Anhalt Magdeburg"}
+          ],
+          "lang": [
+            "Betroffen wären sieben Verträge, darunter die für MDR, ARD, ZDF und den Rundfunkbeitrag. Für die Kündigung braucht Siegmunds Minderheitsregierung den Landtag und damit Stimmen anderer Fraktionen. Laut ZDFheute könnte das Thema schon nächste Woche auf die Tagesordnung kommen. Siegmund will damit Druck für Neuverhandlungen machen.",
+            "Medienrechtler sehen hohe Hürden: Die Regierung müsse den Landtag vier Wochen vorher informieren, und ein Ersatz für die Grundversorgung sei verfassungsrechtlich Pflicht. Der Beitrag von 18,36 Euro würde dadurch nicht automatisch fallen. Bundespräsident Steinmeier nannte die Wahl einen tiefen Einschnitt, Söder vermutet CDU-Stimmen für Siegmund."
+          ],
+          "einschaetzung": "Pläne und Rechtslage ausführlich bei ZDFheute beschrieben; wie weit Siegmund kommt, hängt an Mehrheiten, die es noch nicht gibt.",
+          "quellen": [
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/deutschland/afd-medien-staatsvertraege-sachsen-anhalt-kuendigung-100.html"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>AfD-Verbot:</b> Acht Wissenschaftler, darunter Frank Decker und Peter Neumann, raten in einem offenen Brief ab. Ein Verfahren dauere Jahre und könne der Partei die Opferrolle liefern. Die Grünen planen dagegen einen fraktionsübergreifenden Gruppenantrag.",
+            "<b>Meta verliert vor EU-Gericht:</b> Details im Ressort Netz.",
+            "<b>Exporte:</b> Im Oktober lieferte Deutschland <b>2,1 Prozent</b> weniger ins Ausland als im Vormonat, im Jahresvergleich aber 4,9 Prozent mehr.",
+            "<b>Tui:</b> Der Reisekonzern aus Hannover hatte wegen Iran-Krieg und Kerosinpreisen ein schwächeres Jahr, rechnet für 2027 aber mit mehr Umsatz und will die Dividende erhöhen.",
+            "<b>Sorgen:</b> Laut Eurobarometer fürchten <b>42 Prozent</b> der Deutschen, dass ihr Lebensstandard in fünf Jahren sinkt. EU-weit sind es 33 Prozent.",
+            "<b>Auszeichnung:</b> Dragqueen Olivia Jones erhält von Bundespräsident Steinmeier das Bundesverdienstkreuz."
+          ],
+          "bewertung": "gesichert",
+          "quellen": [
+            {"name": "beck-aktuell (offener Brief)", "url": "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/afd-verbotsverfahren-sachsen-anhalt-offener-brief-wissenschaft-2026-12-09"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Radio Hannover (Tui, Olivia Jones)", "url": "https://www.radio-hannover.de/aktuell/news"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Fed erhöht den Leitzins – gegen Trumps Willen",
+          "kurz": "Die US-Notenbank hebt den Zins um <b>0,25 Punkte</b> auf 4 bis 4,25 Prozent. Für 2027 stellt sie zwei weitere Erhöhungen in Aussicht.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Federal Reserve", "suche": "Federal Reserve Eccles Building Washington"}
+          ],
+          "lang": [
+            "Die Inflation liegt deutlich über dem Ziel von zwei Prozent. Als Gründe gelten die durch den Iran-Krieg gestiegenen Öl- und Gaspreise, die Zölle und eine robuste Konjunktur. Für November werden heute Verbraucherpreise mit einem Plus von rund <b>3,7 Prozent</b> erwartet. Der Beschluss fiel einstimmig.",
+            "Präsident Trump hatte Fed-Chef Kevin Warsh und die anderen Mitglieder schriftlich zu Senkungen gedrängt. Einige Ökonomen hätten wegen des schwächelnden Arbeitsmarkts lieber abgewartet. Höhere US-Zinsen stärken tendenziell den Dollar und können auch hierzulande Kredite verteuern."
+          ],
+          "einschaetzung": "Zinsentscheid von CBS, Bloomberg, NPR und SBS übereinstimmend gemeldet.",
+          "quellen": [
+            {"name": "CBS News", "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"},
+            {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-rates-projects-two-additional-hikes-in-2027"},
+            {"name": "SBS News", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008885924"}
+          ]
+        },
+        {
+          "titel": "Knesset entscheidet über Eisenkot",
+          "kurz": "Heute um <b>16.30 Uhr</b> deutscher Zeit stimmt Israels Parlament über die Regierung von Gadi Eisenkot ab. Gewinnt er, ist <b>Netanjahu</b> nach langer Zeit abgelöst.",
+          "bewertung": "plausibel",
+          "orte": [
+            {"name": "Knesset", "suche": "Knesset Jerusalem"}
+          ],
+          "lang": [
+            "Eisenkots Partei Yashar hat eine Koalitionsvereinbarung mit dem ultraorthodoxen Bündnis Vereinigtes Thora-Judentum unterzeichnet, dessen sieben Stimmen entscheidend sind. Mindestens zwei Abgeordnete der Partei zögern aber, auch in Eisenkots eigenen Reihen gibt es Unmut über Zugeständnisse bei der Wehrpflicht für Strengreligiöse.",
+            "Netanjahu hat zu Protesten vor der Knesset aufgerufen und wirbt um Wackelkandidaten. Die Abstimmung wurde bereits zweimal nach hinten verschoben."
+          ],
+          "einschaetzung": "Termin und Lage von Times of Israel, Al Jazeera und ZDF bestätigt; der Ausgang ist offen, die Mehrheit hauchdünn.",
+          "quellen": [
+            {"name": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog_entry/knesset-confidence-vote-on-eisenkot-government-moved-to-530-p-m-on-thursday/"},
+            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"}
+          ]
+        },
+        {
+          "titel": "EU baut einen „Notschalter“ gegen China",
+          "kurz": "Die EU-Kommission hat ein Handelspaket vorgelegt, mit dem sie auf wirtschaftliche Erpressung <b>deutlich schneller</b> reagieren kann. Kern ist ein Instrument, das Spitzname „Kill Switch“ trägt.",
+          "bewertung": "plausibel",
+          "orte": [
+            {"name": "EU-Kommission", "suche": "Berlaymont Brüssel"}
+          ],
+          "lang": [
+            "Das Werkzeug soll ausländische Akteure bei schwerem wirtschaftlichem Druck vom EU-Markt, von Investitionen und öffentlichen Aufträgen ausschließen können. Anders als beim bisherigen Anti-Zwangs-Instrument könnte die Kommission es aktivieren, solange keine qualifizierte Mehrheit der Staaten widerspricht. Dazu kommen Zölle oder Quoten gegen kritische Abhängigkeiten.",
+            "Auch vernetzte Autos sind Thema: Fernzugriffe aus nicht kontrollierbaren Staaten sollen unterbunden werden. China kündigte an, seine Interessen entschlossen zu verteidigen, Unternehmen fürchten höhere Kosten."
+          ],
+          "einschaetzung": "Inhalte stammen vor allem aus Vorabberichten von Euronews; der endgültige Text kann abweichen.",
+          "quellen": [
+            {"name": "Euronews via Yahoo", "url": "https://ca.news.yahoo.com/kill-switch-diversification-connected-cars-133054625.html"},
+            {"name": "aktien.news", "url": "https://www.aktien.news/brussel-stellt-diversifyeu-paket-mit-kill-switch-gegen-china-vor"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Iran:</b> Die USA verhängen neue Sanktionen gegen ein mutmaßliches Ölschmuggel-Netz. Finanzminister Bessent droht Teheran mit einer „verheerenden“ Antwort bei Angriffen.",
+            "<b>Ukraine:</b> Putin erwartet, die Gebiete Saporischschja und Donezk vollständig einzunehmen. Kiew bestreitet Moskaus Angaben zu Geländegewinnen, das Stahlwerk in Saporischschja wurde erneut getroffen.",
+            "<b>Nordkorea</b> hat wieder mehrere ballistische Kurzstreckenraketen Richtung Japanisches Meer abgefeuert.",
+            "<b>Pressefreiheit:</b> Reporter ohne Grenzen zählt <b>35 getötete Medienschaffende</b> in zwölf Monaten, so wenige wie seit 20 Jahren nicht. Gefährlichstes Land ist Mexiko.",
+            "<b>Australien:</b> Ein Buschfeuer bei St Helens Park im Südwesten Sydneys bedrohte Häuser, Anwohner sollten Schutz suchen."
+          ],
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Saporischschja", "suche": "Saporischschja Ukraine"},
+            {"name": "St Helens Park", "suche": "St Helens Park NSW"}
+          ],
+          "quellen": [
+            {"name": "Euronews (Iran)", "url": "https://www.euronews.com/2026/12/08/bessent-threatens-iran-with-devastating-response-as-us-targets-oil-network"},
+            {"name": "ZDFheute Ukraine-Ticker", "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html"},
+            {"name": "ZDFheute (Reporter ohne Grenzen)", "url": "https://www.zdfheute.de/politik/ausland/journalisten-getoetet-reporter-ohne-grenzen-100.html"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "hinweis": "Die Website der Hannover Scorpions war für uns nicht erreichbar; ihre Bilanz stammt aus hockey-db.de.",
+      "meldungen": [
+        {
+          "titel": "Beier erlöst den BVB in der Nachspielzeit",
+          "kurz": "<b>2:1 gegen Inter Mailand:</b> Der eingewechselte Maximilian Beier holte erst den Elfmeter zum Ausgleich heraus und traf dann in der fünften Minute der Nachspielzeit.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Signal Iduna Park", "suche": "Signal Iduna Park Dortmund"}
+          ],
+          "lang": [
+            "Inter führte zur Pause durch Federico Dimarco. Serhou Guirassy verwandelte den Strafstoß, Fábio Silva legte das Siegtor auf. Kurz vor Schluss verhinderte Torwart Gregor Kobel mit einer Parade gegen Dimarco den Rückstand.",
+            "Für Dortmund ist es der <b>vierte Sieg</b> in der Ligaphase, das Rennen um die direkten Achtelfinalplätze wird enger."
+          ],
+          "einschaetzung": "Ergebnis und Torschützen bei UEFA und weiteren Sportmedien übereinstimmend.",
+          "quellen": [
+            {"name": "UEFA", "url": "https://de.uefa.com/uefachampionsleague/news/02ac-2244b37c78b9-96659a6f03c3-1000--champions-league-roundup-dortmund-feiert-last-minute-sieg-/"},
+            {"name": "ad-hoc-news", "url": "https://www.ad-hoc-news.de/sport/ueberblick/champions-league-dortmund-schlaegt-inter-dank-beier-mit-2-1/70661445"}
+          ]
+        },
+        {
+          "titel": "Stuttgart verschläft den Start gegen Lille",
+          "kurz": "Nach einem frühen Fehler trifft <b>Ayase Ueda</b> schon in der dritten Minute, danach rennt der VfB vergeblich an. Chris Führich trifft nur das Aluminium.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "MHPArena", "suche": "MHPArena Stuttgart"}
+          ],
+          "lang": [
+            "Nach der Pause hatte Stuttgart mehrere gute Chancen, doch Lille brachte das 1:0 über die Zeit. Die Franzosen hatten zuvor schon den FC Bayern besiegt.",
+            "Am Abend sicherte sich <b>Real Madrid</b> mit einem 4:2 beim FC Arsenal als erstes Team das Achtelfinale, Liverpool verlor daheim 1:2 gegen Porto."
+          ],
+          "einschaetzung": "Ergebnis bei UEFA und kicker gleichlautend.",
+          "quellen": [
+            {"name": "kicker", "url": "https://www.kicker.de/stuttgart-gegen-lille-2026-champions-league-5264441/spielbericht"},
+            {"name": "UEFA", "url": "https://de.uefa.com/uefachampionsleague/news/02ac-2244b37c78b9-96659a6f03c3-1000--champions-league-roundup-dortmund-feiert-last-minute-sieg-/"}
+          ]
+        },
+        {
+          "titel": "Hannovers Sport-Wochenende: Kiel, Eisenach, Herne",
+          "kurz": "96 spielt am Samstag um <b>13 Uhr</b> in Kiel, die Recken müssen um <b>19 Uhr</b> in Eisenach die Wetzlar-Pleite vergessen machen. Die Indians legen schon Freitag gegen Herne los.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Holstein-Stadion", "suche": "Holstein-Stadion Kiel"},
+            {"name": "Werner-Aßmann-Halle", "suche": "Werner-Aßmann-Halle Eisenach"},
+            {"name": "Eisstadion am Pferdeturm", "suche": "Eisstadion am Pferdeturm Hannover"}
+          ],
+          "lang": [
+            "Hannover 96 kommt nach dem 3:3 gegen Hertha nach unserer Rechnung auf <b>19 Punkte</b> aus 14 Spielen. Die Recken verloren am Sonntag vor 9.608 Zuschauern 29:33 gegen den Vorletzten Wetzlar, Trainer Pastor sprach von völligem Kontrollverlust. Nur eines der letzten neun Spiele wurde gewonnen.",
+            "Im Eishockey gewannen die Indians am Sonntag 6:5 nach Verlängerung gegen Erfurt. Freitag kommt Herne an den Pferdeturm, Sonntag geht es nach Rostock. Die Scorpions stehen nach 22 Spielen bei 18 Siegen. Am <b>18. Dezember</b> steigt das Derby."
+          ],
+          "einschaetzung": "Termine aus Vereins- und Ligaspielplänen; die 96-Punktzahl haben wir aus den Ergebnissen errechnet.",
+          "quellen": [
+            {"name": "hessenschau (96)", "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~team_id-14.html"},
+            {"name": "leinetal24 (Recken)", "url": "https://www.leinetal24.de/sport/handball/recken-blamage-94625552.html"},
+            {"name": "Die Recken Spielplan", "url": "https://www.die-recken.de/spielplan/"},
+            {"name": "hockey-db (Indians)", "url": "https://www.hockey-db.de/spiele/saison/2026-2027/verein/hannover-indians"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "liste": [
+            "<b>Handball-EM:</b> Die DHB-Frauen starten am Freitag gegen Co-Gastgeber <b>Polen</b> in die Hauptrunde, danach folgen Frankreich (So), Kroatien (Di) und die Niederlande (Mi).",
+            "<b>Bundesliga:</b> Der 13. Spieltag beginnt Freitag um 19.30 Uhr mit HSV gegen Schalke. Bayern spielt Sonntag um <b>16.30 Uhr</b> in Hoffenheim, Dortmund empfängt Samstag Augsburg.",
+            "<b>Champions League:</b> Lens schlägt Bodø/Glimt 4:0, PSV und Atlético trennen sich 1:1, Betis und Como 0:0."
+          ],
+          "bewertung": "gesichert",
+          "quellen": [
+            {"name": "ZDFheute (Handball)", "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-polen-faeroeer-inseln-100.html"},
+            {"name": "bundesliga.com", "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13"},
+            {"name": "UEFA", "url": "https://de.uefa.com/uefachampionsleague/news/02ac-2244b37c78b9-96659a6f03c3-1000--champions-league-roundup-dortmund-feiert-last-minute-sieg-/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit (r/hannover, r/de) und heise.de sind für uns gesperrt; Umwege nutzen wir nicht.",
+      "trends": [
+        {"begriff": "dune 3", "volumen": "1000+", "anlass": "Erste Kritiken zum Finale"},
+        {"begriff": "sahra wagenknecht", "volumen": "1000+", "anlass": "Rundfunk-Streit in Sachsen-Anhalt"},
+        {"begriff": "gta 6 andy 5000 dollars", "volumen": "1000+", "anlass": "Knifflige Wahl in Nebenmission"},
+        {"begriff": "boris rhein", "volumen": "500+", "anlass": "Debatte um AfD-Verbot"},
+        {"begriff": "game awards 2026", "volumen": "500+", "anlass": "Gala in der Nacht zu Freitag"},
+        {"begriff": "guardian naza", "volumen": "500+", "anlass": "Streit um Doku-Untertitel"},
+        {"begriff": "bayerisches rotes kreuz", "volumen": "200+", "anlass": "Helfer stirbt auf Weg zum Einsatz"},
+        {"begriff": "tyson fury", "volumen": "100+", "anlass": "Chaos-Pressekonferenz vor Joshua"}
+      ],
+      "meldungen": [
+        {
+          "titel": "Meta darf Nutzerdaten nicht für Werbung nutzen",
+          "kurz": "Das EU-Gericht hat eine Klage von Meta abgewiesen. Damit bleibt es beim EU-weiten Verbot, Daten von <b>Facebook- und Instagram</b>-Nutzern ohne Einwilligung für zugeschnittene Werbung zu verarbeiten.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Gericht der EU", "suche": "Gericht der Europäischen Union Luxemburg"}
+          ],
+          "lang": [
+            "Der Europäische Datenschutzausschuss hatte das Verbot 2023 per Eilverfahren angeordnet. Die Richter sehen personalisierte Werbung nicht als notwendig für den Betrieb der Dienste an, auch ein berechtigtes Interesse habe Meta nicht belegt. Nutzer müssten nicht damit rechnen, dass ihr Verhalten so umfassend ausgewertet wird.",
+            "Rechtskräftig ist das Urteil noch nicht: Meta kann vor dem Europäischen Gerichtshof in Berufung gehen, allerdings nur bei Rechtsfragen. Wie sich der Alltag in den Apps ändert, ist offen."
+          ],
+          "einschaetzung": "Urteil (Az. T-8/24) von beck-aktuell und dpa-Meldungen übereinstimmend beschrieben.",
+          "quellen": [
+            {"name": "beck-aktuell", "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/eug-t8-24-meta-datenschutzausschuss-personalisierte-werbung-2026-12-09"},
+            {"name": "derStandard", "url": "https://www.derstandard.at/story/3000000353324/meta-verliert-vor-eu-gericht-im-streit-um-daten-fuer-werbung"}
+          ]
+        },
+        {
+          "titel": "„Dune: Part Three“: Bildgewaltig, aber düster",
+          "kurz": "Die ersten Kritiken zum Finale von Denis Villeneuves Trilogie sind da: <b>76 Prozent</b> positive Stimmen bei Rotten Tomatoes. In Deutschland startet der Film am <b>17. Dezember</b>.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Gelobt werden die Optik, die Action und die Darsteller Timothée Chalamet und Anya Taylor-Joy. Kritisiert wird ein zerfasertes Drehbuch, viele finden den dritten Teil schwächer als den zweiten. Die BBC vergibt drei von fünf Sternen.",
+            "Damit startet der Film eine Woche vor Weihnachten, mitten in die umsatzstärkste Kinozeit des Jahres."
+          ],
+          "einschaetzung": "Kritikerspiegel und Starttermin aus Rotten Tomatoes und Netzwelt; Wertungen können sich noch verschieben.",
+          "quellen": [
+            {"name": "Rotten Tomatoes", "url": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/"},
+            {"name": "Netzwelt", "url": "https://www.netzwelt.de/news/258023-dune-part-three-startet-dezember-so-streamt-teil-1-2-deutschland.html"}
+          ]
+        },
+        {
+          "titel": "Game Awards: Heute Nacht ist Showtime",
+          "kurz": "Die Spiele-Gala in Los Angeles startet nach deutscher Zeit in der Nacht zu Freitag um <b>1.30 Uhr</b> mit der Vorshow. <b>GTA VI</b> geht als Favorit ins Rennen.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Peacock Theater", "suche": "Peacock Theater Los Angeles"}
+          ],
+          "lang": [
+            "Um den Titel „Spiel des Jahres“ konkurrieren unter anderem GTA VI, das Zelda-Remake von Ocarina of Time, 007 First Light und Resident Evil Requiem. Traditionell werden während der Show auch neue Spiele angekündigt.",
+            "Wie sehr GTA VI die Fans beschäftigt, zeigen die Google-Trends: Eine Entscheidung in einer Nebenmission gehört zu den meistgesuchten Begriffen des Tages."
+          ],
+          "einschaetzung": "Termin und Nominierungen laut Nintendo Life; die Hauptshow beginnt eine halbe Stunde nach der Vorshow.",
+          "quellen": [
+            {"name": "Nintendo Life", "url": "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch"},
+            {"name": "GamePro", "url": "https://www.gamepro.de/artikel/gta-6-cellerica-andy-entscheidung-jet,3464792.html"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Korrektur:</b> Gestern verorteten wir die EM-Hauptrunde der DHB-Frauen in Kattowitz. ZDFheute nennt Kattowitz nur für das Halbfinale am 18. Dezember, den Ort der Hauptrundenspiele konnten wir nicht bestätigen.",
+    "<b>Ricklingen:</b> Das Ergebnis kennen wir nur aus einer Zusammenfassung der HAZ. Stimmenzahlen und Abstimmungsverhalten der AfD liegen uns nicht vor.",
+    "<b>EU-Handelspaket:</b> Unsere Angaben beruhen vor allem auf Vorabberichten. Mitgliedsstaaten wollen im Rat noch mitreden, der „Kill Switch“ kann sich also noch verändern.",
+    "<b>AfD-Verbot:</b> Der offene Brief gibt die Einschätzung von acht Wissenschaftlern wieder, kein Gutachten. Über ein Verbot entscheidet allein das Bundesverfassungsgericht, im Sommer hatten über 1.000 Juristen das Gegenteil gefordert."
+  ],
+  "woche": [
+    {"wann": "Do 10. Dez", "titel": "Regen und Abstimmungen", "text": "Regen und Wind, <b>7 bis 9 Grad</b>. Bundestag stimmt über EEG-Novelle und Netzpaket ab. <b>14.30 Uhr:</b> US-Inflationsdaten für November. <b>16.30 Uhr:</b> Vertrauensabstimmung über Eisenkot in der Knesset. Nachts um <b>1.30 Uhr</b> beginnen die Game Awards."},
+    {"wann": "Fr 11. Dez", "titel": "Kühler, Schauer", "text": "Zeitweise Schauer, windig, <b>2 bis 5 Grad</b>. DHB-Frauen gegen Polen in der EM-Hauptrunde. Indians gegen Herne am Pferdeturm. <b>19.30 Uhr:</b> HSV – Schalke eröffnet den Bundesliga-Spieltag."},
+    {"wann": "Sa 12. bis So 13. Dez", "titel": "Frostig, dann wieder nass", "text": "Samstag trocken und bewölkt, 0 bis 5 Grad. Sonntag Regen bei bis zu 7 Grad. <b>Sa 13 Uhr:</b> Holstein Kiel – Hannover 96. <b>Sa 19 Uhr:</b> Eisenach – Recken. <b>So:</b> Fahrplanwechsel, neuer Sprinter Hamburg–München mit Halt in Hannover. DHB-Frauen gegen Frankreich, <b>16.30 Uhr</b> Hoffenheim – Bayern."}
+  ]
+}

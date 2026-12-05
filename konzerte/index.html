@@ -4,231 +4,266 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Konzert-Radar – Metal & Rock rund um Hannover</title>
-<meta name="description" content="Tägliches Konzert-Radar: neue Metal-, Rock- und Punk-Termine in Hannover und bis rund 300 km Umkreis, mit Kalender der nächsten 14 Tage.">
+<meta name="description" content="Das tägliche Konzert-Radar für Metal- und Rockfans in und um Hannover: neue Termine, Vorverkaufsstarts, Festivals und ein Kalender der nächsten 14 Tage.">
 <link rel="canonical" href="https://fruehausgabe.hilmerjahnke.de/konzerte/">
 <style>
-:root{--bg:#f7f3ec;--paper:#fffdf8;--ink:#1f1b16;--muted:#6b6258;--line:#e4dccf;--red:#9b1c1c;--petrol:#1f6f78;--ochre:#a86b12;--violet:#6a3fa0;--green:#2f7d4f;--warn:#b4441c;--c:var(--red)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16130f;--paper:#211d18;--ink:#eee7dc;--muted:#a99f92;--line:#3a332b;--red:#e06a5f;--petrol:#5fb3bc;--ochre:#e0a64a;--violet:#b195e0;--green:#6cc08f;--warn:#f08a5d}}
+:root{--bg:#f7f3ea;--paper:#fffdf8;--ink:#1f1b16;--muted:#6b6257;--line:#e4dccd;--red:#9b1c1c;--petrol:#0f6b6b;--ocker:#a86a12;--violet:#5b3a8c;--green:#2f6b3a;--warn:#b4321f;--c:var(--red)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#171512;--paper:#211e1a;--ink:#eee7dc;--muted:#a89f92;--line:#3a352e;--red:#e0675f;--petrol:#4fb3b0;--ocker:#e0a24a;--violet:#a98be0;--green:#7cc48a;--warn:#ff8a73}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Iowan Old Style",Georgia,serif}
-.wrap{max-width:980px;margin:0 auto;padding:28px 16px 40px}
-.eyebrow,.lbl,.pill,.meta,.chip,summary,.foot{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
-.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
-h1{font-size:44px;line-height:1.05;margin:6px 0 4px;letter-spacing:-.01em}
-.date{color:var(--muted);font-size:15px;margin:0}
-.jump{font:600 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--green);text-decoration:none}
-.box{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:14px 18px;margin:22px 0}
-.box h2{font:800 13px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--c);margin:0 0 8px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Iowan Old Style","Palatino Linotype",Georgia,serif}
+.wrap{max-width:980px;margin:0 auto;padding:22px 16px 40px}
+header h1{font:800 34px/1.1 "Helvetica Neue",Helvetica,Arial,sans-serif;margin:0 0 4px;letter-spacing:-.01em}
+.eyebrow{font:700 11.5px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--red)}
+.date{font:600 14px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
+.jump{font:700 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--green);text-decoration:none}
+a{color:var(--c)}
+.box{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:14px 18px;margin:18px 0}
+.box h2{font:800 15px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px;color:var(--c)}
 .box ul{margin:0;padding-left:20px}.box li{margin:4px 0}
-.k60{--c:var(--ink)}
-section{margin-top:34px}
+.core{--c:var(--red)}
+section{margin-top:30px}
 .sec{display:flex;align-items:center;gap:10px;margin-bottom:12px}
-.sec h2{font-size:24px;margin:0}
-.pill{background:var(--c);color:var(--paper);font-weight:800;font-size:11px;letter-spacing:.08em;border-radius:999px;padding:4px 10px}
-.s-neu{--c:var(--red)}.s-fest{--c:var(--petrol)}.s-rem{--c:var(--ochre)}.tipp{--c:var(--violet)}.look{--c:var(--warn)}
+.sec h2{font:800 21px "Helvetica Neue",Helvetica,Arial,sans-serif;margin:0}
+.pill{font:800 11px "Helvetica Neue",Helvetica,Arial,sans-serif;color:#fff;background:var(--c);border-radius:999px;padding:4px 10px;letter-spacing:.08em}
+@media (prefers-color-scheme: dark){.pill{color:#171512}}
+.s-new{--c:var(--red)}.s-fest{--c:var(--petrol)}.s-rem{--c:var(--ocker)}.s-tip{--c:var(--violet)}.s-warn{--c:var(--warn)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}header h1{font-size:29px}}
 .card{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:14px 16px}
-.card h3{font-size:19px;line-height:1.25;margin:0 0 4px}
-.meta{font-size:12.5px;color:var(--muted);margin:0 0 8px}
+.card h3{font:800 18px/1.25 "Helvetica Neue",Helvetica,Arial,sans-serif;margin:0 0 4px}
+.meta{font:600 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted);margin-bottom:6px}
 .card p{margin:6px 0}
-.chip{display:inline-block;font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;border:1px solid var(--c);color:var(--c);border-radius:5px;padding:1px 6px;margin-bottom:6px}
+.chip{display:inline-block;font:800 10.5px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;border:1px solid var(--c);color:var(--c);border-radius:6px;padding:1px 6px;margin-bottom:4px}
 details{margin-top:8px}
-summary{cursor:pointer;font-size:13px;font-weight:700;color:var(--c)}
+summary{cursor:pointer;font:700 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--c)}
 details p{font-size:15.5px}
 .src{font:12.5px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
-.src a,.box a{color:var(--c)}
 .sp{font:700 12px "Helvetica Neue",Helvetica,Arial,sans-serif;color:#1a8f4a;text-decoration:none;white-space:nowrap}.sp:hover{text-decoration:underline}
 .bl{font:12.5px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}.bl a{color:var(--c);font-weight:700;text-decoration:none}.bl a:hover{text-decoration:underline}
-.compact .card h3{font-size:17px}
-.s-cal{--c:var(--green)}.cal{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:6px 16px}.day{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:9px 0;border-top:1px solid var(--line)}.day:first-child{border-top:0}.dh{font:800 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--c)}.dh span{display:block;font-weight:600;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em}.day ul{margin:0;padding:0;list-style:none}.day li{margin:2px 0;font-size:15.5px}.tag{font:700 10.5px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--warn);border:1px solid currentColor;border-radius:5px;padding:0 5px;margin-left:4px;white-space:nowrap}.cal details{border-top:1px solid var(--line);padding:6px 0}
-.foot{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
-.foot a{color:var(--ink)}
-@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:36px}.day{grid-template-columns:1fr;gap:2px}}
+.s-cal{--c:var(--green)}.cal{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:6px 16px}.day{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:9px 0;border-top:1px solid var(--line)}.day:first-child{border-top:0}.dh{font:800 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--c)}.dh span{display:block;font-weight:600;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em}.day ul{margin:0;padding:0;list-style:none}.day li{margin:2px 0;font-size:15.5px}.tag{font:700 10.5px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--warn);border:1px solid currentColor;border-radius:5px;padding:0 5px;margin-left:4px;white-space:nowrap}.cal details{border-top:1px solid var(--line);padding:6px 0}@media(max-width:640px){.day{grid-template-columns:1fr;gap:2px}}
+footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font:13.5px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
+footer a{color:var(--muted);font-weight:700}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-<div class="eyebrow">Metal · Rock · Punk rund um Hannover</div>
+<div class="eyebrow">Metal & Rock rund um Hannover</div>
 <h1>Konzert-Radar</h1>
-<p class="date">Mittwoch, 9. Dezember 2026 · Stand: 03:44 Uhr</p>
-<p><a class="jump" href="#kalender">→ Kalender der nächsten 14 Tage</a></p>
+<div class="date">Donnerstag, 10. Dezember 2026 · Stand: 03:44 Uhr</div>
+<a class="jump" href="#kalender">→ Kalender der nächsten 14 Tage</a>
 </header>
 
-<div class="box k60">
+<div class="box core">
 <h2>Das Wichtigste in 60 Sekunden</h2>
 <ul>
-<li><b>Dominum im Capitol (16.12.) ohne The Night Flight Orchestra:</b> Die Schweden steigen wegen Stimmproblemen ihres Sängers aus, <b>Eleine</b> springen ein.</li>
-<li><b>Social Distortion</b> kommen im Sommer 2027 mit „Born to Kill“ – nächster Clubtermin Leipzig, <b>Vorverkauf Freitag, 11.12., 10 Uhr</b>.</li>
-<li>Am selben Freitag um 10 Uhr startet auch der Vorverkauf für <b>Bad Religion</b> auf der Gilde Parkbühne Hannover.</li>
-<li><b>Mantar</b> spielen im Mai elf Shows in Deutschland – nächster Halt <b>Bielefeld</b>.</li>
-<li><b>Septicflesh, Old Man's Child & Hellripper</b> touren im Herbst 2027 gemeinsam, u. a. in <b>Hamburg und Bremen</b>.</li>
-<li>Außerdem neu: <b>The Cult</b> (Leipzig, Köln) und <b>Public Image Ltd.</b> (Hamburg, Berlin) mit neuem Album.</li>
+<li><b>Doro + Beyond The Black</b> gehen im Dezember 2027 gemeinsam auf „Winter Magic United“-Tour – nächster Halt für den Norden: <b>18.12.2027, Sporthalle Hamburg</b>.</li>
+<li><b>J.B.O.</b> feiern 30 Jahre „Laut!“ und kommen am <b>4.11.2027 ins Faust</b> nach Hannover.</li>
+<li><b>Joe Bonamassa</b> spielt am <b>22.10.2027 in der ZAG Arena</b> – einer von nur drei Deutschland-Terminen im Herbst.</li>
+<li>Vorverkauf <b>heute, 10 Uhr</b>: Septicflesh & Old Man's Child (u. a. Hamburg, Bremen). <b>Morgen, 11.12., 10 Uhr</b>: Bad Religion, Social Distortion und Five Finger Death Punch.</li>
+<li>Epic-Metal-Abend in Braunschweig: <b>Steel Held High</b> holt am 20.3.2027 Atlantean Kodex ins KufA Haus.</li>
 </ul>
 </div>
 
-<section class="s-neu">
+<section class="s-new">
 <div class="sec"><span class="pill">NEU</span><h2>Neu entdeckt</h2></div>
 <div class="grid">
 
 <article class="card">
 <span class="chip">Bestätigt</span>
-<h3>Mantar</h3>
-<p class="meta">Di 4. Mai 2027 · Forum, Bielefeld · ca. 110 km · außerdem 22.5. treibsAND, Lübeck</p>
-<p>Das Duo mit Bremer Wurzeln spielt im Mai <b>elf Shows in Deutschland</b>, darunter das Rock Hard Festival – Bielefeld ist der kürzeste Weg ab Hannover.</p>
-<p><strong>Hörtipp:</strong> „Era Borealis“ <a class="sp" href="https://open.spotify.com/search/Mantar%20Era%20Borealis" target="_blank" rel="noopener">▶ Spotify</a> – zeigt, wie viel Wucht zwei Leute erzeugen können</p>
-<p class="bl"><a href="https://mantar.bandcamp.com/" target="_blank" rel="noopener">Bandcamp</a></p>
+<h3>SHH Steel Held High: Atlantean Kodex + Lunar Shadow, Firmament, Palantyr, Sandstorm</h3>
+<div class="meta">Sa 20.03.2027 · KufA Haus, Braunschweig · ca. 65 km · 47,12 €</div>
+<p>Ein Mini-Festival für Epic und klassischen Heavy Metal: Headliner sind die <b>selten live spielenden Atlantean Kodex</b>, los geht es schon um <b>16:30 Uhr</b>.</p>
+<p><strong>Hörtipp:</strong> „Twelve Stars and an Azure Gown“ <a class="sp" href="https://open.spotify.com/search/Atlantean%20Kodex%20Twelve%20Stars%20and%20an%20Azure%20Gown" target="_blank" rel="noopener">▶ Spotify</a> – zeigt in einem Song, wie viel Pathos und Doom in dieser Band steckt.</p>
+<p class="bl"><a href="https://atlanteankodex.bandcamp.com" target="_blank" rel="noopener">Website (Bandcamp)</a></p>
 <details><summary>Mehr über die Band</summary>
-<p>Mantar sind Gitarrist und Sänger Hanno Klänhardt und Schlagzeuger Erinç Sakarya. Seit 2012 machen die beiden aus Sludge, Black Metal und Punk einen eigenen, sehr lauten Bastard – ganz ohne Bass.</p>
-<p>Ihre jüngste Platte „Post Apocalyptic Depression“ entstand in Florida: Geplant waren Punk-Cover, herausgekommen sind rund 20 eigene Songs. Live gilt das Duo als roh und kompromisslos.</p>
-<p class="src">Quellen: <a href="https://www.morecore.de/news/morecore-praesentiert-mantar-spielen-im-mai-2027-elf-shows-in-deutschland" target="_blank" rel="noopener">morecore.de</a> · <a href="https://www.metal.de/touren/mantar-tour-2027-644224/" target="_blank" rel="noopener">metal.de (Tickets via Eventim)</a></p>
+<p>Atlantean Kodex stammen aus der Oberpfalz und gelten seit ihrem Debüt „The Golden Bough“ als Kultband des epischen Heavy Metal. Lange Songs, mächtige Chöre und viel Geschichte in den Texten sind ihr Markenzeichen.</p>
+<p>Das bislang letzte Album „The Course of Empire“ erschien bei Season of Mist. Weil die Band nur ausgewählte Shows spielt, sind Auftritte in Norddeutschland eine echte Gelegenheit. Lunar Shadow und Firmament kommen aus Leipzig und passen stilistisch genau dazu.</p>
+<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/shh-steel-held-high-2027-braunschweig-kufa-haus-2027-03-20-5PCFFsBYDl" target="_blank" rel="noopener">regioactive</a> · <a href="https://www.mvp.de/braunschweig/veranstaltungen/shh-steel-held-high-2027-kufa-haus-braunschweig/" target="_blank" rel="noopener">mvp</a> · Tickets: <a href="https://www.regioactive.de/konzert/shh-steel-held-high-2027-braunschweig-kufa-haus-2027-03-20-5PCFFsBYDl" target="_blank" rel="noopener">über regioactive</a></p>
 </details>
+</article>
+
+<article class="card">
+<span class="chip">Bestätigt</span>
+<h3>blink-182 + Billy Talent</h3>
+<div class="meta">Di 08.06.2027 · Waldbühne, Berlin · ca. 290 km</div>
+<p>Die <b>einzige deutsche Headline-Show</b> der Pop-Punk-Veteranen – mit Billy Talent als Special Guest. Daneben sind blink-182 für Rock am Ring/Rock im Park angekündigt.</p>
+<p><strong>Hörtipp:</strong> „All the Small Things“ <a class="sp" href="https://open.spotify.com/search/blink-182%20All%20the%20Small%20Things" target="_blank" rel="noopener">▶ Spotify</a> und Billy Talent „Red Flag“ <a class="sp" href="https://open.spotify.com/search/Billy%20Talent%20Red%20Flag" target="_blank" rel="noopener">▶ Spotify</a> – zwei Mitsing-Garanten für die Waldbühne.</p>
+<details><summary>Mehr über die Band</summary>
+<p>blink-182 aus San Diego prägten Ende der 90er den Pop-Punk wie kaum eine andere Band. Seit der Rückkehr von Tom DeLonge spielt wieder die klassische Besetzung mit Mark Hoppus und Travis Barker.</p>
+<p>Billy Talent aus der Gegend um Toronto sind in Deutschland seit Jahren eine Bank für große Bühnen – die Kombination macht den Abend auch für Fans härterer Gitarren interessant.</p>
+<p class="src">Quellen: <a href="https://www.impericon.com/blogs/magazine/blink-182-announce-european-tour-dates-for-2027" target="_blank" rel="noopener">Impericon Magazine</a> · <a href="https://www.mvp.de/berlin/veranstaltungen/blink-182-with-special-guest-billy-talent-waldbuehne-berlin/" target="_blank" rel="noopener">mvp</a> · Tickets: <a href="https://www.berlin.de/tickets/pop-rock/blink-182-988ae565-3aca-4666-bccf-2d2a07f7c061/" target="_blank" rel="noopener">berlin.de</a></p>
+</details>
+</article>
+
+<article class="card">
+<span class="chip">Bestätigt</span>
+<h3>Joe Bonamassa</h3>
+<div class="meta">Fr 22.10.2027 · ZAG Arena, Hannover · 0 km · ab 53 €</div>
+<p>Der Blues-Rock-Gitarrist kommt im Herbst 2027 nur <b>dreimal nach Deutschland</b>: Leipzig (21.10.), Hannover und Oberhausen (23.10.).</p>
+<p><strong>Hörtipp:</strong> „Sloe Gin“ <a class="sp" href="https://open.spotify.com/search/Joe%20Bonamassa%20Sloe%20Gin" target="_blank" rel="noopener">▶ Spotify</a> – sein Paradestück für lange, schwebende Soli.</p>
+<details><summary>Mehr über den Musiker</summary>
+<p>Joe Bonamassa ist einer der fleißigsten Gitarristen der Rockwelt: Er sammelt Nummer-eins-Platzierungen in den Blues-Charts fast im Jahrestakt und tourt beinahe ununterbrochen.</p>
+<p>Live setzt er auf eine große Band mit Bläsern und Backgroundsängerinnen. Wer klassischen Hardrock mit Blues-Wurzeln mag, bekommt hier Handwerk auf höchstem Niveau.</p>
+<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/joe-bonamassa-2027-europe-fall-tour-hannover-zag-arena-2027-10-22-W5xQBmzt3j" target="_blank" rel="noopener">regioactive</a> · <a href="https://www.regioactive.de/konzert/joe-bonamassa-2027-europe-fall-tour-oberhausen-rudolf-weber-arena-2027-10-23-rfcJ67Vsgt" target="_blank" rel="noopener">regioactive (Oberhausen)</a> · Tickets: über Eventim (laut regioactive)</p>
+</details>
+</article>
+
+<article class="card">
+<span class="chip">Bestätigt</span>
+<h3>J.B.O. – 30 Jahre „Laut!“</h3>
+<div class="meta">Do 04.11.2027 · Faust (60er-Jahre-Halle), Hannover · 0 km · ab 44,10 €</div>
+<p>Die rosa Fun-Metaller aus Franken feiern ihr Album „Laut!“ mit einer <b>Tour über 31 Termine</b>; Hamburg folgt am 10.12.2027 in der Markthalle.</p>
+<p><strong>Hörtipp:</strong> „Ein guter Tag zum Sterben“ <a class="sp" href="https://open.spotify.com/search/J.B.O.%20Ein%20guter%20Tag%20zum%20Sterben" target="_blank" rel="noopener">▶ Spotify</a> – der Klassiker vom Jubiläumsalbum.</p>
+<p class="bl"><a href="https://jbo.de" target="_blank" rel="noopener">Website</a></p>
+<details><summary>Mehr über die Band</summary>
+<p>J.B.O. (James Blast Orchester) aus Erlangen machen seit Ende der 80er Metal mit Augenzwinkern: Parodien, eigene Blödel-Hymnen und eine Bühnenshow ganz in Pink.</p>
+<p>Live ist das eine Party-Garantie, bei der auch Leute mitsingen, die sonst wenig mit Metal anfangen. Im Faust dürfte es eng werden – Club-Atmosphäre statt Halle.</p>
+<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/j-b-o-30-jahre-laut-hannover-kulturzentrum-faust-2027-11-04-lxvWCS8Ktd" target="_blank" rel="noopener">regioactive</a> · <a href="https://www.regioactive.de/konzert/j-b-o-30-jahre-laut-hamburg-markthalle-2027-12-10-RltsD8HkyK" target="_blank" rel="noopener">regioactive (Hamburg)</a> · Tickets: <a href="https://www.adticket.de/tickets--/e2645758" target="_blank" rel="noopener">adticket</a></p>
+</details>
+</article>
+
+<article class="card">
+<span class="chip">Details offen</span>
+<h3>Doro + Beyond The Black – „Winter Magic United“</h3>
+<div class="meta">Sa 18.12.2027 · Sporthalle, Hamburg · ca. 150 km</div>
+<p>Zwei Generationen deutscher Metal-Frontfrauen teilen sich die Bühne als <b>Co-Headliner</b>. Weitere Termine: Berlin (15.12.), Leipzig (17.12.), Oberhausen (19.12.). Vorverkaufsstart und Preise sind noch nicht genannt.</p>
+<p><strong>Hörtipp:</strong> Doro „All We Are“ <a class="sp" href="https://open.spotify.com/search/Doro%20All%20We%20Are" target="_blank" rel="noopener">▶ Spotify</a> und Beyond The Black „In the Shadows“ <a class="sp" href="https://open.spotify.com/search/Beyond%20The%20Black%20In%20the%20Shadows" target="_blank" rel="noopener">▶ Spotify</a> – Hymne trifft Symphonic Metal.</p>
+<p class="bl"><a href="https://doromusic.de" target="_blank" rel="noopener">Website Doro</a></p>
+<details><summary>Mehr über die Bands</summary>
+<p>Doro Pesch aus Düsseldorf startete in den 80ern mit Warlock und ist seitdem die „Metal Queen“ schlechthin. Ihre Winter-Magic-Shows sind längst Tradition zum Jahresende.</p>
+<p>Beyond The Black aus Mannheim um Sängerin Jennifer Haben stehen für melodischen Symphonic Metal und füllen inzwischen selbst große Hallen. Zusammen ergibt das ein Paket, das Fans beider Lager anspricht.</p>
+<p class="src">Quelle: <a href="https://www.metal-hammer.de/metal-hammer-praesentiert-doro-beyond-the-black-2567747/" target="_blank" rel="noopener">Metal Hammer</a> · Tickets: über den Metal-Hammer-Ticketshop (Start noch offen)</p>
+</details>
+</article>
+
+</div>
+</section>
+
+<section class="s-fest">
+<div class="sec"><span class="pill">FEST</span><h2>Festivals & Tour-Ankündigungen</h2></div>
+<div class="grid">
+
+<article class="card">
+<span class="chip">Details offen</span>
+<h3>Glowing Ember Festival 2027</h3>
+<div class="meta">Fr 14.05.2027 · Logo, Hamburg · ca. 150 km</div>
+<p>Ein wanderndes Club-Festival mit vier Stationen (u. a. Oberhausen am 20.3.). <b>Bands sind noch nicht bestätigt</b>, der Ticketverkauf soll bald starten.</p>
+<p class="src">Quelle: <a href="https://www.metal.de/touren/glowing-ember-festival-2027-644551/" target="_blank" rel="noopener">metal.de</a></p>
+</article>
+
+<article class="card">
+<span class="chip">Bestätigt</span>
+<h3>Music Forge Festival 2027: Malevolence, Wargasm, Thrown, Rise of the Northstar</h3>
+<div class="meta">26.–28.08.2027 · Waldschwimmbad, Lich (bei Gießen) · ca. 260 km · Wochenende 105 €</div>
+<p>Metalcore und Hardcore im Freibad-Gelände: dazu u. a. Mittel Alta, Breakdown of Sanity und The Narrator. <b>Early-Bird-Tickets sind weg</b>, Camping kostet 20 € extra.</p>
+<p><strong>Hörtipp:</strong> Malevolence „Life Sentence“ <a class="sp" href="https://open.spotify.com/search/Malevolence%20Life%20Sentence" target="_blank" rel="noopener">▶ Spotify</a> – Groove-Hardcore aus Sheffield in Bestform.</p>
+<p class="src">Quelle: <a href="https://www.metal.de/konzerte/music-forge-festival-2027-642506/" target="_blank" rel="noopener">metal.de</a></p>
+</article>
+
+</div>
+</section>
+
+<section class="s-rem">
+<div class="sec"><span class="pill">ERINN.</span><h2>Nochmal zur Erinnerung</h2></div>
+<div class="grid">
+
+<article class="card">
+<span class="chip">Vorverkauf startet</span>
+<h3>Septicflesh & Old Man's Child + Hellripper</h3>
+<div class="meta">Mi 20.10.2027 · Gruenspan, Hamburg · auch 20.11.2027 Tivoli, Bremen</div>
+<p>Vorverkauf startet <b>heute um 10 Uhr</b> über die Band-Seiten und die Venues.</p>
+<p><strong>Hörtipp:</strong> Septicflesh „Anubis“ <a class="sp" href="https://open.spotify.com/search/Septicflesh%20Anubis" target="_blank" rel="noopener">▶ Spotify</a> – orchestraler Death Metal.</p>
+<p class="bl"><a href="https://septicflesh.com" target="_blank" rel="noopener">Website Septicflesh</a> · <a href="https://oldmanschild.com" target="_blank" rel="noopener">Website Old Man's Child</a></p>
+<p class="src">Quelle: <a href="https://www.metal.de/touren/septicflesh-european-tour-2027-644998/" target="_blank" rel="noopener">metal.de</a></p>
+</article>
+
+<article class="card">
+<span class="chip">Vorverkauf startet</span>
+<h3>Bad Religion</h3>
+<div class="meta">Mi 09.06.2027 · Gilde Parkbühne, Hannover</div>
+<p>Allgemeiner Vorverkauf <b>morgen, 11.12., um 10 Uhr</b>. Eine von nur drei Headline-Shows in Deutschland.</p>
+<p><strong>Hörtipp:</strong> „Punk Rock Song“ <a class="sp" href="https://open.spotify.com/search/Bad%20Religion%20Punk%20Rock%20Song" target="_blank" rel="noopener">▶ Spotify</a></p>
+<p class="src">Quelle: <a href="https://www.metal.de/news/bad-religion-on-stage-in-deutschland-644934/" target="_blank" rel="noopener">metal.de</a></p>
 </article>
 
 <article class="card">
 <span class="chip">Vorverkauf startet</span>
 <h3>Social Distortion</h3>
-<p class="meta">Sa 19. Juni 2027 · Haus Auensee, Leipzig · ca. 260 km · außerdem 2.7. Ruhrpott Rodeo, Hünxe</p>
-<p>Die kalifornischen Punk-Veteranen stellen ihr erstes Album seit 15 Jahren live vor. <b>Tickets ab Freitag, 11.12., 10 Uhr.</b></p>
-<p><strong>Hörtipp:</strong> „Born to Kill“ <a class="sp" href="https://open.spotify.com/search/Social%20Distortion%20Born%20to%20Kill" target="_blank" rel="noopener">▶ Spotify</a> – der Titelsong der neuen Platte</p>
-<details><summary>Mehr über die Band</summary>
-<p>Mike Ness gründete Social Distortion 1978 in Fullerton, Kalifornien. Die Band verbindet Punk mit Rock'n'Roll und Country und gehört zu den prägenden Namen der US-Westküste.</p>
-<p>„Born to Kill“ erschien im Mai 2026 und beendete eine lange Wartezeit seit „Hard Times and Nursery Rhymes“ (2011). Weitere deutsche Termine: Save The Core in Nürnberg, Wiesbaden und Tollwood in München.</p>
-<p class="src">Quellen: <a href="https://vampster.com/news/social-distorsion-konzerte-im-sommer-2027/" target="_blank" rel="noopener">vampster.com</a> · <a href="https://blabbermouth.net/news/social-distortion-announces-new-album-born-to-kill-shares-title-track" target="_blank" rel="noopener">blabbermouth.net</a></p>
-</details>
+<div class="meta">Sa 19.06.2027 · Haus Auensee, Leipzig · auch 2.7. Ruhrpott Rodeo</div>
+<p>Tickets gibt es <b>ab morgen, 11.12., 10 Uhr</b>.</p>
+<p><strong>Hörtipp:</strong> „Ball and Chain“ <a class="sp" href="https://open.spotify.com/search/Social%20Distortion%20Ball%20and%20Chain" target="_blank" rel="noopener">▶ Spotify</a></p>
+<p class="src">Quelle: <a href="https://www.metal1.info/metal-news/social-distortion-kuendigen-europatour-fuer-sommer-2027-an/" target="_blank" rel="noopener">Metal1.info</a></p>
 </article>
 
 <article class="card">
-<span class="chip">Details offen</span>
-<h3>The Cult</h3>
-<p class="meta">Di 10. August 2027 · Parkbühne, Leipzig · ca. 260 km · außerdem 17.8. Carlswerk Victoria, Köln</p>
-<p>Zwei Sommerkonzerte der britischen Hardrock-Ikonen sind fix, <b>weitere Städte sind laut Ankündigung möglich</b>. Vorverkauf und Preise stehen noch aus.</p>
-<p><strong>Hörtipp:</strong> „She Sells Sanctuary“ <a class="sp" href="https://open.spotify.com/search/The%20Cult%20She%20Sells%20Sanctuary" target="_blank" rel="noopener">▶ Spotify</a> – der Klassiker, der bei keiner Show fehlt</p>
-<details><summary>Mehr über die Band</summary>
-<p>Sänger Ian Astbury und Gitarrist Billy Duffy führen The Cult seit den frühen Achtzigern. Die Band wanderte vom Gothic Rock zu breitbeinigem Hardrock und füllt bis heute große Hallen.</p>
-<p>Das bislang letzte Album „Under The Midnight Sun“ erschien 2022. Eine Open-Air-Bühne wie die Leipziger Parkbühne passt gut zu ihrem Sound.</p>
-<p class="src">Quelle: <a href="https://vampster.com/news/the-cult-spielen-im-august-2027-konzerte-in-leipzig-und-koeln/" target="_blank" rel="noopener">vampster.com</a></p>
-</details>
+<span class="chip">Vorverkauf startet</span>
+<h3>Five Finger Death Punch – 20th Anniversary</h3>
+<div class="meta">Fr 30.07.2027 · Quarterback Immobilien Arena, Leipzig · 31.7. Wacken</div>
+<p>Der Jubiläums-Termin geht <b>am 11.12.</b> in den Verkauf.</p>
+<p><strong>Hörtipp:</strong> „Wrong Side of Heaven“ <a class="sp" href="https://open.spotify.com/search/Five%20Finger%20Death%20Punch%20Wrong%20Side%20of%20Heaven" target="_blank" rel="noopener">▶ Spotify</a></p>
+<p class="src">Quelle: <a href="https://www.eventim.de/magazin/rock-pop/five-finger-death-punch-bringen-ihre-20th-anniversary-world-tour-2027-nach-deutschland" target="_blank" rel="noopener">Eventim Magazin</a></p>
 </article>
 
 <article class="card">
-<span class="chip">Details offen</span>
-<h3>Septicflesh & Old Man's Child + Hellripper</h3>
-<p class="meta">Mi 20. Oktober 2027 · Gruenspan, Hamburg · ca. 150 km · außerdem 20.11. Tivoli, Bremen (ca. 125 km)</p>
-<p>Ein Co-Headliner-Paket aus <b>symphonischem Death Metal und norwegischem Black Metal</b>, dazu schottischer Speed Metal als Opener. Vorverkauf noch nicht genannt.</p>
-<p><strong>Hörtipp:</strong> „Anubis“ <a class="sp" href="https://open.spotify.com/search/Septicflesh%20Anubis" target="_blank" rel="noopener">▶ Spotify</a> – Septicflesh mit vollem Orchester-Bombast · „The Affair of the Poisons“ <a class="sp" href="https://open.spotify.com/search/Hellripper%20The%20Affair%20of%20the%20Poisons" target="_blank" rel="noopener">▶ Spotify</a> – Hellripper im Vollgas-Modus</p>
-<p class="bl"><a href="https://septicflesh.bandcamp.com/" target="_blank" rel="noopener">Septicflesh auf Bandcamp</a></p>
-<details><summary>Mehr über die Bands</summary>
-<p>Septicflesh kommen aus Athen und kombinieren seit den Neunzigern Death Metal mit Orchester und Chor. Old Man's Child ist das Projekt von Galder, den viele als Gitarristen von Dimmu Borgir kennen – Liveshows sind selten.</p>
-<p>Hellripper ist das Projekt des Schotten James McBain: schneller, schmutziger Speed-Black-Metal. Insgesamt sind sieben Deutschland-Termine geplant, darunter Essen, Leipzig und Berlin.</p>
-<p class="src">Quelle: <a href="https://vampster.com/news/septic-flesh-old-mans-child-hellripper-touren-zusammen/" target="_blank" rel="noopener">vampster.com</a></p>
-</details>
-</article>
-
-<article class="card">
-<span class="chip">Details offen</span>
-<h3>Public Image Ltd. (PiL)</h3>
-<p class="meta">Mi 1. Dezember 2027 · Uebel & Gefährlich, Hamburg · ca. 150 km · außerdem 2.12. Columbia Theater, Berlin</p>
-<p>John Lydon kommt mit der „Actual Intelligence Tour“ – benannt nach dem <b>neuen Album, das 2027 erscheinen soll</b>. Preise noch nicht angegeben.</p>
-<p><strong>Hörtipp:</strong> „Public Image“ <a class="sp" href="https://open.spotify.com/search/Public%20Image%20Ltd%20Public%20Image" target="_blank" rel="noopener">▶ Spotify</a> – das Debüt von 1978, bis heute ein Live-Höhepunkt</p>
-<details><summary>Mehr über die Band</summary>
-<p>Nach dem Ende der Sex Pistols gründete Lydon 1978 PiL und erfand mit der Band den Post-Punk ein Stück weit mit. Die Besetzung wechselte oft, die Haltung blieb.</p>
-<p>Das zwölfte Studioalbum trägt den Arbeitstitel „AI“, rund 20 Songs wurden in Porto aufgenommen. Zuletzt erschienen „End of World“ (2023) und das Livealbum „Alive“ (2026).</p>
-<p class="src">Quellen: <a href="https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/public-image-ltd-pil-actual-intelligence-tour-2027/" target="_blank" rel="noopener">hamburg-tourism.de</a> · <a href="https://www.regioactive.de/konzert/public-image-ltd-pil-actual-intelligence-tour-2027-berlin-columbia-theater-2027-12-02-xv8hJJjMVc" target="_blank" rel="noopener">regioactive.de (Berlin)</a></p>
-</details>
+<span class="chip">Bestätigt</span>
+<h3>KANT</h3>
+<div class="meta">Di 15.12.2026 · Café Glocksee, Hannover · Eintritt frei</div>
+<p>Heavy-Psych-Abend <b>ohne Eintritt</b> in der Glocksee – perfekt, um eine neue Band zu entdecken.</p>
+<p><strong>Hörtipp:</strong> Band-Seite durchhören <a class="sp" href="https://open.spotify.com/search/KANT%20heavy%20psych" target="_blank" rel="noopener">▶ Spotify</a></p>
+<p class="bl"><a href="https://www.instagram.com/kant.music/" target="_blank" rel="noopener">Instagram @kant.music</a></p>
+<p class="src">Quelle: Programm Café Glocksee (siehe frühere Ausgabe im <a href="/konzerte/archiv/">Radar-Archiv</a>)</p>
 </article>
 
 </div>
 </section>
 
-<section class="s-rem compact">
-<div class="sec"><span class="pill">ERINN.</span><h2>Nochmal zur Erinnerung</h2></div>
-<div class="grid">
-<article class="card">
-<h3>Bad Religion</h3>
-<p class="meta">Mi 9. Juni 2027 · Gilde Parkbühne, Hannover · <b>VVK Fr 11.12., 10 Uhr</b></p>
-<p>Eine von nur drei deutschen Headline-Shows neben Rock am Ring und Rock im Park – Open Air im Stadtpark.</p>
-<p><strong>Hörtipp:</strong> „Punk Rock Song“ <a class="sp" href="https://open.spotify.com/search/Bad%20Religion%20Punk%20Rock%20Song" target="_blank" rel="noopener">▶ Spotify</a> – Mitsingen garantiert</p>
-<p class="src">Quelle: <a href="https://vampster.com/news/" target="_blank" rel="noopener">vampster.com (Meldung vom 7.12.)</a></p>
-</article>
-<article class="card">
-<h3>Extrabreit</h3>
-<p class="meta">Mo 28. Dezember 2026 · Capitol, Hannover</p>
-<p>Der Jahresausklang der Hagener NDW-Rocker, zwei Tage später in der Hamburger Markthalle.</p>
-<p><strong>Hörtipp:</strong> „Hurra, hurra, die Schule brennt“ <a class="sp" href="https://open.spotify.com/search/Extrabreit%20Hurra%20hurra%20die%20Schule%20brennt" target="_blank" rel="noopener">▶ Spotify</a> – der Klassiker</p>
-<p class="src">Quelle: <a href="https://www.mvp.de/hannover/veranstaltungen/extrabreit-capitol-hannover/" target="_blank" rel="noopener">mvp.de</a></p>
-</article>
-<article class="card">
-<h3>Combichrist</h3>
-<p class="meta">Mi 16. Dezember 2026 · Knust, Hamburg · ca. 150 km</p>
-<p>Die „Electro Combichristmas Tour“: Industrial-Party mit Weihnachts-Augenzwinkern.</p>
-<p><strong>Hörtipp:</strong> „Get Your Body Beat“ <a class="sp" href="https://open.spotify.com/search/Combichrist%20Get%20Your%20Body%20Beat" target="_blank" rel="noopener">▶ Spotify</a> – Clubhit der Band</p>
-<p class="src">Quelle: <a href="https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/combichrist-the-electro-combichristmas-tour-2026/" target="_blank" rel="noopener">hamburg-tourism.de</a></p>
-</article>
-<article class="card">
-<h3>Lemmyversary Vol. X feat. Motörizer</h3>
-<p class="meta">Mo 28. Dezember 2026 · Markthalle, Hamburg · ca. 150 km</p>
-<p>Zum zehnten Mal ehrt Hamburg Lemmy Kilmister an seinem Geburtstag mit einer Tribute-Nacht.</p>
-<p><strong>Hörtipp:</strong> Motörhead – „Ace of Spades“ <a class="sp" href="https://open.spotify.com/search/Mot%C3%B6rhead%20Ace%20of%20Spades" target="_blank" rel="noopener">▶ Spotify</a> – was sonst</p>
-<p class="src">Quelle: <a href="https://www.mvp.de/hamburg/veranstaltungen/lemmyversary-vol-x-feat-motoerizer-special-guest-hamburg/" target="_blank" rel="noopener">mvp.de</a></p>
-</article>
-<article class="card">
-<h3>Die Apokalyptischen Reiter + Robse, Disillusion</h3>
-<p class="meta">Mi 30. Dezember 2026 · Essigfabrik, Köln · ca. 290 km</p>
-<p>„Schreinachten“: die Jahresend-Show der Thüringer zwischen den Feiertagen.</p>
-<p><strong>Hörtipp:</strong> „Friede sei mit dir“ <a class="sp" href="https://open.spotify.com/search/Die%20Apokalyptischen%20Reiter%20Friede%20sei%20mit%20dir" target="_blank" rel="noopener">▶ Spotify</a> – Hymne der Band</p>
-<p class="src">Quelle: <a href="https://www.eventworld.com/die-apokalyptischen-reiter-schreinachten-2026-koln-tickets-30-12-2026/event/473057" target="_blank" rel="noopener">eventworld.com</a></p>
-</article>
-</div>
-</section>
-
-<div class="box tipp">
+<div class="box s-tip" style="--c:var(--violet)">
 <h2>Tipp des Tages</h2>
-<p><b>Mantar · Di 4. Mai 2027 · Forum, Bielefeld.</b> Zwei Musiker, kein Bass, maximale Lautstärke: Das Duo mit Bremer Wurzeln gehört zum Intensivsten, was der deutsche Underground zu bieten hat. Das Forum ist klein genug, dass die Wucht direkt ankommt – und Bielefeld ist ab Hannover in gut einer Stunde erreichbar. <a href="https://www.metal.de/touren/mantar-tour-2027-644224/" target="_blank" rel="noopener">Termine & Tickets</a></p>
+<p><b>SHH Steel Held High, Sa 20.03.2027, KufA Haus Braunschweig.</b> Atlantean Kodex spielen nur ausgewählte Konzerte – dass sie nur eine Dreiviertelstunde von Hannover entfernt einen ganzen Epic-Metal-Nachmittag anführen, ist eine Seltenheit. Fünf Bands für rund 47 € und ein kleiner Club: Wer klassischen Heavy Metal mit Pathos liebt, sollte sich den Termin jetzt sichern. <a href="https://www.regioactive.de/konzert/shh-steel-held-high-2027-braunschweig-kufa-haus-2027-03-20-5PCFFsBYDl" target="_blank" rel="noopener">Details & Tickets</a></p>
 </div>
 
-<div class="box look">
+<div class="box s-warn" style="--c:var(--warn)">
 <h2>Hier genau hinschauen</h2>
 <ul>
-<li><b>Dominum, Capitol Hannover, 16.12.:</b> The Night Flight Orchestra fallen aus, weil Sänger Björn Strid nicht singen kann; Eleine übernehmen. Zur Gültigkeit der Tickets gibt es noch keine Angaben – bei Fragen den Ticketanbieter kontaktieren. (<a href="https://vampster.com/news/the-night-flight-orchestra-brechen-tour-ab/" target="_blank" rel="noopener">vampster.com</a>)</li>
-<li><b>Mantar:</b> Die Ankündigung spricht von elf Shows, einzelne Listen zeigen nur zehn Termine; metal.de nennt zusätzlich Fulda (29.5.).</li>
-<li><b>Metal Rendezvous Part 1 (Bochum, Matrix):</b> Das Datum ist weiterhin widersprüchlich (12.12.26 oder 19.3.27) – vor der Anreise beim Club prüfen.</li>
-<li><b>Ausverkauft:</b> Smoke Blow (Faust, 11.12.) und Grailknights (Lux, 19.12.). Tickets nur über offizielle Fan-Weiterverkäufe kaufen, nicht über überteuerte Zweitmarkt-Angebote.</li>
+<li><b>Vorverkaufsstarts am 11.12.</b> (Bad Religion, Social Distortion, Five Finger Death Punch): nur bei den offiziellen Stellen kaufen. Angebote auf Zweitmarkt-Portalen kurz nach Start sind oft deutlich überteuert oder nicht übertragbar.</li>
+<li><b>Ausverkauft</b>: Smoke Blow (11.12., Faust) und Grailknights (19.12., Lux). Bei Restkarten aus sozialen Netzwerken Vorsicht – lieber offizielle Ticketbörsen nutzen.</li>
+<li><b>Metal Rendezvous Part 1</b> (Bochum, Matrix): Datum weiterhin widersprüchlich (12.12.2026 oder 19.3.2027) – vor der Anreise beim Club prüfen.</li>
+<li><b>Glowing Ember Festival</b>: Die Ankündigung nennt im Einleitungstext das Jahr 2026, die Terminliste aber 2027.</li>
+<li><b>Music Forge</b>: Für den Late-Night-Slot werden sowohl Bluthund als auch Gutalax genannt – offizielles Line-up abwarten.</li>
 </ul>
 </div>
 
-<section class="s-cal" id="kalender"><div class="sec"><span class="pill">KAL</span><h2>Kalender: die nächsten 14 Tage</h2></div>
-<div class="cal">
-<div class="day"><div class="dh">Do 10.12. <span>morgen</span></div><ul>
+<section class="s-cal" id="kalender"><div class="sec"><span class="pill">KAL</span><h2>Kalender: die nächsten 14 Tage</h2></div><div class="cal">
+<div class="day"><div class="dh">Do 10.12. <span>heute</span></div><ul>
 <li><b>Dayseeker + Northlane · Capitol, Hannover</b></li>
 <li><b>In Extremo (Akustik) · Theater am Aegi, Hannover</b></li>
+<li>Vorverkauf: Septicflesh & Old Man's Child, 10 Uhr</li>
 <li>Vlad in Tears · EXIL, Göttingen</li>
 <li>Green Lung + High on Fire · Große Freiheit 36, Hamburg</li>
 <li>Medieval Steel + Templar · Bambi Galore, Hamburg</li>
 <li>Rauhbein + Liebe & Krawall · Knust, Hamburg</li>
-<li>Evergrey · Junkyard, Dortmund</li>
+<li>Evergrey + Ignea · Junkyard, Dortmund</li>
 </ul></div>
-<div class="day"><div class="dh">Fr 11.12.</div><ul>
+<div class="day"><div class="dh">Fr 11.12. <span>morgen</span></div><ul>
 <li><b>Excrementory Grindfuckers · Béi Chéz Heinz, Hannover</b></li>
 <li><b>The New Roses · MusikZentrum, Hannover</b></li>
 <li><b>Smoke Blow · Faust, Hannover</b> <span class="tag">ausverkauft</span></li>
-<li>Vorverkauf: Bad Religion (Hannover), 10 Uhr</li>
-<li>Vorverkauf: Social Distortion, 10 Uhr</li>
-<li>Vorverkauf: Five Finger Death Punch (Leipzig)</li>
+<li>Vorverkauf: Bad Religion, Social Distortion, Five Finger Death Punch, 10 Uhr</li>
 <li>Ohrenfeindt · KuBa Kultur Halle, Wolfenbüttel</li>
-<li>Maelføy Home Show · Tower, Bremen</li>
+<li>Maelføy (Home Show) · Tower, Bremen</li>
 <li>Mystic Prophecy & Iron Savior · Hyde Park, Osnabrück</li>
-<li>Accept + Dynazty, Enforcer · Inselpark Arena, Hamburg</li>
+<li>Accept + Dynazty · Inselpark Arena, Hamburg</li>
 <li>Teardrinker + Zanjeer · MS Stubnitz, Hamburg</li>
-<li>Harbour Rebels + Crim, The Law · Knust, Hamburg</li>
+<li>Harbour Rebels + Crim · Knust, Hamburg</li>
 <li>Perkele · Matrix, Bochum</li>
 </ul></div>
 <div class="day"><div class="dh">Sa 12.12.</div><ul>
 <li><b>Unzucht · MusikZentrum, Hannover</b></li>
-<li>Maelføy Home Show (Tag 2) · Tower, Bremen</li>
 <li>In Extremo (Akustik) · Metropol Theater, Bremen</li>
-<li>Endseeker (Farewell) · Knust, Hamburg <span class="tag">ausverkauft</span></li>
+<li>Maelføy (Home Show) · Tower, Bremen</li>
 <li>Toxpack · Hyde Park, Osnabrück</li>
+<li>Endseeker (Farewell) · Knust, Hamburg <span class="tag">ausverkauft</span></li>
 <li>The New Roses + Massive Wagons · Fabrik, Hamburg</li>
 <li>Zebrahead · Große Freiheit 36, Hamburg</li>
 <li>Metal Rendezvous Part 1 · Matrix, Bochum <span class="tag">Datum unklar</span></li>
@@ -238,33 +273,34 @@ details p{font-size:15.5px}
 <li>Soen + Tribulation · Uebel & Gefährlich, Hamburg</li>
 </ul></div>
 <div class="day"><div class="dh">Mo 14.12.</div><ul>
-<li>Nile + Intrepid · Turock, Essen</li>
 <li>Arkona + Seth · Musikbrauerei, Berlin</li>
+<li>Nile + Intrepid · Turock, Essen</li>
 </ul></div>
 <div class="day"><div class="dh">Di 15.12.</div><ul>
 <li><b>Ankor & Self Deception · MusikZentrum, Hannover</b></li>
+<li><b>KANT · Café Glocksee, Hannover</b> <span class="tag">Eintritt frei</span></li>
 <li>Accept · KulturWerk, Herford</li>
 <li>Doro + Madame Mayhem · Aladin Music Hall, Bremen</li>
 </ul></div>
-<details><summary>Die Woche danach</summary>
 <div class="day"><div class="dh">Mi 16.12.</div><ul>
 <li><b>Dominum + Eleine · Capitol, Hannover</b> <span class="tag">ohne Night Flight Orchestra</span></li>
 <li>Combichrist · Knust, Hamburg</li>
 </ul></div>
+<details><summary>Die Woche danach</summary>
 <div class="day"><div class="dh">Fr 18.12.</div><ul>
-<li><b>Peter and the Test Tube Babies · Béi Chéz Heinz, Hannover</b></li>
 <li><b>Unheilig + Alexander Eder · ZAG Arena, Hannover</b></li>
+<li><b>Peter and the Test Tube Babies · Béi Chéz Heinz, Hannover</b></li>
 <li>Heavysaurus · Celle</li>
-<li>Family Values Vol. 1 (NIRU, Tetzlaff) · B58, Braunschweig</li>
-<li>Lordfest Tag 1 · Große Freiheit 36, Hamburg</li>
+<li>Family Values Vol. 1 · B58, Braunschweig</li>
 <li>Kadavar · Sputnikhalle, Münster</li>
+<li>Lordfest (Lord of the Lost) · Große Freiheit 36, Hamburg</li>
 <li>Vargfest · Hellraiser, Leipzig</li>
 </ul></div>
 <div class="day"><div class="dh">Sa 19.12.</div><ul>
 <li><b>The Hirsch Effekt · Faust, Hannover</b></li>
 <li><b>Grailknights · Lux, Hannover</b> <span class="tag">ausverkauft</span></li>
-<li>Swiss & Die Andern · Inselpark Arena, Hamburg</li>
-<li>Lordfest Tag 2 (Lord of the Lost) · Große Freiheit 36, Hamburg</li>
+<li>Swiss & Die Andern · Inselpark, Hamburg</li>
+<li>Lordfest (Lord of the Lost) · Große Freiheit 36, Hamburg</li>
 <li>The Ocean + Hypno5e · Gruenspan, Hamburg</li>
 <li>Greenleaf · Knust, Hamburg</li>
 <li>Feuerschwanz Metfest · Grugahalle, Essen</li>
@@ -274,13 +310,12 @@ details p{font-size:15.5px}
 <li>Half Me · Tower, Bremen</li>
 </ul></div>
 </details>
-</div>
-</section>
+</div></section>
 
-<footer class="foot">
+<footer>
 <p><a href="/konzerte/archiv/">Radar-Archiv</a></p>
 <p><a href="/">Hannover Frühausgabe</a> · <a href="/impressum.html">Impressum</a> · <a href="https://hilmerjahnke.de">hilmerjahnke.de</a></p>
-<p>Alle Termine ohne Gewähr. Bitte vor dem Ticketkauf beim Veranstalter prüfen.</p>
+<p>Alle Termine ohne Gewähr – bitte vor dem Ticketkauf beim Veranstalter prüfen.</p>
 </footer>
 </div>
 </body>
