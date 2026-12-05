@@ -1,0 +1,665 @@
+{
+ "stand": "Stand: Freitag, 18. Dezember, 3 Uhr",
+ "kurz": [
+  "<b>Südschnellweg dicht:</b> Die Leinebrücke hat erhebliche Schäden und bleibt gesperrt. Ob wenigstens eine Spur wieder aufgeht, klärt sich erst <b>Anfang kommender Woche</b>.",
+  "<b>Scheuer verurteilt:</b> Sechs Monate auf Bewährung wegen Falschaussage im Maut-Ausschuss, mehr als die Anklage gefordert hatte. Die Verteidigung will Revision einlegen.",
+  "<b>Schlappe für Trump:</b> Der US-Kongress überstimmt sein Veto gegen das neue Epstein-Gesetz mit <b>415 zu 5</b> und <b>98 zu 1</b> Stimmen.",
+  "<b>Zinsen rauf:</b> Die EZB hebt den Einlagensatz auf <b>2,75 Prozent</b> und erwartet auch für 2027 noch 3,1 Prozent Inflation.",
+  "<b>TikTok soll zahlen:</b> Die EU verhängt <b>1,91 Milliarden Euro</b> Strafe wegen süchtig machender Funktionen und will das endlose Scrollen stoppen.",
+  "<b>Sport heute:</b> Die DHB-Frauen spielen um <b>17.45 Uhr</b> gegen Ungarn um den Einzug ins EM-Finale. Um <b>20 Uhr</b> steigt in Mellendorf das Derby Scorpions gegen Indians. Freiburg steht nach einem 3:0 im Achtelfinale der Conference League."
+ ],
+ "ressorts": [
+  {
+   "id": "hannover",
+   "hinweis": "Reddit (r/hannover) war für uns gesperrt. Bei der Polizei Hannover konnten wir nur Meldungen bis Mittwochabend abrufen.",
+   "meldungen": [
+    {
+     "titel": "Leinebrücke beschädigt: Südschnellweg bleibt gesperrt",
+     "kurz": "Sensoren schlugen am Donnerstag Alarm, jetzt steht fest: Die Brücke hat <b>erhebliche Schäden</b>. Zwischen Landwehrkreisel und Hildesheimer Straße geht in beiden Richtungen nichts mehr.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Leinebrücke Südschnellweg",
+       "suche": "Südschnellweg Leinebrücke Hannover"
+      },
+      {
+       "name": "Landwehrkreisel",
+       "suche": "Landwehrkreisel Hannover"
+      }
+     ],
+     "lang": [
+      "Offenbar haben sich alte Risse in tragenden Betonteilen bewegt. Noch bei der Prüfung am 9. Dezember gab es keine Anzeichen dafür, dass sich der ohnehin schlechte Zustand verschärft. Belastungstests sollen nun zeigen, ob die Brücke zumindest teilweise wieder befahrbar ist. Das Ergebnis wird <b>Anfang kommender Woche</b> erwartet.",
+      "Die weiträumige Umleitung führt vom Landwehrkreisel über die B3 nach Pattensen, dann über die <b>B443</b> nach Laatzen und den Messeschnellweg (B6) zum Seelhorster Kreuz, in der Gegenrichtung umgekehrt. Auf- und Abfahrt an der Hildesheimer Straße in Richtung Seelhorst bleiben offen. Der Ausfall trifft die Stadt mitten im Weihnachtsverkehr."
+     ],
+     "einschaetzung": "Stadt, Landesbehörde und Lokalmedien berichten übereinstimmend, offen ist nur die Dauer.",
+     "quellen": [
+      {
+       "name": "hannover.de",
+       "url": "https://www.hannover.de/Service/Mobil-in-Hannover/Aktuelle-Verkehrshinweise/B3-S%C3%BCdschnell%C2%ADweg-wei%C2%ADter-ge%C2%ADsperrt"
+      },
+      {
+       "name": "Radio Hannover",
+       "url": "https://www.radio-hannover.de/hannover-news/leinebruecke-am-suedschnellweg-bleibt-gesperrt"
+      },
+      {
+       "name": "t-online Hannover",
+       "url": "https://hannover.t-online.de/region/hannover/id_101581782/sensoren-schlagen-an-suedschnellweg-in-hannover-gesperrt-bruecke-betroffen.html"
+      }
+     ]
+    },
+    {
+     "titel": "Alter Altstadt-Kaufhof darf umgebaut werden",
+     "kurz": "Die Baugenehmigung ist da. Aus dem leeren Warenhaus werden eine Berufsschule für rund <b>4000 Schülerinnen und Schüler</b>, mehr als <b>100 Wohnungen</b> und Läden.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Früherer Kaufhof, Altstadt",
+       "suche": "ehemaliger Kaufhof an der Marktkirche Hannover"
+      }
+     ],
+     "lang": [
+      "Das Gebäude ist bereits entkernt, nun kann der eigentliche Umbau beginnen. Hauptmieterin wird die <b>BBS Cora Berliner</b>. Die Wohnungen kommen in die oberen Etagen, ins Erdgeschoss sollen Gastronomie, Mode und ein Supermarkt.",
+      "Für die Altstadt wäre das ein großer Wechsel: weg vom reinen Einkaufen, hin zu Schule und Wohnen. Einen Termin für die Eröffnung nennt der Bericht nicht."
+     ],
+     "einschaetzung": "Die Genehmigung teilt der Projektentwickler selbst mit, eine Bestätigung der Stadt haben wir nicht gesehen.",
+     "quellen": [
+      {
+       "name": "Radio Hannover",
+       "url": "https://www.radio-hannover.de/hannover-news/baugenehmigung-erteilt-gruenes-licht-fuer-umbau-des-ehemaligen-altstadt-kaufhofs"
+      }
+     ]
+    },
+    {
+     "titel": "Landtag beschließt fast 100 Milliarden für zwei Jahre",
+     "kurz": "Der Doppelhaushalt 2027/2028 steht, mit den Stimmen von SPD und Grünen. Neue Schulden: je Jahr rund <b>1,75 Milliarden Euro</b>.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Landtag Niedersachsen",
+       "suche": "Niedersächsischer Landtag Hannover"
+      }
+     ],
+     "lang": [
+      "Der größte Brocken fließt mit über zwölf Milliarden Euro im Jahr in Bildung, Wissenschaft und Kultur, dahinter folgen Soziales und der Finanzausgleich für die Kommunen. Es ist der letzte Etat vor der Landtagswahl im <b>September 2027</b>.",
+      "Die CDU vermisst ein Rezept gegen Unterrichtsausfall, die AfD will mehr Geld für Polizei und Kommunen. Der Steuerzahlerbund rechnet vor, dass der Kreditrahmen voll ausgereizt wird und bis 2028 rund <b>2400 zusätzliche Stellen</b> entstehen. Die Einsparungen von 230 Millionen Euro im Jahr hält er für zu klein."
+     ],
+     "einschaetzung": "Zahlen und Abstimmung decken sich bei mehreren Medien, die Kritik ist als Verbandsposition zu lesen.",
+     "quellen": [
+      {
+       "name": "Volksstimme (dpa)",
+       "url": "https://www.volksstimme.de/panorama/fast-100-milliarden-euro-landtag-beschliesst-doppelhaushalt-4375647"
+      },
+      {
+       "name": "Radio Hannover (Haushalt)",
+       "url": "https://www.radio-hannover.de/hannover-news/landtag-beschliesst-100-milliarden-haushalt"
+      },
+      {
+       "name": "Radio Hannover (Steuerzahlerbund)",
+       "url": "https://www.radio-hannover.de/hannover-news/steuerzahlerbund-zerpflueckt-landeshaushalt"
+      }
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "Weitere Meldungen aus Stadt und Region.",
+     "liste": [
+      "<b>Gelbe Tonne früher:</b> Vom <b>19. bis 24. Dezember</b> wird jeweils einen Tag eher geleert. Schon morgen sind die Montagsgebiete dran.",
+      "<b>VW drückt aufs Tempo:</b> Sparziele für 2028 bis 2030 sollen laut einem Brief des Vorstands schon 2027 greifen. Was das für Hannover heißt, ist offen.",
+      "<b>Pattensen:</b> Ein Auto erfasste auf der dunklen Kreisstraße nach Reden einen 14-Jährigen auf dem E-Scooter. Er wurde über den Wagen geschleudert und kam offenbar mit <b>Schürfwunden</b> davon.",
+      "<b>Zoo:</b> Känguru Hedi hat Nachwuchs. Das Jungtier streckt schon den Kopf aus dem Beutel, heraus kommt es erst in einigen Wochen.",
+      "<b>Zoll-Auktion:</b> Eine 311 Gramm schwere Silbermünze mit Queen-Porträt stand am Donnerstagmittag bei <b>621 Euro</b>. Das Bieten endet heute gegen 7.21 Uhr."
+     ],
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Erlebnis-Zoo",
+       "suche": "Erlebnis-Zoo Hannover"
+      },
+      {
+       "name": "Pattensen–Reden",
+       "suche": "Reden Pattensen"
+      }
+     ],
+     "einschaetzung": "Regionalberichte vom Donnerstag, der VW-Brief ist über dpa bekannt geworden.",
+     "quellen": [
+      {
+       "name": "Radio Hannover (Gelbe Tonne)",
+       "url": "https://www.radio-hannover.de/hannover-news/region-gelbe-tonnen-werden-frueher-geleert"
+      },
+      {
+       "name": "Radio Hannover (VW)",
+       "url": "https://www.radio-hannover.de/hannover-news/volkswagen-will-kosten-deutlich-schneller-senken-und-sparziele-vorziehen"
+      },
+      {
+       "name": "Radio Hannover (Pattensen)",
+       "url": "https://www.radio-hannover.de/hannover-news/glueck-im-unglueck-14-jaehriger-bei-schwerem-unfall-nur-leicht-verletzt"
+      },
+      {
+       "name": "Radio Hannover (Zoo)",
+       "url": "https://www.radio-hannover.de/hannover-news/kaenguru-nachwuchs-im-zoo-hannover"
+      },
+      {
+       "name": "t-online Hannover (Münze)",
+       "url": "https://hannover.t-online.de/region/hannover/id_101582168/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deutschland",
+   "meldungen": [
+    {
+     "titel": "Maut-Prozess: Scheuer bekommt sechs Monate auf Bewährung",
+     "kurz": "Das Landgericht Berlin hält Ex-Verkehrsminister Andreas Scheuer für überführt, im Untersuchungsausschuss <b>bewusst falsch ausgesagt</b> zu haben. Das Urteil ist nicht rechtskräftig.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Kriminalgericht Moabit",
+       "suche": "Kriminalgericht Moabit Berlin"
+      }
+     ],
+     "lang": [
+      "Es ging um ein Angebot der Maut-Betreiber, die Verträge erst nach dem Urteil des Europäischen Gerichtshofs zu unterschreiben. Vor dem Ausschuss stellte Scheuer 2020 in Abrede, dass es dieses Angebot gab. Das Gericht glaubte mehreren Zeugen, die es bestätigten. Im Urteil fiel die Formulierung „vermeintlich kleine Lüge“.",
+      "Bemerkenswert: Die Staatsanwaltschaft hatte nur eine <b>Geldstrafe</b> verlangt. Sein früherer Staatssekretär Gerhard Schulz erhielt dieselbe Strafe. Beide wollen vor den Bundesgerichtshof ziehen."
+     ],
+     "einschaetzung": "Strafmaß und Begründung sind mehrfach belegt, das letzte Wort hat voraussichtlich der BGH.",
+     "quellen": [
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/deutschland/scheuer-urteil-maut-signal-100.html"
+      },
+      {
+       "name": "taz",
+       "url": "https://taz.de/Gericht-verurteilt-Maut-Minister-Scheuer/!6239387/"
+      }
+     ]
+    },
+    {
+     "titel": "EZB hebt die Zinsen zum dritten Mal in diesem Jahr an",
+     "kurz": "Der Einlagensatz steigt auf <b>2,75 Prozent</b>. Die Notenbank rechnet 2027 mit <b>3,1 Prozent</b> Inflation, im September waren es noch 2,5 Prozent.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "EZB Frankfurt",
+       "suche": "Europäische Zentralbank Frankfurt"
+      }
+     ],
+     "lang": [
+      "Die Währungshüter sehen den Energiepreisschock durch den Irankrieg als hartnäckiger an als gedacht. Das Ziel von zwei Prozent soll erst <b>2029</b> wieder erreicht werden. Für die Wirtschaft im Euroraum erwartet die EZB im laufenden Jahr 1,1 Prozent Wachstum, danach jeweils 1,4 Prozent.",
+      "Wie es weitergeht, lässt Präsidentin Lagarde offen. Die nächste Entscheidung fällt am <b>4. Februar</b>. Höhere Leitzinsen können Tages- und Festgeld attraktiver machen, neue Kredite dagegen teurer."
+     ],
+     "einschaetzung": "Zinsschritt und Prognosen stimmen in mehreren Berichten überein, der weitere Kurs ist Spekulation.",
+     "quellen": [
+      {
+       "name": "Handelsblatt",
+       "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-jetzt-live-dritte-zinserhoehung-seit-juni-das-sagt-lagarde/100278642.html"
+      },
+      {
+       "name": "FXStreet",
+       "url": "https://fxstreet.de.com/news/ezb-hebt-ihre-inflationsprognose-starker-an-als-ihre-zinsprognose-und-der-euro-legt-zu-202612172245"
+      }
+     ]
+    },
+    {
+     "titel": "Raketen aus Israel: Milliardenvertrag für die Bundeswehr",
+     "kurz": "Deutschland bestellt Boden-Boden-Raketen mit bis zu <b>150 Kilometern</b> Reichweite. Laut Israel ist das Paket rund <b>4,3 Milliarden Euro</b> wert.",
+     "bewertung": "plausibel",
+     "orte": [
+      {
+       "name": "Koblenz",
+       "suche": "Koblenz"
+      }
+     ],
+     "lang": [
+      "Unterzeichnet wurde laut israelischem Verteidigungsministerium in Koblenz, beteiligt sind die Firmen Elbit und Diehl. Ein kleinerer Teil, etwa 815 Millionen Euro, soll die Truppe zunächst versorgen. Der große Rest fließt in eine <b>Produktion in Deutschland</b>.",
+      "Abgefeuert werden die Raketen vom Werfer EuroPULS. Menschenrechtsgruppen und kirchliche Organisationen kritisieren die Rüstungskooperation mit Israel wegen des Vorgehens im Gazastreifen."
+     ],
+     "einschaetzung": "Das Geschäft ist belegt, Umfang und Summe stammen aber aus israelischen Angaben.",
+     "quellen": [
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/israel-deutschland-ruestungsdeal-milliarden-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "Ein langer Sitzungstag in Berlin und Ärger bei der Bahn.",
+     "liste": [
+      "<b>Streaming:</b> Netflix und Co. sowie TV-Sender müssen künftig mindestens <b>acht Prozent</b> ihres hiesigen Jahresumsatzes in deutsche Filmproduktionen stecken, so der Bundestag.",
+      "<b>Diskriminierung:</b> Betroffene haben künftig <b>vier statt zwei Monate</b> Zeit, sich zu wehren. Auch KI-Vorauswahl bei Bewerbungen wird erfasst.",
+      "<b>Autobahn GmbH:</b> Sie darf ab 2027 Kredite aufnehmen und erhält ab 2028 einen Teil der Lkw-Maut.",
+      "<b>Bahn:</b> Nach dem Wechsel auf das neue Fahrplan-System räumt der Konzern größere Probleme ein, vor allem im <b>Güterverkehr</b>. Im Personenverkehr hakt es laut Bahn nur vereinzelt.",
+      "<b>Heute im Bundesrat:</b> Ab <b>9.30 Uhr</b> geht es um 67 Punkte, darunter Haushalt 2027, Spritpreisbremse und die Widerspruchslösung bei Organspenden."
+     ],
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Bundesrat",
+       "suche": "Bundesrat Berlin"
+      }
+     ],
+     "einschaetzung": "Beschlüsse und Tagesordnung sind öffentlich dokumentiert, die Bahn-Angaben kommen vom Konzern.",
+     "quellen": [
+      {
+       "name": "epd medien (Streaming)",
+       "url": "https://medien.epd.de/article/5725"
+      },
+      {
+       "name": "ZDFheute Newsticker",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      },
+      {
+       "name": "news.de / dpa (Bahn)",
+       "url": "https://www.news.de/wirtschaft/860280484/bahn-raeumt-groessere-probleme-nach-it-umstellung-ein-bahn-news-der-dpa-aktuell-zu-verkehr/1/"
+      },
+      {
+       "name": "Bundesrat",
+       "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/bundesrat-kompakt-node.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "welt",
+   "meldungen": [
+    {
+     "titel": "Epstein-Gesetz: Kongress überstimmt Trumps Veto",
+     "kurz": "Erst das Repräsentantenhaus mit <b>415 zu 5</b>, dann der Senat mit <b>98 zu 1</b>: Das Gesetz gilt nun auch ohne Trumps Unterschrift.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Kapitol Washington",
+       "suche": "United States Capitol Washington DC"
+      }
+     ],
+     "lang": [
+      "Es ist das erste überstimmte Veto in Trumps zweiter Amtszeit. Opfer, Generalstaatsanwälte der Bundesstaaten und Abgeordnete können künftig klagen, wenn das Justizministerium <b>Akten zurückhält</b> oder zu stark schwärzt. Trump hält das Gesetz für verfassungswidrig und sagt, alles Zulässige sei längst veröffentlicht.",
+      "Sofort neue Akten bringt die Abstimmung nicht. Die Regierung deutet an, Teile vor Gericht anzugreifen. Trumps Name taucht in bereits veröffentlichten Unterlagen auf, eine Straftat im Zusammenhang mit Epstein wird ihm laut PBS nicht vorgeworfen."
+     ],
+     "einschaetzung": "Beide Abstimmungen sind von mehreren US-Medien dokumentiert, die Wirkung des Gesetzes ist offen.",
+     "quellen": [
+      {
+       "name": "PBS News",
+       "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next"
+      },
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/ausland/epstein-akten-trump-veto-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Nach dem Gefangenentausch: Krieg geht mit voller Wucht weiter",
+     "kurz": "In Saporischschja und Charkiw sterben laut ukrainischen Behörden <b>je vier Menschen</b>. Russland meldet <b>408 abgefangene</b> ukrainische Drohnen in einer Nacht.",
+     "bewertung": "vorsicht",
+     "orte": [
+      {
+       "name": "Saporischschja",
+       "suche": "Saporischschja Ukraine"
+      },
+      {
+       "name": "Charkiw",
+       "suche": "Charkiw Ukraine"
+      },
+      {
+       "name": "Rjasan",
+       "suche": "Rjasan Russland"
+      }
+     ],
+     "lang": [
+      "In Charkiw bargen Retter einen Mann, der mehr als 20 Stunden unter Trümmern gelegen hatte. Auf russischer Seite traf es Rjasan: Dort wurden laut Gouverneur fünf Menschen verletzt, auf einem Industriegelände brannte es.",
+      "Diplomatisch bewegt sich wenig. Moskau lehnt eine <b>Dreierschalte</b> mit Trump, Putin und Selenskyj ab und verweist auf ein persönliches Treffen in Moskau. Das schließt Selenskyj aus, zu einem neutralen Ort wäre er bereit."
+     ],
+     "einschaetzung": "Opfer- und Abschusszahlen stammen von den Kriegsparteien und lassen sich nicht unabhängig prüfen.",
+     "quellen": [
+      {
+       "name": "Euronews",
+       "url": "https://de.euronews.com/2026/12/17/russische-angriffe-gehen-weiter-trotz-verhandlungen"
+      }
+     ]
+    },
+    {
+     "titel": "Vier Blauhelme tot: Israels Armee soll falsch gefeuert haben",
+     "kurz": "Ein israelisches Artilleriegeschoss traf am Mittwoch einen UN-Posten in Südsyrien. <b>Vier nepalesische Soldaten</b> starben, elf wurden verletzt.",
+     "bewertung": "plausibel",
+     "orte": [
+      {
+       "name": "Golanhöhen",
+       "suche": "Golanhöhen UNDOF"
+      }
+     ],
+     "lang": [
+      "Israelische Medien zitieren eine interne Untersuchung, die von einem <b>menschlichen Fehler</b> ausgeht. Die Soldaten hätten im Nebel geschossen, das Ziel sei eine Route gewesen, über die zuvor Menschen nach Israel eingedrungen waren.",
+      "Israel bedauert den Vorfall. UN-Generalsekretär Guterres verurteilt ihn und kündigt eine eigene Untersuchung an. Der Sicherheitsrat verlängerte das Mandat der Beobachtermission am Donnerstag um sechs Monate."
+     ],
+     "einschaetzung": "Der Beschuss ist bestätigt, die Ursache beruht auf Medienberichten über ein internes Papier.",
+     "quellen": [
+      {
+       "name": "Jüdische Allgemeine",
+       "url": "https://www.juedische-allgemeine.de/israel/menschliches-versagen-soll-zu-tod-der-un-soldaten-gefuehrt-haben/"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says"
+      }
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "Weitere Meldungen aus aller Welt.",
+     "liste": [
+      "<b>Serbien:</b> Nach der Explosion in einer Rüstungsfabrik bei Belgrad mit 14 Toten und über 1700 Verletzten sagt die EU <b>60 Millionen Euro</b> zu. Die Ursache ist noch unklar.",
+      "<b>USA gegen China-Autos:</b> Das Parlament billigt ein Importverbot für chinesische Autos. Es fehlt noch Trumps Unterschrift.",
+      "<b>UN-Botschaft:</b> Trump entlässt Vizebotschafterin Tammy Bruce. Botschafter Mike Waltz wird zum 1. Januar Sprecher des Weißen Hauses.",
+      "<b>Ukraine-Hilfe:</b> Die Nato-Staaten haben ihr Ziel von knapp <b>70 Milliarden Euro</b> Militärhilfe laut Generalsekretär Rutte fast erreicht.",
+      "<b>Live Aid:</b> Harvey Goldsmith, der die legendären Konzerte von 1985 mitorganisierte, ist mit 80 Jahren gestorben."
+     ],
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Barič bei Belgrad",
+       "suche": "Barič Obrenovac Serbien"
+      }
+     ],
+     "einschaetzung": "Agentur- und Tickermeldungen vom Donnerstag.",
+     "quellen": [
+      {
+       "name": "Handelsblatt (Serbien)",
+       "url": "https://www.handelsblatt.com/politik/international/explosion-eu-will-nach-explosion-in-serbien-60-millionen-euro-geben/100278753.html"
+      },
+      {
+       "name": "ZDFheute Newsticker",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "hinweis": "Die Hannover-Teams hatten am Donnerstag spielfrei, heute Abend geht es mit dem Derby wieder los.",
+   "meldungen": [
+    {
+     "titel": "Derby heute, 96 am Sonntag: Entwarnung bei Siewert",
+     "kurz": "Tabellenführer Scorpions empfängt um <b>20 Uhr</b> die Indians in Mellendorf. Bei 96 hat sich Talent Joschua Siewert das Knie nur <b>verdreht</b>.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Eisstadion Mellendorf",
+       "suche": "ARS Arena Mellendorf Wedemark"
+      },
+      {
+       "name": "Heinz-von-Heiden-Arena",
+       "suche": "Heinz von Heiden Arena Hannover"
+      }
+     ],
+     "lang": [
+      "Auf dem Papier ist die Sache klar: Die Scorpions stehen mit <b>58 Punkten</b> vorn, die Indians mit 37 auf Rang sechs. Zuletzt riss allerdings die Siegesserie der Scorpions nach zehn Erfolgen mit einer Overtime-Niederlage gegen Halle.",
+      "Hannover 96 spielt am Sonntag um 13.30 Uhr gegen Kaiserslautern, Trainer Sandro Wagner spricht heute um <b>10.30 Uhr</b> vor der Presse. Schiedsrichter ist Tobias Stieler. Im Januar geht es ins Trainingslager nach Belek, dort testet 96 am 9. Januar gegen Waldhof Mannheim und den LASK."
+     ],
+     "einschaetzung": "Alle Angaben stammen von den Vereinen oder aus der Lokalredaktion von t-online.",
+     "quellen": [
+      {
+       "name": "Hannover Scorpions",
+       "url": "https://www.hannoverscorpions.com/"
+      },
+      {
+       "name": "Hannover 96",
+       "url": "https://www.hannover96.de/newscenter/news/details/37870-luettjes-vom-tage-die-96-kurznachrichten-vom-donnerstag.html"
+      },
+      {
+       "name": "t-online Hannover",
+       "url": "https://hannover.t-online.de/region/hannover/id_101582106/"
+      }
+     ]
+    },
+    {
+     "titel": "Noch ein Sieg bis zum Finale: DHB-Frauen gegen Ungarn",
+     "kurz": "Anwurf ist heute um <b>17.45 Uhr</b> in Kattowitz, das ZDF überträgt ab 17.30 Uhr. Deutschland hat alle <b>sieben Turnierspiele</b> gewonnen.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Spodek Kattowitz",
+       "suche": "Spodek Katowice"
+      }
+     ],
+     "lang": [
+      "Zum ersten Mal seit 2008 steht das Team wieder in einem EM-Halbfinale. Für Emily Vogel ist es ein besonderes Spiel: Sie lebt in Budapest und spielt dort für Ferencváros. Das letzte Duell mit Ungarn, ein Test im Sommer 2024, ging mit <b>30:29</b> an Deutschland.",
+      "Bundestrainer Markus Gaugisch ärgert sich über die Kulisse. Zum Spiel gegen die Niederlande kamen nur rund <b>500 Menschen</b> in eine Halle mit 11.000 Plätzen. Das zweite Halbfinale bestreiten Norwegen und Frankreich."
+     ],
+     "einschaetzung": "Termin, Ort und Bilanz stimmen in mehreren Vorberichten überein.",
+     "quellen": [
+      {
+       "name": "Handball-Team",
+       "url": "https://handball.nationalmannschaft.net/frauen-em-2026-deutschland-ungarn-vorschau/"
+      },
+      {
+       "name": "t-online",
+       "url": "https://t-online.de/sport/mehr-sport/handball/id_101581916/handball-em-der-frauen-heftige-turnier-kritik-von-bundestrainer-gaugisch.html"
+      }
+     ]
+    },
+    {
+     "titel": "3:0 auf Sand: Freiburg stürmt ins Achtelfinale",
+     "kurz": "Ginter, Grifo und Rosenfelder treffen bei Kauno Žalgiris. Freiburg beendet die Ligaphase der Conference League als <b>Zweiter</b> und spart sich die Playoffs.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Kaunas",
+       "suche": "Kaunas Litauen"
+      }
+     ],
+     "lang": [
+      "Der Abend begann mit einem Schock: Kaunas Torwart Svedkauskas prallte schon in der <b>7. Minute</b> mit einem Gegenspieler zusammen und musste vom Platz getragen werden. Er war wieder bei Bewusstsein, Näheres ist nicht bekannt.",
+      "Auf dem teils mit Sand ausgebesserten Rasen brauchte Freiburg Anlauf, traf dann aber kurz vor der Pause doppelt. Das Team ist seit <b>zwölf Pflichtspielen</b> ungeschlagen. Das Achtelfinale steigt am 11. und 18. März, am Sonntag kommt erst einmal Stuttgart."
+     ],
+     "einschaetzung": "Ergebnis und Torschützen bestätigen ZDFheute und Sportschau.",
+     "quellen": [
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/sport/fussball-conference-league-kauno-sc-freiburg-100.html"
+      },
+      {
+       "name": "Sportschau",
+       "url": "https://www.sportschau.de/regional/swr/swr-sc-freiburg-qualifiziert-sich-direkt-fuers-achtelfinale-der-conference-league-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "Darts, Bundesliga und Handball.",
+     "liste": [
+      "<b>Darts-WM:</b> Debütant Paul Krohne führt 2:0 gegen Bradley Brooks und verliert noch <b>2:3</b>. Er ist der erste deutsche Ausfall in London.",
+      "<b>Darts heute:</b> Leon Weber spielt um <b>14.45 Uhr</b> gegen Ryan Joyce, Martin Schindler um <b>16.45 Uhr</b> gegen Mario Vandenbogaerde.",
+      "<b>Bundesliga:</b> Der FC Bayern empfängt um <b>20.30 Uhr</b> Werder Bremen, live im Free-TV bei Sat.1. Die Münchner sind nur Vierter, vier Punkte hinter Dortmund.",
+      "<b>Recken:</b> Am Sonntag um <b>16.30 Uhr</b> kommt der SC Magdeburg, am Dienstag geht es nach Hamburg."
+     ],
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Alexandra Palace",
+       "suche": "Alexandra Palace London"
+      },
+      {
+       "name": "Allianz Arena",
+       "suche": "Allianz Arena München"
+      }
+     ],
+     "einschaetzung": "Das Darts-Ergebnis ist doppelt geprüft, die Anfangszeiten können sich je nach Spielverlauf verschieben.",
+     "quellen": [
+      {
+       "name": "Sportschau (Krohne)",
+       "url": "https://www.sportschau.de/regional/wdr/wdr-muensteraner-paul-krohne-verpasst-ueberraschung-im-ally-pally-100.html"
+      },
+      {
+       "name": "t-online (Darts)",
+       "url": "https://www.t-online.de/sport/mehr-sport/darts/id_101583302/darts-wm-paul-krohne-fliegt-als-erster-deutscher-in-london-raus.html"
+      },
+      {
+       "name": "Sportschau (Spielplan)",
+       "url": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html"
+      },
+      {
+       "name": "t-online (Bayern–Bremen)",
+       "url": "https://bremen.t-online.de/region/bremen/id_101583014/bundesliga-live-im-free-tv-fc-bayern-muenchen-empfaengt-werder-bremen.html"
+      },
+      {
+       "name": "Die Recken",
+       "url": "https://www.die-recken.de/spielplan/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "netz",
+   "hinweis": "Reddit war für uns gesperrt, heise.de nicht abrufbar. Die Trends stammen aus der Nacht zum Freitag.",
+   "trends": [
+    {
+     "begriff": "ard ändert programm",
+     "volumen": "1000+",
+     "anlass": "WDR erinnert an Michael Hatzius"
+    },
+    {
+     "begriff": "dune 3",
+     "volumen": "1000+",
+     "anlass": "Kinostart, Debatte ums Ende"
+    },
+    {
+     "begriff": "paul ronzheimer",
+     "volumen": "500+",
+     "anlass": "neben Statistik zu Lanz-Gästen"
+    },
+    {
+     "begriff": "sylvester stallone",
+     "volumen": "200+",
+     "anlass": "Samuel L. Jackson über den Kollegen"
+    },
+    {
+     "begriff": "peter wright",
+     "volumen": "200+",
+     "anlass": "Darts-Star will dritten WM-Titel"
+    },
+    {
+     "begriff": "nike aktie",
+     "volumen": "100+",
+     "anlass": "Umsatz bricht um 11 Prozent ein"
+    },
+    {
+     "begriff": "endrick",
+     "volumen": "100+",
+     "anlass": "Mourinho rügt sein Umfeld"
+    },
+    {
+     "begriff": "ramadan 2027",
+     "volumen": "100+",
+     "anlass": "Suche nach den Terminen"
+    }
+   ],
+   "meldungen": [
+    {
+     "titel": "1,91 Milliarden Euro: EU straft TikTok wegen Suchtgefahr",
+     "kurz": "Es ist die <b>höchste Strafe</b>, die Brüssel je nach dem Digital-Gesetz DSA verhängt hat. Der endlose Feed soll weg, Minderjährige sollen nachts offline sein.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "EU-Kommission",
+       "suche": "Berlaymont Brüssel"
+      }
+     ],
+     "lang": [
+      "Die Kommission wirft TikTok vor, die Risiken der eigenen App kaum geprüft zu haben. Laut den vorgelegten Daten verbringen <b>15 Prozent</b> der Minderjährigen täglich mehr als vier Stunden damit. Bis Ende Mai 2027 muss die Plattform einen Plan für den Umbau vorlegen, sonst drohen weitere Zahlungen.",
+      "TikTok hält die Entscheidung für politisch motiviert und will vor die EU-Gerichte ziehen. Für Nutzer ändert sich deshalb <b>erst einmal nichts</b>."
+     ],
+     "einschaetzung": "Strafe und Auflagen sind offiziell, ob und wann sie greifen, entscheiden wohl Gerichte.",
+     "quellen": [
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/ausland/tiktok-milliardenstrafe-suchtgefahr-100.html"
+      },
+      {
+       "name": "ComputerBase",
+       "url": "https://www.computerbase.de/news/netzpolitik/eu-kommission-1-9-milliarden-euro-strafe-fuer-tiktoks-doomscrolling-algorithmus.100883/"
+      }
+     ]
+    },
+    {
+     "titel": "Fotos fürs KI-Training: BGH fragt erst in Luxemburg nach",
+     "kurz": "Kein Urteil im Fall <b>LAION</b>: Der Bundesgerichtshof legt dem Europäischen Gerichtshof mehrere Fragen vor und setzt das Verfahren aus.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Bundesgerichtshof",
+       "suche": "Bundesgerichtshof Karlsruhe"
+      }
+     ],
+     "lang": [
+      "Ein Fotograf will verhindern, dass der Hamburger Verein seine Bilder für einen Datensatz mit <b>5,85 Milliarden</b> Bild-Text-Paaren nutzt. Der EuGH soll nun klären, ob der automatische Abgleich von Bild und Text als erlaubtes Data-Mining zählt.",
+      "Spannend für alle, die Bilder ins Netz stellen: Geklärt werden soll auch, wie ein <b>Verbot</b> formuliert sein muss, damit es für Maschinen gilt. Bis zur Antwort dürfte viel Zeit vergehen."
+     ],
+     "einschaetzung": "Der Beschluss ist veröffentlicht (Az. I ZR 281/25), die Rechtslage bleibt vorerst offen.",
+     "quellen": [
+      {
+       "name": "beck-aktuell",
+       "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17"
+      },
+      {
+       "name": "Handelsblatt",
+       "url": "https://www.handelsblatt.com/politik/deutschland/bundesgerichtshof-eugh-soll-urheberrechts-fragen-zu-ki-training-klaeren/100278553.html"
+      }
+     ]
+    },
+    {
+     "titel": "Wer saß 2026 am häufigsten bei Lanz?",
+     "kurz": "Kein Politiker, sondern ZDF-Mann <b>Elmar Theveßen</b>: Der Washington-Studioleiter war <b>13 Mal</b> dabei. Dahinter folgen zwei Journalistinnen.",
+     "bewertung": "gesichert",
+     "lang": [
+      "Eva Quadbeck (RND) und Kerstin Münstermann (Rheinische Post) kamen auf je zehn Auftritte, Michael Bröcker auf neun. Bei den Politikern liegen Roderich Kiesewetter (CDU) und Wolfgang Schmidt (SPD) mit je <b>sechs</b> Besuchen vorn.",
+      "Insgesamt lief die Talkshow in diesem Jahr 145 Mal, die letzte Ausgabe am Donnerstagabend."
+     ],
+     "einschaetzung": "Die Zahlen stammen vom ZDF und wurden von Medien in Deutschland und Österreich übernommen.",
+     "quellen": [
+      {
+       "name": "Salzburger Nachrichten",
+       "url": "https://www.sn.at/panorama/medien/letzte-sendung-des-jahres-diese-persoenlichkeiten-waren-2026-am-haeufigsten-bei-markus-lanz-zu-gast-art-689780"
+      },
+      {
+       "name": "Berliner Zeitung",
+       "url": "https://www.berliner-zeitung.de/article/markus-lanz-elmar-thevessen-haeufigste-gaeste-2026-10712768"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "faktencheck": [
+  "<b>Korrektur:</b> Annika Lott traf gegen die Niederlande <b>zwölfmal</b>, nicht zehnmal, wie wir gestern schrieben. So steht es bei der Sportschau, ein weiterer Vorbericht nennt zwölf Tore bei 13 Würfen.",
+  "<b>Krieg in der Ukraine:</b> Beide Seiten melden eigene Abschuss- und Opferzahlen. Die 408 Drohnen sind eine Angabe des russischen Verteidigungsministeriums, keine geprüfte Zahl.",
+  "<b>TikTok-Strafe:</b> Der Rekord gilt für den Digital Services Act. Im Kartellrecht hat Brüssel gegen Google schon deutlich höhere Bußgelder verhängt.",
+  "<b>Wetter am Sonntag:</b> Die Dienste widersprechen sich. wetterdienst.de erwartet es trocken mit etwas Sonne, wetter.com sieht 90 Prozent Regenrisiko. Wer zu 96 geht, nimmt besser eine Jacke mit."
+ ],
+ "woche": [
+  {
+   "wann": "Fr 18. Dez",
+   "titel": "Halbfinale und Derby",
+   "text": "Viele Wolken, mittags einzelne Schauer möglich, <b>6 bis 9 Grad</b>. <b>9.30 Uhr:</b> Bundesrat. <b>10.30 Uhr:</b> 96-Pressekonferenz. <b>17.45 Uhr:</b> Handball-EM Deutschland – Ungarn (ZDF). <b>20 Uhr:</b> Scorpions – Indians in Mellendorf. <b>20.30 Uhr:</b> Bayern – Bremen (Sat.1)."
+  },
+  {
+   "wann": "Sa 19. Dez",
+   "titel": "Schauer, Gelbe Tonne, Topspiel",
+   "text": "Windig mit Schauern, <b>5 bis 9 Grad</b>. Gelbe Tonne wird bereits in den Montagsgebieten geleert. <b>15.30 Uhr:</b> u. a. Leverkusen – Frankfurt und Elversberg – HSV. <b>18.30 Uhr:</b> Leipzig – Dortmund. <b>21.15 Uhr:</b> deutsches Darts-Duell Pietreczko – Klose."
+  },
+  {
+   "wann": "So 20. bis Do 24. Dez",
+   "titel": "96-Finale, Recken, Heiligabend",
+   "text": "Sonntag <b>6 bis 10 Grad</b>, Regen unsicher, danach grau und meist trocken bei 5 bis 8 Grad. <b>So:</b> 13.30 Uhr 96 – Kaiserslautern, 16.30 Uhr Recken – Magdeburg, 19 Uhr Indians – Halle. Anfang der Woche: Ergebnis zur <b>Leinebrücke</b>. <b>Di:</b> 19 Uhr HC Hamburg – Recken. ADAC warnt vor Staus am <b>22. und 23.</b>"
+  }
+ ]
+}
