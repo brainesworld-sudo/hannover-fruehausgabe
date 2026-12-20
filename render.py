@@ -281,6 +281,7 @@ def beschreibung(data, d):
 
 RADAR = ROOT / "konzerte"
 RADAR_ARCHIV_LINK = '<a href="/konzerte/archiv/">Radar-Archiv</a>'
+ZAEHLCODE = '<script defer src="/_vercel/insights/script.js"></script>'
 
 
 def radar_archiv():
@@ -292,6 +293,10 @@ def radar_archiv():
     s = aktuell.read_text(encoding="utf-8")
     if "/konzerte/archiv/" not in s and "<footer>" in s:
         s = s.replace("<footer>", f'<footer>\n  <p>{RADAR_ARCHIV_LINK}</p>', 1)
+        aktuell.write_text(s, encoding="utf-8")
+    # Die Radar-Seite kommt fertig von Claude; ohne diesen Schritt fehlt sie in der Vercel-Statistik.
+    if "/_vercel/insights/" not in s and "</head>" in s:
+        s = s.replace("</head>", f"{ZAEHLCODE}\n</head>", 1)
         aktuell.write_text(s, encoding="utf-8")
     m = re.search(r"(\d{1,2})\. (" + "|".join(MONATE) + r") (\d{4})", s)
     if m:
