@@ -1,0 +1,585 @@
+{
+ "stand": "Stand: Dienstag, 22. Dezember, 3 Uhr",
+ "kurz": [
+  "<b>Südschnellweg:</b> Die Leinebrücke bleibt <b>mindestens bis Januar</b> dicht. Ob wenigstens leichte Autos wieder drüberdürfen, wird erst dann entschieden.",
+  "<b>Israel und USA:</b> Der neue Regierungschef Gadi Eisenkot trifft Donald Trump heute um <b>22 Uhr</b> unserer Zeit in Florida. Hauptthema: Iran.",
+  "<b>Meyer Werft:</b> Der Vertrag mit MSC über <b>vier Kreuzfahrtschiffe</b> ist unterschrieben, das erste soll 2030 kommen.",
+  "<b>VW:</b> Die IG Metall droht ab <b>Anfang Januar</b> mit Warnstreiks, auch im Werk Stöcken.",
+  "<b>DAAD gehackt:</b> Beim Akademischen Austauschdienst sind wohl Daten abgeflossen, vor allem <b>E-Mail-Adressen</b>. Die Webseite ist abgeschaltet.",
+  "<b>Sport:</b> Die Recken spielen um <b>19 Uhr</b> beim Vorletzten HC Hamburg. Bei der Darts-WM steht <b>Martin Schindler</b> nach einem 3:0 in Runde drei."
+ ],
+ "ressorts": [
+  {
+   "id": "hannover",
+   "hinweis": "hannover.de war heute nicht erreichbar, Reddit (r/hannover) für uns gesperrt.",
+   "meldungen": [
+    {
+     "titel": "Südschnellweg: Die Leinebrücke bleibt bis ins neue Jahr gesperrt",
+     "kurz": "Die für diese Woche erwartete Entscheidung kommt nicht. Ob die Brücke teilweise wieder freigegeben wird, soll sich erst <b>im Januar</b> zeigen.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Leinebrücke Südschnellweg",
+       "suche": "Südschnellweg Leinebrücke Hannover"
+      }
+     ],
+     "lang": [
+      "Die Landesstraßenbaubehörde hält fest: Autos und Lastwagen gleichzeitig trägt das Bauwerk nicht mehr, weil sich bekannte Risse im tragenden Beton vergrößert haben. Für den gesamten Verkehr könne man die Sicherheit nicht mehr garantieren.",
+      "Nach den Berechnungen könnten aber noch <b>einige leichte Fahrzeuge</b> darüber. Wie so eine eingeschränkte Nutzung aussehen könnte, wird bis Januar geprüft. Bis dahin bleiben Brücke und Schnellweg zwischen Landwehrkreisel und Hildesheimer Straße zu, die Umleitungen über B 3, B 443 und Messeschnellweg gelten weiter."
+     ],
+     "einschaetzung": "Die Behörde äußert sich selbst so. Gestern war noch eine Entscheidung für diese Woche angekündigt; das hat sich überholt.",
+     "quellen": [
+      {
+       "name": "Radio Hannover",
+       "url": "https://www.radio-hannover.de/hannover-news/suedschnellweg-leinebruecke-bleibt-mindestens-bis-januar-weiter-geperrt"
+      }
+     ]
+    },
+    {
+     "titel": "Silvester: Kein Böller zwischen Opernplatz und Hauptbahnhof",
+     "kurz": "Die Stadt hat die Verbotszone für die Innenstadt festgelegt. Sie gilt vom <b>31. Dezember, 20 Uhr, bis Neujahr 3 Uhr</b>.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Opernplatz",
+       "suche": "Opernplatz Hannover"
+      },
+      {
+       "name": "Steintor",
+       "suche": "Steintor Hannover"
+      },
+      {
+       "name": "Hauptbahnhof",
+       "suche": "Hauptbahnhof Hannover"
+      }
+     ],
+     "lang": [
+      "In dem Bereich zwischen Opernplatz, Steintor und Hauptbahnhof ist es verboten, Feuerwerk mitzubringen oder zu zünden. Wie in den Vorjahren markiert die Stadt die Grenzen mit Aufklebern auf dem Pflaster.",
+      "Wer also um Mitternacht in der City feiern will, lässt die Raketen zu Hause. Außerhalb der Zone gelten die normalen Regeln für Silvester."
+     ],
+     "einschaetzung": "Die Allgemeinverfügung der Stadt wird so beschrieben. Zu Bußgeldern nennt der Bericht nichts.",
+     "quellen": [
+      {
+       "name": "Radio Hannover",
+       "url": "https://www.radio-hannover.de/hannover-news/boellerverbot-stadt-informiert-ueber-verbotszone-an-silvester"
+      }
+     ]
+    },
+    {
+     "titel": "Pflegeheim: Gut 3.100 Euro Eigenanteil im Monat",
+     "kurz": "Ein Heimplatz in der Region kostet die Bewohner im Schnitt <b>3.178 Euro</b> im Monat. Vor zwei Jahren waren es noch 2.646 Euro.",
+     "bewertung": "plausibel",
+     "lang": [
+      "Das ist ein Plus von rund <b>530 Euro</b> oder etwa einem Fünftel in zwei Jahren. Die Zahlen stammen aus einer Auswertung des Instituts der deutschen Wirtschaft.",
+      "Bundesweit liegt der mittlere Wert nach demselben Bericht bei über 3.300 Euro. Die Region ist also noch etwas günstiger als der Durchschnitt, die Richtung ist aber dieselbe."
+     ],
+     "einschaetzung": "Die Zahlen sind schlüssig, wir kennen sie aber nur aus einem Bericht. Die Original-Studie konnten wir nicht einsehen.",
+     "quellen": [
+      {
+       "name": "Radio Hannover",
+       "url": "https://www.radio-hannover.de/hannover-news/idw-statistik-pflegekosten-in-der-region-deutlich-gestiegen"
+      }
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "Zoll, Razzia, Klimabericht und eine lange Nacht in der City.",
+     "liste": [
+      "<b>A2:</b> Zöllner finden auf einem Rasthof bei Hannover rund <b>1,3 Millionen</b> unversteuerte Zigaretten in einem Lkw. Der Steuerschaden liegt bei fast 250.000 Euro.",
+      "<b>Wedemark:</b> In einem Wohnhaus in Abbensen entdeckt die Polizei eine Cannabisplantage mit <b>mehreren Hundert Pflanzen</b>. Ein Verdächtiger sitzt in U-Haft.",
+      "<b>Klimarat:</b> Niedersachsens neues Expertengremium lobt die Bedingungen für Windkraft, warnt aber: Das Ziel von <b>minus 75 Prozent</b> Treibhausgasen bis 2030 könnte verfehlt werden.",
+      "<b>Innenstadt:</b> Bei Kontrollen in der Nacht zu Sonntag stellt die Polizei Kokain, Amphetamin und einen Spielautomaten sicher. Ein Türsteher wird bei einer Schlägerei an der Leonhardtstraße an den Händen verletzt."
+     ],
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Abbensen",
+       "suche": "Abbensen Wedemark"
+      }
+     ],
+     "lang": [
+      "Kleinere Meldungen aus Stadt und Region vom Montag."
+     ],
+     "einschaetzung": "Angaben von Zoll, Polizei und Klimarat, jeweils über eine Quelle.",
+     "quellen": [
+      {
+       "name": "Radio Hannover: Zoll",
+       "url": "https://www.radio-hannover.de/hannover-news/zoll-entdeckt-1-3-millionen-unversteuerte-zigaretten"
+      },
+      {
+       "name": "Radio Hannover: Wedemark",
+       "url": "https://www.radio-hannover.de/hannover-news/cannabisplantage-in-der-wedemark-entdeckt"
+      },
+      {
+       "name": "Radio Hannover: Klimarat",
+       "url": "https://www.radio-hannover.de/hannover-news/zu-hohe-emissionen-niedersaechsischer-klimarat-legt-ersten-bericht-vor"
+      },
+      {
+       "name": "Polizei Hannover",
+       "url": "https://www.presseportal.de/blaulicht/pm/66841/6414367"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deutschland",
+   "meldungen": [
+    {
+     "titel": "VW: Ab Januar drohen Warnstreiks, auch in Stöcken",
+     "kurz": "Nach zwei ergebnislosen Runden macht die IG Metall den Weg für Arbeitsniederlegungen frei. Die Friedenspflicht endet am <b>31. Dezember</b>.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "VW-Werk Stöcken",
+       "suche": "Volkswagen Nutzfahrzeuge Werk Hannover Stöcken"
+      }
+     ],
+     "lang": [
+      "Die Gewerkschaft wirft dem Konzern fehlende Kompromissbereitschaft vor. Volkswagen will kräftig sparen und unter anderem an der <b>35-Stunden-Woche</b> rütteln.",
+      "Wann genau die Bänder stillstehen, will die IG Metall erst im Januar sagen. Das Werk in Stöcken ist ausdrücklich unter den möglichen Streikorten."
+     ],
+     "einschaetzung": "Mehrere Medien berichten übereinstimmend; Termine stehen noch nicht fest.",
+     "quellen": [
+      {
+       "name": "Radio Hannover",
+       "url": "https://www.radio-hannover.de/hannover-news/tarifstreit-bei-volkswagen-gewerkschaft-macht-weg-fuer-warnstreiks-frei"
+      },
+      {
+       "name": "ZDFheute-Ticker",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Meyer Werft: Vier Schiffe für MSC sind fest bestellt",
+     "kurz": "Aus der Absichtserklärung ist ein Vertrag geworden. Ab <b>2030</b> soll die Papenburger Werft jedes Jahr ein Schiff abliefern, zwei weitere sind als Option drin.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Meyer Werft",
+       "suche": "Meyer Werft Papenburg"
+      }
+     ],
+     "lang": [
+      "Die Reederei MSC bestellt vier Kreuzfahrtschiffe einer neuen Klasse für das gehobene Segment. Eine genaue Summe nennen die Partner nicht; die Absichtserklärung vor einem Jahr sprach von bis zu <b>10 Milliarden Euro</b>.",
+      "Bund und Land Niedersachsen halten je <b>40 Prozent</b> an der Werft und bürgen großteils auch für die Finanzierung der neuen Schiffe. MSC hat zugesagt, über einen eigenen Einstieg zu reden. Für die Werft heißt das: Arbeit bis weit ins nächste Jahrzehnt."
+     ],
+     "einschaetzung": "Bestätigt von dpa-AFX und dem ZDF; nur der Gesamtwert bleibt offen.",
+     "quellen": [
+      {
+       "name": "onvista / dpa-AFX",
+       "url": "https://www.onvista.de/news/2026/12-21-meyer-werft-und-msc-cruises-schliessen-milliardendeal-ab-0-10-26595594"
+      },
+      {
+       "name": "Handelsblatt",
+       "url": "https://www.handelsblatt.com/unternehmen/industrie/kreuzfahrtschiffe-meyer-werft-und-msc-cruises-schliessen-milliardendeal-ab/100279539.html"
+      }
+     ]
+    },
+    {
+     "titel": "AfD-Verbot: CSU schlägt den Ländern den Alleingang vor",
+     "kurz": "CSU-Landesgruppenchef Alexander Hoffmann rät den Ländern, die Prüfung eines Verbotsantrags <b>ohne den Bund</b> anzugehen.",
+     "bewertung": "gesichert",
+     "lang": [
+      "Der Bundesrat hatte am Freitag eine gemeinsame Arbeitsgruppe von Bund und Ländern verlangt, die bis <b>1. November</b> klären soll, ob ein Antrag in Karlsruhe Chancen hätte. Innenminister Dobrindt lehnt das ab und will stattdessen ein Gremium aus sechs Richtern, das extremistische Parteien allgemein bewertet.",
+      "Hoffmann stützt Dobrindt und dreht den Spieß um: Wer prüfen wolle, könne das selbst tun und auch selbst einen Antrag stellen. Vielen Regierungschefs der Länder reicht Dobrindts Vorschlag dagegen nicht. Wie es weitergeht, ist offen."
+     ],
+     "einschaetzung": "dpa-Meldung, von mehreren Zeitungen übernommen.",
+     "quellen": [
+      {
+       "name": "Rhein-Neckar-Zeitung / dpa",
+       "url": "https://www.rnz.de/politik/nachrichten_artikel,-Streit-ueber-AfD-Verbot-CSU-Politiker-schlaegt-Laendern-AfD-Pruefung-ohne-den-Bund-vor-_arid,2517050.html"
+      },
+      {
+       "name": "ZDFheute-Ticker",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "Berlin, Börse und ein großes Rechenzentrum.",
+     "liste": [
+      "<b>Rigaer 94:</b> Rund 50 Vermummte wollen in Berlin-Friedrichshain die Absperrung um das Haus durchbrechen. Die Polizei nimmt <b>27 Menschen</b> fest, vier Beamte werden verletzt.",
+      "<b>Dax:</b> Plus <b>1,26 Prozent</b> auf 25.787 Punkte, getragen von Auto- und Industriewerten.",
+      "<b>Rechenzentrum:</b> Ein Betreiber aus den Emiraten plant laut „Handelsblatt“ ein großes Rechenzentrum im Raum Berlin.",
+      "<b>Mühlhausen:</b> Polizeieinsatz an einer Schule; Einzelheiten waren bis Redaktionsschluss nicht bekannt."
+     ],
+     "bewertung": "plausibel",
+     "orte": [
+      {
+       "name": "Rigaer Straße 94",
+       "suche": "Rigaer Straße Berlin-Friedrichshain"
+      }
+     ],
+     "lang": [
+      "Weitere Meldungen vom Montag."
+     ],
+     "einschaetzung": "Rigaer 94 und Dax sind gesichert, das Rechenzentrum ist bisher nur ein Zeitungsbericht.",
+     "quellen": [
+      {
+       "name": "Stuttgarter Nachrichten / dpa",
+       "url": "https://www.stuttgarter-nachrichten.de/politik/linksextreme-szene-polizei-nimmt-dutzende-vermummte-an-rigaer-94-fest-79884481.html"
+      },
+      {
+       "name": "ZDFheute-Ticker",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "welt",
+   "meldungen": [
+    {
+     "titel": "Eisenkot bei Trump: Erster Besuch, ein Thema",
+     "kurz": "Israels neuer Regierungschef trifft den US-Präsidenten heute um <b>16 Uhr Ortszeit</b> in Mar-a-Lago, bei uns ist es dann 22 Uhr. Im Mittelpunkt steht Iran.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Mar-a-Lago",
+       "suche": "Mar-a-Lago Palm Beach Florida"
+      }
+     ],
+     "lang": [
+      "Eisenkot reist nur kurz und ohne Übernachtung, mit kleiner Delegation. Es soll ein erstes Kennenlernen sein. Trump hatte ihn vorab als harten Soldaten gelobt, der wie sein Vorgänger Netanjahu keine iranische Atombombe zulassen werde.",
+      "Am Vorabend bekräftigte Eisenkot bei einem Treffen mit dem Gaza-Friedensrat, die Hamas dürfe im Gazastreifen nicht an der Macht bleiben. Trump wiederum hofft, dass Saudi-Arabien sich bald den Abraham-Abkommen anschließt."
+     ],
+     "einschaetzung": "Termin und Themen bestätigen israelische und internationale Medien.",
+     "quellen": [
+      {
+       "name": "Jüdische Allgemeine",
+       "url": "https://www.juedische-allgemeine.de/politik/eisenkot-trifft-trump-in-florida/"
+      },
+      {
+       "name": "Al Jazeera (englisch)",
+       "url": "https://aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
+      },
+      {
+       "name": "ZDFheute-Ticker",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Ukraine: Schwere Schäden an den Dnipro-Brücken",
+     "kurz": "In Saporischschja haben russische Angriffe offenbar die Brücken über den Fluss schwer getroffen. Selenskyj warnt vor einem neuen <b>Großangriff mit Raketen</b>.",
+     "bewertung": "plausibel",
+     "orte": [
+      {
+       "name": "Saporischschja",
+       "suche": "Saporischschja Ukraine"
+      }
+     ],
+     "lang": [
+      "Moskau spricht von einer Brücke, die das ukrainische Militär nutze. Bei Drohnenangriffen starben in Saporischschja zwei Menschen, 18 wurden verletzt; im Donbass kamen drei städtische Arbeiter ums Leben.",
+      "Selenskyj rief am Abend dazu auf, auf Luftalarm zu achten. Gleichzeitig meldet Kiew Geländegewinne: Rund <b>400 Quadratkilometer</b> will die Armee im Osten zurückerobert haben."
+     ],
+     "einschaetzung": "Opferzahlen kommen von ukrainischen Behörden, das Ausmaß der Brückenschäden ist noch nicht unabhängig belegt.",
+     "quellen": [
+      {
+       "name": "ZDFheute Ukraine-Blog",
+       "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html"
+      },
+      {
+       "name": "news.de / dpa",
+       "url": "https://www.news.de/politik/860290336/tote-bei-russischen-attacken-selenskyj-warnt-vor-neuem-grossangriff-wolodymyr-selenskyj-news-der-dpa-aktuell-zu-konflikte-und-krieg/1/"
+      }
+     ]
+    },
+    {
+     "titel": "Israel räumt Schuld am Tod von vier Blauhelmen ein",
+     "kurz": "Die Armee hatte vergangene Woche versehentlich einen UN-Posten in Südsyrien beschossen. <b>Vier Soldaten aus Nepal</b> starben, zehn wurden verletzt.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Golan-Pufferzone",
+       "suche": "UNDOF Pufferzone Golan"
+      }
+     ],
+     "lang": [
+      "Präsident Herzog sagte Nepals Außenminister in Jerusalem, Israel übernehme die volle Verantwortung; der Vorfall werde gründlich untersucht.",
+      "Die Blauhelme gehören zur Undof-Mission, die seit 1974 die rund 235 Quadratkilometer große Pufferzone zwischen Israel und Syrien überwacht."
+     ],
+     "einschaetzung": "Israel bestätigt selbst, die Opferzahlen stammen von der UN.",
+     "quellen": [
+      {
+       "name": "nau.ch / dpa",
+       "url": "https://www.nau.ch/news/ausland/israel-ubernimmt-verantwortung-fur-tod-von-blauhelmsoldaten-67218208"
+      },
+      {
+       "name": "ZDFheute-Ticker",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "Fluten, Zölle, Hunger.",
+     "liste": [
+      "<b>Südamerika:</b> El Niño bringt Dauerregen. Ecuador zählt <b>85 Tote</b>, Paraguay und Peru je 23; in Asunción mussten 56.000 Menschen ihre Häuser verlassen.",
+      "<b>E-Autos:</b> EU und Großbritannien verschieben die strengeren Herkunftsregeln. Damit fallen die drohenden <b>10 Prozent Zoll</b> ab Januar vorerst weg.",
+      "<b>Südsudan:</b> Im Bundesstaat Jonglei droht bis Ende März eine Hungersnot.",
+      "<b>Türkei:</b> Neues Beben der Stärke <b>5,4</b> in der Provinz Van.",
+      "<b>Aserbaidschan:</b> Ein Journalist stirbt laut einem Exilsender in Untersuchungshaft."
+     ],
+     "bewertung": "plausibel",
+     "orte": [
+      {
+       "name": "Asunción",
+       "suche": "Asunción Paraguay"
+      }
+     ],
+     "lang": [
+      "Weitere Meldungen aus aller Welt vom Montag."
+     ],
+     "einschaetzung": "Fluten und Zölle sind gut belegt; die Zahlen aus Paraguay und Peru stammen aus lokalen Medien.",
+     "quellen": [
+      {
+       "name": "news.de / dpa",
+       "url": "https://www.news.de/panorama/860290039/ueberschwemmungen-in-suedamerika-lage-spitzt-sich-zu-news-der-dpa-aktuell-zu-klima-und-katastrophe/1/"
+      },
+      {
+       "name": "onvista / Reuters",
+       "url": "https://www.onvista.de/news/2026/12-21-eu-und-grossbritannien-verschieben-brexit-zoelle-auf-e-autos-0-20-26595631"
+      },
+      {
+       "name": "ZDFheute-Ticker",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "meldungen": [
+    {
+     "titel": "Recken im Kellerduell: Pflichtaufgabe in Hamburg",
+     "kurz": "Um <b>19 Uhr</b> geht es zum Vorletzten. Nach drei Niederlagen in Folge wollen die Recken vor Weihnachten noch Punkte.",
+     "bewertung": "gesichert",
+     "orte": [
+      "Hamburg"
+     ],
+     "lang": [
+      "Hannover-Burgdorf steht mit <b>13:21 Punkten</b> auf Rang zwölf. Der HC Hamburg hat erst 7:27 Punkte und ist Siebzehnter. Zuletzt verloren die Recken gegen Wetzlar, Eisenach und am Sonntag knapp gegen Spitzenreiter Magdeburg.",
+      "Oben zieht Magdeburg einsam seine Kreise: <b>32:2 Punkte</b>, dahinter Kiel und Flensburg mit je 29:5."
+     ],
+     "einschaetzung": "Anwurf laut Vereins-Spielplan, Tabelle von der Sportschau.",
+     "quellen": [
+      {
+       "name": "Die Recken: Spielplan",
+       "url": "https://www.die-recken.de/spielplan/"
+      },
+      {
+       "name": "Sportschau: HBL-Tabelle",
+       "url": "https://www.sportschau.de/live-und-ergebnisse/handball/deutschland-hbl/tabelle"
+      }
+     ]
+    },
+    {
+     "titel": "Darts-WM: Schindler weiter, Pietreczko raus",
+     "kurz": "Martin Schindler schlägt Karel Sedlacek <b>3:0</b> und steht als erster Deutscher in Runde drei. Ricardo Pietreczko verliert ebenso klar gegen Rob Cross.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Alexandra Palace",
+       "suche": "Alexandra Palace London"
+      }
+     ],
+     "lang": [
+      "Pietreczko hatte im zweiten Satz einen Satzdart aufs Bullseye, traf ihn aber nicht. Cross spielte einen Schnitt von gut <b>98 Punkten</b>, Pietreczko kam auf 88.",
+      "Schindler trifft als Nächstes auf Krzysztof Ratajski. Heute ist Lukas Wenig gegen Stephen Bunting dran (<b>14.45 Uhr</b>), am Mittwoch Max Hopp und Niko Springer. Von Heiligabend bis zum zweiten Feiertag ruht die WM."
+     ],
+     "einschaetzung": "Ergebnisse von zwei Fachportalen übereinstimmend gemeldet.",
+     "quellen": [
+      {
+       "name": "dartsnews.de",
+       "url": "https://dartsnews.de/pdc/live-darts-wm-ricardo-pietreczko-will-gegen-rob-cross-in-die-3-runde"
+      },
+      {
+       "name": "ran.de",
+       "url": "https://ran.joyn.de/sports/darts/darts-wm/darts-wm2027-naechster-deutscher-verabschiedet-sich-in-runde2-235931"
+      },
+      {
+       "name": "Sportschau: Spielplan",
+       "url": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "96 in der Pause, Ski und NFL.",
+     "liste": [
+      "<b>Hannover 96:</b> Pause bis zum Trainingsauftakt am <b>2. Januar</b>, danach Trainingslager in Belek (3. bis 10. Januar). Erstes Spiel 2027: am 15. Januar um 18.30 Uhr in Bielefeld.",
+      "<b>96-Transfers:</b> Gesucht werden ein Stürmer und ein defensiver Mittelfeldspieler. Das Fenster öffnet am 1. Januar.",
+      "<b>Ski alpin:</b> Lucas Pinheiro Braathen gewinnt den Riesenslalom in Alta Badia. Marco Odermatt wird nur Achter, bester Deutscher ist Anton Grammel auf Rang 17.",
+      "<b>NFL:</b> In der Nacht spielen die Kansas City Chiefs gegen die New England Patriots, für viele in Deutschland das meistgesuchte Spiel des Tages."
+     ],
+     "bewertung": "gesichert",
+     "lang": [
+      "Weitere Sportmeldungen."
+     ],
+     "einschaetzung": "Termine von 96 laut Verein, Ski-Ergebnis laut Sportschau.",
+     "quellen": [
+      {
+       "name": "Hannover 96: Winterfahrplan",
+       "url": "https://www.hannover96.de/newscenter/news/details/37730-trainingslager-im-winter-hannover-96-kehrt-nach-belek-zurueck.html"
+      },
+      {
+       "name": "Hannover 96: Transfers",
+       "url": "https://www.hannover96.de/newscenter/news/details/37799-96-sportdirektor-gabor-ruhr-ueber-wintertransfers-das-sind-zwei-ziele-die-wir-angehen-werden.html"
+      },
+      {
+       "name": "Sportschau: Alta Badia",
+       "url": "https://www.sportschau.de/wintersport/ski-alpin/lucas-pinheiro-braathen-rast-zum-naechsten-sieg,ski-alpin-riesenslalom-alta-badia-100.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "netz",
+   "hinweis": "Reddit war für uns gesperrt, heise.de lieferte nur eine veraltete Fassung. Die Trends stammen vom Montagnachmittag.",
+   "trends": [
+    {
+     "begriff": "vollmond dezember 2026",
+     "volumen": "2000+",
+     "anlass": "Supermond an Heiligabend"
+    },
+    {
+     "begriff": "chiefs – patriots",
+     "volumen": "1000+",
+     "anlass": "NFL am Montagabend"
+    },
+    {
+     "begriff": "ramses ii.",
+     "volumen": "200+",
+     "anlass": "Grabfund in Sakkara"
+    },
+    {
+     "begriff": "straßenbahnunfall",
+     "volumen": "200+",
+     "anlass": "Unfall in Leipzig"
+    },
+    {
+     "begriff": "bundesstraße",
+     "volumen": "200+",
+     "anlass": "Schwere Unfälle, u. a. B 14"
+    },
+    {
+     "begriff": "hornets – 76ers",
+     "volumen": "200+",
+     "anlass": "NBA"
+    },
+    {
+     "begriff": "rtl+",
+     "volumen": "100+",
+     "anlass": "Neue Tarife und Sky-Angebot"
+    },
+    {
+     "begriff": "mdax",
+     "volumen": "100+",
+     "anlass": "Kursplus zum Wochenstart"
+    }
+   ],
+   "meldungen": [
+    {
+     "titel": "Sakkara: Ein Prinz, zwei Sarkophage",
+     "kurz": "In einem <b>elf Meter</b> tiefen Schacht südlich von Kairo haben Archäologen drei rund 3.200 Jahre alte Sarkophage gefunden, zwei davon tragen den Namen eines Sohnes von Ramses II.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Sakkara",
+       "suche": "Sakkara Ägypten"
+      }
+     ],
+     "lang": [
+      "Prinz <b>Chaemwaset</b> war Hohepriester in Memphis und ließ alte Bauwerke restaurieren. Fachleute sehen in ihm einen der ersten Menschen, die sich mit der Geschichte des eigenen Landes beschäftigten. Wo er begraben liegt, wusste man bisher nicht.",
+      "Der dritte Sarkophag gehört seiner Mutter Isisnofret, einer Frau von Ramses II. Dazu kommen Kanopenkrüge aus Alabaster und Amulette. Ob der Prinz selbst hier ruht, ist noch offen."
+     ],
+     "einschaetzung": "Die ägyptische Regierung stellte den Fund vor; internationale Agenturen berichten.",
+     "quellen": [
+      {
+       "name": "scinexx",
+       "url": "https://www.scinexx.de/news/archaeologie/3-200-jahre-alte-sarkophage-aus-der-familie-von-ramses-ii-entdeckt/"
+      },
+      {
+       "name": "Reuters (englisch)",
+       "url": "https://www.reuters.com/science/egyptian-archaeologists-find-sarcophagi-linked-prince-who-restored-ancient-2026-12-21/"
+      }
+     ]
+    },
+    {
+     "titel": "Hack beim DAAD: Vorsicht bei Mails im Namen des Austauschdienstes",
+     "kurz": "Unbekannte sind in extern betriebene Dienste eingedrungen. Abgeflossen sind nach bisherigem Stand vor allem <b>E-Mail-Adressen</b>.",
+     "bewertung": "gesichert",
+     "lang": [
+      "Betroffen sind ein Überwachungswerkzeug und eine Lernplattform. Der DAAD hat sie sofort abgeschaltet und vorsorglich auch seine Hauptseite und weitere Angebote vom Netz genommen. Grundlegende Infos gibt es auf einer Ersatzseite.",
+      "Ob auch Passwörter betroffen sind, ist unklar. Wer mit dem DAAD zu tun hat, sollte bei Mails von ähnlich klingenden Absendern misstrauisch sein und keine Links anklicken. Neues will der Dienst Anfang Januar mitteilen."
+     ],
+     "einschaetzung": "Angaben des DAAD selbst, von dpa verbreitet.",
+     "quellen": [
+      {
+       "name": "Stuttgarter Nachrichten / dpa",
+       "url": "https://www.stuttgarter-nachrichten.de/politik/it-systeme-attackiert-cyberangriff-auf-deutschen-akademischen-austauschdienst-79884465.html"
+      },
+      {
+       "name": "ZDFheute-Ticker",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Supermond: „seit 1787“ oder „seit 2018“?",
+     "kurz": "Beides stimmt, gemeint ist Verschiedenes. Der Vollmond in der Nacht zu Heiligabend um <b>2.28 Uhr</b> ist der erdnächste seit 2018, und an einem Heiligabend war er so nah zuletzt <b>1787</b>.",
+     "bewertung": "plausibel",
+     "lang": [
+      "Der Begriff mit dem meisten Suchvolumen gestern war der Dezember-Vollmond. In den Schlagzeilen kursieren unterschiedliche Rekorde. Die Erklärung: Die eine Zahl vergleicht mit allen Vollmonden, die andere nur mit denen an einem 24. Dezember.",
+      "Der Mond steht gut <b>356.000 Kilometer</b> entfernt. Für Hannover sieht es bislang eher nach Wolken und Schauern aus; der Dienstagabend bietet vielleicht die bessere Chance auf einen fast vollen Mond."
+     ],
+     "einschaetzung": "Die Entfernung ist berechnet; die „1787“ stammt aus astronomischen Daten, die wir nicht selbst nachrechnen konnten.",
+     "quellen": [
+      {
+       "name": "leinetal24",
+       "url": "https://www.leinetal24.de/welt/seltenes-schauspiel-supermond-zu-weihnachten-zr-94621304.html"
+      },
+      {
+       "name": "Sonntagsblatt",
+       "url": "https://www.sonntagsblatt.de/artikel/gesellschaft/supermond-heiligabend-2026-vollmond-so-nah-wie-zuletzt-2018"
+      },
+      {
+       "name": "Google Trends",
+       "url": "https://trends.google.com/trending?geo=DE"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "faktencheck": [
+  "<b>Nachtrag Krim-Brücke:</b> Gestern meldeten wir, dass dort keine Züge mehr fahren. Seit Montag rollen sie laut ZDF wieder zwischen Kertsch und Taman, mit möglichen Verspätungen.",
+  "<b>E-Auto-Zölle:</b> Das ZDF schreibt von einem Aufschub um <b>bis zu drei Jahre</b>, Reuters von <b>zwei Jahren</b> bis Ende 2028. Wir bleiben deshalb bei „vorerst“.",
+  "<b>Darts:</b> „Nur noch Schindler dabei“ heißt es bei ran. Das gilt für die Deutschen, die schon gespielt haben: Wenig, Hopp und Springer haben ihre Partien noch vor sich.",
+  "<b>Südschnellweg:</b> Gestern war die Entscheidung über eine Teilfreigabe für diese Woche angekündigt. Jetzt heißt es Januar, so lange bleibt alles zu."
+ ],
+ "woche": [
+  {
+   "wann": "Di 22. Dez",
+   "titel": "Trocken zum Endspurt",
+   "text": "Wolkig, kaum Regen, <b>2 bis 7 Grad</b>. Letzter Tag Weihnachtsmarkt. <b>14.45 Uhr:</b> Darts, Wenig – Bunting. <b>19 Uhr:</b> HC Hamburg – Recken. <b>22 Uhr:</b> Eisenkot bei Trump."
+  },
+  {
+   "wann": "Mi 23. Dez",
+   "titel": "Schirm einpacken",
+   "text": "Ganztags Regen, <b>3 bis 5 Liter</b> pro Quadratmeter, 4 bis 8 Grad, auffrischender Südwestwind. Scorpions gegen Rostock. Darts: <b>20.15 Uhr</b> Hopp, <b>23.15 Uhr</b> Springer."
+  },
+  {
+   "wann": "Do 24. bis So 27. Dez",
+   "titel": "Mildes, graues Fest",
+   "text": "Heiligabend Schauer bei <b>8 bis 10 Grad</b>, an den Feiertagen nach ersten Prognosen weiter mild und windig. <b>Do, 2.28 Uhr:</b> Supermond. Darts-WM pausiert bis 26. Dezember. Wertstoffhöfe an Heiligabend und den Feiertagen zu."
+  }
+ ]
+}
