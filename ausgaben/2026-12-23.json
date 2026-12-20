@@ -1,0 +1,331 @@
+{
+  "stand": "Stand: Mittwoch, 23. Dezember, 3 Uhr",
+  "kurz": [
+    "<b>Ukraine:</b> Drei kurze Waffenruhen sind angesetzt, die erste über <b>Heiligabend und den ersten Feiertag</b>. Vor Neujahr sollen je 700 Gefangene getauscht werden.",
+    "<b>Trump und Eisenkot:</b> Beim ersten Treffen in Florida sagt Trump, es gebe <b>keinen konkreten Plan</b> für neue Angriffe auf Iran.",
+    "<b>Grenzen:</b> Ab <b>1. Januar</b> setzt die Bundespolizei auf weniger feste und mehr mobile Kontrollen.",
+    "<b>Commerzbank:</b> Chefin Orlopp und drei weitere Vorstände bieten unter dem Druck von Unicredit ihren <b>Rückzug</b> an.",
+    "<b>Hannover:</b> Der Weihnachtsmarkt endet mit rund <b>1,8 Millionen Besuchern</b> und ohne Zwischenfälle. Stadt und Region kürzen dem Maschseefest-Veranstalter HMTG die Mittel.",
+    "<b>Sport:</b> Die Recken holen in Hamburg ein <b>25:25</b>, Heymanns letzter Wurf wird pariert. Lukas Wenig scheidet bei der Darts-WM 0:3 gegen Bunting aus."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "hinweis": "hannover.de war heute nicht erreichbar, Reddit (r/hannover) für uns gesperrt.",
+      "meldungen": [
+        {
+          "titel": "Weihnachtsmarkt: 1,8 Millionen Gäste, keine Zwischenfälle",
+          "kurz": "Der Markt in der Altstadt ist vorbei. Die Stadt zählt rund <b>1,8 Millionen Besucher</b>, etwa so viele wie in den Vorjahren.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Weihnachtsmarkt Altstadt", "suche": "Marktkirche Hannover"}],
+          "lang": [
+            "Die Stadt zieht eine zufriedene Bilanz: Der Markt sei friedlich geblieben. Zum Sicherheitskonzept gehörten Zufahrtssperren, Videoüberwachung und deutlich mehr Polizei auf den Gassen.",
+            "Nach Einschätzung des städtischen Wirtschaftsdezernats hat sich das Konzept damit bewährt. Es dürfte die Grundlage für die kommenden Jahre bleiben."
+          ],
+          "einschaetzung": "Zahlen und Bewertung stammen von der Stadt selbst, sind also eine Eigenbilanz.",
+          "quellen": [{"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/weihnachtsmarkt-sicherheitskonzept-aus-sicht-der-stadt-bewaehrt"}]
+        },
+        {
+          "titel": "Weniger Geld für Maschseefest-Macher: Stadt und Region kürzen bei der HMTG",
+          "kurz": "Die Region gibt 2027 und 2028 jeweils <b>500.000 Euro</b> weniger, die Stadt sogar <b>eine Million Euro</b> weniger pro Jahr.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Maschsee", "suche": "Maschsee Hannover"}, {"name": "Herrenhäuser Gärten", "suche": "Herrenhäuser Gärten Hannover"}],
+          "lang": [
+            "Die Hannover Marketing und Tourismus GmbH organisiert unter anderem das Maschseefest und den Feuerwerkswettbewerb in Herrenhausen. Der Regionszuschuss sinkt von 2,5 auf 2 Millionen Euro, die Stadt kürzt ihren Anteil noch stärker.",
+            "Der Gastgewerbeverband Dehoga ist verärgert: Das Geld sei fest für Werbung und die Gewinnung von Kongressen eingeplant gewesen. Er fordert, die Kürzung auf zwei Jahre zu begrenzen und ab 2029 zur alten Förderung zurückzukehren. Was die HMTG konkret streicht, ist noch offen."
+          ],
+          "einschaetzung": "Beträge aus dem Bericht; die Folgen für einzelne Veranstaltungen sind noch nicht bekannt.",
+          "quellen": [{"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/veranstalter-hmtg-stadt-und-region-kuerzen-foerdermittel"}]
+        },
+        {
+          "titel": "Zoo Hannover: Schimpanse Max stirbt mit 62 Jahren",
+          "kurz": "Er lebte seit <b>1960</b> im Zoo. Nach einer Zahnoperation wachte er aus der Narkose nicht mehr richtig auf.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Erlebnis-Zoo Hannover", "suche": "Erlebnis-Zoo Hannover"}],
+          "lang": [
+            "Ein abgebrochener Zahn mit freiliegendem Nerv machte den Eingriff nötig. Weil Max danach nicht mehr zu sich kam, entschied das Tierärzteteam, ihn einschläfern zu lassen.",
+            "Mit 62 Jahren war Max für einen Schimpansen ausgesprochen alt; er lebte mehr als sechs Jahrzehnte in Hannover."
+          ],
+          "einschaetzung": "Angaben des Zoos, berichtet von t-online.",
+          "quellen": [{"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101587478/zoo-hannover-trauert-schimpanse-max-unerwartet-gestorben.html"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Falsche Mails, Gold in Socken, ein Unfall und ein Überfall.",
+          "liste": [
+            "<b>Vorsicht, Betrug:</b> Die Stadt warnt vor gefälschten E-Mails in ihrem Namen. Die Absender wollen Zahlungen auf <b>fremde Konten</b> umleiten.",
+            "<b>Flughafen:</b> Der Zoll findet bei einem Reisenden Goldschmuck im Wert von knapp <b>25.000 Euro</b>, versteckt in Socken.",
+            "<b>Barsinghausen:</b> Ein 72-Jähriger kommt auf der <b>B 65</b> von der Fahrbahn ab und wird schwer verletzt. Die Polizei sucht Zeugen.",
+            "<b>Mellendorf:</b> Nach einem Eishockeyspiel wird ein 20-jähriger Indians-Fan überfallen und leicht verletzt. Die Polizei bittet um Hinweise.",
+            "<b>Paketboten:</b> Gesundheitsminister Philippi will sie besser schützen und den Einsatz von <b>Subunternehmen</b> begrenzen."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Flughafen Hannover", "suche": "Flughafen Hannover-Langenhagen"}, {"name": "B 65 Barsinghausen", "suche": "B65 Barsinghausen"}],
+          "lang": ["Kleinere Meldungen aus Stadt und Region vom Dienstag."],
+          "einschaetzung": "Angaben von Stadt, Zoll, Polizei und Ministerium, jeweils über eine Quelle.",
+          "quellen": [
+            {"name": "Radio Hannover: Nachrichten", "url": "https://www.radio-hannover.de/aktuell/news"},
+            {"name": "Polizei Hannover: B 65", "url": "https://www.presseportal.de/blaulicht/pm/66841/6415391"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Grenzkontrollen: Ab Januar mehr Streife, weniger Schlagbaum",
+          "kurz": "Die festen Kontrollstellen werden zurückgefahren, dafür fahndet die Bundespolizei mobil im Grenzgebiet. Rund <b>12.000 Beamte</b> bleiben im Einsatz.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Das Innenministerium begründet den Schritt mit sinkenden Asylzahlen. Gekontrolliert wird künftig vor allem in einem Streifen von etwa <b>30 Kilometern</b> hinter der Grenze, Pendler sollen seltener im Stau stehen. Zurückweisungen an der Grenze soll es weiterhin geben.",
+            "Die Kontrollen sind bei der EU-Kommission bis zum <b>15. März</b> angemeldet, bis dahin will die Regierung über das weitere Vorgehen entscheiden. EU-Migrationskommissar Brunner begrüßt die Lockerung. Im November hatte das Verwaltungsgericht Dresden zwei Klägern gegen die Kontrollen recht gegeben; der Bund geht dagegen vor."
+          ],
+          "einschaetzung": "Bestätigt von einem Ministeriumssprecher gegenüber dpa, in mehreren Zeitungen gleichlautend.",
+          "quellen": [
+            {"name": "t-online (dpa)", "url": "https://www.t-online.de/nachrichten/deutschland/id_101589628/ab-januar-weniger-feste-kontrollen-an-deutschen-grenzen.html"},
+            {"name": "Schwäbische Zeitung", "url": "https://www.schwaebische.de/politik/ab-januar-weniger-feste-kontrollen-an-deutschen-grenzen-5106246"}
+          ]
+        },
+        {
+          "titel": "Commerzbank: Orlopp und drei Vorstände bieten Rückzug an",
+          "kurz": "Unicredit hält knapp <b>50 Prozent</b> der Bank und wollte den Vorstand umbauen. Nun geben die Chefin und drei Kollegen nach.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Commerzbank-Tower", "suche": "Commerzbank Tower Frankfurt"}],
+          "lang": [
+            "Neben Bettina Orlopp sind ihr Stellvertreter, der Finanzvorstand und die Personalchefin bereit, ihre Verträge aufzulösen. Sie bleiben, bis Nachfolger da sind. Im Gegenzug verzichtet Unicredit auf ein Misstrauensvotum gegen den gesamten Vorstand. Unterschrieben werden kann erst nach der Sonder-Hauptversammlung am <b>4. Februar</b>.",
+            "Unicredit-Chef Orcel will selbst an die Spitze des Aufsichtsrats. Als mögliche neue Chefin gilt die HVB-Vorständin Marion Höllinger. Unicredit plant nach eigenen Angaben den Abbau von rund <b>7.000 Stellen</b> in Deutschland. Der Bund hält noch gut 13 Prozent."
+          ],
+          "einschaetzung": "Von mehreren Medien übereinstimmend berichtet; abgeschlossen ist die Sache noch nicht.",
+          "quellen": [
+            {"name": "LTO (dpa)", "url": "https://www.lto.de/recht/kanzleien-unternehmen/k/unicredit-uebernahme-unicredit-vorstand-bettina-orlopp-angebot-aufhebungsvertraege?r=rss"},
+            {"name": "Wirtschaftswoche", "url": "https://www.wiwo.de/unternehmen/banken/unicredit-uebernahme-commerzbank-vorstaende-bieten-aufhebungsvereinbarung-an/100279645.html"}
+          ]
+        },
+        {
+          "titel": "AfD-Verbot: Merz lehnt Arbeitsgruppe ab, Lies hält dagegen",
+          "kurz": "Der Kanzler sagt Nein zur Bund-Länder-Arbeitsgruppe, die der Bundesrat gefordert hatte. Niedersachsens Ministerpräsident <b>Olaf Lies</b> bleibt bei seiner Forderung.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Merz bekräftigte seine Absage in einem Podcast und griff die AfD zugleich wegen ihrer Ausweisungspläne scharf an. Innenminister Dobrindt hatte statt der Arbeitsgruppe ein Gremium erfahrener Richter vorgeschlagen.",
+            "Lies nennt die Arbeitsgruppe den richtigen Ort für die Prüfung und Dobrindts Vorstoß ein „sehr eigenwilliges Manöver“. Kanzleramtschefin Warken und Mecklenburg-Vorpommerns Regierungschefin Schwesig kündigen Gespräche zwischen Kanzler und Ländern im neuen Jahr an, einen Termin gibt es nicht."
+          ],
+          "einschaetzung": "Aussagen öffentlich dokumentiert; wie die Länder weiter vorgehen, ist offen.",
+          "quellen": [{"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/deutschland/merz-afd-verbot-pruefung-ministerpraesidenten-bundesrat-100.html"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Sabotage, Bahn, Raffinerie und ein Gerichtsurteil.",
+          "liste": [
+            "<b>Südbaden:</b> Ermittler vereiteln offenbar einen Brandanschlag auf eine Rüstungsfirma im Kreis Breisgau-Hochschwarzwald. <b>Zwei Männer</b> sitzen in U-Haft, ein Auftraggeber in Russland wird nicht ausgeschlossen.",
+            "<b>Deutsche Bahn:</b> Aufsichtsratschef Werner Gatzer steht vor dem Abschied, als Nachfolger wird <b>Christoph Franz</b> gehandelt.",
+            "<b>PCK Schwedt:</b> Der Bund verlängert die Jobgarantie für die Raffinerie bis <b>Ende Juni</b>.",
+            "<b>Berlin:</b> Das Landgericht erklärt Durchsuchungen nach dem Anschlag auf Strommasten für <b>rechtswidrig</b>, es habe am Anfangsverdacht gefehlt."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Breisgau-Hochschwarzwald", "suche": "Landkreis Breisgau-Hochschwarzwald"}, {"name": "PCK-Raffinerie", "suche": "PCK Raffinerie Schwedt"}],
+          "lang": ["Weitere Meldungen aus Deutschland vom Dienstag."],
+          "einschaetzung": "Nachrichtenagentur-Meldungen; beim Anschlagsversuch sind Motiv und Hintermänner noch unklar.",
+          "quellen": [
+            {"name": "t-online: Anschlag vereitelt", "url": "https://www.t-online.de/nachrichten/deutschland/id_101588772/anschlag-auf-ruestungsfirma-vereitelt-zwei-festnahmen.html"},
+            {"name": "Handelsblatt", "url": "https://www.handelsblatt.com/politik/deutschland/mutmasslicher-sabotageversuch-anschlag-auf-ruestungsfirma-vereitelt-zwei-festnahmen/100279707.html"},
+            {"name": "ZDFheute: Ticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Ukraine: Drei Feuerpausen über die Feiertage",
+          "kurz": "Russland und die Ukraine sollen am <b>24./25. Dezember</b>, an Silvester/Neujahr und am 6./7. Januar die Waffen ruhen lassen. Selenskyj telefonierte dazu mit Trump.",
+          "bewertung": "plausibel",
+          "orte": ["Kiew"],
+          "lang": [
+            "Selenskyj schreibt, die Vorbereitungen liefen; entscheidend sei, dass alles klappt. Vor Neujahr sollen je <b>700 Gefangene</b> ausgetauscht werden, zuletzt kamen unter US-Vermittlung schon rund 1.000 pro Seite frei. Außerdem dankte er Trump für eine Zusage zur Flugabwehr, Details nannte er nicht.",
+            "Parallel überweist die EU-Kommission knapp <b>10 Milliarden Euro</b> nach Kiew, davon 8,37 Milliarden für Drohnen, Munition und Luftabwehr. Es ist die letzte Tranche des Unterstützungsdarlehens für 2026."
+          ],
+          "einschaetzung": "Termine von dpa berichtet, die US-Seite hat sich zum Telefonat nicht geäußert; ob die Feuerpausen halten, ist offen. EU-Zahlung amtlich.",
+          "quellen": [
+            {"name": "t-online (dpa)", "url": "https://www.t-online.de/nachrichten/ukraine/id_101587250/ukraine-krieg-selenskyj-hofft-nach-telefonat-mit-trump-auf-patriotraketen.html"},
+            {"name": "boerse.de (dpa)", "url": "https://boerse.de/nachrichten/Selenskyj-und-Trump-telefonieren-Kommen-Flugabwehrraketen/38782623"},
+            {"name": "EU-Kommission", "url": "https://germany.representation.ec.europa.eu/nachrichten-und-veranstaltungen/pressemitteilungen/kommission-zahlt-fast-10-milliarden-euro-die-ukraine-aus-2026-12-22_de"}
+          ]
+        },
+        {
+          "titel": "Trump empfängt Eisenkot: Kein Zeitplan für Iran",
+          "kurz": "Beim ersten Treffen in Mar-a-Lago sagt Trump, es gebe <b>keinen konkreten Plan</b> für einen neuen Militärschlag. Man warte ab.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Mar-a-Lago", "suche": "Mar-a-Lago Palm Beach"}],
+          "lang": [
+            "Gadi Eisenkot ist Netanjahus Nachfolger und war zum Antrittsbesuch in Florida. Trump betonte, Iran stehe wirtschaftlich und militärisch schlecht da, legte sich aber auf nichts fest.",
+            "Die USA und Israel greifen Iran seit Ende Februar an. Ursprünglich sollte der Einsatz nur wenige Wochen dauern, ein Ende ist nicht absehbar. Erst am Dienstag wurde in der Straße von Hormus erneut ein Flüssiggastanker getroffen; die Crew blieb unverletzt."
+          ],
+          "einschaetzung": "Trumps Aussagen von dpa und weiteren Medien gleich wiedergegeben.",
+          "quellen": [
+            {"name": "t-online (dpa)", "url": "https://t-online.de/nachrichten/ausland/id_101589822/trump-bei-eisenkot-treffen-keinen-konkreten-plan-zu-iran.html"},
+            {"name": "Volksstimme", "url": "https://www.volksstimme.de/deutschland-und-welt/politik/trump-bei-eisenkot-treffen-keinen-konkreten-plan-zu-iran-4378647"}
+          ]
+        },
+        {
+          "titel": "Peru: Schlammlawine reißt Busse mit, mindestens 23 Tote",
+          "kurz": "In den Anden im Südosten des Landes begraben Schlamm und Geröll mehrere Busse und Autos. Rund <b>120 Menschen</b> sind verletzt.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "San Gabán", "suche": "San Gabán Puno Peru"}],
+          "lang": [
+            "Das Unglück geschah am späten Montagabend Ortszeit in der Gemeinde San Gabán, rund 1.400 Kilometer östlich von Lima. Starker Regen hatte den Hang ins Rutschen gebracht.",
+            "Hubschrauber fliegen Verletzte in Kliniken. Die Suche nach Vermissten läuft, wird aber vom anhaltenden Regen behindert; die Behörden warnen vor weiteren Rutschungen."
+          ],
+          "einschaetzung": "Zahlen vom peruanischen Verkehrsminister, von mehreren Agenturmeldungen gedeckt. Die Opferzahl kann steigen.",
+          "quellen": [
+            {"name": "Tagesspiegel (dpa)", "url": "https://www.tagesspiegel.de/internationales/dpa-mindestens-23-tote-bei-schlammlawine-in-peru-16447044.html"},
+            {"name": "SN.at", "url": "https://www.sn.at/panorama/international/mindestens-23-tote-nach-schlammlawine-in-peru-art-690846"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Urteil in Argentinien, Opfer in Serbien, Grenzen in Westafrika.",
+          "liste": [
+            "<b>Maradona-Prozess:</b> Alle sechs Angeklagten aus dem Ärzteteam werden verurteilt. Der Leibarzt erhält <b>zehn Jahre</b> Haft, das Urteil ist nicht rechtskräftig.",
+            "<b>Serbien:</b> Nach der Explosion in der Sprengstofffabrik bei Belgrad steigt die Zahl der Toten auf <b>20</b>. Westliche Geheimdienstkreise verdächtigen Russland, Moskau bestreitet das.",
+            "<b>Niger:</b> Die Junta weist Tausende Nomaden aus, Nigeria schließt daraufhin teilweise seine Grenze.",
+            "<b>Litauen:</b> Ölkonzerne zahlen ab 2027 eine befristete Übergewinnsteuer von <b>36 Prozent</b>, das Geld soll in die Verteidigung fließen."
+          ],
+          "bewertung": "plausibel",
+          "orte": [{"name": "San Isidro", "suche": "San Isidro Buenos Aires"}, {"name": "Barič", "suche": "Barič Serbien"}],
+          "lang": ["Weitere Meldungen aus aller Welt."],
+          "einschaetzung": "Urteil und Opferzahl gesichert; der Russland-Verdacht stützt sich bislang nur auf anonyme Geheimdienstquellen.",
+          "quellen": [
+            {"name": "ORF Sport: Maradona", "url": "https://sport.orf.at/stories/3166587/"},
+            {"name": "L'essentiel: Serbien", "url": "https://www.lessentiel.lu/de/story/geheimdienste-ermitteln-steckt-russland-hinter-der-explosion-in-serbien-103690552"},
+            {"name": "ZDFheute: Ticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "meldungen": [
+        {
+          "titel": "Recken: Remis in Hamburg, die Parade in letzter Sekunde",
+          "kurz": "<b>25:25</b> beim HC Hamburg. Sebastian Heymann hatte den Siegwurf nach Ablauf der Zeit, Torwart Robin Haug hielt.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Arena im Volkspark", "suche": "Arena im Volkspark Hamburg"}],
+          "lang": [
+            "Die Recken lagen nach der Pause mit <b>17:20</b> hinten und kamen mit dem siebten Feldspieler zurück. Hamburgs Norlyk traf 25 Sekunden vor Schluss nur die Latte, dann scheiterte Heymann an Haugs 13. Parade. Bester Werfer der Gäste war Fischer mit fünf Toren.",
+            "Beide Teams sind damit seit <b>sieben Ligaspielen</b> sieglos. Hannover-Burgdorf geht mit 14:22 Punkten in die lange WM-Pause, weiter geht es am 14. Februar daheim gegen Kiel."
+          ],
+          "einschaetzung": "Ergebnis von Sportschau/NDR und Verein übereinstimmend.",
+          "quellen": [
+            {"name": "Sportschau (NDR)", "url": "https://www.sportschau.de/regional/ndr/handball-bundesliga-hc-hamburg-tsv-hannover-burgdorf-recken-spielbericht,nordduell-380.html"},
+            {"name": "Die Recken", "url": "https://www.die-recken.de/punkteteilung-zum-jahresabschluss-im-hamburg/"}
+          ]
+        },
+        {
+          "titel": "Darts-WM: Wenig chancenlos, heute Hopp und Springer",
+          "kurz": "Lukas Wenig verliert <b>0:3</b> gegen die Nummer zehn der Welt, Stephen Bunting. Martin Schindler bleibt vorerst der einzige Deutsche in Runde drei.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Alexandra Palace", "suche": "Alexandra Palace London"}],
+          "lang": [
+            "Wenig gab im ersten Satz zweimal seinen Anwurf ab. Im zweiten patzte Bunting häufiger, doch Wenig ließ auf den Doppeln zu viel liegen.",
+            "Heute können zwei Deutsche nachziehen: Max Hopp spielt um <b>20.15 Uhr</b>, Niko Springer um <b>23.15 Uhr</b>. Danach ruht die WM bis zum 26. Dezember."
+          ],
+          "einschaetzung": "Ergebnis von ZDF, Sportschau und kicker gleich gemeldet; Anwurfzeiten laut Spielplan.",
+          "quellen": [
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/sport/darts-wm-lukas-wenig-zweite-runde-100.html"},
+            {"name": "Sportschau", "url": "https://www.sportschau.de/darts/wenig-scheidet-bei-darts-wm-aus,lukas-wenig-darts-wm-aus-100.html"},
+            {"name": "Sportschau: Spielplan", "url": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Eishockey vor Weihnachten, 96 im Urlaub.",
+          "liste": [
+            "<b>Scorpions:</b> Heute um <b>20 Uhr</b> kommt Rostock nach Mellendorf. Am Sonntag hatte es in Tilburg ein 3:4 nach Verlängerung gegeben, davor ein 5:2 im Derby gegen die Indians.",
+            "<b>Scorpions-Fahrplan:</b> Am Samstag geht es zu den Black Dragons nach Erfurt, am 28. Dezember kommt Herne.",
+            "<b>Hannover 96:</b> Nach dem 3:1 gegen Kaiserslautern ist Pause bis zum Trainingsstart am <b>2. Januar</b>.",
+            "<b>Recken-Zugang:</b> Der schwedische Nationalspieler Edwin Aspenbäck kommt im Sommer von den Rhein-Neckar Löwen, Vertrag bis 2030."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Eisarena Mellendorf", "suche": "Eisarena Mellendorf Wedemark"}],
+          "lang": ["Weitere Sportmeldungen."],
+          "einschaetzung": "Termine und Ergebnisse laut Vereinsspielplan und Radio Hannover.",
+          "quellen": [
+            {"name": "Hannover Scorpions: Spielplan", "url": "https://www.hannoverscorpions.com/spielplan/"},
+            {"name": "Radio Hannover: Nachrichten", "url": "https://www.radio-hannover.de/aktuell/news"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit und heise.de waren für uns gesperrt. Trends vom Dienstagabend.",
+      "trends": [
+        {"begriff": "weihnachten", "volumen": "20000+", "anlass": "Festtage, Frank Zanders Obdachlosenessen"},
+        {"begriff": "bitcoin kurs", "volumen": "1000+", "anlass": "Kurssprung nach Quanten-Studie"},
+        {"begriff": "iron man 4", "volumen": "1000+", "anlass": "Gerüchte um Downey-Rückkehr"},
+        {"begriff": "günther jauch", "volumen": "1000+", "anlass": "„Wer wird Millionär?“-Weihnachtsspecial"},
+        {"begriff": "gta6", "volumen": "200+", "anlass": "Verkaufsverbot im Iran"},
+        {"begriff": "chris hemsworth", "volumen": "200+", "anlass": "Abschied von Thor"},
+        {"begriff": "50 cent", "volumen": "100+", "anlass": "Begnadigung in New York"}
+      ],
+      "meldungen": [
+        {
+          "titel": "Bitcoin springt nach Anthropic-Papier zur Quantensicherheit",
+          "kurz": "Eine auf GitHub veröffentlichte Analyse des KI-Unternehmens zu quantensicheren Wallets lässt Kryptokurse steigen, Bitcoin wieder Richtung <b>49.000 Dollar</b>.",
+          "bewertung": "vorsicht",
+          "lang": [
+            "Das Papier untersucht einen Entwicklervorschlag für eine neue Art von Bitcoin-Transaktion, die Coins gegen künftige Quantenrechner absichern soll. Lobende Worte zur Kryptografie der Kryptowährung Zcash ließen deren Kurs besonders kräftig steigen.",
+            "Der Hintergrund: Im Dezember war Bitcoin zeitweise unter <b>41.000 Dollar</b> gefallen, auch weil Behörden und Tech-Firmen einen schnelleren Umstieg auf quantenresistente Verschlüsselung angemahnt hatten. Offizielle Stellen in den USA sehen derzeit kein unmittelbares Risiko."
+          ],
+          "einschaetzung": "Die Kurszahlen gehen weit auseinander (siehe Faktencheck); die Studie selbst konnten wir nicht prüfen.",
+          "quellen": [
+            {"name": "Investing.com", "url": "https://de.investing.com/news/stock-market-news/kryptoaktien-im-aufwind-bitcoin-legt-nach-anthropicstudie-zur-quantensicherheit-deutlich-zu-3821345"},
+            {"name": "MarketScreener", "url": "https://de.marketscreener.com/boerse-nachrichten/bitcoin-steigt-um-6-auf-47-580-usd-ce7959dad88ff72c"}
+          ]
+        },
+        {
+          "titel": "GTA 6: Nach dem Irak verbietet auch Iran den Verkauf",
+          "kurz": "Die Behörden begründen das mit Gewalt, Nacktheit und Drogen. Das Spiel hatte am ersten Tag rund <b>3,8 Milliarden Dollar</b> umgesetzt.",
+          "bewertung": "gesichert",
+          "orte": ["Teheran"],
+          "lang": [
+            "Das Verbot gilt für Läden und Webseiten. Der Irak hatte das Spiel schon Anfang Dezember verboten, Jordanien soll Ähnliches planen. Viele Iraner haben GTA 6 trotzdem längst auf dem Schwarzmarkt gekauft.",
+            "In Europa ist das am 19. November erschienene Spiel ab 18 Jahren freigegeben."
+          ],
+          "einschaetzung": "Vom iranischen Regulierer verkündet und von AFP sowie mehreren Fachportalen berichtet.",
+          "quellen": [
+            {"name": "Yahoo News (AFP)", "url": "https://www.yahoo.com/news/world/articles/iran-bans-sale-gta-6-093714559.html"},
+            {"name": "Screen Rant", "url": "https://screenrant.com/gta-6-sales-banned-iran/"}
+          ]
+        },
+        {
+          "titel": "Iron Man 4? Bislang nur ein Gerücht",
+          "kurz": "Mehrere Filmportale berichten, Marvel arbeite an einem vierten Teil mit <b>Robert Downey Jr.</b>. Bestätigt ist nichts.",
+          "bewertung": "vorsicht",
+          "lang": [
+            "Die Meldungen stützen sich auf Branchengerüchte, nicht auf eine Ankündigung des Studios. Downey ist im aktuellen Avengers-Film bereits als Bösewicht Doctor Doom zu sehen.",
+            "Zugleich verabschiedet sich Chris Hemsworth öffentlich von seiner Rolle als Thor, was die Suchanfragen zu Marvel zusätzlich antreibt."
+          ],
+          "einschaetzung": "Reines Gerücht ohne offizielle Quelle.",
+          "quellen": [
+            {"name": "SlashFilm", "url": "https://www.slashfilm.com/2354841/robert-downey-jr-iron-man-4-marvel-rumors/"},
+            {"name": "Variety: Hemsworth", "url": "https://variety.com/2026/film/news/thor-death-chris-hemsworth-avengers-doomsday-1236982834/"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Bitcoin-Kurs:</b> MarketScreener meldet <b>plus 6 Prozent</b> auf gut 47.500 Dollar, Investing.com fast 9 Prozent und über 49.000 Dollar. Bei Zcash schwanken die Angaben zwischen 17 und über 30 Prozent.",
+    "<b>Serbien:</b> Der Verdacht gegen den russischen Militärgeheimdienst beruht auf anonymen westlichen Geheimdienstkreisen, die die New York Times zitiert. Öffentliche Belege gibt es nicht.",
+    "<b>Ukraine-Feuerpausen:</b> Die Termine nennt Kiew. Eine Bestätigung aus Moskau oder Washington lag uns nicht vor.",
+    "<b>Commerzbank:</b> „Rücktritt“ ist verkürzt. Die vier haben Aufhebungsverträge nur angeboten, unterschrieben wird frühestens im Februar."
+  ],
+  "woche": [
+    {"wann": "Mi 23. Dez", "titel": "Grau und nass", "text": "Morgens Nebel, dann zunehmend Regen bei <b>4 bis 8 Grad</b>, Südwestwind. <b>20 Uhr:</b> Scorpions – Rostock in Mellendorf. Darts: <b>20.15 Uhr</b> Hopp, <b>23.15 Uhr</b> Springer."},
+    {"wann": "Do 24. Dez", "titel": "Heiligabend im Regen", "text": "Schauer bei milden <b>9 bis 10 Grad</b>, Westwind. Erste Feuerpause in der Ukraine. Darts-WM pausiert. Wertstoffhöfe geschlossen."},
+    {"wann": "Fr 25. bis So 27. Dez", "titel": "Mild in die Feiertage", "text": "Am ersten Feiertag bis <b>11 Grad</b>, nur vereinzelt Schauer. Ab <b>26. Dezember</b> wieder Darts. <b>Sa, 20 Uhr:</b> Black Dragons Erfurt – Scorpions. Recken in WM-Pause bis Februar."}
+  ]
+}
