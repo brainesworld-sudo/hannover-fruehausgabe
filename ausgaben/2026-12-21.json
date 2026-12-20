@@ -1,0 +1,691 @@
+{
+  "stand": "Stand: Montag, 21. Dezember, 3 Uhr",
+  "kurz": [
+    "<b>Südschnellweg:</b> Diese Woche soll sich entscheiden, ob die Leinebrücke wenigstens auf <b>einer Spur</b> wieder öffnet. Den vollen Verkehr trägt sie nicht mehr.",
+    "<b>Bahn nach Berlin:</b> Nach dem ICE-Unfall mit <b>zwei Toten</b> bei Potsdam beginnt heute um <b>6 Uhr</b> die Gleisreparatur. Fernzüge fahren eine Umleitung.",
+    "<b>Krim-Brücke:</b> Die Ukraine will die Bahnstrecke <b>mehr als 20 Mal</b> getroffen haben. Auch Russland meldet, dass der Zugverkehr unterbrochen ist.",
+    "<b>AfD-Verbotsprüfung:</b> Innenminister Dobrindt lehnt die Arbeitsgruppe der Länder ab, NRW-Regierungschef Wüst sucht einen <b>Kompromiss</b>.",
+    "<b>Weihnachtsgeschäft:</b> <b>71 Prozent</b> der befragten Händler sind unzufrieden.",
+    "<b>Sport:</b> 96 schlägt Kaiserslautern <b>3:1</b>, die DHB-Frauen holen nach einem 18:28 gegen Frankreich <b>EM-Silber</b>, die Recken unterliegen Magdeburg knapp mit 34:36."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "hinweis": "Reddit (r/hannover) war für uns gesperrt. Die Polizei Hannover hatte in der abrufbaren Fassung ihres Presseportals seit Freitag nichts Neues veröffentlicht, auch nicht zum Tod des 80-Jährigen in Davenstedt.",
+      "meldungen": [
+        {
+          "titel": "Südschnellweg: Die Woche der Entscheidung",
+          "kurz": "Kann auf der gesperrten Leinebrücke wenigstens <b>eine Spur</b> wieder öffnen? Die Antwort ist für Anfang dieser Woche angekündigt.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Leinebrücke Südschnellweg",
+              "suche": "Südschnellweg Leinebrücke Hannover"
+            }
+          ],
+          "lang": [
+            "Klar ist schon: Den vollen Verkehr trägt das Bauwerk nicht mehr. Sensoren hatten Bewegungen in alten Rissen im tragenden Beton gemeldet. Danach folgten Belastungstests, die zeigen sollen, welche Fahrspur noch Last verträgt.",
+            "Für den Berufsverkehr heute heißt das: Zwischen <b>Landwehrkreisel und Hildesheimer Straße</b> geht nichts. Umgeleitet wird über die B 3 nach Pattensen, die B 443 nach Laatzen und den Messeschnellweg. Auf- und Abfahrt an der Hildesheimer Straße bleiben offen."
+          ],
+          "einschaetzung": "Sperrung und Zeitplan bestätigen Stadt und Landesbehörde. Ein Ergebnis lag bis Redaktionsschluss nicht vor.",
+          "quellen": [
+            {
+              "name": "hannover.de",
+              "url": "https://www.hannover.de/Service/Mobil-in-Hannover/Aktuelle-Verkehrshinweise/B3-S%C3%BCdschnell%C2%ADweg-wei%C2%ADter-ge%C2%ADsperrt"
+            },
+            {
+              "name": "Antenne Niedersachsen / dpa",
+              "url": "https://www.antenne.com/niedersachsen/nachrichten/regional/Entscheidung-%C3%BCber-marode-Leinebr%C3%BCcke-kommende-Woche-id1777552.html"
+            },
+            {
+              "name": "Sehnde-News",
+              "url": "https://www.sehnde-news.de/region_hannover/b-65-suedschnellweg-leinebruecke-nicht-tragfaehig-weitere-untersuchungen/"
+            }
+          ]
+        },
+        {
+          "titel": "Käfer, Bullis, Lichterketten: Oldtimer lassen den Cityring leuchten",
+          "kurz": "Mehrere Hundert geschmückte Klassiker rollten am <b>Samstagabend</b> beim achten „Twinkle Light Cruise“ durch die Innenstadt.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Start am Maschpark",
+              "suche": "Culemannstraße Maschpark Hannover"
+            }
+          ],
+          "lang": [
+            "Los ging es gegen <b>18.30 Uhr</b> an der Culemannstraße zwischen Maschsee und Neuem Rathaus. Tausende schauten vom Straßenrand zu. Manche Wagen trugen bis zu <b>15.000 Lämpchen</b>.",
+            "Teilnahme und Zuschauen kosten nichts. Der nächste Termin steht schon: <b>18. Dezember 2027</b>."
+          ],
+          "einschaetzung": "Zwei Quellen berichten übereinstimmend. Bei den Mengen gehen die Angaben auseinander: „über 400“ oder „Hunderte“ Fahrzeuge, „Tausende“ oder „Zehntausende“ Zuschauer.",
+          "quellen": [
+            {
+              "name": "CityNews Hannover",
+              "url": "https://hannover.citynews-online.de/aktuelles/funkelnder-ausnahmezustand-auf-dem-cityring-8-twinkle-light-cruise-verwandelt-hannover-in-ein-lichtermeer/"
+            },
+            {
+              "name": "Particle (englisch)",
+              "url": "https://particle.news/story/hannovers-twinkle-light-cruise-transforms-hundreds-of-classic-cars-into-nighttime-light-parade"
+            }
+          ]
+        },
+        {
+          "titel": "Staubkind verschieben Tour und Hannover-Konzert",
+          "kurz": "Der Auftritt am <b>4. Februar</b> im Musikzentrum fällt aus. Einen neuen Termin gibt es noch nicht.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Musikzentrum",
+              "suche": "Musikzentrum Hannover Emil-Meyer-Straße"
+            }
+          ],
+          "lang": [
+            "Auch das neue Album kommt später. Sänger Louis Manke gründet stattdessen ein eigenes Label namens „Träumerbude“, die Band soll weitermachen. Die neuen Daten will er <b>Mitte Januar</b> nennen.",
+            "Gekaufte Tickets bleiben gültig. Wer nicht warten will, kann sie schon jetzt an der Vorverkaufsstelle zurückgeben."
+          ],
+          "einschaetzung": "Absage und Ticketregeln kommen von der Band und dem örtlichen Veranstalter, wir kennen sie aus einem Bericht.",
+          "quellen": [
+            {
+              "name": "t-online Hannover",
+              "url": "https://hannover.t-online.de/region/hannover/id_101586222/band-verschiebt-konzert-in-hannover-saenger-geht-neuen-weg.html"
+            }
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was in der Weihnachtswoche wichtig ist.",
+          "liste": [
+            "<b>Müll:</b> aha leert heute die Tonnen der <b>Dienstagstour</b>. Auch alle weiteren Touren bis Heiligabend kommen einen Tag früher.",
+            "<b>Weihnachtsmarkt:</b> Letzte Chance heute und morgen, jeweils <b>11 bis 21 Uhr</b>.",
+            "<b>Üstra:</b> Ab 1. Januar kostet die Einzelkarte für eine Zone <b>3,80 Euro</b>, das Deutschlandticket 66,80 Euro. Im Schnitt steigen die Preise um 3,4 Prozent.",
+            "<b>Wunstorf:</b> Gratis flippern im Rathaus geht noch bis Mittwoch, heute von <b>14 bis 20 Uhr</b>.",
+            "<b>Nachtcafés:</b> Drei Anlaufstellen für Obdachlose öffnen ab <b>Heiligabend</b> rund um die Uhr."
+          ],
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Weihnachtsmarkt Altstadt",
+              "suche": "Marktkirche Hannover"
+            },
+            {
+              "name": "Flipper in Wunstorf",
+              "suche": "Rathaus Wunstorf Südstraße"
+            }
+          ],
+          "einschaetzung": "Termine von Stadt und lokalen Medien.",
+          "quellen": [
+            {
+              "name": "CityNews Hannover (Müll)",
+              "url": "https://hannover.citynews-online.de/aktuelles/muell-wird-frueher-abgeholt-aha-verschiebt-abfuhr-in-hannover-vor-weihnachten/"
+            },
+            {
+              "name": "hannover.de (Weihnachtsmarkt)",
+              "url": "https://www.hannover.de/Service/Presse-Medien/Landeshauptstadt-Hannover/Aktuelle-Meldungen-und-Veranstaltungen/Weihnachtsmarkt-in-Hannovers-Altstadt-startet-am-Montag"
+            },
+            {
+              "name": "CityNews Hannover (Üstra)",
+              "url": "https://hannover.citynews-online.de/aktuelles/preiserhoehung-im-uestra-verbundgebiet-neue-tarife-ab-1-januar-2027/"
+            },
+            {
+              "name": "t-online Hannover (Flipper)",
+              "url": "https://hannover.t-online.de/region/hannover/id_101585700/wunstorf-bei-hannover-kostenlos-flippern-und-zocken-bis-weihnachten.html"
+            },
+            {
+              "name": "Radio Hannover (Nachtcafés)",
+              "url": "https://www.radio-hannover.de/hannover-news/auch-an-weihnachten-nicht-allein-hannover-oeffnet-nachtcafes-durchgehend"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Nach ICE-Unfall bei Potsdam: Umwege in der Weihnachtswoche",
+          "kurz": "In der Nacht zu Samstag erfasste ein ICE an einem Bahnübergang ein Auto, <b>zwei Menschen</b> starben. Heute ab <b>6 Uhr</b> werden die Gleise repariert.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Unfallregion bei Golm",
+              "suche": "Bahnhof Golm Potsdam"
+            }
+          ],
+          "lang": [
+            "Der ICE 655 war von Bonn nach Berlin unterwegs, sein erster Wagen sprang aus den Schienen. Die rund <b>120 Fahrgäste</b> blieben unverletzt. Der Übergang bei Golm hat nur Halbschranken. Ob sie unten waren, wird noch ermittelt.",
+            "Auf etwa <b>600 Metern</b> müssen rund 1000 Schwellen erneuert werden. Fernzüge weichen aus und lassen Potsdam, Wannsee und Zoo aus. Die Bahn spricht von geringen Verzögerungen. Wer von Hannover nach Berlin will, sollte trotzdem vorher in die App schauen."
+          ],
+          "einschaetzung": "Der Unfall ist gesichert. Beim Ende der Einschränkungen nennt das ZDF Mittwoch, der Tagesspiegel nur „mehrere Tage“.",
+          "quellen": [
+            {
+              "name": "Tagesspiegel",
+              "url": "https://www.tagesspiegel.de/berlin/nach-todlichem-ice-unfall-bei-potsdamzuge-werden-mehrere-tage-umgeleitet-16429985.html"
+            },
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/panorama/ice-unfall-brandenburg-tote-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "AfD-Verbotsprüfung: Streit um das Wie",
+          "kurz": "Der Bundesrat will eine Bund-Länder-Arbeitsgruppe, Innenminister Dobrindt schlägt stattdessen <b>sechs Richter</b> als Gutachter vor. Wüst hält beides für vereinbar.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Dobrindts Argument: In einer Ländergruppe säße auch das <b>AfD-regierte Sachsen-Anhalt</b> und könnte an Erkenntnisse der Geheimdienste kommen. Baden-Württembergs Regierungschef Özdemir teilt die Sorge, hält sie aber für organisatorisch lösbar.",
+            "Grünen-Chef Banaszak wirft Dobrindt vor, auf Zeit zu spielen. SPD-Generalsekretär Klüssendorf nennt die Arbeitsgruppe den richtigen ersten Schritt. Aus der Unionsfraktion heißt es dagegen, der Plan der Länder sei nicht durchdacht."
+          ],
+          "einschaetzung": "Alle Positionen sind öffentlich geäußert. Ob das Gremium kommt, ist offen.",
+          "quellen": [
+            {
+              "name": "Tagesspiegel / dpa",
+              "url": "https://www.tagesspiegel.de/politik/dpa-nach-bundesratsbeschluss-wird-ein-afd-verbot-gepruft-wust-dringt-auf-einigung-16433766.html"
+            },
+            {
+              "name": "taz",
+              "url": "https://taz.de/Debatte-um-AfD-Verbot/!6240129/"
+            }
+          ]
+        },
+        {
+          "titel": "Weihnachtsgeschäft: Sieben von zehn Händlern enttäuscht",
+          "kurz": "Auch die Woche vor dem vierten Advent brachte keine Wende. Nur <b>13 Prozent</b> sind bisher zufrieden.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Der Handelsverband HDE befragte von Freitag bis Sonntag rund <b>300 Betriebe</b>. Bis Neujahr rechnet gut die Hälfte mit schlechten Geschäften, immerhin etwas weniger als eine Woche zuvor.",
+            "Für Geschenke geben die Menschen im Schnitt <b>262 Euro</b> aus, einen Euro weniger als im Vorjahr. Insgesamt erwartet der Verband für November und Dezember 129,2 Milliarden Euro Umsatz, rund zwei Prozent mehr. Die Inflation ist dabei nicht herausgerechnet."
+          ],
+          "einschaetzung": "Die Zahlen stammen vom Handelsverband. Die Umfrage misst Stimmung, nicht den tatsächlichen Umsatz.",
+          "quellen": [
+            {
+              "name": "retail-news.de",
+              "url": "https://retail-news.de/weihnachtsgeschaeft-2026-vierte-advent-hde/"
+            },
+            {
+              "name": "ZDFheute-Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Vier Meldungen vom Wochenende.",
+          "liste": [
+            "<b>Homberg (Ohm):</b> Ein Wohnhaus stürzt am Sonntagvormittag teilweise ein. Zwei Bewohner, <b>85 und 71 Jahre</b> alt, werden gerettet und sind außer Lebensgefahr. Vermutlich war Gas im Spiel.",
+            "<b>Leipzig:</b> Die Bahn kauft das Gebäude des Hauptbahnhofs zurück, das sie vor rund 30 Jahren abgegeben hatte. Der Wechsel folgt <b>2030</b>, der Preis bleibt geheim.",
+            "<b>Berlin:</b> Unbekannte werfen Pflastersteine gegen die <b>SPD-Zentrale</b>. Der Schaden ist gering, der Staatsschutz ermittelt.",
+            "<b>Rostock:</b> Nach Pyro-Angriffen rund um ein Spiel gegen Münster laufen <b>120 Ermittlungsverfahren</b>."
+          ],
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Homberg (Ohm)",
+              "suche": "Homberg Ohm Hessen"
+            },
+            {
+              "name": "Leipzig Hbf",
+              "suche": "Leipzig Hauptbahnhof"
+            }
+          ],
+          "einschaetzung": "Angaben von Polizei, Bahn und Nachrichtenagentur.",
+          "quellen": [
+            {
+              "name": "t-online (Homberg)",
+              "url": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101586340/zwei-bewohner-bei-hauseinsturz-in-mittelhessen-verletzt.html"
+            },
+            {
+              "name": "schiene.de (Leipzig)",
+              "url": "https://www.schiene.de/news-12788/Deutsche-Bahn-kauft-Leipziger-Hauptbahnhof-zurueck-2.html"
+            },
+            {
+              "name": "Tagesspiegel / dpa (SPD)",
+              "url": "https://www.tagesspiegel.de/berlin/dpa-spd-parteizentrale-in-berlin-mit-pflastersteinen-beworfen-16435890.html"
+            },
+            {
+              "name": "ZDFheute-Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Krim-Brücke: Jetzt steht auch die Bahn",
+          "kurz": "In der Nacht zu Sonntag griff die Ukraine die Bahnstrecke der Brücke an. Kiew spricht von <b>mehr als 20 Treffern</b>, Russland bestätigt nur den Stopp der Züge.",
+          "bewertung": "plausibel",
+          "orte": [
+            {
+              "name": "Krim-Brücke",
+              "suche": "Krim-Brücke Kertsch"
+            }
+          ],
+          "lang": [
+            "Die Fahrbahn für Autos ist seit dem <b>17. November</b> unterbrochen, damals stürzte ein Brückenbogen ein. Fällt auch die Schiene länger aus, verliert Moskau einen zentralen Nachschubweg. Nach einem Angriff am Donnerstag rollten die Züge bald wieder.",
+            "Der von Russland eingesetzte Krim-Chef Aksjonow zählt über <b>200 Drohnen und Raketen</b>. Später fiel auf der gesamten Halbinsel der Strom aus. In der Ukraine starben laut Präsident Selenskyj binnen eines Tages mindestens vier Menschen."
+          ],
+          "einschaetzung": "Den Stopp der Züge melden beide Seiten, Moskau nennt ihn vorübergehend. Wie schwer die Brücke beschädigt ist, lässt sich nicht unabhängig prüfen.",
+          "quellen": [
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/International/ukraine-targets-crimea-bridge-200-munitions-russia-aligned/story?id=139070452"
+            },
+            {
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/"
+            }
+          ]
+        },
+        {
+          "titel": "Drohne trifft Gaslager in Dschidda, Streit um zehn Tote in Sanaa",
+          "kurz": "Die Militärkoalition unter saudischer Führung macht die <b>Huthi</b> verantwortlich. Die wiederum melden zehn Tote durch einen saudischen Luftschlag, den Riad bestreitet.",
+          "bewertung": "vorsicht",
+          "orte": [
+            {
+              "name": "Dschidda",
+              "suche": "Dschidda Hafen Saudi-Arabien"
+            },
+            {
+              "name": "Sanaa",
+              "suche": "Sanaa Jemen"
+            }
+          ],
+          "lang": [
+            "In der Hafenstadt am Roten Meer traf es am Sonntag eine Anlage für <b>Flüssiggas</b>. Angaben zu Schäden oder Verletzten fehlten zunächst. Stunden vorher hatten die Huthi die saudischen Häfen dort zu Zielen erklärt.",
+            "In Sanaa soll eine Tankstelle getroffen worden sein, die Huthi nennen außerdem <b>33 Verletzte</b>. Die Koalition sagt, sie habe nur Ziele am Hafen Ras Isa und drei Schmuggelschiffe angegriffen, nicht die Hauptstadt."
+          ],
+          "einschaetzung": "Beide Seiten widersprechen sich, unabhängige Bestätigungen fehlen.",
+          "quellen": [
+            {
+              "name": "Euronews",
+              "url": "https://de.euronews.com/2026/12/20/jemen-huthis-10-tote-saudischer-luftangriff-sanaa"
+            },
+            {
+              "name": "The Defense Post",
+              "url": "https://thedefensepost.com/2026/12/20/saudi-led-coalition-says-houthi-drone-hit-jeddah-gas-facility/"
+            }
+          ]
+        },
+        {
+          "titel": "Israel: Tausende protestieren gegen neue Regierung",
+          "kurz": "In Tel Aviv kamen am Samstagabend laut AFP <b>7000 bis 8000</b> Menschen zusammen. Es war der bisher größte Protest gegen Ministerpräsident Gadi Eisenkot.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Tel Aviv",
+              "suche": "Tel Aviv Ayalon Highway"
+            }
+          ],
+          "lang": [
+            "Aufgerufen hatte Vorgänger <b>Benjamin Netanjahu</b>, der nach der Wahl im Oktober die Macht verlor. Er wirft Eisenkot vor, sich von arabischen Parteien stützen zu lassen. Diese hatten für ihn gestimmt, sitzen aber nicht in der Koalition.",
+            "Demonstranten blockierten die Stadtautobahn, die Polizei setzte Wasserwerfer ein. Sie meldet <b>43 verletzte Beamte</b> und 45 Festnahmen. Am kommenden Samstag will Netanjahu wieder auf die Straße."
+          ],
+          "einschaetzung": "Die Teilnehmerzahl schätzte eine Nachrichtenagentur, die übrigen Zahlen kommen von der Polizei.",
+          "quellen": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+            },
+            {
+              "name": "The Standard",
+              "url": "https://www.thestandard.com.hk/news/article/351923/Morning-Recap-December-21-2026"
+            }
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Weitere Meldungen aus aller Welt.",
+          "liste": [
+            "<b>USA:</b> Vizepräsident Vance wird beim rechten Kongress „America Fest“ in Phoenix <b>ausgebuht</b>. Der rechtsextreme Influencer Nick Fuentes hatte dazu aufgerufen.",
+            "<b>Irankrieg:</b> Laut US-Außenminister Rubio ist ein Ende <b>nicht näher gerückt</b>.",
+            "<b>Libanon:</b> Nach einer Großkundgebung der Hisbollah in Beirut fallen Schüsse. <b>Ein Anhänger</b> stirbt, der mutmaßliche Schütze ist gefasst.",
+            "<b>Türkei:</b> Das Beben am Vansee hat <b>fünf Menschen</b> verletzt, Häuser und Ställe sind beschädigt.",
+            "<b>Frankreich:</b> Ein Cyberangriff auf die Bank Crédit Mutuel Arkéa richtet laut Ermittlern <b>220 Millionen Euro</b> Schaden an."
+          ],
+          "bewertung": "plausibel",
+          "orte": [
+            {
+              "name": "Beirut",
+              "suche": "Beirut Libanon"
+            },
+            {
+              "name": "Muradiye, Provinz Van",
+              "suche": "Muradiye Van Türkei"
+            }
+          ],
+          "einschaetzung": "Agentur- und Behördenangaben. Rubios Zahl zur Straße von Hormus ist umstritten, siehe Faktencheck.",
+          "quellen": [
+            {
+              "name": "ZDFheute (Vance)",
+              "url": "https://www.zdfheute.de/politik/ausland/vance-buhrufe-rechtskonservativer-kongress-100.html"
+            },
+            {
+              "name": "Türkiye Today / AFP (Iran)",
+              "url": "https://www.turkiyetoday.com/world/rubio-says-us-no-closer-to-resolving-iran-war-3234888"
+            },
+            {
+              "name": "ZDFheute (Nahost-Blog)",
+              "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html"
+            },
+            {
+              "name": "Diken (türkisch, Erdbeben)",
+              "url": "https://www.diken.com.tr/vanda-deprem-bes-yarali/"
+            },
+            {
+              "name": "ZDFheute-Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "meldungen": [
+        {
+          "titel": "Neun Minuten Funkstille, dann Jubel: 96 schlägt Lautern 3:1",
+          "kurz": "Schwarze Bildschirme im Kölner Videokeller, zwei verschossene Elfmeter und drei Punkte: Hannover geht als <b>Neunter</b> in die Winterpause.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Heinz von Heiden Arena",
+              "suche": "Heinz von Heiden Arena Hannover"
+            }
+          ],
+          "lang": [
+            "Maurice Neubauer köpft in der <b>11. Minute</b> das 1:0, dann heißt es warten: Wegen einer Technikpanne dauert die Abseitsprüfung neun Minuten. Mario Sauer gleicht aus (31.). In der endlosen Nachspielzeit trifft Marcel Hartel zum 2:1 und scheitert danach <b>zweimal vom Punkt</b> am gerade eingewechselten Yannick Onohiol. Husseyn Chakroun macht es in der 81. Minute klar.",
+            "<b>40.300 Fans</b> sahen den letzten Auftritt des Jahres. FCK-Torwart Julian Krahl musste mit einer Knieverletzung raus. Trainer Sandro Wagner bittet sein Team vom <b>3. bis 10. Januar</b> ins türkische Belek. Weiter geht es am 15. Januar in Bielefeld."
+          ],
+          "einschaetzung": "Ergebnis, Torschützen und Technikpanne melden mehrere Quellen übereinstimmend.",
+          "quellen": [
+            {
+              "name": "kicker",
+              "url": "https://www.kicker.de/hannover-gegen-klautern-2026-bundesliga-5227252/spielbericht"
+            },
+            {
+              "name": "t-online Hannover",
+              "url": "https://hannover.t-online.de/region/hannover/id_101586464/kurioser-var-zwischenfall-hannover-96-schlaegt-1-fc-kaiserslautern.html"
+            },
+            {
+              "name": "kicker (Wagner)",
+              "url": "https://www.kicker.at/zwischenziel-erreicht-wagners-versoehnlicher-jahres-abschluss-1282910/artikel"
+            },
+            {
+              "name": "hessenschau (Spielplan)",
+              "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~team_id-14.html"
+            }
+          ]
+        },
+        {
+          "titel": "18:28 im Finale: DHB-Frauen holen EM-Silber",
+          "kurz": "Frankreich ist in Kattowitz eine Nummer zu groß. Trotzdem ist es Deutschlands erste EM-Medaille seit <b>1994</b>.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Spodek Kattowitz",
+              "suche": "Spodek Arena Katowice"
+            }
+          ],
+          "lang": [
+            "Schon zur Pause stand es <b>6:14</b>. Gegen Frankreichs Abwehr und Torhüterin Laura Glauser fand das Team von Markus Gaugisch kaum Lösungen. Nach dem Wechsel kam es noch auf 14:19 heran, näher nicht. Njinkeu, Leuchter und Döll warfen je <b>drei Tore</b>.",
+            "Für Frankreich ist es der zweite EM-Titel nach 2018, für Deutschland nach der WM im Vorjahr die zweite Silbermedaille in Folge. Bronze holt <b>Ungarn</b> mit einem 41:38 nach Verlängerung gegen Norwegen."
+          ],
+          "einschaetzung": "Ergebnis und Verlauf bestätigen der Verband, ZDF und Sportschau.",
+          "quellen": [
+            {
+              "name": "DHB",
+              "url": "https://dhb.de/news/em-finale-nationalmannschaft-frauen"
+            },
+            {
+              "name": "Sportschau",
+              "url": "https://www.sportschau.de/handball/frauen-em/deutschland-,spielbericht-frankreich-deutschland-106.html"
+            },
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-finale-frankreich-deutschland-spielbericht-100.html"
+            },
+            {
+              "name": "Sportschau (Bronze)",
+              "url": "https://www.sportschau.de/handball/frauen-em/ungarn-holt-bronze-nach-79-tore-krimi-gegen-norwegen,spielbericht-norwegen-ungarn-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Recken ärgern Magdeburg, Indians siegen am Pferdeturm",
+          "kurz": "Vor <b>9900 Fans</b> unterliegen die Recken dem SCM erst in den letzten Sekunden 34:36. Im Eishockey gewinnen die Indians, die Scorpions verlieren in der Verlängerung.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "ZAG Arena",
+              "suche": "ZAG Arena Hannover"
+            },
+            {
+              "name": "Eisstadion am Pferdeturm",
+              "suche": "Eisstadion am Pferdeturm Hannover"
+            }
+          ],
+          "lang": [
+            "Zur Pause stand es 19:19, elf Sekunden vor Schluss traf Felix Claar zur Entscheidung. August Pedersen warf <b>zehn Tore</b> für Hannover. Es ist das sechste Ligaspiel ohne Sieg, die Recken bleiben mit 13 Punkten Elfter. Morgen um <b>19 Uhr</b> geht es beim Vorletzten in Hamburg weiter.",
+            "Die Indians schlugen Halle <b>6:4</b> und feierten den achten Heimsieg nacheinander. Die Scorpions unterlagen beim Verfolger Tilburg <b>3:4</b> nach Verlängerung, bleiben aber mit vier Punkten Vorsprung vorn."
+          ],
+          "einschaetzung": "Ergebnisse aus Spielberichten von Verein, NDR und Fachpresse.",
+          "quellen": [
+            {
+              "name": "NDR / Sportschau",
+              "url": "https://www.sportschau.de/regional/ndr/grosser-kampf-kein-lohn-tsv-hannover-burgdorf-unterliegt-sc-magdeburg,recken-hannover-284.html"
+            },
+            {
+              "name": "Die Recken",
+              "url": "https://www.die-recken.de/recken-liefern-magdeburg-einen-intensiven-kampf/"
+            },
+            {
+              "name": "eishockeynews.de",
+              "url": "https://www.eishockeynews.de/artikel/oberliga-nord-punkteteilung-im-spitzenspiel-herne-verschafft-sich-luft-im-keller-1281757"
+            }
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Bundesliga, Sportler des Jahres und Darts.",
+          "liste": [
+            "<b>Freiburg ist Zweiter:</b> Keisuke Goto trifft tief in der Nachspielzeit zum <b>2:1</b> gegen Stuttgart. Nur Leverkusen steht besser da.",
+            "<b>Keller:</b> Schalke schlägt Gladbach <b>2:1</b>, ebenfalls in der Nachspielzeit. Union geht daheim gegen Hoffenheim <b>1:5</b> unter.",
+            "<b>Sportler des Jahres:</b> Alexander Zverev, Skirennfahrerin Emma Aicher und die <b>Hockey-Weltmeister</b> der Männer.",
+            "<b>Darts-WM:</b> Gabriel Clemens führt gegen Beau Greaves 2:0 und verliert <b>2:3</b>. Heute spielen Pietreczko gegen Rob Cross (nachmittags) und Schindler gegen Sedlacek (abends)."
+          ],
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Europa-Park Stadion Freiburg",
+              "suche": "Europa-Park Stadion Freiburg"
+            }
+          ],
+          "einschaetzung": "Ergebnisse aus Spielberichten, Darts-Termine laut Spielplan von dartn.de.",
+          "quellen": [
+            {
+              "name": "ZDFheute (Freiburg)",
+              "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-14-spieltag-sc-freiburg-vfb-stuttgart-spielbericht-100.html"
+            },
+            {
+              "name": "bundesliga.com (Schalke)",
+              "url": "https://www.bundesliga.com/de/bundesliga/news/fc-schalke-04-borussia-moenchengladbach-spieltag-14-spielbericht-highlights-40514"
+            },
+            {
+              "name": "kicker (Union)",
+              "url": "https://www.kicker.de/union-gegen-hoffenheim-2026-bundesliga-5226932/spielbericht"
+            },
+            {
+              "name": "SWR / Sportschau (Wahl)",
+              "url": "https://www.sportschau.de/regional/swr/swr-zverev-100.html"
+            },
+            {
+              "name": "Sport1 (Darts)",
+              "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-gabriel-clemens-verliert-unglaublichen-krimi-gegen-beau-greaves"
+            },
+            {
+              "name": "dartn.de (Spielplan)",
+              "url": "https://www.dartn.de/news/dart-wm-2027-spielplan-runde-2/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit war für uns gesperrt, heise.de ließ sich nicht abrufen. Die Trends stammen aus der Nacht zum Montag.",
+      "trends": [
+        {
+          "begriff": "vikings – lions",
+          "volumen": "200+",
+          "anlass": "NFL in der Nacht"
+        },
+        {
+          "begriff": "epic games store gratis spiele",
+          "volumen": "200+",
+          "anlass": "Täglich ein neues Spiel geschenkt"
+        },
+        {
+          "begriff": "oilers – ducks",
+          "volumen": "200+",
+          "anlass": "Eishockey in der NHL"
+        },
+        {
+          "begriff": "das fest der liebe",
+          "volumen": "200+",
+          "anlass": "Anlass im Feed nicht genannt"
+        },
+        {
+          "begriff": "vollmond dezember 2026",
+          "volumen": "100+",
+          "anlass": "Supermond an Heiligabend"
+        },
+        {
+          "begriff": "tevez abschiedsspiel",
+          "volumen": "100+",
+          "anlass": "Messi & Co. in der Bombonera"
+        },
+        {
+          "begriff": "dune 3 kritik",
+          "volumen": "100+",
+          "anlass": "Kinostart am Rekordwochenende"
+        },
+        {
+          "begriff": "kate beckinsale",
+          "volumen": "100+",
+          "anlass": "Vorwurf einer „Underworld“-Kollegin"
+        }
+      ],
+      "meldungen": [
+        {
+          "titel": "Supermond zu Weihnachten: So nah wie seit 2018 nicht",
+          "kurz": "In der Nacht zu Heiligabend ist um <b>2.28 Uhr</b> Vollmond, rund <b>356.700 Kilometer</b> entfernt. Hannover braucht allerdings Glück mit den Wolken.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Näher kam ein Vollmond der Erde zuletzt im Januar 2018, den nächsten gibt es erst 2028. Den Unterschied zu einem gewöhnlichen Vollmond sieht man aber kaum: Er wirkt etwa <b>sechs Prozent breiter</b>. Riesig erscheint er nur tief am Horizont, und das ist eine Täuschung.",
+            "Für die Nacht zu Donnerstag ist in Hannover <b>Regen</b> angesagt. Bessere Chancen könnte es am Dienstagabend geben, dann ist der Mond schon fast voll."
+          ],
+          "einschaetzung": "Uhrzeit und Entfernung sind berechnet, zwei Quellen nennen dieselben Werte. Unsicher ist nur das Wetter.",
+          "quellen": [
+            {
+              "name": "forschung-und-wissen.de",
+              "url": "https://www.forschung-und-wissen.de/nachrichten/astronomie/an-heiligabend-leuchtet-der-erdnaechste-supermond-seit-acht-jahren-133717684"
+            },
+            {
+              "name": "web.de",
+              "url": "https://web.de/magazine/wissen/weltraum/himmelsspektakel-24-dezember-letzter-supermond-jahres-43049676"
+            },
+            {
+              "name": "wetterdienst.de",
+              "url": "https://www.wetterdienst.de/Deutschlandwetter/Hannover/Vorhersage/"
+            }
+          ]
+        },
+        {
+          "titel": "„Dunesday“: Zwei Filme, ein Rekordwochenende",
+          "kurz": "„Avengers: Doomsday“ und „Dune: Part Three“ spielen in Nordamerika zusammen <b>443 Millionen Dollar</b> ein.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Den Löwenanteil holt Marvel mit <b>365 Millionen</b>, so viel wie kein Film zuvor an einem Startwochenende. „Dune“ kommt auf 78 Millionen. Zum Vergleich: „Barbie“ und „Oppenheimer“ schafften 2023 zusammen 244,5 Millionen.",
+            "Bei der Kritik dreht sich das Bild: Auf Rotten Tomatoes sind <b>77 Prozent</b> der Rezensionen zu „Dune“ positiv, bei „Doomsday“ nur rund 40."
+          ],
+          "einschaetzung": "Die Umsätze sind Schätzungen vom Sonntag, endgültige Zahlen folgen meist zu Wochenbeginn.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/panorama/avengers-doomsday-dune-dunesday-kino-rekord-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Messi und Buffon verabschieden Carlos Tevez",
+          "kurz": "In Buenos Aires feiert der Argentinier sein Abschiedsspiel mit <b>vier eigenen Toren</b>. Endstand: 7:5.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "La Bombonera",
+              "suche": "La Bombonera Buenos Aires"
+            }
+          ],
+          "lang": [
+            "Lionel Messi trug drei Treffer bei, einen davon per Kopf. Auch Gianluigi Buffon, Ryan Giggs, Sergio Agüero und Boca-Legende <b>Martín Palermo</b> liefen auf. Palermo brauchte für seinen Elfmeter drei Versuche."
+          ],
+          "einschaetzung": "Mehrere argentinische Medien berichten, das Ergebnis stammt aus einem davon.",
+          "quellen": [
+            {
+              "name": "A24 (spanisch)",
+              "url": "https://www.a24.com/deportes/carlos-tevez-tuvo-su-partido-despedida-la-bombonera-goles-lionel-messi-martin-palermo-y-otras-figuras-n1627813"
+            },
+            {
+              "name": "San Juan 8 (spanisch)",
+              "url": "https://www.sanjuan8.com/ovacion/con-un-poker-goles-tevez-brillo-su-despedida-la-bombonera-n1627808"
+            }
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Schnell sein lohnt sich.",
+          "liste": [
+            "<b>Gratis bei Epic:</b> „Graveyard Keeper“, ein Aufbauspiel rund um einen Friedhof, gibt es noch bis heute <b>kurz vor 17 Uhr</b> geschenkt. Danach kommt das nächste Überraschungsspiel."
+          ],
+          "bewertung": "gesichert",
+          "einschaetzung": "Spiel und Dauer nennen Fachportale, die Uhrzeit des täglichen Wechsels kommt von GamePro.",
+          "quellen": [
+            {
+              "name": "Notebookcheck",
+              "url": "https://www.notebookcheck.com/Epic-Games-Store-veroeffentlicht-fuenftes-kostenloses-Mystery-Game-zu-Weihnachten-2026.1484625.0.html"
+            },
+            {
+              "name": "GamePro",
+              "url": "https://www.gamepro.de/artikel/epic-games-adventskalender-2026-taegliche-spiele,3465211.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Korrektur:</b> Gestern schrieben wir, Heiligabend werde wohl trocken bei höchstens 7 Grad. Inzwischen erwartet wetter.com <b>Regen, Wind und rund 10 Grad</b>.",
+    "<b>Nachtrag Vansee:</b> Gestern waren nach dem Erdbeben noch keine Schäden bekannt. Inzwischen melden die Behörden <b>fünf Verletzte</b>, auf Bildern sind beschädigte Häuser zu sehen.",
+    "<b>Sanaa:</b> Die Zahl der Toten stieg von sieben auf <b>zehn</b>, genannt wird sie nur von den Huthi. Die Koalition bestreitet, die Stadt überhaupt angegriffen zu haben.",
+    "<b>Straße von Hormus:</b> Rubio sagt, der Verkehr sei zu <b>80 Prozent</b> wiederhergestellt. Die Agentur AFP verweist auf einen Datenbericht, nach dem das Gegenteil gilt: Demnach liegt die Handelsschifffahrt dort 80 Prozent <b>unter</b> dem früheren Niveau."
+  ],
+  "woche": [
+    {
+      "wann": "Mo 21. Dez",
+      "titel": "Der kürzeste Tag des Jahres",
+      "text": "Morgens Nebel möglich, dann meist wolkig bei <b>3 bis 8 Grad</b>. Ob mittags Schauer kommen, sehen die Dienste unterschiedlich. Sonne von <b>8.28 bis 16.09 Uhr</b>, Wintersonnenwende um 21.50 Uhr. Weihnachtsmarkt bis 21 Uhr. Darts-WM mit Pietreczko und Schindler."
+    },
+    {
+      "wann": "Di 22. Dez",
+      "titel": "Letzter Tag Weihnachtsmarkt",
+      "text": "Sonne und Wolken, trocken, <b>3 bis 8 Grad</b>. Die Buden in der Altstadt öffnen noch einmal von <b>11 bis 21 Uhr</b>. <b>19 Uhr:</b> HC Hamburg – Recken. Eurojackpot-Ziehung."
+    },
+    {
+      "wann": "Mi 23. bis So 27. Dez",
+      "titel": "Nasses, mildes Fest",
+      "text": "Mittwoch und Heiligabend Regen, dazu windig und bis <b>10 Grad</b>. An den Feiertagen meist trocken bei 6 bis 11 Grad. <b>Mi:</b> 20 Uhr Scorpions – Rostock. <b>Do, 2.28 Uhr:</b> Supermond. Wertstoffhöfe sind an Heiligabend und den Feiertagen zu."
+    }
+  ]
+}
