@@ -1,0 +1,623 @@
+{
+ "stand": "Stand: Mittwoch, 30. Dezember, 3 Uhr",
+ "kurz": [
+  "<b>Leverkusen:</b> Nach dem Hauseinsturz sind <b>vier Tote</b> geborgen, vier Menschen werden noch vermisst. Die Staatsanwaltschaft ermittelt gegen einen schwer verletzten <b>56-jährigen Bewohner</b> wegen einer möglichen Sprengstoffexplosion.",
+  "<b>Kuba:</b> Im UN-Sicherheitsrat verteidigen die USA ihren Luftschlag auf Havanna, Russland und China verurteilen ihn. Konsequenzen gibt es wegen des <b>US-Vetos</b> keine, Trump droht mit weiteren Angriffen.",
+  "<b>Tanken:</b> Der Mineralölverband rechnet ab Neujahr mit bis zu <b>30 Cent</b> mehr pro Liter, vor allem weil der Tankrabatt ausläuft. Ab <b>6. Januar</b> greift ein staatlicher Preisdeckel.",
+  "<b>Ukraine:</b> Vor der Neujahrs-Waffenruhe warnt Selenskyj vor einem Angriff mit <b>bis zu 70 Raketen</b>. Heute und morgen sollen je 700 Gefangene ausgetauscht werden.",
+  "<b>Sport:</b> Lindvik gewinnt in Oberstdorf, Geiger ist als <b>16.</b> bester Deutscher – erstmals in 75 Tournee-Jahren kein DSV-Adler in den Top 15. Van Gerwen und Greaves sind bei der Darts-WM raus.",
+  "<b>Heute:</b> Regen und Wind bei <b>9 bis 10 Grad</b>. Schindler spielt um <b>15.15 Uhr</b> im WM-Achtelfinale, um 20 Uhr empfangen die Indians Leipzig."
+ ],
+ "ressorts": [
+  {
+   "id": "hannover",
+   "untertitel": "Vor der Haustür",
+   "hinweis": "Das Portal hannover.de war für uns heute nicht abrufbar, NDR Niedersachsen ebenfalls nicht.",
+   "meldungen": [
+    {
+     "titel": "Wasser im Kröpcke: Absperrungen und stehende Rolltreppen",
+     "kurz": "In Hannovers wichtigster U-Bahn-Station sind nach einem Wasserschaden <b>Teile abgesperrt</b>, einige Rolltreppen stehen still.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "U-Bahn-Station Kröpcke",
+       "suche": "U-Bahn-Station Kröpcke Hannover"
+      },
+      {
+       "name": "Niki-de-Saint-Phalle-Promenade",
+       "suche": "Niki-de-Saint-Phalle-Promenade Hannover"
+      }
+     ],
+     "lang": [
+      "Auslöser ist nach Angaben der Üstra offenbar eine geplatzte Leitung in einer Apotheke an der <b>Niki-de-Saint-Phalle-Promenade</b>, also in der Passage oberhalb der Station. Das Wasser lief von dort in die unterirdischen Bereiche.",
+      "Von Fahrplanänderungen ist bislang keine Rede, die Züge halten weiter. Wer auf Rolltreppen oder bestimmte Zugänge angewiesen ist, sollte mehr Zeit einplanen. Wie lange die Reparatur dauert, ist offen."
+     ],
+     "einschaetzung": "Die Angaben stammen von der Üstra, über Radio Hannover; zur Dauer gibt es noch nichts.",
+     "quellen": [
+      {
+       "name": "Radio Hannover",
+       "url": "https://www.radio-hannover.de/hannover-news/wasserschaden-in-der-u-bahn-station-kroepcke"
+      }
+     ]
+    },
+    {
+     "titel": "Zeugnis-Panne: Sieben Familien wollen Schadenersatz vom Land",
+     "kurz": "Nach den massenhaft fehlerhaften Zeugnissen in Niedersachsen liegen dem Land <b>sieben Anträge auf Schadenersatz</b> vor, einer ist schon abgelehnt.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Kultusministerium Niedersachsen",
+       "suche": "Niedersächsisches Kultusministerium Hannover"
+      }
+     ],
+     "lang": [
+      "Die meisten Anträge kommen von Oberschulen. Brisanter sind die Fachschulen: Dort waren kurz vor Weihnachten fast <b>13.000 falsche Zeugnisse</b> bekannt geworden, in zwölf Fällen wurde ein Abschluss zu Unrecht verweigert. Manche Betroffene haben deshalb ein Jahr an einer teuren Privatschule wiederholt.",
+      "Kultusministerin Julia Willie Hamburg lehnt eine Pauschalentschädigung ab, wie sie der Landeselternrat fordert. Wer einen konkreten Schaden belegen kann, hat aber Chancen. Parallel prüft das Land, ob Verantwortliche in Schulen, Behörden und Ministerium dienstrechtlich belangt werden."
+     ],
+     "einschaetzung": "Zahlen und Aussagen kommen aus dem Ministerium und sind klar zugeordnet.",
+     "quellen": [
+      {
+       "name": "Radio Hannover",
+       "url": "https://www.radio-hannover.de/hannover-news/fehlerhafte-zeugnisse-sieben-antraege-auf-schadenersatz"
+      }
+     ]
+    },
+    {
+     "titel": "Januar wird zäh: Schillerstraße dicht, drei S-Bahn-Linien fallen aus",
+     "kurz": "Ab <b>4. Januar</b> ist die Schillerstraße in der City bis voraussichtlich Anfang Februar voll gesperrt. Schon ab Samstagabend fehlen <b>S6, S21 und S51</b>.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Schillerstraße",
+       "suche": "Schillerstraße Hannover"
+      },
+      {
+       "name": "Posttunnel",
+       "suche": "Posttunnel Hannover"
+      }
+     ],
+     "lang": [
+      "Autos werden während der Bauarbeiten weiträumig über Celler, Herschel-, Kurt-Schumacher- und Rosenstraße umgeleitet. Busse, Taxis und einige Anlieger dürfen weiter durch den Posttunnel, das Galeria-Parkhaus bleibt über die Umleitung erreichbar. Radfahrer weichen über Kurt-Schumacher- und Kanalstraße aus.",
+      "Bei der S-Bahn baut DB InfraGO: Von <b>Samstag, 18 Uhr, bis Freitag, 8. Januar, 4 Uhr</b> fährt keine S6 nach Celle, Ersatz ist die S7 über Lehrte. Die Verstärker S21 und S51 entfallen ganz, bei der S3 fallen nur die Zusatzfahrten Lehrte–Hannover weg."
+     ],
+     "einschaetzung": "Sperrung und Fahrplan sind amtlich angekündigt und in den Auskunfts-Apps hinterlegt.",
+     "quellen": [
+      {
+       "name": "Radio Hannover: Schillerstraße",
+       "url": "https://www.radio-hannover.de/hannover-news/einschraenkungen-in-der-city-schillerstrasse-wird-gesperrt"
+      },
+      {
+       "name": "t-online Hannover: S-Bahn",
+       "url": "https://hannover.t-online.de/region/hannover/id_101593798/hannover-drei-s-bahn-linien-fallen-anfang-januar-2027-aus.html"
+      }
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "Was sonst in Hannover und der Region wichtig ist.",
+     "liste": [
+      "<b>Velorouten:</b> Aha und Stadt haben neue Absprachen für den Winterdienst getroffen. Die fertigen Velorouten sollen diesmal mit höchster Priorität geräumt werden, der ADFC begrüßt das.",
+      "<b>Kuba-Demo:</b> Über 200 Menschen protestierten am Montag am Steintor gegen den US-Angriff auf Kuba.",
+      "<b>Wohneigentum:</b> Laut einer IW-Studie für Interhyp frisst eine Wohnung in der Region Hannover <b>25 Prozent</b> des Familien-Nettos, genau Bundesschnitt. Im Kreis Hameln-Pyrmont sind es nur 14 Prozent.",
+      "<b>Babynamen:</b> In Niedersachsen und Bremen liegen 2026 <b>Sophia</b> und <b>Noah</b> vorn, Emma fällt aus den Top Ten."
+     ],
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Steintor",
+       "suche": "Steintor Hannover"
+      }
+     ],
+     "lang": [
+      "Kleinere Meldungen aus Radio Hannover und t-online Hannover vom Dienstag."
+     ],
+     "einschaetzung": "Belegte Einzelmeldungen; die Studie wurde von einem Baufinanzierer in Auftrag gegeben.",
+     "quellen": [
+      {
+       "name": "Radio Hannover: Velorouten",
+       "url": "https://www.radio-hannover.de/hannover-news/schnee-und-eis-aha-will-velorouten-besser-raeumen"
+      },
+      {
+       "name": "Radio Hannover: Kuba-Demo",
+       "url": "https://www.radio-hannover.de/hannover-news/demo-gegen-us-angriff-auf-kuba"
+      },
+      {
+       "name": "t-online: Wohneigentum",
+       "url": "https://hannover.t-online.de/region/hannover/id_101596236/wohnung-kaufen-bei-hannover-in-diesen-landkreisen-ist-eigentum-bezahlbar.html"
+      },
+      {
+       "name": "t-online: Babynamen",
+       "url": "https://hannover.t-online.de/region/hannover/id_101595734/beliebteste-babynamen-in-niedersachsen-einstiger-favorit-faellt-aus-top-ten.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deutschland",
+   "meldungen": [
+    {
+     "titel": "Leverkusen: Vier Tote, Ermittlungen gegen einen Bewohner",
+     "kurz": "Aus den Trümmern des eingestürzten Wohnhauses sind inzwischen <b>vier Tote</b> geborgen. Die Staatsanwaltschaft verdächtigt einen <b>56-Jährigen</b>, eine Explosion ausgelöst zu haben.",
+     "bewertung": "plausibel",
+     "orte": [
+      {
+       "name": "Leverkusen",
+       "suche": "Leverkusen"
+      }
+     ],
+     "lang": [
+      "Vier Menschen werden weiter unter dem Schutt vermutet, asbesthaltiges Material bremst die Suche. Der beschuldigte Hausbewohner wurde selbst schwer verletzt und konnte noch nicht vernommen werden. Ermittelt wird wegen des Verdachts einer Sprengstoffexplosion mit Todesfolge, Handys, ein Tablet und sein Auto wurden sichergestellt.",
+      "Aus Ermittlerkreisen heißt es, es könne eine <b>Beziehungstat</b> sein, unter den Toten soll die frühere Partnerin des Mannes sein. Die Staatsanwaltschaft bestätigt das nicht: Ein gesichertes Motiv gebe es noch nicht. Videos sollen kurz vor dem Einsturz einen Feuerschein im Haus zeigen."
+     ],
+     "einschaetzung": "Opferzahl und Ermittlungsverfahren sind offiziell, das Motiv stammt nur aus unbestätigten Ermittlerkreisen.",
+     "quellen": [
+      {
+       "name": "Tagesspiegel (dpa)",
+       "url": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-vier-tote-nach-hauseinsturz-in-leverkusen-ermittler-vermuten-beziehungstat--ermittlungen-gegen-56-jahrigen-bewohner-16464008.html"
+      },
+      {
+       "name": "taz",
+       "url": "https://taz.de/Hauseinsturz-in-Leverkusen/!6241877/"
+      }
+     ]
+    },
+    {
+     "titel": "Sprit wird teurer – dann kommt der Preisdeckel",
+     "kurz": "Der Branchenverband Fuels und Energie erwartet zum Jahreswechsel Aufschläge von <b>bis zu 30 Cent je Liter</b>. Ab dem <b>6. Januar</b> gelten bundesweite Höchstpreise.",
+     "bewertung": "plausibel",
+     "lang": [
+      "Den größten Brocken macht laut Verband das Ende des befristeten Tankrabatts aus, knapp <b>17 Cent</b>. Dazu kommen 8 bis 11 Cent, weil mehr Biokraftstoff beigemischt werden muss (Quote steigt von 12 auf 17,5 Prozent), und rund ein Cent durch den CO2-Preis. Der Verband sagt aber selbst, dass sich daraus kein fester Preis an der Zapfsäule ableiten lässt.",
+      "Der Staat zieht gegen: Das Bundeskartellamt veröffentlicht am 5. Januar erstmals Obergrenzen für E5, E10 und Diesel, die ab dem 6. mittags gelten, vorerst bis Ende April. Verstöße kosten bis zu 100.000 Euro. Die Branche hält den Deckel für falsch und warnt vor Engpässen in teuren Regionen."
+     ],
+     "einschaetzung": "Die 30 Cent sind eine Rechnung des Interessenverbands, nicht eine Preisprognose; Regierung und Verbraucherschützer kommen in der Quelle nicht zu Wort.",
+     "quellen": [
+      {
+       "name": "Handelsblatt (dpa)",
+       "url": "https://www.handelsblatt.com/politik/deutschland/autofahren-verband-sprit-koennte-ab-neujahr-30-cent-teurer-werden/100280916.html"
+      },
+      {
+       "name": "Tagesspiegel (dpa)",
+       "url": "https://www.tagesspiegel.de/wirtschaft/dpa-autofahren-verband-sprit-konnte-ab-neujahr-30-cent-teurer-werden-16464404.html"
+      }
+     ]
+    },
+    {
+     "titel": "Silvester-Vorboten: Schwerere Böller-Verletzungen, Grenzkontrollen",
+     "kurz": "Eine Handchirurgin berichtet von deutlich <b>schwereren Verletzungen</b> durch illegale Kugelbomben. In Groningen kassierte die Polizei <b>über 600 Kilo</b> Feuerwerk von Reisenden aus Deutschland.",
+     "bewertung": "plausibel",
+     "orte": [
+      {
+       "name": "Groningen",
+       "suche": "Groningen Niederlande"
+      }
+     ],
+     "lang": [
+      "Nach Schilderung der Ärztin müssen immer öfter Finger oder ganze Hände amputiert werden. Kugelbomben sind in Deutschland für Privatleute verboten, kommen aber über das Internet und aus dem Ausland ins Land.",
+      "Umgekehrt holen sich die Niederlande ihr Problem von hier: Dort ist privates Feuerwerk weitgehend verboten, also kaufen viele in Deutschland ein. Die Polizei in Groningen hat an der Grenze entsprechend kontrolliert."
+     ],
+     "einschaetzung": "Beide Punkte stammen aus dem ZDF-Ticker; die Ärztin schildert ihre klinische Erfahrung, keine Statistik.",
+     "quellen": [
+      {
+       "name": "ZDFheute Newsticker",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "Was sonst in Deutschland wichtig ist.",
+     "liste": [
+      "<b>Abstammungsrecht:</b> Justizministerin Hubig will, dass die Partnerin der Mutter ab der Geburt automatisch Co-Mutter ist. Im Koalitionsvertrag steht das nicht.",
+      "<b>Jülich:</b> Nach einer Hausexplosion wurde im Keller die Leiche eines jungen Mannes gefunden, ein DNA-Test soll klären, ob es der Vermisste ist.",
+      "<b>Cottbus:</b> Unbekannte haben über die Feiertage die Gedenktafel am Ort der früheren Synagoge gestohlen.",
+      "<b>KfW:</b> Die Förderbank schießt 2027 bis 2029 bis zu <b>eine Milliarde Euro</b> aus eigenen Mitteln zu und entlastet so den Bundeshaushalt.",
+      "<b>Dax:</b> Bei dünnem Handel schloss der Leitindex am Dienstag mit <b>26.494 Punkten</b> leicht im Plus."
+     ],
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Jülich",
+       "suche": "Jülich"
+      },
+      {
+       "name": "Cottbus",
+       "suche": "Cottbus"
+      }
+     ],
+     "lang": [
+      "Kurzmeldungen aus dem ZDF-Nachrichtenticker vom Dienstag."
+     ],
+     "einschaetzung": "Knappe Agenturmeldungen, inhaltlich unstrittig.",
+     "quellen": [
+      {
+       "name": "ZDFheute Newsticker",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "welt",
+   "meldungen": [
+    {
+     "titel": "Kuba vor der UN: Viel Empörung, keine Folgen",
+     "kurz": "Der Sicherheitsrat hat auf Antrag Russlands und Chinas über den US-Luftschlag auf Havanna beraten. Weil die USA ein <b>Veto</b> haben, war eine Verurteilung nie realistisch.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "UN-Hauptquartier",
+       "suche": "UN Headquarters New York"
+      },
+      {
+       "name": "Havanna",
+       "suche": "Havanna Kuba"
+      }
+     ],
+     "lang": [
+      "US-Botschafter Mike Waltz blieb bei Trumps Linie: Kubas Drohnen- und Raketenprogramm sei eine direkte Bedrohung, zudem stünden auf der Insel russische und chinesische Militär- und Spionageanlagen. Russland nannte Kuba harmlos, China pochte auf Kubas Souveränität. Großbritannien sagte, es sei vorher nicht informiert worden, Kolumbien stellte sich hinter Washington. UN-Chef Guterres rief beide Seiten zur Zurückhaltung auf.",
+      "Trump droht mit weiteren Schlägen. In Washington wächst der Gegenwind: 18 Senatoren verlangen, ohne Zustimmung des Kongresses keine neuen Angriffe zu fliegen, und wollen bis <b>4. Januar</b> die Rechtsgrundlage sehen. Panama bietet sich als Ort für Gespräche an."
+     ],
+     "einschaetzung": "Ablauf und Positionen sind von mehreren Medien übereinstimmend berichtet; die US-Bedrohungsthese bleibt unbelegt.",
+     "quellen": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452309/"
+      },
+      {
+       "name": "Handelsblatt",
+       "url": "https://www.handelsblatt.com/politik/international/kuba-krise-nach-us-angriff-auf-kuba-un-sicherheitsrat-tagt/100280823.html"
+      }
+     ]
+    },
+    {
+     "titel": "Ukraine: Raketen-Warnung vor der Neujahrs-Waffenruhe",
+     "kurz": "Selenskyj warnt zum dritten Mal in dieser Woche vor einem russischen Großangriff mit <b>bis zu 70 Raketen</b>. Gleichzeitig steht der Austausch von je <b>700 Gefangenen</b> an.",
+     "bewertung": "plausibel",
+     "orte": [
+      {
+       "name": "Kyjiw",
+       "suche": "Kyjiw Ukraine"
+      },
+      {
+       "name": "Sumy",
+       "suche": "Sumy Ukraine"
+      }
+     ],
+     "lang": [
+      "Die Warnung stützt sich auf den ukrainischen Militärgeheimdienst. Kyjiw befürchtet ein Muster wie vor der Weihnachtspause, als Russland kurz vor Beginn noch massiv angriff. Schon in der Nacht zu Dienstag gab es Stromausfälle in neun Regionen, bei einem Drohnenangriff in Sumy starben drei Menschen.",
+      "Die von den USA vermittelte 48-Stunden-Waffenruhe ist die zweite von dreien über die Feiertage. Der Gefangenenaustausch soll heute und morgen in Belarus stattfinden. Außenminister Sybiha wirft Moskau vor, die Pausen zum Aufrüsten zu nutzen."
+     ],
+     "einschaetzung": "Die Raketenzahl ist eine Geheimdienstangabe einer Kriegspartei; zum Beginn der Waffenruhe widersprechen sich die Quellen (siehe Faktencheck).",
+     "quellen": [
+      {
+       "name": "Euronews",
+       "url": "https://de.euronews.com/2026/12/29/selenskyj-warnt-vor-russischen-raketen-vor-der-neujahrs-waffenruhe"
+      },
+      {
+       "name": "Tagesspiegel Liveblog",
+       "url": "https://www.tagesspiegel.de/internationales/liveblog/mit-bis-zu-70-raketen-selenskyj-warnt-erneut-vor-russischem-grossangriff-16206302.html"
+      }
+     ]
+    },
+    {
+     "titel": "Italien liefert vor der Wahl keine neuen Waffen an Kyjiw",
+     "kurz": "Melonis Kabinett hat die Ukraine-Hilfe für 2027 verlängert, neue Waffenlieferungen aber <b>bis nach der Parlamentswahl</b> auf Eis gelegt.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Rom",
+       "suche": "Palazzo Chigi Rom"
+      }
+     ],
+     "lang": [
+      "Der Kompromiss geht auf Lega-Chef Matteo Salvini zurück, der mit einem Veto gedroht hatte. Zivile und humanitäre Hilfe läuft weiter, ebenso bereits genehmigte Lieferungen. Gewählt wird spätestens im Herbst 2027, in der Koalition wird über einen Termin um <b>Mai oder Juni</b> spekuliert.",
+      "Innenpolitisch ist das Kalkül klar: Laut einer Demopolis-Umfrage lehnen <b>56 Prozent</b> der Italiener Waffen für die Ukraine ab. Salvini bekommt zudem Konkurrenz von einer neuen Rechtspartei, die jede Ukraine-Hilfe ablehnt."
+     ],
+     "einschaetzung": "Von Reuters und dem ZDF-Ticker übereinstimmend gemeldet.",
+     "quellen": [
+      {
+       "name": "Reuters via Yahoo",
+       "url": "https://www.yahoo.com/news/articles/italy-hold-off-military-aid-132202428.html"
+      },
+      {
+       "name": "ZDFheute Newsticker",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "Was sonst in der Welt wichtig ist.",
+     "liste": [
+      "<b>Südsudan:</b> Ärzte ohne Grenzen schließt nach bewaffneten Überfällen zwei Kliniken für sechs Wochen, bis zu 100.000 Menschen sind betroffen.",
+      "<b>Moskau:</b> Ex-Vizeverteidigungsminister Timur Iwanow muss wegen Korruption und Geldwäsche <b>13,5 Jahre</b> in Haft.",
+      "<b>Israel:</b> Sicherheitsminister spricht nach gewaltsamen Protesten in Tel Aviv, bei denen auch arabische Staatsbürger angegriffen wurden, von Terrorismus.",
+      "<b>USA:</b> In Tucson sind zwei F-16 der Nationalgarde auf dem Rollfeld kollidiert und in Brand geraten, die Piloten kamen heraus."
+     ],
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Tucson",
+       "suche": "Tucson International Airport"
+      }
+     ],
+     "lang": [
+      "Kurzmeldungen aus dem ZDF-Ticker und US-Lokalmedien."
+     ],
+     "einschaetzung": "Knappe Agenturmeldungen; zu Tucson laufen die Untersuchungen.",
+     "quellen": [
+      {
+       "name": "ZDFheute Newsticker",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      },
+      {
+       "name": "AZ Family: Tucson",
+       "url": "https://www.azfamily.com/2026/12/29/two-f-16-jets-catch-fire-tucson-airport-pilots-evaluated/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "hinweis": "Die Recken sind im Spielplan bis zum Jahreswechsel nicht gefordert; das Datum des Scorpions-/Indians-Berichts war nicht eindeutig.",
+   "meldungen": [
+    {
+     "titel": "Oberstdorf: Lindvik siegt, deutsche Adler so schwach wie nie",
+     "kurz": "Der Norweger Marius Lindvik gewinnt den Tournee-Auftakt mit <b>308,4 Punkten</b>. Bester Deutscher ist Karl Geiger auf <b>Platz 16</b>.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Schattenbergschanze",
+       "suche": "Schattenbergschanze Oberstdorf"
+      }
+     ],
+     "lang": [
+      "Hinter Lindvik landeten Vorjahressieger Domen Prevc und der Österreicher Stephan Embacher. Für das DSV-Team ist es ein historischer Tiefpunkt: Zum ersten Mal in <b>75 Tournee-Jahren</b> hatte es zum Auftakt keinen Springer unter den besten 15.",
+      "Neben Geiger kamen nur Andreas Wellinger (21.) und Philipp Raimund (26.) in den zweiten Durchgang, Pius Paschke und Luca Roth flogen schon im K.-o.-Duell raus. Weiter geht es am Silvestertag mit der Quali in Garmisch-Partenkirchen, am Neujahrstag folgt das Springen."
+     ],
+     "einschaetzung": "Ergebnis bei Sportschau und ZDF identisch.",
+     "quellen": [
+      {
+       "name": "Sportschau",
+       "url": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-maenner-bericht-karl-geiger-philipp-raimund-marius-lindvik,vierschanzentournee-weltcup-oberstdorf-auftakt-philipp-raimund-karl-geiger-100.html"
+      },
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-maenner-oberstdorf-100.html"
+      }
+     ]
+    },
+    {
+     "titel": "Darts-WM: Van Gerwen und Greaves raus, Schindler heute dran",
+     "kurz": "Michael van Gerwen verliert <b>2:4 gegen Ryan Joyce</b>, Beau Greaves' historischer Lauf endet <b>2:4 gegen Rob Cross</b>. Max Hopp scheitert 2:4 an Dave Chisnall.",
+     "bewertung": "gesichert",
+     "orte": [
+      {
+       "name": "Alexandra Palace",
+       "suche": "Alexandra Palace London"
+      }
+     ],
+     "lang": [
+      "Greaves war als erste Frau überhaupt ins Achtelfinale eingezogen, Cross steht nun im Viertelfinale. Stephen Bunting setzte sich 4:1 gegen Raymond van Barneveld durch. Damit ist <b>Martin Schindler</b> der letzte Deutsche im Turnier.",
+      "Heute steigen die übrigen Achtelfinals: Schindler trifft um <b>15.15 Uhr</b> auf Andrew Gilding, am Abend (20.15 Uhr) spielt Luke Humphries gegen Jermaine Wattimena. Silvester ist spielfrei, das Finale steigt am 3. Januar."
+     ],
+     "einschaetzung": "Ergebnisse von Sportschau, Kicker und Standard übereinstimmend.",
+     "quellen": [
+      {
+       "name": "Sportschau: Spielplan",
+       "url": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356320/greaves-maerchen-endet-im-wm-achtelfinale-auch-van-gerwen-out?rank=1"
+      },
+      {
+       "name": "Kicker",
+       "url": "https://www.kicker.de/niederlage-gegen-chisnall-hopp-verpasst-achtelfinale-1284834/artikel"
+      }
+     ]
+    },
+    {
+     "titel": "Ex-96-Coach Titz offenbar vor Wechsel nach Nimwegen",
+     "kurz": "Christian Titz, im September bei Hannover 96 entlassen, soll laut niederländischen Medien neuer Trainer bei <b>NEC Nijmegen</b> werden.",
+     "bewertung": "vorsicht",
+     "orte": [
+      {
+       "name": "Goffertstadion",
+       "suche": "Goffertstadion Nijmegen"
+      }
+     ],
+     "lang": [
+      "NEC spielt in der Europa League und braucht einen Nachfolger, weil Dick Schreuder angeblich zu Sporting Kansas City in die MLS geht. Bestätigt hat bisher keiner der Beteiligten etwas.",
+      "Titz hatte mit Magdeburg und danach mit 96 den Aufstieg jeweils knapp verpasst und war am 14. September in Hannover gegangen worden. Die Roten selbst haben Winterpause, weiter geht es am 15. Januar in Bielefeld."
+     ],
+     "einschaetzung": "Nur Medienberichte, keine offizielle Bestätigung.",
+     "quellen": [
+      {
+       "name": "t-online Hannover (dpa)",
+       "url": "https://hannover.t-online.de/region/hannover/id_101595250/hannover-96-ex-trainer-christian-titz-vor-wechsel-in-die-niederlande.html"
+      }
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "Was sonst im Sport wichtig ist.",
+     "liste": [
+      "<b>Scorpions:</b> 6:0 gegen Herne, Torhüter Fabian Gensicke mit seinem zweiten Shutout. Die Scorpions führen die Oberliga Nord zusammen mit Tilburg an.",
+      "<b>Indians:</b> 3:2-Sieg beim Tabellenletzten Neuwied. Heute um <b>20 Uhr</b> kommen die Icefighters Leipzig an den Pferdeturm.",
+      "<b>Tennis:</b> Heute Finale beim Show-Turnier in Riad zwischen Novak Djokovic und Lorenzo Musetti.",
+      "<b>Cricket:</b> Australien gegen Neuseeland geht in Melbourne in den fünften und letzten Tag des dritten Tests."
+     ],
+     "bewertung": "plausibel",
+     "orte": [
+      {
+       "name": "Eisstadion am Pferdeturm",
+       "suche": "Eisstadion am Pferdeturm Hannover"
+      }
+     ],
+     "lang": [
+      "Die Eishockey-Ergebnisse stammen aus dem Oberliga-Bericht von Eishockey News, der kein Datum trägt; nach Gegnern und Spielplan dürfte es sich um die Spiele vom Montag handeln."
+     ],
+     "einschaetzung": "Ergebnisse belegt, das Spieldatum leiten wir aus dem Spielplan ab.",
+     "quellen": [
+      {
+       "name": "Eishockey News",
+       "url": "https://www.eishockeynews.de/artikel/oberliga-nord-scorpions-und-trappers-mit-shutouts-hamm-neuer-tabellendritter-1281760"
+      },
+      {
+       "name": "tennisnet",
+       "url": "https://www.tennisnet.com/news/six-kings-slam-novak-djokovic-bezwingt-alexander-zverev-endspiel-gegen-musetti"
+      },
+      {
+       "name": "The Guardian: Cricket",
+       "url": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "netz",
+   "hinweis": "Reddit (r/hannover, r/de) haben wir nicht abgerufen; heise.de ließ keinen Abruf zu.",
+   "trends": [
+    {
+     "begriff": "bmw rückrufaktion brandgefahr",
+     "volumen": "10.000+",
+     "anlass": "Stilllegung droht ab Januar"
+    },
+    {
+     "begriff": "james bond",
+     "volumen": "1000+",
+     "anlass": "Taylor-Johnson über Pattinson"
+    },
+    {
+     "begriff": "james bond stirb an einem anderen tag",
+     "volumen": "500+",
+     "anlass": "Lief gestern im ZDF"
+    },
+    {
+     "begriff": "hornets – magic",
+     "volumen": "500+",
+     "anlass": "NBA in der Nacht"
+    },
+    {
+     "begriff": "cathie wood",
+     "volumen": "200+",
+     "anlass": "Ihr Neustart mit 57"
+    },
+    {
+     "begriff": "ally pally",
+     "volumen": "200+",
+     "anlass": "Darts-WM-Überraschungen"
+    },
+    {
+     "begriff": "al pacino",
+     "volumen": "200+",
+     "anlass": "„Scarface“ verlässt Netflix"
+    },
+    {
+     "begriff": "australia vs new zealand",
+     "volumen": "200+",
+     "anlass": "Cricket-Test in Melbourne"
+    }
+   ],
+   "meldungen": [
+    {
+     "titel": "BMW-Rückruf: Über 50.000 Autos droht die Stilllegung",
+     "kurz": "Wegen defekter Anlasser, die sogar im geparkten Auto brennen können, ruft BMW rund <b>213.600 Fahrzeuge</b> zurück. Frist für die Reparatur ist der <b>15. Januar</b>.",
+     "bewertung": "gesichert",
+     "lang": [
+      "Betroffen sind fast alle Baureihen von 2er bis 7er, die X-Modelle, Z4 und i3, gebaut zwischen Ende Juli 2020 und Februar 2026. Rund 52.600 Autos sind noch nicht repariert. Nach Ablauf der Frist meldet das Kraftfahrt-Bundesamt sie an die Zulassungsstellen, die dann den Betrieb untersagen können.",
+      "Halter prüfen das am einfachsten mit der 17-stelligen Fahrgestellnummer auf der BMW-Seite oder in der Rückrufdatenbank des KBA (Suchwort „Anlasser“). Manche Werkstätten können wegen fehlender Teile noch keinen Termin zusagen, BMW sieht das Lieferproblem weitgehend gelöst."
+     ],
+     "einschaetzung": "Rückruf und Frist kommen vom KBA, mehrere Medien berichten gleichlautend.",
+     "quellen": [
+      {
+       "name": "t-online",
+       "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101596042/bmw-zurueckgerufen-brandrisiko-bei-diesen-modellen-droht-die-stilllegung.html"
+      },
+      {
+       "name": "CHIP",
+       "url": "https://www.chip.de/news/auto-fahrrad/brandgefahr-bei-tausenden-autos-bmw-fahrern-droht-im-januar-die-zwangsstilllegung_e5665394-a6ce-4242-a574-df124fbf9689.html"
+      }
+     ]
+    },
+    {
+     "titel": "Hacker stehlen Code von zwei Google-KI-Modellen",
+     "kurz": "Über Weihnachten sind Unbekannte in eine Testumgebung von Google eingedrungen und haben den Code von <b>Gemini 4 Hydrogen</b> und <b>Gemini 4 Carbon</b> erbeutet.",
+     "bewertung": "gesichert",
+     "lang": [
+      "Die Angreifer nutzten laut Google eine Schwachstelle mit Zugangsdaten eines Mitarbeiters, Hinweise auf Hilfe von innen gebe es nicht. Auf Nutzer- oder Trainingsdaten sei nicht zugegriffen worden, manipuliert worden seien die Modelle auch nicht. Den Vorfall hat Google der Börsenaufsicht SEC gemeldet.",
+      "Der Diebstahl passt in eine Reihe: Schon im September hatte Anthropic gescheiterte Versuche gemeldet, an Code unveröffentlichter Modelle zu kommen. Wer hinter dem Google-Angriff steckt, ist offen."
+     ],
+     "einschaetzung": "Google hat den Angriff selbst bestätigt, mehrere Wirtschaftsmedien berichten über dpa.",
+     "quellen": [
+      {
+       "name": "WirtschaftsWoche (dpa)",
+       "url": "https://www.wiwo.de/unternehmen/it/hackerangriff-auf-google-code-von-gemini-modellen-gestohlen/100280915.html"
+      },
+      {
+       "name": "Handelsblatt",
+       "url": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-google-hacker-erbeuten-softwarecode-von-zwei-ki-modellen/100280927.html"
+      }
+     ]
+    },
+    {
+     "titel": "Kurz notiert",
+     "kurz": "Was sonst im Netz los ist.",
+     "liste": [
+      "<b>KI-Anhörung:</b> Der US-Kongress will am <b>9. Februar</b> die Chefs von OpenAI, Anthropic, Google und Meta zu KI-Regeln befragen.",
+      "<b>SpaceX:</b> Das Unternehmen beantragt bei der FCC <b>605 Satelliten</b> für ein Kommunikationsnetz am Mond – ohne Angaben zu Kosten oder Starttermin.",
+      "<b>Netflix:</b> „Scarface“ mit Al Pacino verschwindet zum 31. Dezember aus dem Angebot.",
+      "<b>Bond:</b> Aaron Taylor-Johnson sagt, zwischen ihm und dem neuen 007 Robert Pattinson gebe es keinen Groll."
+     ],
+     "bewertung": "plausibel",
+     "lang": [
+      "Kurzmeldungen aus dem ZDF-Ticker und Trend-Quellen."
+     ],
+     "einschaetzung": "Die Kongress-Anhörung kennen wir nur aus einer Tickermeldung.",
+     "quellen": [
+      {
+       "name": "ZDFheute Newsticker",
+       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+      },
+      {
+       "name": "People: Taylor-Johnson",
+       "url": "https://people.com/aaron-taylor-johnson-comments-on-robert-pattinson-james-bond-casting-12424682"
+      },
+      {
+       "name": "Yahoo: Scarface",
+       "url": "https://www.yahoo.com/entertainment/movies/articles/netflix-says-goodbye-1-greatest-025822711.html"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "faktencheck": [
+  "<b>Waffenruhe Ukraine:</b> Euronews nennt als Beginn <b>heute 10.01 Uhr</b>, der Tagesspiegel 0.01 Uhr Moskauer Zeit am 31. Dezember, also <b>heute 22.01 Uhr</b>. Wir können den Widerspruch nicht auflösen.",
+  "<b>Leverkusen:</b> Gegenüber gestern ist die Zahl der Toten auf vier gestiegen, die der Vermissten auf vier gesunken. Die Beziehungstat ist bisher nur eine Spur aus Ermittlerkreisen.",
+  "<b>Spritpreise:</b> Die bis zu 30 Cent sind eine Rechnung des Branchenverbands, der den Preisdeckel bekämpft. Was an der Zapfsäule ankommt, ist offen.",
+  "<b>Wetter:</b> Die zuletzt gemeldete Schnee-Gefahr fürs Wochenende geben die aktuellen Vorhersagen für Hannover <b>nicht her</b>, es bleibt eher nass und mild."
+ ],
+ "woche": [
+  {
+   "wann": "Mi 30. Dez",
+   "titel": "Regen, Schindler, Indians",
+   "text": "Fast durchgehend Regen, windig, <b>9 bis 10 Grad</b>, abends kräftiger. Darts-Achtelfinals ab <b>13.45 Uhr</b>, Schindler – Gilding um <b>15.15 Uhr</b>, Humphries um 20.15 Uhr. Finale in Riad: Djokovic – Musetti. Gefangenenaustausch Ukraine/Russland. <b>20 Uhr:</b> Indians – Leipzig am Pferdeturm."
+  },
+  {
+   "wann": "Do 31. Dez",
+   "titel": "Silvester mit Schauern",
+   "text": "Wechselhaft mit Schauern, <b>3 bis 7 Grad</b>, abends teils kräftiger. Böllerverbot in der City <b>20 bis 3 Uhr</b>, mindestens 200 Euro Bußgeld. Quali zum Neujahrsspringen in Garmisch. Darts-WM pausiert."
+  },
+  {
+   "wann": "Fr 1. bis So 3. Jan",
+   "titel": "Neujahr, Baustellen, Darts-Finale",
+   "text": "<b>Fr</b> 3 bis 5 Grad, ab Abend Regen; Neujahrsspringen in Garmisch. <b>Sa</b> und <b>So</b> nach ersten Prognosen um 2 bis 5 Grad und eher trocken. Ab <b>Sa 18 Uhr</b> fährt eine Woche keine S6, S21 und S51 entfallen. <b>So</b> Darts-WM-Finale. <b>Mo 4. Jan:</b> Schillerstraße voll gesperrt."
+  }
+ ]
+}
