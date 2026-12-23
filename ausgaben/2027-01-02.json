@@ -1,0 +1,625 @@
+{
+  "stand": "Stand: Samstag, 2. Januar 2027, 3 Uhr",
+  "kurz": [
+    "<b>Nahost:</b> USA und Israel greifen den Iran in der Nacht erneut an, Explosionen in <b>neun Städten</b>. Iran antwortet mit rund <b>30 Raketen</b> auf Israel, Verletzte wurden zunächst nicht gemeldet.",
+    "<b>Hannover:</b> In der Silvesternacht wurden <b>13 Einsatzkräfte</b> verletzt, meist durch Böller und Raketen. Insgesamt sprach die Polizei von einer über weite Strecken ruhigen Nacht.",
+    "<b>Deutschland:</b> Mindestens <b>ein Toter durch Böller in Niedersachsen</b> (Saterland), ein weiterer in Brandenburg. In Berlin gab es rund <b>200 Festnahmen</b>.",
+    "<b>Darts-WM:</b> Heute Abend steigen die Halbfinals, darunter das Traumduell <b>Littler gegen Humphries</b>. Im anderen Halbfinale spielt Ross Smith gegen Ryan Joyce.",
+    "<b>Sport in Hannover:</b> Hannover 96 trainiert um <b>17 Uhr</b> erstmals im neuen Jahr, in der Nacht geht es ins Trainingslager nach Belek.",
+    "<b>Wetter:</b> Bis zum Vormittag kann es glatt sein, dazu gibt es Regen und Schneereste, später bleibt es wolkig bei <b>2 bis 4 Grad</b>. Der Sonntag wird meist trocken."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "hinweis": "hannover.de war für uns nicht abrufbar; auf dem Presseportal der Polizeidirektion stand um 3 Uhr noch keine eigene Silvester-Bilanz.",
+      "meldungen": [
+        {
+          "titel": "Silvester in Hannover: 13 Einsatzkräfte verletzt, Löschfahrzeuge beschossen",
+          "kurz": "Acht Polizisten, vier Feuerwehrleute und ein Rettungsdienstler wurden in der Neujahrsnacht verletzt, meist durch Pyrotechnik. In <b>Garbsen</b> war ein Rettungswagen nach Böllerwürfen nicht mehr einsatzfähig.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Steintorplatz",
+              "suche": "Steintorplatz Hannover"
+            },
+            {
+              "name": "Ricklingen",
+              "suche": "Gronostraße Hannover"
+            },
+            {
+              "name": "Garbsen",
+              "suche": "Garbsen"
+            }
+          ],
+          "lang": [
+            "Die Feuerwehr zählte zwischen 19 und 7 Uhr <b>90 Brandeinsätze</b> und <b>151 Rettungseinsätze</b>, also ähnlich viele wie im Vorjahr. Bei der Regionsleitstelle gingen allerdings mehr Hilferufe ein (784 nach 709). Angriffe gab es unter anderem in Ricklingen, wo ein Löschfahrzeug gleich zweimal beschossen wurde (ein 15-Jähriger gilt als tatverdächtig), in Badenstedt und in der List. Dort erlitten zwei Polizistinnen ein Knalltrauma und konnten nicht weiterarbeiten.",
+            "In der Böllerverbotszone in der Innenstadt feierten am Steintor bis zu <b>800 Menschen</b>, der Goseriedeplatz wurde vorsorglich gesperrt. Insgesamt leitete die Polizei <b>42 Ermittlungsverfahren</b> ein und sprach 92 Platzverweise aus. Nach Einschätzung der Polizei hat das schlechte Wetter die Nacht ruhiger gemacht."
+          ],
+          "einschaetzung": "Zahlen direkt von Polizei und Feuerwehr, von zwei Medien gleichlautend wiedergegeben.",
+          "quellen": [
+            {
+              "name": "Radio Hannover",
+              "url": "https://www.radio-hannover.de/hannover-news/silvesternacht-angriffe-auf-einsatzkraefte-ueberschatten-blaulicht-bilanz"
+            },
+            {
+              "name": "t-online Hannover",
+              "url": "https://hannover.t-online.de/region/hannover/id_101599200/silvesternacht-hannover-rettungskraefte-mit-boellern-und-raketen-beschossen.html"
+            }
+          ]
+        },
+        {
+          "titel": "Glatter Start ins Wochenende, danach wird es ruhiger",
+          "kurz": "Bis <b>9 Uhr</b> gilt eine Warnung vor leichtem Schneefall mit 1 bis 2 cm und Glätte. Tagsüber gibt es erst Regen, dann Wolken bei <b>2 bis 4 Grad</b>.",
+          "bewertung": "plausibel",
+          "orte": [],
+          "lang": [
+            "Wer früh raus muss, sollte mit glatten Gehwegen und Straßen rechnen. Am Vormittag wird aus den Schneeresten Regen, am Nachmittag bleibt es meist trocken, nachts kommen wieder einzelne Schauer. Gefühlt liegt die Temperatur am Morgen unter null.",
+            "Sonntag und Montag werden meist trocken, am Montag zeigt sich sogar die Sonne. Nachts droht aber Frost bis <b>minus 1 Grad</b>, also weiter Glätte am Morgen."
+          ],
+          "einschaetzung": "Aktuelle Vorhersage eines Wetterdienstes, Details zu Schnee und Glätte können sich kurzfristig ändern.",
+          "quellen": [
+            {
+              "name": "wetterdienst.de",
+              "url": "https://www.wetterdienst.de/Deutschlandwetter/Hannover/"
+            },
+            {
+              "name": "t-online Hannover (dpa)",
+              "url": "https://hannover.t-online.de/region/hannover/id_101598466/wetter-in-hannover-sturmtief-bringt-schnee-und-glaettegefahr.html"
+            }
+          ]
+        },
+        {
+          "titel": "Sechs Richtige, aber keine Superzahl: Fast-Jackpot in der Region",
+          "kurz": "Ein Lottospieler aus der Region Hannover hatte bei der Ziehung am Mittwoch als <b>einziger in Deutschland</b> sechs Richtige. Ohne Superzahl gewinnt er rund <b>698.500 Euro</b>.",
+          "bewertung": "gesichert",
+          "orte": [],
+          "lang": [
+            "Für den Jackpot hätte ihm die Superzahl 8 gefehlt. Wo genau in der Region der Tipp abgegeben wurde, ist nicht bekannt.",
+            "Der Jackpot ist damit nicht geknackt und wächst bis zur nächsten Ziehung weiter."
+          ],
+          "einschaetzung": "Angaben von Lotto Niedersachsen, über t-online verbreitet.",
+          "quellen": [
+            {
+              "name": "t-online Hannover",
+              "url": "https://hannover.t-online.de/region/hannover/id_101599102/lotto-niedersachsen-spieler-aus-der-region-hannover-tippt-sechs-richtige.html"
+            }
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst in Hannover und der Region wichtig ist.",
+          "liste": [
+            "<b>Langenhagen:</b> Bei einem Brand in einem Mehrfamilienhaus wurden sieben Menschen leicht verletzt, das Haus ist vorerst unbewohnbar. Die Polizei schließt Feuerwerk als Ursache nicht aus.",
+            "<b>Langenhagen, Silvester:</b> Bei zwei Männern stellte die Polizei <b>111 Knallkörper</b> der Profi-Klasse F4 sicher, dazu gab es zwei Fälle mit Schreckschusswaffen.",
+            "<b>Laatzen:</b> Die Polizei sucht weiter öffentlich nach einem vermissten 63-Jährigen aus Laatzen. Hinweise nimmt jede Dienststelle entgegen."
+          ],
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Langenhagen",
+              "suche": "Langenhagen"
+            }
+          ],
+          "lang": [
+            "Kleinere Meldungen aus der Region, alle von Polizei oder Radio Hannover."
+          ],
+          "einschaetzung": "Polizeiangaben, die Ursache des Langenhagener Brandes ist noch offen.",
+          "quellen": [
+            {
+              "name": "Radio Hannover: Brand Langenhagen",
+              "url": "https://www.radio-hannover.de/hannover-news/langenhagen-feuerwerk-loest-offenbar-brand-aus"
+            },
+            {
+              "name": "Radio Hannover: Silvesterbilanz",
+              "url": "https://www.radio-hannover.de/hannover-news/silvesternacht-angriffe-auf-einsatzkraefte-ueberschatten-blaulicht-bilanz"
+            },
+            {
+              "name": "Polizei Hannover (Presseportal)",
+              "url": "https://www.presseportal.de/blaulicht/nr/66841"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Silvester bundesweit: Böller-Tote in Niedersachsen und Brandenburg",
+          "kurz": "Im <b>Saterland</b> (Kreis Cloppenburg) starb ein 39-Jähriger an schweren Kopfverletzungen nach einem Böllerunfall. Auch in <b>Karstädt</b> in der Prignitz kam ein Mann ums Leben.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Saterland",
+              "suche": "Saterland"
+            },
+            {
+              "name": "Karstädt",
+              "suche": "Karstädt Prignitz"
+            },
+            {
+              "name": "Connewitzer Kreuz",
+              "suche": "Connewitzer Kreuz Leipzig"
+            }
+          ],
+          "lang": [
+            "Die Polizei nannte die Nacht vielerorts weitgehend friedlich, aber nicht überall. In Berlin wurden rund <b>200 Menschen</b> festgenommen, unter anderem wegen gefährlicher Böllerwürfe und Angriffen auf Einsatzkräfte. In Leipzig flogen am Connewitzer Kreuz Flaschen und Steine auf Polizisten, in Frankfurt wurde die Feuerwehr beschossen.",
+            "In Berlin-Adlershof fuhr kurz nach Mitternacht ein Auto mit hohem Tempo auf einen Marktplatz und erfasste zwei Fußgänger. Die Polizei geht nach bisherigem Stand von einem Unfall aus, der verletzte Fahrer wurde festgenommen."
+          ],
+          "einschaetzung": "Polizeiangaben, über ZDF und dpa übereinstimmend berichtet; die Zahl der Toten stieg im Laufe des Tages.",
+          "quellen": [
+            {
+              "name": "nordbayern.de (dpa)",
+              "url": "https://www.nordbayern.de/schlagzeilen/zwei-tote-bei-bollerunfallen-angriffe-und-festnahmen-erste-silvester-bilanz-1.15411678"
+            },
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/panorama/silvester-neujahr-2027-deutschland-100.html"
+            },
+            {
+              "name": "Nordkurier: Adlershof",
+              "url": "https://www.nordkurier.de/regional/brandenburg/auto-faehrt-in-adlershof-auf-marktplatz-drei-verletzte-5120263"
+            }
+          ]
+        },
+        {
+          "titel": "Sabotageverdacht in Südbaden: Bundesanwaltschaft übernimmt",
+          "kurz": "Zwei Letten sollen einen Brandanschlag auf einen Hersteller von <b>Drohnenteilen</b> im Kreis Breisgau-Hochschwarzwald vorbereitet haben. Die Ermittler vermuten einen Auftrag aus <b>Russland</b>.",
+          "bewertung": "plausibel",
+          "orte": [
+            {
+              "name": "Breisgau-Hochschwarzwald",
+              "suche": "Landkreis Breisgau-Hochschwarzwald"
+            }
+          ],
+          "lang": [
+            "Die beiden Männer (26 und 34) wurden schon am 20. Dezember nahe dem Firmengelände festgenommen. Sie sollen dort Rauchgranaten und Material für Brandsätze versteckt haben. Die Firma liefert Teile für Luftabwehrsysteme, die Bundeswehr, NATO und die Ukraine nutzen.",
+            "Der Vorwurf lautet unter anderem Vorbereitung einer schweren staatsgefährdenden Gewalttat und Agententätigkeit zu Sabotagezwecken. Der Landesverfassungsschutz hatte für 2026 einen deutlichen Anstieg russischer Sabotageversuche gegen Rüstungsfirmen gemeldet."
+          ],
+          "einschaetzung": "Festnahmen sind gesichert, die Verbindung nach Russland ist bislang ein Verdacht der Ermittler.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/politik/deutschland/anschlagsplan-suedbaden-ermittlungen-bundesanwaltschaft-russland-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Iran-Eskalation: Botschaft ruft Deutsche in Israel zu höchster Vorsicht auf",
+          "kurz": "Der deutsche Botschafter hat die <b>höchste Warnstufe</b> ausgerufen. Deutsche in Israel sollen sich an die Anweisungen des Heimatschutzes halten und in der Nähe von Schutzräumen bleiben.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Tel Aviv",
+              "suche": "Tel Aviv Israel"
+            }
+          ],
+          "lang": [
+            "Die Warnung kam kurz nachdem der Iran in der Nacht Raketen auf Israel abgefeuert hatte. Israel erwartet zudem mögliche Angriffe der Hisbollah aus dem Norden.",
+            "Für Urlauber und Geschäftsreisende mit Zielen in der Golfregion lohnt heute ein Blick auf die Reisehinweise des Auswärtigen Amts, auch die Emirate und Kuwait meldeten Raketenalarm."
+          ],
+          "einschaetzung": "dpa-Meldung; die Lage ändert sich stündlich.",
+          "quellen": [
+            {
+              "name": "news.de (dpa)",
+              "url": "https://www.news.de/politik/860309197/bericht-iran-feuert-dutzende-raketen-auf-israel-iran-krieg-news-der-dpa-aktuell-zu-krieg-und-konflikten/1/"
+            }
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst in Deutschland wichtig ist.",
+          "liste": [
+            "<b>NRW:</b> Innenminister Herbert Reul warnt vor einer zunehmenden Radikalisierung der AfD. Im Land wird am <b>25. April</b> gewählt.",
+            "<b>Cyberabwehr:</b> Der Verfassungsschutz warnt, dass KI Angriffe auf Firmen, Infrastruktur und Behörden schwerer und schneller macht.",
+            "<b>Ostsee:</b> Eine Scandlines-Fähre nach Rostock lief kurz nach dem Ablegen in Gedser mit <b>290 Menschen</b> an Bord auf Grund und kehrte aus eigener Kraft in den Hafen zurück.",
+            "<b>A2 bei Herford:</b> Ein 20 Jahre alter E-Scooter-Fahrer lief zu Fuß über die Autobahn und wurde von einem Lkw tödlich erfasst."
+          ],
+          "bewertung": "plausibel",
+          "orte": [
+            {
+              "name": "Gedser",
+              "suche": "Fährhafen Gedser"
+            }
+          ],
+          "lang": [
+            "Kurzmeldungen aus dem ZDF-Nachrichtenticker vom Neujahrstag."
+          ],
+          "einschaetzung": "Tickermeldungen, nur teilweise mit zweiter Quelle gegengeprüft.",
+          "quellen": [
+            {
+              "name": "ZDFheute Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            },
+            {
+              "name": "Land NRW: Wahltermin",
+              "url": "https://www.land.nrw/pressemitteilung/kabinett-setzt-landtagswahl-2027-auf-den-25-april-fest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "USA und Israel greifen Iran an, Teheran feuert Raketen auf Israel",
+          "kurz": "Gegen 1.30 Uhr Ortszeit begannen neue Luftangriffe, iranische Medien melden Explosionen in <b>neun Städten</b>, darunter Teheran, Maschhad und Täbris. Iran schoss rund <b>30 Raketen</b> auf Israel ab.",
+          "bewertung": "plausibel",
+          "orte": [
+            {
+              "name": "Teheran",
+              "suche": "Teheran Iran"
+            },
+            {
+              "name": "Maschhad",
+              "suche": "Maschhad Iran"
+            },
+            {
+              "name": "Tel Aviv",
+              "suche": "Tel Aviv Israel"
+            }
+          ],
+          "lang": [
+            "Trump bestätigte auf Truth Social einen Angriff mit Raketen, Flugzeugen und Drohnen und drohte dem Iran für den Fall einer Vergeltung mit der Zerstörung von Infrastruktur und Wirtschaft. Israels Armee spricht von Schlägen gegen Kommandeure, Raketenstellungen und Luftabwehr. US-Medien berichten, in <b>Maschhad</b> sei ein Angriff auf Revolutionsführer Mojtaba Khamenei versucht worden. Bestätigt ist das nicht.",
+            "Die iranischen Raketen zielten unter anderem auf Jerusalem und Tel Aviv, direkte Treffer oder Verletzte wurden zunächst nicht gemeldet. Die Revolutionsgarden drohen auch Golfstaaten wie den Emiraten, Saudi-Arabien und Kuwait, Kuwait meldete abgefangene Raketen. Im Iran ist das Internet fast vollständig abgeschaltet. Große Kämpfe hatte es seit Monaten nicht gegeben."
+          ],
+          "einschaetzung": "Die Angriffe selbst sind von beiden Seiten bestätigt, Ziele und Folgen sind noch unklar, Opferzahlen fehlen.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://zdfheute.de/politik/ausland/iran-explosion-teheran-maschhad-usa-israel-100.html"
+            },
+            {
+              "name": "Al-Monitor",
+              "url": "https://www.al-monitor.com/originals/2027/01/us-israel-launch-new-strikes-against-iran-explosions-heard-nationwide"
+            },
+            {
+              "name": "Handelsblatt (dpa)",
+              "url": "https://www.handelsblatt.com/politik/international/iran-krieg-berichte-explosionen-in-maschhad-und-teheran/100281425.html"
+            }
+          ]
+        },
+        {
+          "titel": "Ukraine: Neujahrs-Feuerpause offiziell beendet",
+          "kurz": "Die zweitägige Waffenruhe zwischen Russland und der Ukraine ist am Freitagabend ausgelaufen. Seit Silvester wurden nach Berichten mindestens <b>sechs Zivilisten</b> getötet.",
+          "bewertung": "plausibel",
+          "orte": [
+            {
+              "name": "Kiew",
+              "suche": "Kiew Ukraine"
+            }
+          ],
+          "lang": [
+            "Schon während der Feuerpause hatten sich beide Seiten tausende Verstöße vorgeworfen. Wie es jetzt weitergeht, ist offen. Für das orthodoxe Weihnachtsfest am 6. und 7. Januar war zuletzt eine weitere Pause im Gespräch.",
+            "Unabhängig überprüfen lassen sich die Angaben beider Kriegsparteien weiterhin kaum."
+          ],
+          "einschaetzung": "Ende der Waffenruhe gesichert, Opferzahlen stammen aus Angaben der Kriegsparteien.",
+          "quellen": [
+            {
+              "name": "ZDFheute Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Venezuela: Machado ruft zu landesweiten Protesten auf",
+          "kurz": "Oppositionsführerin María Corina Machado will am <b>23. Januar</b> Menschen im ganzen Land auf die Straße bringen. Sie fordert einen Termin für die Präsidentenwahl.",
+          "bewertung": "plausibel",
+          "orte": [
+            {
+              "name": "Caracas",
+              "suche": "Caracas Venezuela"
+            }
+          ],
+          "lang": [
+            "Der 23. Januar ist in Venezuela ein symbolträchtiges Datum, es erinnert an den Sturz der Militärdiktatur 1958. Machado setzt damit auf Druck von der Straße, um eine Wahl zu erzwingen."
+          ],
+          "einschaetzung": "Tickermeldung ohne weitere Details, der Aufruf selbst ist öffentlich.",
+          "quellen": [
+            {
+              "name": "ZDFheute Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst in der Welt wichtig ist.",
+          "liste": [
+            "<b>Frankreich:</b> Sturm „Eric“ legte an Neujahr den Bahnverkehr in der Normandie komplett still, rund <b>36.000 Haushalte</b> waren dort zeitweise ohne Strom.",
+            "<b>Ärmelkanal:</b> 2026 kamen <b>25.636 Menschen</b> in kleinen Booten nach Großbritannien, 38 Prozent weniger als im Vorjahr.",
+            "<b>Kolumbien:</b> Bei einem Luftangriff des Militärs auf eine mutmaßliche Drogenbande starben laut Präsident rund <b>29 Menschen</b>.",
+            "<b>Iran:</b> Großbritannien hat sein Botschaftspersonal vorübergehend aus Teheran abgezogen."
+          ],
+          "bewertung": "plausibel",
+          "orte": [
+            {
+              "name": "Normandie",
+              "suche": "Caen Frankreich"
+            }
+          ],
+          "lang": [
+            "Kurzmeldungen vom Neujahrstag."
+          ],
+          "einschaetzung": "Tickermeldungen; Sturmfolgen über Regionalmedien bestätigt.",
+          "quellen": [
+            {
+              "name": "ZDFheute Newsticker",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            },
+            {
+              "name": "Tendance Ouest: Sturm Eric",
+              "url": "https://www.tendanceouest.com/actualite-445369-tempete-eric-tous-les-trains-supprimes-en-normandie-vendredi-1er-janvier-pour-garantir-la-securite-des-voyageurs-et-du-personnel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "hinweis": "Die Website der Hannover Scorpions ließ keinen Abruf zu; die Fußball-Bundesliga ist in der Winterpause.",
+      "meldungen": [
+        {
+          "titel": "Hannover 96 startet ins Jahr, Abflug nach Belek in der Nacht",
+          "kurz": "Um <b>17 Uhr</b> steht auf der Mehrkampfanlage die erste Einheit 2027 an. Danach übernachtet das Team im Stadion, der Flieger nach Antalya geht um <b>4 Uhr</b>.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Heinz von Heiden Arena",
+              "suche": "Heinz von Heiden Arena Hannover"
+            }
+          ],
+          "lang": [
+            "Wie schon in den letzten beiden Jahren wohnt die Mannschaft in Belek im selben Hotel. Am <b>9. Januar</b> sind zwei Tests geplant: um 9.30 Uhr deutscher Zeit gegen Waldhof Mannheim und um 13.30 Uhr gegen den österreichischen Erstligisten LASK. Beide Spiele zeigt 96TV im Livestream.",
+            "Am 10. Januar geht es zurück nach Hannover. Das erste Pflichtspiel steigt am <b>15. Januar um 18.30 Uhr</b> in Bielefeld, das erste Heimspiel am 23. Januar um 13 Uhr gegen Energie Cottbus."
+          ],
+          "einschaetzung": "Offizieller Fahrplan des Vereins.",
+          "quellen": [
+            {
+              "name": "hannover96.de",
+              "url": "https://www.hannover96.de/newscenter/news/details/start-ins-neue-jahr-so-geht-es-fuer-das-96-team-2027-weiter.html"
+            }
+          ]
+        },
+        {
+          "titel": "Darts-WM: Littler gegen Humphries schon im Halbfinale",
+          "kurz": "Titelverteidiger Luke Littler besiegte Rob Cross mit <b>5:3</b> Sätzen, Luke Humphries ließ Andrew Gilding beim 5:1 keine Chance. Die beiden treffen heute Abend aufeinander.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Alexandra Palace",
+              "suche": "Alexandra Palace London"
+            }
+          ],
+          "lang": [
+            "Im anderen Halbfinale stehen sich zwei Überraschungsgäste gegenüber: Ross Smith warf den zweimaligen Weltmeister <b>Gary Anderson</b> mit 5:2 raus, Ryan Joyce schlug Alan Soutar 5:1 und steht erstmals im WM-Halbfinale. Humphries spielte gegen Gilding einen Schnitt von fast 102 Punkten.",
+            "Aus deutscher Sicht gibt es trotzdem gute Nachrichten: Martin Schindler wird nach der WM als erster Deutscher in den <b>Top 10</b> der Weltrangliste stehen. Übertragen wird bei Sport1 und DAZN."
+          ],
+          "einschaetzung": "Ergebnisse von Sport1, Kicker und dartn.de übereinstimmend gemeldet.",
+          "quellen": [
+            {
+              "name": "Sport1",
+              "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2027/01/darts-wm-luke-littler-stuermt-ins-halbfinale-gigantenduell-perfekt"
+            },
+            {
+              "name": "Kicker",
+              "url": "https://www.kicker.de/zweimaliger-weltmeister-anderson-scheitert-im-viertelfinale-1285314/artikel"
+            },
+            {
+              "name": "dartn.de",
+              "url": "https://www.dartn.de/news/dart-wm-2027-ryan-joyce-erstmals-im-halbfinale/"
+            },
+            {
+              "name": "ZDFheute Newsticker: Schindler",
+              "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        },
+        {
+          "titel": "Neujahrsspringen: Wind-Abbruch, Deschwanden jubelt",
+          "kurz": "In Garmisch-Partenkirchen wurde nur ein Durchgang gesprungen, den gewann der Schweizer <b>Gregor Deschwanden</b> vor Jan Hörl und Marius Lindvik. Bester Deutscher war <b>Andreas Wellinger auf Platz 7</b>.",
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Olympiaschanze",
+              "suche": "Olympiaschanze Garmisch-Partenkirchen"
+            }
+          ],
+          "lang": [
+            "Der Versuch, einen zweiten Durchgang zu starten, scheiterte am böigen Wind. Luca Roth wurde Zwölfter, Lasse Deimel landete bei seinem Weltcup-Debüt direkt auf Rang 13. Karl Geiger und Philipp Raimund verpassten das Finale als 31. und 32.",
+            "Heute geht es in Innsbruck am Bergisel mit der Qualifikation für die dritte Tournee-Station weiter."
+          ],
+          "einschaetzung": "Ergebnis von ZDF, skispringen.com und watson gleichlautend berichtet.",
+          "quellen": [
+            {
+              "name": "ZDFheute",
+              "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-neujahrsspringen-2027-ergebnis-100.html"
+            },
+            {
+              "name": "skispringen.com",
+              "url": "https://www.skispringen.com/wind-abbruch-bei-vierschanzentournee-gregor-deschwanden-gewinnt-neujahrsspringen-in-garmisch-partenkirchen/"
+            }
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst im Sport wichtig ist.",
+          "liste": [
+            "<b>Indians:</b> Vor <b>4608 Fans</b> am Pferdeturm gewann der Oberligist am 30. Dezember 6:4 gegen die Icefighters Leipzig. Am Sonntag um 16 Uhr geht es in Erfurt weiter, am 8. Januar um 20 Uhr kommt Duisburg.",
+            "<b>Recken bei der Heim-WM:</b> Mit <b>Renars Uscins</b> und <b>Justus Fischer</b> stehen zwei Hannoveraner im vorläufigen WM-Kader. Deutschland startet am 13. Januar in München gegen Tunesien.",
+            "<b>Skispringen der Frauen:</b> Für die Frauen-Tournee steht heute um 15.30 Uhr ein Springen in Innsbruck an."
+          ],
+          "bewertung": "gesichert",
+          "orte": [
+            {
+              "name": "Eisstadion am Pferdeturm",
+              "suche": "Eisstadion am Pferdeturm Hannover"
+            }
+          ],
+          "lang": [
+            "Weitere Sportmeldungen mit Hannover-Bezug."
+          ],
+          "einschaetzung": "Vereins- und Verbandsangaben.",
+          "quellen": [
+            {
+              "name": "hannover-indians.de",
+              "url": "https://www.hannover-indians.de/"
+            },
+            {
+              "name": "ZDFheute: WM-Kader",
+              "url": "https://zdfheute.de/sport/handball/wm-2027-deutschland-dhb-kader-gislason-100.html"
+            },
+            {
+              "name": "skispringen.com",
+              "url": "https://www.skispringen.com/wind-abbruch-bei-vierschanzentournee-gregor-deschwanden-gewinnt-neujahrsspringen-in-garmisch-partenkirchen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit (r/hannover, r/de) war für uns gesperrt, heise.de lieferte nur eine veraltete Fassung. Der Trends-RSS-Feed war veraltet, die Kacheln stammen von der Google-Trends-Seite (letzte 24 Stunden).",
+      "trends": [
+        {
+          "begriff": "schneechaos deutschland",
+          "volumen": "500.000+",
+          "anlass": "Sturm, Schnee und Glätte zum Jahresstart"
+        },
+        {
+          "begriff": "silvesternacht polizei",
+          "volumen": "100.000+",
+          "anlass": "Bilanzen aus den Städten"
+        },
+        {
+          "begriff": "marktplatz adlershof",
+          "volumen": "50.000+",
+          "anlass": "Auto erfasst Fußgänger in Berlin"
+        },
+        {
+          "begriff": "tatort schützenfest",
+          "volumen": "50.000+",
+          "anlass": "Hannover-Tatort an Neujahr"
+        },
+        {
+          "begriff": "soutar darts",
+          "volumen": "20.000+",
+          "anlass": "Aus im WM-Viertelfinale"
+        },
+        {
+          "begriff": "usa iran",
+          "volumen": "10.000+",
+          "anlass": "Neue Angriffe in der Nacht"
+        },
+        {
+          "begriff": "tui datenleck",
+          "volumen": "5000+",
+          "anlass": "Kunden-E-Mails zu Flugdaten"
+        }
+      ],
+      "meldungen": [
+        {
+          "titel": "Datenleck bei TUI: Auch Bankdaten könnten betroffen sein",
+          "kurz": "Über einen externen Dienstleister für Flugbuchungen hatten Unbekannte vom <b>6. bis 11. Dezember</b> Zugriff auf Kundendaten. Je nach Land geht es um Passnummern oder um <b>IBAN und Teile der Kartennummer</b>.",
+          "bewertung": "plausibel",
+          "orte": [
+            {
+              "name": "TUI-Zentrale",
+              "suche": "TUI Group Karl-Wiechert-Allee Hannover"
+            }
+          ],
+          "lang": [
+            "Der Reisekonzern mit Sitz in Hannover informiert Betroffene seit Ende Dezember per E-Mail. In Großbritannien geht es vor allem um Reisepassdaten, Kundinnen und Kunden in Deutschland berichten von Mails, in denen Flugdetails, Adressen und Bankverbindungen genannt werden. Vollständige Kartennummern, PINs oder Passwörter sollen nicht abgeflossen sein. Wie viele Menschen betroffen sind, sagt TUI nicht.",
+            "Wichtigster Rat: Bei Nachrichten zu angeblichen Umbuchungen, Erstattungen oder offenen Zahlungen keine Links anklicken, sondern die TUI-App oder die Website selbst aufrufen. Und den Kontoauszug auf unbekannte Lastschriften prüfen."
+          ],
+          "einschaetzung": "Der Vorfall ist von TUI bestätigt, die Angaben zu deutschen Kunden stammen bisher vor allem aus einem Fachblog.",
+          "quellen": [
+            {
+              "name": "Startup Fortune",
+              "url": "https://startupfortune.com/tui-breach-may-have-exposed-passport-and-bank-details-through-a-supplier/"
+            },
+            {
+              "name": "blogspan.net",
+              "url": "https://www.blogspan.net/tui-datenleck-flugbuchungen-iban/"
+            }
+          ]
+        },
+        {
+          "titel": "Iran fast offline: Internet während der Angriffe abgeschaltet",
+          "kurz": "Der Netzbeobachter <b>NetBlocks</b> meldet einen fast vollständigen Internet-Ausfall im Iran. Nachrichten aus dem Land kommen damit vor allem über Staatsmedien.",
+          "bewertung": "plausibel",
+          "orte": [
+            {
+              "name": "Teheran",
+              "suche": "Teheran Iran"
+            }
+          ],
+          "lang": [
+            "Das Regime hat schon in früheren Krisen das Netz gedrosselt oder gekappt. Für Beobachter heißt das: Angaben zu Schäden und Opfern lassen sich derzeit kaum unabhängig prüfen.",
+            "Auch deshalb schießen die Suchanfragen in Deutschland nach oben, „usa iran“ und „trump iran krieg“ gehörten in der Nacht zu den stärksten Trends."
+          ],
+          "einschaetzung": "NetBlocks-Angabe über Al-Monitor, bisher keine zweite unabhängige Messung gesehen.",
+          "quellen": [
+            {
+              "name": "Al-Monitor",
+              "url": "https://www.al-monitor.com/originals/2027/01/us-israel-launch-new-strikes-against-iran-explosions-heard-nationwide"
+            },
+            {
+              "name": "Google Trends DE",
+              "url": "https://trends.google.com/trending?geo=DE"
+            }
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst im Netz los ist.",
+          "liste": [
+            "<b>Schneechaos:</b> Die meistgesuchte Wendung des Tages. Der DWD warnte an Neujahr vor Orkanböen im Hochschwarzwald und in den Alpen, Schnee und Glätte gab es auch im Flachland.",
+            "<b>Tatort Schützenfest:</b> Der Fall aus Hannover mit Maria Furtwängler lief an Neujahr und wurde einer der großen Suchbegriffe des Tages.",
+            "<b>Marktplatz Adlershof:</b> Viele suchten nach dem Auto, das in der Silvesternacht in Berlin auf einen Platz fuhr. Die Polizei geht von einem Unfall aus."
+          ],
+          "bewertung": "plausibel",
+          "orte": [],
+          "lang": [
+            "Die Hintergründe zu weiteren Trends des Tages."
+          ],
+          "einschaetzung": "Suchvolumen von Google Trends, Anlässe aus Medienberichten.",
+          "quellen": [
+            {
+              "name": "Google Trends DE",
+              "url": "https://trends.google.com/trending?geo=DE"
+            },
+            {
+              "name": "ZDFheute: Wetter",
+              "url": "https://www.zdfheute.de/panorama/wetter-schnee-wind-neujahr-deutschland-102.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Nachtrag:</b> Das Indians-Spiel in Erfurt, zu dem gestern das Datum fehlte, ist laut Verein an diesem <b>Sonntag, 3. Januar, um 16 Uhr</b>.",
+    "<b>Iran:</b> Der angebliche Angriff auf Revolutionsführer Khamenei in Maschhad stützt sich nur auf US- und israelische Medienberichte. Wegen der Internetsperre sind Opferzahlen noch nicht prüfbar.",
+    "<b>Silvester-Tote:</b> Frühe Berichte nannten einen Toten, spätere dpa-Meldungen zwei. Bilanzen aus einzelnen Ländern können noch dazukommen.",
+    "<b>TUI:</b> Eine Zahl der Betroffenen gibt es nicht. Berichte über „Millionen“ Kunden hat TUI zurückgewiesen."
+  ],
+  "woche": [
+    {
+      "wann": "Sa 2. Jan",
+      "titel": "Glatter Morgen, 96-Auftakt, Darts-Halbfinals",
+      "text": "Bis 9 Uhr Glätte und etwas Schnee, dann Regen, später wolkig bei <b>2 bis 4 Grad</b>. Hannover 96 trainiert um <b>17 Uhr</b>, Abflug nach Belek in der Nacht. Frauen-Skispringen in Innsbruck um <b>15.30 Uhr</b>, Quali der Männer. Abends Darts-Halbfinals, u. a. Littler gegen Humphries."
+    },
+    {
+      "wann": "So 3. Jan",
+      "titel": "Trocken und kalt, Indians in Erfurt",
+      "text": "Meist trocken, <b>-1 bis 4 Grad</b>, morgens Glätte möglich. Indians um <b>16 Uhr</b> bei den Black Dragons Erfurt. Vierschanzentournee in Innsbruck, Darts-WM-Finale."
+    },
+    {
+      "wann": "Mo 4. bis Fr 8. Jan",
+      "titel": "Sonne, Baumabfuhr, orthodoxes Weihnachten",
+      "text": "<b>Mo</b> sonnig bei -1 bis 2 Grad. Ab Montag holt aha die Weihnachtsbäume ab. <b>Mi/Do</b> orthodoxes Weihnachten, eine weitere Feuerpause in der Ukraine ist im Gespräch. <b>Fr</b> Indians gegen Duisburg um <b>20 Uhr</b> am Pferdeturm."
+    }
+  ]
+}
