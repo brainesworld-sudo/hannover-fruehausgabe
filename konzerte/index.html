@@ -4,139 +4,134 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Konzert-Radar – Metal & Rock rund um Hannover</title>
-<meta name="claude:search" content="Tägliche Konzertübersicht für Metal- und Rockfans rund um Hannover im Merkblatt-Stil. Farbige Ressorts mit Bandkarten, Hörtipps, Tipp des Tages, Warnhinweisen und einem Kalender der nächsten 14 Tage. Ähnlich einem Veranstaltungskalender oder Konzert-Newsletter.">
+<meta name="claude:search" content="Tägliche Ausgabe eines Konzertkalenders für Metal, Rock und Punk rund um Hannover. Leser finden neue Tourankündigungen als Karten mit Hörtipps, einen Tipp des Tages, Warnhinweise und einen Kalender der nächsten 14 Tage. Gestaltet als Merkblatt im Zeitungsstil mit farbigen Ressorts.">
 
-<meta name="description" content="Das tägliche Konzert-Radar: neue Metal- und Rock-Termine in Hannover und bis 300 km Umkreis, mit Kalender der nächsten 14 Tage.">
+<meta name="description" content="Das tägliche Konzert-Radar: neue Metal-, Rock- und Punk-Termine in Hannover und bis 300 km Umkreis, mit Kalender der nächsten 14 Tage.">
 <link rel="canonical" href="https://fruehausgabe.hilmerjahnke.de/konzerte/">
 <style>
-:root{--bg:#f7f3ec;--paper:#fffdf8;--ink:#23201b;--muted:#6f675b;--line:#e4dccd;--red:#9b2226;--teal:#1d6f78;--ochre:#b7791f;--violet:#6b3fa0;--green:#2f7d4f;--warn:#b3261e;--c:var(--red)}
-@media (prefers-color-scheme:dark){:root{--bg:#191714;--paper:#221f1b;--ink:#ece6da;--muted:#a59c8c;--line:#3a352d;--red:#e0686b;--teal:#5fb7bf;--ochre:#e0a84f;--violet:#b48ce6;--green:#6cc48f;--warn:#ff8a80}}
+:root{--bg:#f7f3ea;--paper:#fffdf8;--ink:#23201b;--muted:#6d665b;--line:#e4dccd;--red:#9b1c1c;--petrol:#0f6b6b;--ocher:#a86b00;--violet:#6a3d9a;--green:#2f7d4a;--warn:#b3261e;--c:var(--red)}
+@media (prefers-color-scheme:dark){:root{--bg:#17150f;--paper:#211e17;--ink:#ece6d9;--muted:#a59d8e;--line:#3a352b;--red:#e06c6c;--petrol:#4fb3b3;--ocher:#e0a640;--violet:#b48be0;--green:#6cc48a;--warn:#ff8a80}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Iowan Old Style","Palatino Linotype",Georgia,serif}
-.wrap{max-width:980px;margin:0 auto;padding:22px 16px 40px}
-.eyebrow,.meta,.chip,.pill,.sec h2,summary,.dh,footer{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
-.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
-h1{font-size:40px;line-height:1.05;margin:4px 0 6px;letter-spacing:-.01em}
-.date{font:600 14px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted);margin:0}
-.jump{font:700 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--green);text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:22px 18px 40px}
+.eyebrow,.lab{font:700 11.5px "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:44px;line-height:1.05;margin:4px 0 6px;letter-spacing:-.01em}
+.date{font:600 14px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
+.date a{color:var(--green);text-decoration:none;font-weight:700}
 a{color:var(--c)}
 .box{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:14px 18px;margin:18px 0}
-.box h2{font:800 13px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--c);margin:0 0 8px}
-.box ul{margin:0;padding-left:18px}.box li{margin:4px 0}
-.top{--c:var(--ink)}
-section{margin-top:30px}
-.sec{display:flex;align-items:center;gap:10px;margin-bottom:12px}
-.pill{background:var(--c);color:var(--paper);font-weight:800;font-size:12px;border-radius:999px;padding:3px 10px;letter-spacing:.06em}
-.sec h2{font-size:20px;margin:0;font-weight:800}
-.s-new{--c:var(--red)}.s-rem{--c:var(--ochre)}.s-tip{--c:var(--violet)}.s-warn{--c:var(--warn)}
+.box h2{margin:0 0 6px;font-size:20px}
+.box ul{margin:6px 0 0;padding-left:20px}.box li{margin:4px 0}
+.key{--c:var(--ink)}
+.sec{display:flex;align-items:center;gap:10px;margin:30px 0 12px}
+.sec h2{margin:0;font-size:24px}
+.pill{font:800 12px "Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--c);color:var(--paper);border-radius:999px;padding:3px 10px;letter-spacing:.06em}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:36px}}
 .card{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:14px 16px}
 .card h3{margin:0 0 4px;font-size:20px;line-height:1.2}
-.card h3 small{font-weight:400;color:var(--muted);font-size:15px}
-.meta{font-size:13px;color:var(--muted);margin:0 0 8px}
+.meta{font:600 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted);margin-bottom:6px}
 .card p{margin:6px 0}
-.chip{display:inline-block;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;border-radius:6px;padding:2px 7px;border:1px solid currentColor;color:var(--c);margin-bottom:6px}
-.chip.ok{color:var(--green)}.chip.open{color:var(--ochre)}.chip.vvk{color:var(--teal)}
+.chip{display:inline-block;font:700 10.5px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;border:1px solid var(--c);color:var(--c);border-radius:6px;padding:1px 7px;margin-bottom:6px}
 details{margin-top:8px}
-summary{cursor:pointer;font-size:13px;font-weight:700;color:var(--c)}
-details p{font-size:15.5px}
+summary{cursor:pointer;font:700 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--c)}
 .src{font:12.5px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
-.src a{color:var(--muted)}
+.s-new{--c:var(--red)}.s-rem{--c:var(--ocher)}.s-tip{--c:var(--violet)}.s-warn{--c:var(--warn)}
 .sp{font:700 12px "Helvetica Neue",Helvetica,Arial,sans-serif;color:#1a8f4a;text-decoration:none;white-space:nowrap}.sp:hover{text-decoration:underline}
 .bl{font:12.5px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}.bl a{color:var(--c);font-weight:700;text-decoration:none}.bl a:hover{text-decoration:underline}
-.s-cal{--c:var(--green)}.cal{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:6px 16px}.day{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:9px 0;border-top:1px solid var(--line)}.day:first-child{border-top:0}.dh{font:800 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--c)}.dh span{display:block;font-weight:600;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em}.day ul{margin:0;padding:0;list-style:none}.day li{margin:2px 0;font-size:15.5px}.tag{font:700 10.5px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--warn);border:1px solid currentColor;border-radius:5px;padding:0 5px;margin-left:4px;white-space:nowrap}.cal details{border-top:1px solid var(--line);padding:6px 0}
-footer{margin-top:36px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
-footer a{color:var(--muted)}
-@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}.day{grid-template-columns:1fr;gap:2px}}
+.s-cal{--c:var(--green)}.cal{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:6px 16px}.day{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:9px 0;border-top:1px solid var(--line)}.day:first-child{border-top:0}.dh{font:800 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--c)}.dh span{display:block;font-weight:600;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em}.day ul{margin:0;padding:0;list-style:none}.day li{margin:2px 0;font-size:15.5px}.tag{font:700 10.5px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--warn);border:1px solid currentColor;border-radius:5px;padding:0 5px;margin-left:4px;white-space:nowrap}.cal details{border-top:1px solid var(--line);padding:6px 0}@media(max-width:640px){.day{grid-template-columns:1fr;gap:2px}}
+footer{margin-top:36px;font:13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+footer a{color:var(--ink)}
 </style>
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 <div class="wrap">
-<header>
-<div class="eyebrow">Metal &amp; Rock rund um Hannover</div>
+<div class="eyebrow">Metal · Rock · Punk rund um Hannover</div>
 <h1>Konzert-Radar</h1>
-<p class="date">Mittwoch, 23. Dezember 2026 · Stand: 03:38 Uhr</p>
-<p><a class="jump" href="#kalender">→ Kalender der nächsten 14 Tage</a></p>
-</header>
+<div class="date">Donnerstag, 24. Dezember 2026 · Stand: 03:40 Uhr<br><a href="#kalender">→ Kalender der nächsten 14 Tage</a></div>
 
-<div class="box top">
+<div class="box key">
 <h2>Das Wichtigste in 60 Sekunden</h2>
 <ul>
-<li><b>Victory</b>, Hard-Rock-Urgestein mit Hannover-Bezug, spielt am <b>1. April im MusikZentrum</b> zwei Klassiker-Alben von 1989 und 1990 komplett.</li>
-<li><b>Das Pack</b> geht im Januar/Februar auf Tour: <b>Göttingen 22.1.</b>, Braunschweig 5.2., Osnabrück 6.2.</li>
-<li>Tipp des Tages: <b>Buster Shuffle</b> bringen am <b>8.1. im MusikZentrum</b> Klavier-Punk zum Jahresstart.</li>
-<li>Zwischen den Jahren: <b>Masters of Cassel</b> bringt am 26./27.12. sechs Undergroundbands in die Kasseler Goldgrube.</li>
-<li>Für Extrem-Fans: <b>Spirit Possession</b> und <b>Peelingflesh</b> kommen im Frühjahr nach Hamburg.</li>
+<li><b>Lordi</b> kommen mit ihren Monstermasken am <b>27. Oktober 2027 ins Pavillon Hannover</b> – einer von 13 Deutschland-Terminen, Tickets ab 32,50 €.</li>
+<li><b>Primal Fear</b> touren im Oktober 2027 zum neuen Album „Shadowriders“ (erscheint 23.4.2027) – nächste Stopps <b>Köln und Bochum</b>.</li>
+<li>Das <b>Café Glocksee</b> füllt sein Frühjahr: Austro-Punk <b>Heckspoiler (9.3.)</b>, Doom-Jazz von <b>Bohren &amp; der Club of Gore (15.5.)</b>, Stoner-Rock von <b>Valley of the Sun (29.7.)</b>.</li>
+<li><b>Bad Company Legacy</b> spielen zusätzlich am <b>24.1. in der Blues Garage Isernhagen</b> (53,85 €).</li>
+<li>Zwischen den Jahren: <b>Extrabreit (28.12., Capitol)</b> und <b>Caliban (29.12., MusikZentrum)</b>; <b>Fat Belly im Lux ist ausverkauft</b>.</li>
+<li><b>Thy Art Is Murder</b> haben ihre Europatour gestrichen – auch der <b>25.2. im MusikZentrum fällt aus</b>.</li>
 </ul>
 </div>
 
 <section class="s-new">
-<div class="sec"><span class="pill">01</span><h2>Neu entdeckt</h2></div>
+<div class="sec"><span class="pill">NEU</span><h2>Neu entdeckt</h2></div>
 <div class="grid">
 
 <article class="card">
-<span class="chip ok">Bestätigt</span>
-<h3>Das Pack <small>+ Batzen</small></h3>
-<p class="meta">Fr 5.2.2027 · EuleXO, Braunschweig · ca. 65 km · ab 30,95 €</p>
-<p>Die Braunschweig-Show läuft unter dem Motto <b>„Timmey kommt nach Hause“</b> – ein Heimspiel mit Ansage. Wer es näher an Südniedersachsen mag: <b>22.1. im EXIL Göttingen</b>.</p>
-<p><strong>Hörtipp:</strong> Einstieg über die Bandseite <a class="sp" href="https://open.spotify.com/search/Das%20Pack" target="_blank" rel="noopener">▶ Spotify</a> – erst reinhören, dann Ticket sichern.</p>
+<span class="chip">Bestätigt</span>
+<h3>Heckspoiler</h3>
+<div class="meta">Di 9.3.2027 · Café Glocksee, Hannover · 0 km</div>
+<p>Das österreichische Duo bringt seine „Bock auf Stress“-Tour an die Glocksee – <b>Hannover kommt einen Tag vor Hamburg (10.3., Hafenklang)</b>. Erwartbar: laut, schnell, verschwitzt.</p>
+<p><strong>Hörtipp:</strong> „Plenum“ <a class="sp" href="https://open.spotify.com/search/Heckspoiler%20Plenum" target="_blank" rel="noopener">▶ Spotify</a> – Vorbote des aktuellen Albums, schwer und treibend.</p>
 <details><summary>Mehr über die Band</summary>
-<p>Die Veranstalter führen den Abend als Rock/Alternative. Die Tour umfasst laut Ticketportal zwölf Termine, darunter Wiesbaden (29.1.), Leipzig (4.2.) und Osnabrück WestWerk141 (6.2.). Batzen ist als Special Guest gelistet.</p>
-<p>Zum Stil der Band nennen die Ticketseiten keine weiteren Details – ein Blick auf die Tourseite lohnt vor dem Kauf.</p>
-<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/das-pack-timmey-kommt-nach-hause-braunschweig-eulexo-2027-02-05-6rtWBtLBYh" target="_blank" rel="noopener">regioactive (Braunschweig)</a> · <a href="https://www.regioactive.de/konzert/das-pack-plus-special-guest-batzen-goettingen-exil-rock-music-club-2027-01-22-bcCY1ZLmKW" target="_blank" rel="noopener">regioactive (Göttingen)</a> · Tickets: <a href="https://www.mvp.de/braunschweig/veranstaltungen/das-pack-plus-special-guest-batzen-eulexo-braunschweig/" target="_blank" rel="noopener">mvp.de</a></p>
+<p>Heckspoiler stammen aus dem oberösterreichischen Almtal und arbeiten als Zweierbesetzung: Gitarre, Schlagzeug, Geschrei – mehr braucht es nicht für ihren Mix aus Punk, Noise-Rock und Hardcore.</p>
+<p>Nach „Synthetik Athletik“ legten sie mit <b>„Bock auf Stress“</b> nach; die Tour dazu führt 2027 durch Deutschland, u. a. nach München, Regensburg und Stuttgart.</p>
+<p class="src">Quellen: <a href="https://krach.app/en/venues/cafe-glocksee-hannover" target="_blank" rel="noopener">krach – Café Glocksee</a> · <a href="https://shazam.com/artist/heckspoiler/1436159894/events" target="_blank" rel="noopener">Shazam-Tourdaten</a> · <a href="https://www.tips.at/nachrichten/kirchdorf/land-leute/707189-heckspoiler-meldet-sich-mit-neuem-album-bock-auf-stress-zurueck" target="_blank" rel="noopener">Tips.at</a> · Tickets: <a href="https://www.eventim.de/artist/heckspoiler/" target="_blank" rel="noopener">Eventim</a></p>
 </details>
 </article>
 
 <article class="card">
-<span class="chip ok">Bestätigt</span>
-<h3>Peelingflesh <small>+ Snuffed on Sight, Corpse Pile, Girl of Glass</small></h3>
-<p class="meta">Sa 27.2.2027 · Kent Club, Hamburg · ca. 150 km</p>
-<p>Ein Abend für alle, die Beatdown und Slam <b>möglichst tief gestimmt</b> mögen: vier Bands, ein kleiner Club, <b>wenig Abstand zur Bühne</b>.</p>
-<p><strong>Hörtipp:</strong> Bandseite <a class="sp" href="https://open.spotify.com/search/Peelingflesh" target="_blank" rel="noopener">▶ Spotify</a> – direkt ins Brett.</p>
+<span class="chip">Details offen</span>
+<h3>Bohren &amp; der Club of Gore</h3>
+<div class="meta">Sa 15.5.2027 · Café Glocksee, Hannover · 0 km</div>
+<p>Die Ruhrpott-Legende des Zeitlupen-Jazz kommt in den kleinen Club – <b>Doom ohne Gitarrenwand</b>, dafür mit Saxofon, Fender Rhodes und sehr viel Dunkelheit.</p>
+<p><strong>Hörtipp:</strong> „Midnight Black Earth“ <a class="sp" href="https://open.spotify.com/search/Bohren%20der%20Club%20of%20Gore%20Midnight%20Black%20Earth" target="_blank" rel="noopener">▶ Spotify</a> – der perfekte Einstieg in ihren Kosmos.</p>
+<p class="bl"><a href="https://bohrenundderclubofgore.bandcamp.com" target="_blank" rel="noopener">Website</a></p>
 <details><summary>Mehr über die Band</summary>
-<p>Peelingflesh aus den USA gehören zur jüngeren Welle der Slam-/Beatdown-Szene, die ihre Shows eher als Moshpit-Event denn als Konzert versteht. Snuffed on Sight sind im gleichen Fahrwasser unterwegs.</p>
-<p>Der Kent Club ist eine der kleinsten Bühnen Hamburgs – entsprechend schnell dürfte es eng werden.</p>
-<p class="src">Quelle: <a href="https://lambgoat.com/tours/de/hamburg/" target="_blank" rel="noopener">Lambgoat Tourkalender Hamburg</a></p>
+<p>Gegründet in Mülheim an der Ruhr, kamen die Musiker ursprünglich aus der Hardcore- und Metal-Szene. Daraus wurde ein eigenes Genre: extrem langsamer, düsterer Jazz, oft als „Doom Jazz“ bezeichnet.</p>
+<p>Klassiker wie <b>„Black Earth“</b> und „Sunset Mission“ gelten als Kultplatten weit über die Jazzszene hinaus. Live wird fast im Dunkeln gespielt – ein Ereignis für alle, die Doom auch mal leise mögen.</p>
+<p class="src">Quellen: <a href="https://krach.app/en/venues/cafe-glocksee-hannover" target="_blank" rel="noopener">krach – Café Glocksee</a> · <a href="https://en.wikipedia.org/wiki/Bohren_%26_der_Club_of_Gore" target="_blank" rel="noopener">Wikipedia</a> · Ticket-Infos bisher nur über die Glocksee</p>
 </details>
 </article>
 
 <article class="card">
-<span class="chip ok">Bestätigt</span>
-<h3>Victory <small>+ Why Amnesia</small></h3>
-<p class="meta">Do 1.4.2027 · MusikZentrum, Hannover · ab 44,85 € · auch 2.4. Knust Hamburg</p>
-<p>Die „Temple of the Fallen Culture“-Tour spielt <b>„Culture Killed the Native“ (1989) und „Temples of Gold“ (1990) komplett</b>. Einige Abende sollen für ein Livealbum mitgeschnitten werden.</p>
-<p><strong>Hörtipp:</strong> „Temples of Gold“ <a class="sp" href="https://open.spotify.com/search/Victory%20Temples%20of%20Gold" target="_blank" rel="noopener">▶ Spotify</a> – Titelsong des zweiten gespielten Albums.</p>
+<span class="chip">Details offen</span>
+<h3>Valley of the Sun</h3>
+<div class="meta">Do 29.7.2027 · Café Glocksee, Hannover · 0 km</div>
+<p>Stoner-Rock aus Cincinnati mit <b>Fuzz und Siebziger-Groove</b> – mitten im Sommer im Club statt auf dem Festivalacker.</p>
+<p><strong>Hörtipp:</strong> „The Whiskey Elf“ <a class="sp" href="https://open.spotify.com/search/Valley%20of%20the%20Sun%20The%20Whiskey%20Elf" target="_blank" rel="noopener">▶ Spotify</a> – aus dem jüngsten Release, staubig und eingängig.</p>
 <details><summary>Mehr über die Band</summary>
-<p>Victory wurden 1984 gegründet und zählen zu den erfolgreichsten deutschen Hard-Rock-Bands ihrer Zeit. Bandkopf ist Gitarrist <b>Herman Frank</b>, früher lange bei Accept, der Hannover selbst als seine Wahlheimat bezeichnet.</p>
-<p>Die Band hat bei SPV/Steamhammer unterschrieben, ein neues Studioalbum war für Herbst 2026 angekündigt. Für Hannover ist der Abend damit fast ein Heimspiel – mit Hits aus der Glanzzeit des Melodic Hard Rock.</p>
-<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/victory-temple-of-the-fallen-culture-tour-2027-special-guest-why-amnesia-hannover-musikzentrum-2027-04-01-sg2xwJ62rr" target="_blank" rel="noopener">regioactive</a> · <a href="https://blabbermouth.net/news/victory-signs-with-spv-steamhammer-new-studio-album-due-in-autumn-2026" target="_blank" rel="noopener">Blabbermouth</a> · <a href="https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/victory-temple-of-the-fallen-culture-tour-2027/" target="_blank" rel="noopener">Hamburg-Termin</a> · Tickets: <a href="https://www.mvp.de/hannover/veranstaltungen/konzert-metal-hard-rock/" target="_blank" rel="noopener">mvp.de</a></p>
+<p>Valley of the Sun kommen aus Ohio und gehören seit Jahren zur internationalen Desert-/Stoner-Szene; Platten wie „Old Gods“, „The Chariot“ und „Quintessence“ machten sie bekannt.</p>
+<p>Im Oktober 2026 erschien <b>„The Blacklight Sessions“</b> bei Heavy Psych Sounds. Uhrzeit und Preis für Hannover stehen noch aus.</p>
+<p class="src">Quellen: <a href="https://krach.app/en/venues/cafe-glocksee-hannover" target="_blank" rel="noopener">krach – Café Glocksee</a> · <a href="https://theobelisk.net/obelisk/2026/07/09/valley-of-the-sun-the-blacklight-sessions-release-the-whiskey-elf-premiere/" target="_blank" rel="noopener">The Obelisk</a></p>
 </details>
 </article>
 
 <article class="card">
-<span class="chip ok">Bestätigt</span>
-<h3>Spirit Possession <small>+ Funeral Chant, Plattenkiste</small></h3>
-<p class="meta">Mi 7.4.2027 · MS Stubnitz, Hamburg · ca. 150 km · 26 €</p>
-<p>Schwarzmetall mit Thrash-Kante auf einem Schiff: Spirit Possession haben mit <b>„Cathedral Speech“</b> ihr drittes Album im Gepäck, Funeral Chant liefern <b>Old-School-Death-Metal</b>.</p>
-<p><strong>Hörtipp:</strong> „Cathedral Speech“ (Album) <a class="sp" href="https://open.spotify.com/search/Spirit%20Possession%20Cathedral%20Speech" target="_blank" rel="noopener">▶ Spotify</a> – das aktuelle Werk, um das sich die Tour dreht.</p>
+<span class="chip">Bestätigt</span>
+<h3>Primal Fear</h3>
+<div class="meta">Do 21.10.2027 · Essigfabrik, Köln · ca. 290 km · ab 37,95 € · auch 28.10. Zeche Bochum (ca. 250 km)</div>
+<p>Die „Shadowriders Tour“ mit sieben Deutschland-Terminen – <b>Norddeutschland bleibt außen vor</b>, Köln und Bochum sind die nächsten Stopps.</p>
+<p><strong>Hörtipp:</strong> „Vengeance Now“ <a class="sp" href="https://open.spotify.com/search/Primal%20Fear%20Vengeance%20Now" target="_blank" rel="noopener">▶ Spotify</a> – die erste Single zum neuen Album.</p>
+<p class="bl"><a href="https://www.instagram.com/primalfearofficial/" target="_blank" rel="noopener">Instagram @primalfearofficial</a></p>
 <details><summary>Mehr über die Band</summary>
-<p>Spirit Possession erscheinen bei Profound Lore, in Europa über Sepulchral Voice – zwei Labels mit Gespür für eigenwilligen Extreme Metal. Ihr Sound verbindet Black Metal mit Thrash- und Death-Elementen.</p>
-<p>Funeral Chant debütierten 2021 mit „Dawn of Annihilation“, 2026 folgte eine Split mit Exhumation aus Indonesien; ein neues Album ist für Frühjahr 2027 geplant.</p>
-<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/spirit-possession-funeral-chant-hamburg-ms-stubnitz-2027-04-07-GFlj81wGHb" target="_blank" rel="noopener">regioactive</a> · <a href="https://www.mvp.de/hamburg/veranstaltungen/spirit-possession-funeral-chant-hamburg-u4-hafencity-universitaet-oder-bus-111-baakenhoeft/" target="_blank" rel="noopener">mvp.de (Tickets)</a></p>
+<p>Die Power-Metaller aus Baden-Württemberg stehen seit den Neunzigern für Judas-Priest-nahen Stahl mit der Sirene von <b>Ralf Scheepers</b>.</p>
+<p>Album Nummer 16, <b>„Shadowriders“</b>, erscheint am 23. April 2027 bei Reigning Phoenix Music. In Stuttgart sind Hammer King als Gäste angekündigt.</p>
+<p class="src">Quellen: <a href="https://www.regioactive.de/primal-fear/tour-termine-tickets" target="_blank" rel="noopener">regioactive – Tourdaten</a> · <a href="https://blabbermouth.net/news/primal-fears-new-album-shadowriders-gets-official-release-date-vengeance-now-single-to-arrive-before-christmas" target="_blank" rel="noopener">Blabbermouth</a></p>
 </details>
 </article>
 
 <article class="card">
-<span class="chip open">Details offen</span>
-<h3>Fit For A King</h3>
-<p class="meta">Di 8.6.2027 · Hamburg (Gruenspan oder Große Freiheit 36) · ca. 150 km</p>
-<p>Die Metalcore-Band aus Texas kommt im Juni nach Hamburg – nur <b>die Venue ist noch widersprüchlich</b> angegeben.</p>
-<p><strong>Hörtipp:</strong> „The Price of Agony“ <a class="sp" href="https://open.spotify.com/search/Fit%20For%20A%20King%20The%20Price%20of%20Agony" target="_blank" rel="noopener">▶ Spotify</a> – Breakdown-Garantie.</p>
+<span class="chip">Bestätigt</span>
+<h3>Lordi</h3>
+<div class="meta">Mi 27.10.2027 · Pavillon, Hannover · 0 km · ab 32,50 € · auch 22.10. Bremen, 23.10. Osnabrück, 28.10. Hamburg</div>
+<p>Die finnischen Monster-Rocker gehen auf die augenzwinkernd betitelte <b>„Whatever The Name Of The Next Album Will Be Tour“</b> – mit Hannover-Halt im Pavillon.</p>
+<p><strong>Hörtipp:</strong> „Hard Rock Hallelujah“ <a class="sp" href="https://open.spotify.com/search/Lordi%20Hard%20Rock%20Hallelujah" target="_blank" rel="noopener">▶ Spotify</a> – der ESC-Siegersong von 2006, live bis heute Pflicht.</p>
+<p class="bl"><a href="https://lordi.fi" target="_blank" rel="noopener">Website</a></p>
 <details><summary>Mehr über die Band</summary>
-<p>Fit For A King stehen für modernen, harten Metalcore mit großen Refrains und brutalen Breakdowns. Live gelten sie als verlässliche Abrissbirne, zuletzt waren sie 2026 auf Europatour.</p>
-<p>Bevor Tickets gekauft werden: Venue und Support beim Veranstalter prüfen.</p>
-<p class="src">Quellen: <a href="https://lambgoat.com/tours/de/hamburg/" target="_blank" rel="noopener">Lambgoat (Gruenspan)</a> · <a href="https://www.stereoboard.com/fit-for-a-king-tickets/hamburg" target="_blank" rel="noopener">Stereoboard (Große Freiheit 36)</a></p>
+<p>Lordi stammen aus Rovaniemi in Lappland und sind seit ihrem Eurovision-Sieg 2006 das wohl bekannteste Kostüm-Metal-Ensemble Europas: Kiss-Pathos, Horror-B-Movie-Optik, Refrains zum Mitbrüllen.</p>
+<p>Zuletzt erschien „Limited Deadition“; der Tourname deutet an, dass bis Herbst 2027 schon das nächste Album draußen sein soll. Insgesamt <b>13 Deutschland-Shows</b> von Köln bis Nürnberg.</p>
+<p class="src">Quellen: <a href="https://www.regioactive.de/lordi/tour-termine-tickets" target="_blank" rel="noopener">regioactive – Tourdaten</a> · <a href="https://blabbermouth.net/news/lordi-announces-new-album-limited-deadition" target="_blank" rel="noopener">Blabbermouth</a></p>
 </details>
 </article>
 
@@ -144,73 +139,86 @@ footer a{color:var(--muted)}
 </section>
 
 <section class="s-rem">
-<div class="sec"><span class="pill">02</span><h2>Nochmal zur Erinnerung</h2></div>
+<div class="sec"><span class="pill">ERINN</span><h2>Nochmal zur Erinnerung</h2></div>
 <div class="grid">
 <article class="card">
-<span class="chip ok">Bestätigt</span>
-<h3>Masters of Cassel X-Mas Festival</h3>
-<p class="meta">Sa 26. + So 27.12. · Goldgrube, Kassel · ca. 165 km · 38,04 €</p>
-<p>Tag 1 ab 19 Uhr: Steelpreacher, Antipeewee, Runner. Tag 2 als <b>Matinee ab 16:30</b> mit einem Kreator-Tribute samt Ex-Drummer <b>Ventor</b>, Burden of Grief und Bitter Price.</p>
-<p><strong>Hörtipp:</strong> Burden of Grief <a class="sp" href="https://open.spotify.com/search/Burden%20of%20Grief" target="_blank" rel="noopener">▶ Spotify</a> – Kasseler Melodic Thrash als Lokalmatador.</p>
-<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/masters-of-cassel-x-mas-festival-2026-kassel-goldgrube-2026-12-26-sWLb2ySRbv" target="_blank" rel="noopener">regioactive</a> · <a href="https://www.eventim.de/en/event/masters-of-cassel-x-mas-festival-2026-goldgrube-21841600/" target="_blank" rel="noopener">Eventim</a></p>
+<span class="chip">Bestätigt</span>
+<h3>Wishbone Ash</h3>
+<div class="meta">Sa 9.1.2027 · Blues Garage, Isernhagen · ca. 15 km</div>
+<p>Die Twin-Guitar-Pioniere kurz nach Neujahr <b>vor den Toren Hannovers</b>.</p>
+<p><strong>Hörtipp:</strong> „Blowin’ Free“ <a class="sp" href="https://open.spotify.com/search/Wishbone%20Ash%20Blowin%20Free" target="_blank" rel="noopener">▶ Spotify</a> – Zwillingsgitarren in Reinform.</p>
+<p class="src">Quelle: <a href="https://www.songkick.com/de/metro-areas/34498-germany-hannover/january-2027" target="_blank" rel="noopener">Songkick – Hannover im Januar</a></p>
 </article>
 <article class="card">
-<span class="chip ok">Bestätigt</span>
-<h3>Buster Shuffle</h3>
-<p class="meta">Fr 8.1.2027 · MusikZentrum, Hannover · 20 Uhr · 34,70 €</p>
-<p>Klavier-Punk zum Jahresstart: Die „don't get used to this“-Tour bringt <b>Songs vom sechsten Album „Together“</b> mit.</p>
-<p><strong>Hörtipp:</strong> Album „Together“ <a class="sp" href="https://open.spotify.com/search/Buster%20Shuffle%20Together" target="_blank" rel="noopener">▶ Spotify</a> – zum Warmtanzen.</p>
-<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/buster-shuffle-don-t-get-used-to-this-tour-2027-hannover-musikzentrum-2027-01-08-tickets-vp26NfJ0pm" target="_blank" rel="noopener">regioactive</a> · <a href="https://www.mvp.de/hannover/veranstaltungen/buster-shuffle-don-t-get-used-to-this-tour-2027-hannover/" target="_blank" rel="noopener">mvp.de</a></p>
+<span class="chip">Bestätigt</span>
+<h3>The Busters</h3>
+<div class="meta">Sa 23.1.2027 · Faust (60er-Jahre-Halle), Hannover · 0 km · 44,05 €</div>
+<p>Die Ska-Institution feiert <b>„Fette Fierzich“</b> – 40 Jahre Bandgeschichte.</p>
+<p><strong>Hörtipp:</strong> „Couch Potatoes“ <a class="sp" href="https://open.spotify.com/search/The%20Busters%20Couch%20Potatoes" target="_blank" rel="noopener">▶ Spotify</a> – der Klassiker zum Skanken.</p>
+<p class="src">Quelle: <a href="https://www.regioactive.de/konzert/the-busters-fette-fierzich-hannover-faust-60er-jahre-halle-2027-01-23-rTfF7vp5TF" target="_blank" rel="noopener">regioactive</a></p>
 </article>
 <article class="card">
-<span class="chip ok">Bestätigt</span>
-<h3>Agent Side Grinder + Then Comes Silence</h3>
-<p class="meta">Fr 8.1.2027 · Molotow, Hamburg · Hannover (Lux) laut früherer Ausgabe am 14.1.</p>
-<p>Post-Punk und Dark Wave im Doppelpack, in Hamburg mit <b>Von Rohbau</b> als Support.</p>
-<p><strong>Hörtipp:</strong> Then Comes Silence <a class="sp" href="https://open.spotify.com/search/Then%20Comes%20Silence" target="_blank" rel="noopener">▶ Spotify</a> – düster, tanzbar.</p>
-<p class="src">Quellen: <a href="https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/agent-side-grinder-then-comes-silence/" target="_blank" rel="noopener">Hamburg Tourismus</a> · <a href="https://www.mvp.de/hamburg/veranstaltungen/agent-side-grinder-then-comes-silence-molotow-hamburg/" target="_blank" rel="noopener">mvp.de</a></p>
+<span class="chip">Bestätigt</span>
+<h3>Bad Company Legacy</h3>
+<div class="meta">So 24.1.2027 · Blues Garage, Isernhagen · ca. 15 km · 53,85 € · 20 Uhr</div>
+<p>Neu im Kalender: Neben Hamburg gibt es einen <b>Termin direkt bei Hannover</b> – mit Robert Hart am Mikro und Dave Colwell an der Gitarre.</p>
+<p><strong>Hörtipp:</strong> „Can’t Get Enough“ <a class="sp" href="https://open.spotify.com/search/Bad%20Company%20Cant%20Get%20Enough" target="_blank" rel="noopener">▶ Spotify</a> – der Rockradio-Dauerbrenner.</p>
+<p class="src">Quelle: <a href="https://www.regioactive.de/konzert/bad-company-feat-robert-hart-dave-colvell-isernhagen-blues-garage-2027-01-24-HB29msDWD3" target="_blank" rel="noopener">regioactive</a></p>
 </article>
 </div>
 </section>
 
-<section class="s-tip">
-<div class="box">
-<h2>Tipp des Tages</h2>
-<p><b>Buster Shuffle</b> · Fr 8.1.2027, 20 Uhr · MusikZentrum, Hannover · 34,70 €</p>
-<p>Der beste Start ins Konzertjahr: Die Londoner spielen <b>Klavier-Punk mit Ska und Reggae</b> – ein Sound, der schon mit Flogging Molly und The Interrupters um die Welt getourt ist. Auf der „don't get used to this“-Tour kommen Songs vom sechsten Album <b>„Together“</b> dazu. Kein Moshpit-Abend, sondern einer zum Durchtanzen.</p>
-<p><strong>Hörtipp:</strong> Album „Together“ <a class="sp" href="https://open.spotify.com/search/Buster%20Shuffle%20Together" target="_blank" rel="noopener">▶ Spotify</a> – zum Warmtanzen.</p>
-<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/buster-shuffle-don-t-get-used-to-this-tour-2027-hannover-musikzentrum-2027-01-08-tickets-vp26NfJ0pm" target="_blank" rel="noopener">regioactive</a> · <a href="https://www.mvp.de/hannover/veranstaltungen/buster-shuffle-don-t-get-used-to-this-tour-2027-hannover/" target="_blank" rel="noopener">mvp.de</a></p>
+<div class="box s-tip">
+<h2>Tipp des Tages: MIGHT · Di 5.1.2027 · Café Glocksee, Hannover</h2>
+<p>Zum Jahresstart ein Heimspiel: Das <b>Hannoveraner Duo MIGHT</b> – Ana Muhi (Gesang, Bass, Klavier) und Sven Missullis (Gesang, Gitarre, Schlagzeug) – mischt Doom, Sludge, Black Metal, Post-Rock und Shoegaze, live mit Videoprojektionen. Beginn 21:15 Uhr, <b>Eintritt frei</b>. Wer schwere, atmosphärische Musik mag, kann hier ohne Risiko eine Band aus der eigenen Stadt entdecken.</p>
+<p><strong>Hörtipp:</strong> „Pollution Of Mind“ <a class="sp" href="https://open.spotify.com/search/MIGHT%20Pollution%20Of%20Mind" target="_blank" rel="noopener">▶ Spotify</a> – vom Debüt bei Exile On Mainstream.</p>
+<p class="bl"><a href="https://might.bandcamp.com/album/abyss" target="_blank" rel="noopener">Website</a></p>
+<p class="src">Quellen: <a href="https://krach.app/en/venues/cafe-glocksee-hannover" target="_blank" rel="noopener">krach – Café Glocksee</a> · <a href="https://www.songkick.com/de/metro-areas/34498-germany-hannover/january-2027" target="_blank" rel="noopener">Songkick</a> · <a href="https://thesleepingshaman.com/tag/might/" target="_blank" rel="noopener">The Sleeping Shaman</a></p>
 </div>
-</section>
 
-<section class="s-warn">
-<div class="box">
+<div class="box s-warn">
 <h2>Hier genau hinschauen</h2>
 <ul>
-<li><b>Fit For A King Hamburg:</b> Lambgoat nennt Gruenspan, Stereoboard die Große Freiheit 36 – erst beim Veranstalter prüfen.</li>
-<li><b>Victory-Besetzung:</b> Die Ticketseite nennt einen anderen Sänger als die Label-Meldung zur Vertragsunterschrift. Wer wegen der Stimme kommt, sollte die Tourankündigung der Band checken.</li>
-<li><b>Masters of Cassel:</b> Aus der Ticketseite geht nicht klar hervor, ob 38,04 € für einen oder beide Tage gelten.</li>
-<li><b>Torfrock:</b> Celle läuft als „49 Jahre Torfrock“, Braunschweig als „35. Bagaluten-Wiehnacht“ – gleiche Sause, unterschiedliche Titel. Abendkasse in Celle nur, solange Karten da sind.</li>
-<li><b>Ausverkaufte Shows</b> wie die Donots in Osnabrück: Tickets nur über offizielle Fan-Weiterverkaufsbörsen kaufen, keine Social-Media-Angebote gegen Vorkasse.</li>
-<li><b>Heavy Christmas mit Grailknights in Osterode (heute):</b> aktuell keine frische Bestätigung gefunden – vor dem Losfahren beim Veranstalter nachfragen.</li>
+<li><b>Thy Art Is Murder, 25.2.2027, MusikZentrum: abgesagt.</b> Grund laut Band: verschobene Albumaufnahmen. Tickets gibt es dort zurück, wo sie gekauft wurden; ein Ersatztermin ist nicht angekündigt. <span class="src">(<a href="https://hannover.t-online.de/region/hannover/id_101553028/absage-in-hannover-deathcore-band-cancelt-tour-komplett-der-grund.html" target="_blank" rel="noopener">t-online</a>)</span></li>
+<li><b>Ausverkauft:</b> Fat Belly (29.12., Lux) und die Donots-Shows in Osnabrück. Tickets nur über offizielle Wiederverkaufsbörsen der Veranstalter kaufen – bei privaten Angeboten auf Social Media ist das Fake-Risiko hoch.</li>
+<li><b>Bohren &amp; der Club of Gore und Valley of the Sun</b> sind bisher nur im Programm-Listing der Glocksee zu finden; Preis und Vorverkauf vor dem Planen beim Club prüfen.</li>
+<li><b>Hammerhai im Béi Chéz Heinz:</b> Eine Ankündigung nennt das Jahresend-Konzert ohne genaues Datum – der 28.12. stammt aus früheren Listings, bitte beim Club gegenchecken.</li>
 </ul>
 </div>
-</section>
 
-<section class="s-cal" id="kalender">
-<div class="sec"><span class="pill">KAL</span><h2>Kalender: die nächsten 14 Tage</h2></div>
-<div class="cal">
-<div class="day"><div class="dh">Mi 23.12. <span>heute</span></div><ul><li>Heavy Christmas mit Grailknights · Osterode am Harz <span class="tag">Details offen</span></li></ul></div>
-<div class="day"><div class="dh">Sa 26.12.</div><ul><li>Eisheilige Nacht: Subway to Sally + Fiddler's Green · Millenium Event Center, Braunschweig</li><li>Slime + Rantanplan, Knochenfabrik · Große Freiheit 36, Hamburg</li><li>Masters of Cassel X-Mas Festival (Tag 1) · Goldgrube, Kassel</li></ul></div>
-<div class="day"><div class="dh">So 27.12.</div><ul><li>Donots · Hyde Park, Osnabrück <span class="tag">ausverkauft</span></li><li>Masters of Cassel X-Mas Festival (Tag 2) · Goldgrube, Kassel</li></ul></div>
-<div class="day"><div class="dh">Mo 28.12.</div><ul><li><b>Extrabreit · Capitol, Hannover</b></li><li><b>Hammerhai + Kaak · Béi Chéz Heinz, Hannover</b></li><li><b>Biertoifel + Underdogz, Smart Attitude · Lux, Hannover</b></li><li>Lemmyversary Vol. X (Motörizer) · Markthalle, Hamburg</li></ul></div>
-<div class="day"><div class="dh">Di 29.12.</div><ul><li><b>Caliban · MusikZentrum, Hannover</b></li><li><b>Fat Belly · Lux, Hannover</b></li><li>Torfrock · Halle 10, Celle</li></ul></div>
+<section class="s-cal" id="kalender"><div class="sec"><span class="pill">KAL</span><h2>Kalender: die nächsten 14 Tage</h2></div><div class="cal">
+<div class="day"><div class="dh">Sa 26.12.</div><ul>
+<li>Eisheilige Nacht: Subway to Sally + Fiddler’s Green · Millenium Event Center, Braunschweig</li>
+<li>Slime + Rantanplan, Knochenfabrik · Große Freiheit 36, Hamburg</li>
+<li>Masters of Cassel X-Mas · Goldgrube, Kassel</li>
+</ul></div>
+<div class="day"><div class="dh">So 27.12.</div><ul>
+<li>Donots · Hyde Park, Osnabrück <span class="tag">ausverkauft</span></li>
+<li>Masters of Cassel X-Mas (Tag 2) · Goldgrube, Kassel</li>
+</ul></div>
+<div class="day"><div class="dh">Mo 28.12.</div><ul>
+<li><b>Extrabreit · Capitol, Hannover</b></li>
+<li><b>Hammerhai + Kaak · Béi Chéz Heinz, Hannover</b> <span class="tag">Datum prüfen</span></li>
+<li><b>Biertoifel + Underdogz, Smart Attitude · Lux, Hannover</b></li>
+<li>Donots · Rosenhof, Osnabrück <span class="tag">ausverkauft</span></li>
+<li>Lemmyversary Vol. X · Markthalle, Hamburg</li>
+</ul></div>
+<div class="day"><div class="dh">Di 29.12.</div><ul>
+<li><b>Caliban · MusikZentrum, Hannover</b></li>
+<li><b>Fat Belly · Lux, Hannover</b> <span class="tag">ausverkauft</span></li>
+<li>Torfrock · Halle 10, Celle</li>
+<li>Donots · Rosenhof, Osnabrück <span class="tag">ausverkauft</span></li>
+</ul></div>
+<div class="day"><div class="dh">Mi 30.12.</div><ul>
+<li>Torfrock · Westand, Braunschweig</li>
+<li>Die Apokalyptischen Reiter + Robse, Disillusion · Essigfabrik, Köln</li>
+</ul></div>
 <details><summary>Die Woche danach</summary>
-<div class="day"><div class="dh">Mi 30.12.</div><ul><li>Torfrock · Westand, Braunschweig</li><li>Die Apokalyptischen Reiter + Robse, Disillusion · Essigfabrik, Köln</li></ul></div>
-<div class="day"><div class="dh">Di 5.1.</div><ul><li><b>MIGHT · Café Glocksee, Hannover</b></li></ul></div>
+<div class="day"><div class="dh">Di 5.1.</div><ul>
+<li><b>MIGHT · Café Glocksee, Hannover</b> <span class="tag">Tipp des Tages</span></li>
+</ul></div>
 </details>
-</div>
-</section>
+</div></section>
 
 <footer>
 <p><a href="/konzerte/archiv/">Radar-Archiv</a></p>
