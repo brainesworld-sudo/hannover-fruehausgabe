@@ -1,0 +1,315 @@
+{
+  "stand": "Stand: Freitag, 1. Weihnachtsfeiertag, 3 Uhr",
+  "kurz": [
+    "<b>Ukraine:</b> Die erste Weihnachts-Feuerpause hält laut Putin weitgehend, beide Seiten melden kleinere Verstöße. Sie endet heute gegen <b>22 Uhr</b>, Kiew will eine Verlängerung.",
+    "<b>Kinshasa:</b> Nach tagelangem Starkregen sind in der kongolesischen Hauptstadt mindestens <b>115 Menschen</b> gestorben. Die Behörden warnen vor Cholera.",
+    "<b>Meta-Brillen:</b> Ein Amsterdamer Gericht stoppt den Verkauf der Kamerabrillen in den Niederlanden. Ab <b>18. Januar</b> drohen bis zu 100.000 Euro pro Tag.",
+    "<b>Hannover:</b> Ein 17-Jähriger fuhr rund <b>150 Kilometer</b> außen an einem ICE von Hamburg bis zum Hauptbahnhof mit, auf der Kupplung zwischen zwei Zugteilen.",
+    "<b>Heute Abend:</b> Steinmeier hält um <b>19.08 Uhr</b> im ZDF seine letzte Weihnachtsansprache als Bundespräsident.",
+    "<b>Sport:</b> Carsten Maschmeyer hilft dem klammen Drittligisten <b>TSV Havelse</b>. Die Darts-WM geht erst am Sonntag weiter, Schindler spielt um <b>20.15 Uhr</b>."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "untertitel": "Vor der Haustür",
+      "meldungen": [
+        {
+          "titel": "150 Kilometer auf der ICE-Kupplung",
+          "kurz": "Ein 17-Jähriger ist am Mittwoch außen an einem ICE von Hamburg nach Hannover mitgefahren. Bei sich hatte er eine <b>GoPro und eine Skibrille</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Hauptbahnhof Hannover", "suche": "Hauptbahnhof Hannover"}],
+          "lang": [
+            "Bahnmitarbeiter sahen am späten Mittwochnachmittag, wie der Jugendliche im Hauptbahnhof von der Kupplung zwischen zwei gekoppelten ICE-Teilen kletterte. Nach bisherigem Stand war er schon in Hamburg aufgesprungen. Er rannte in den Personentunnel, die Bundespolizei fand ihn anhand der Beschreibung und legte ihm Handschellen an, als er erneut weglaufen wollte.",
+            "Auf der Wache kamen eine Actionkamera, eine Skibrille gegen den Fahrtwind und ein Taschenmesser zum Vorschein. Kamera und Messer sind sichergestellt, ermittelt wird wegen Erschleichens von Leistungen und eines Verstoßes gegen das Waffenverbot am Bahnhof. Nach rund drei Stunden holte ihn sein Vater ab, zum Motiv schwieg der Junge."
+          ],
+          "einschaetzung": "Beruht auf einer Pressemitteilung der Bundespolizeiinspektion Hannover; die Kamera legt nahe, dass es um Videoaufnahmen ging, bestätigt ist das nicht.",
+          "quellen": [{"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101591530/hannover-17-jaehriger-faehrt-150-kilometer-auf-ice-kupplung-lebensgefahr.html"}]
+        },
+        {
+          "titel": "Landesbischof Meister: Mit AfD-Wählern reden, Funktionäre aber begrenzen",
+          "kurz": "Der hannoversche Landesbischof Ralf Meister will zwischen <b>Wählern</b> und <b>aktiven Funktionsträgern</b> der AfD unterscheiden.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Marktkirche Hannover", "suche": "Marktkirche Hannover"}],
+          "lang": [
+            "Zu Weihnachten wirbt Meister, Chef der größten evangelischen Landeskirche Deutschlands, für das Gespräch mit Menschen, die AfD wählen. Eine Grenze sieht er dort, wo jemand in der Partei aktiv Verantwortung trägt und zugleich Ämter in der Kirche übernehmen will. Wer sich aktiv für die AfD einsetze, sei mit kirchlicher Verantwortung schwer vereinbar.",
+            "Hintergrund ist die Debatte, die das AfD-geführte Kabinett in Sachsen-Anhalt ausgelöst hat. Auch andere Bischöfe haben sich vor dem Fest dazu geäußert."
+          ],
+          "einschaetzung": "dpa-Meldung, die wir nur in Kurzfassung (ZDF-Ticker, Anreißer der Regionalzeitungen) lesen konnten; Details der Aussagen sind daher knapp.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "GN-Online (dpa)", "url": "https://www.gn-online.de/norddeutschland/landesbischof-will-mit-afd-waehlern-ins-gespraech-kommen-632444.html"}
+          ]
+        },
+        {
+          "titel": "Was zwischen den Jahren noch offen hat",
+          "kurz": "Die Weihnachtspyramide am Kröpcke öffnet heute und morgen von <b>13 bis 18 Uhr</b>, das Roncalli-Dorf am Bahnhof bleibt heute zu.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Kröpcke", "suche": "Kröpcke Hannover"},
+            {"name": "Ernst-August-Platz", "suche": "Ernst-August-Platz Hannover"},
+            {"name": "Zoo Hannover", "suche": "Erlebnis-Zoo Hannover"}
+          ],
+          "lang": [
+            "Der Markt an der Marktkirche ist schon seit dem 22. Dezember abgebaut. Wer noch Glühwein will: Die Pyramide am Kröpcke läuft bis 3. Januar, ab Sonntag wieder täglich bis 21 Uhr, Silvester bis 15 Uhr. Das Roncalli-Weihnachtsdorf am Ernst-August-Platz macht ab Samstag wieder auf und schließt am 30. Dezember. Das Winterdorf am Lister Turm pausiert über die Feiertage, die Zoolights laufen bis Anfang Februar.",
+            "Für Krimifans: Der neue Hannover-Tatort „Schützenfest“ mit Maria Furtwängler läuft am Neujahrstag. Am <b>30. Dezember</b> gibt es vorab eine kostenlose Vorführung im Courtyard-Hotel am Maschsee, Beginn 20.15 Uhr, Anmeldung über Visit Hannover nötig."
+          ],
+          "einschaetzung": "Zeiten laut Zusammenstellung von t-online; kurzfristige Änderungen der Betreiber sind möglich.",
+          "quellen": [
+            {"name": "t-online: Weihnachtsmärkte", "url": "https://hannover.t-online.de/region/hannover/id_101589150/weihnachtsmaerkte-hannover-diese-sind-zwischen-den-jahren-geoeffnet.html"},
+            {"name": "t-online: Tatort-Vorführung", "url": "https://hannover.t-online.de/region/hannover/id_101590626/-tatort-aus-hannover-public-viewing-der-folge-schuetzenfest-vor-tv-datum.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Ein Ohrwurm aus Hannover und der Blick auf Silvester.",
+          "liste": [
+            "<b>Ohrwurm:</b> Das Titellied von „Weihnachtsmann & Co. KG“ singt Maybebop-Frontmann Oliver Gies, der in Hannover lebt. Über <b>8 Millionen</b> Spotify-Streams, Tantiemen bekommt er dafür keine.",
+            "<b>Silvester:</b> In der City gilt am 31. Dezember ab <b>20 Uhr</b> ein Böllerverbot, unter anderem rund um Kröpcke, Steintor und Raschplatz.",
+            "<b>Allein feiern:</b> Für Menschen, die die Feiertage allein verbringen, gibt es in Hannover mehrere offene Treffs und Gesprächsangebote."
+          ],
+          "bewertung": "gesichert",
+          "einschaetzung": "Lokale Berichte und Pressemitteilungen.",
+          "quellen": [
+            {"name": "t-online: Weihnachtslied", "url": "https://hannover.t-online.de/region/hannover/id_101590638/-weihnachtsmann-co-kg-titel-lied-stammt-von-musiker-aus-hannover.html"},
+            {"name": "Polizei Hannover: Allgemeinverfügung", "url": "https://www.presseportal.de/blaulicht/pm/66841/6414917"},
+            {"name": "t-online: Angebote gegen Einsamkeit", "url": "https://hannover.t-online.de/region/hannover/id_101590910/weihnachten-allein-diese-angebote-in-hannover-helfen-gegen-einsamkeit.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Sachsen-Anhalt: AfD-Innenminister stellt Waffenverfahren gegen Parteimitglieder ruhig",
+          "kurz": "Matthias Büttner lässt Verfahren zu Waffenbesitzkarten von AfD-Mitgliedern aussetzen und prüft die Extremismus-Einstufung seiner eigenen Partei neu, <b>16 Aktenordner</b> bis Februar.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Magdeburg", "suche": "Innenministerium Sachsen-Anhalt Magdeburg"}],
+          "lang": [
+            "Die unteren Waffenbehörden sollen laufende Verfahren ruhen lassen, in denen es um die Zuverlässigkeit von AfD-Mitgliedern geht. Gerichte in Magdeburg hatten sich dabei bisher auf Material des Verfassungsschutzes gestützt, der den Landesverband seit Herbst 2023 als gesichert rechtsextremistisch führt. Büttner hat sich diese Akten vorlegen lassen und will sie selbst bewerten.",
+            "Fachleute sehen hohe rechtliche Hürden: Die Einstufung ist keine Ermessensfrage, sondern hängt an tatsächlichen Anhaltspunkten. Ein Nachrichtendienstrechtler der Uni Köln hält eine Herabstufung trotzdem für praktisch kaum angreifbar, weil der begünstigte Landesverband nicht klagen würde. Das Bundesamt für Verfassungsschutz könnte die Beobachtung unabhängig davon fortführen."
+          ],
+          "einschaetzung": "Erlass und Prüfung sind durch dpa und ZDFheute belegt; wie Büttner am Ende entscheidet, ist offen.",
+          "quellen": [
+            {"name": "Volksstimme (dpa)", "url": "https://www.volksstimme.de/panorama/waffenverfahren-wegen-afd-einstufung-sollen-ruhen-4378442"},
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/deutschland/afd-sachsen-anhalt-verfassungsschutz-matthias-buettner-100.html"}
+          ]
+        },
+        {
+          "titel": "Tabak-Megadeal: Gauloises und Davidoff vor dem Verkauf",
+          "kurz": "Imperial Brands will ein Angebot von Altria und Japan Tobacco über rund <b>30 Milliarden Pfund</b> empfehlen, wenn es bis zum <b>15. Januar</b> verbindlich wird.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Bristol", "suche": "Imperial Brands Bristol"}],
+          "lang": [
+            "Nach mehreren abgelehnten Geboten nennen die Marlboro-Mutter Altria und Japan Tobacco 40 Pfund je Aktie ihr letztes Wort, ein Aufschlag von gut 30 Prozent auf den Kurs vor Bekanntwerden des Interesses. Altria würde den Großteil von Imperial schlucken, Japan Tobacco das US-Geschäft.",
+            "Für Deutschland ist das relevant, weil die Hamburger Reemtsma zu Imperial gehört. Imperial knüpft seine Zustimmung an Zusagen zu Kartellrisiken und Beschäftigten, abgeschlossen wäre ein Deal frühestens in einigen Jahren."
+          ],
+          "einschaetzung": "Reuters meldet die vorläufige Unterstützung, ein festes Angebot liegt noch nicht vor; Wettbewerbsbehörden müssten zustimmen.",
+          "quellen": [
+            {"name": "Reuters via Investing.com", "url": "https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Steinmeiers letzte Weihnachtsansprache",
+          "kurz": "Heute um <b>19.08 Uhr</b> im ZDF, um 20.10 Uhr in der ARD: Der Bundespräsident spricht zum letzten Mal zu Weihnachten.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Schloss Bellevue", "suche": "Schloss Bellevue Berlin"}],
+          "lang": [
+            "Steinmeiers zweite Amtszeit endet 2027, die Ansprache heute ist damit seine letzte zum Fest. Angekündigt ist ein Rückblick auf das Jahr und ein Blick auf die Probleme, die er auf das Land zukommen sieht. Vorab-Zitate gibt es nicht.",
+            "Vor einem Jahr hatte er vor allem zu Mut und Zuversicht aufgerufen und die Solidarität mit der Ukraine betont. Die Rede wird traditionell vorab aufgezeichnet."
+          ],
+          "einschaetzung": "Sendetermine laut Programmankündigung; Inhalt erst heute Abend bekannt.",
+          "quellen": [{"name": "Joyn newstime", "url": "https://newstime.joyn.de/themen/politik/steinmeier-weihnachtsansprache-live-zdf-ard-stream-236390"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Vogelgrippe, Pflege und ein Abschiebefall.",
+          "liste": [
+            "<b>Vogelgrippe:</b> In Mecklenburg-Vorpommern sollen nach einem neuen Ausbruch rund <b>250.000 Hühner</b> getötet werden. Für Menschen gilt das Risiko als gering.",
+            "<b>Pflege:</b> Wirtschaftsweise Monika Schnitzer hält es für vertretbar, auch das <b>Eigenheim</b> zur Finanzierung von Pflege heranzuziehen.",
+            "<b>München:</b> Der UN-Kinderrechtsausschuss fordert, eine Mutter und ihre Tochter am Flughafen freizulassen und die Abschiebung nach Syrien auszusetzen.",
+            "<b>Kirche:</b> Berlins Bischof Christian Stäblein zeigt sich besorgt über die AfD-Regierungsbeteiligung in Sachsen-Anhalt."
+          ],
+          "bewertung": "plausibel",
+          "einschaetzung": "Kurzmeldungen aus dem ZDF-Ticker, Einzelheiten noch dünn.",
+          "quellen": [{"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Feuerpause hält weitgehend, Kiew will mehr",
+          "kurz": "Die erste der drei Weihnachts-Feuerpausen läuft heute gegen <b>22 Uhr</b> aus. Putin spricht von kleineren Verstößen, Selenskyj wirbt für eine Verlängerung über den <b>8. Januar</b> hinaus.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Kiew", "suche": "Kiew Ukraine"}, {"name": "Moskau", "suche": "Kreml Moskau"}],
+          "lang": [
+            "Seit Mittwochabend schweigen die Waffen weitgehend, auch Langstreckenangriffe sind ausgesetzt. Beide Seiten werfen sich vereinzelte Verstöße vor, Putin stellte die Lage am Donnerstagabend als stabil dar. Vereinbart sind zwei weitere Pausen: an Silvester und Neujahr sowie vom 5. bis 7. Januar zum orthodoxen Weihnachtsfest.",
+            "Kiew möchte daraus eine durchgehende Waffenruhe machen, damit der Krieg danach gar nicht erst wieder anläuft. Ob Moskau mitzieht, ist offen. Russland hat umfassende Waffenruhen bisher stets abgelehnt und verlangt weiterhin Gebiete in Donezk und Luhansk."
+          ],
+          "einschaetzung": "Lagebild stammt von den Kriegsparteien selbst; unabhängige Bestätigungen für einzelne Verstöße fehlen.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Kyiv Independent", "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"}
+          ]
+        },
+        {
+          "titel": "Kinshasa: Mindestens 115 Tote nach Fluten",
+          "kurz": "Seit Montag regnet es in der Hauptstadt der DR Kongo. Mauern stürzen ein, Hänge rutschen ab, Flüsse treten über die Ufer. Allein <b>81 Tote</b> zwischen Mittwoch und Donnerstag.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Kinshasa", "suche": "Mont-Ngafula Kinshasa"}],
+          "lang": [
+            "Die Zahl stammt aus einem Bericht der Provinzgesundheitsbehörde. Besonders betroffen ist der Süden der Millionenstadt, wo der Fluss Ndjili über die Ufer trat und ein Fußgängersteg einbrach. Mindestens 5.600 Haushalte sind betroffen, ein Dutzend Menschen wird vermisst.",
+            "Weil Brunnen, Latrinen und mindestens zehn Gesundheitsstationen beschädigt sind, warnt das Gesundheitsministerium vor Cholera. Als Ursache für die vielen Toten gelten eine schwache Kanalisation und Siedlungen, die immer dichter an die Flussufer rücken."
+          ],
+          "einschaetzung": "AP und Reuters berichten übereinstimmend; die Zahl ist in wenigen Tagen stark gestiegen und kann weiter steigen.",
+          "quellen": [
+            {"name": "ABC News (AP/Reuters)", "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Hasina kündigt Rückkehr nach Bangladesch an, trotz Todesurteil",
+          "kurz": "Die gestürzte Ex-Regierungschefin will am <b>Samstag</b> über den Landübergang Benapole aus Indien einreisen. Die Regierung sagt: ohne gültige Papiere unmöglich.",
+          "bewertung": "vorsicht",
+          "orte": [{"name": "Grenzübergang Benapole", "suche": "Benapole Bangladesh"}, {"name": "Dhaka", "suche": "Dhaka Bangladesh"}],
+          "lang": [
+            "Sheikh Hasina floh im August 2024 nach den blutig niedergeschlagenen Studentenprotesten nach Indien. Ein Tribunal verurteilte sie in Abwesenheit wegen Verbrechen gegen die Menschlichkeit zum Tode, sie weist die Vorwürfe zurück. Ihr Umfeld spricht von einem gewaltigen Empfang, über hundert Parteifreunde wollen mitreisen.",
+            "Die Regierung von Premier Tarique Rahman hält eine Einreise ohne gültige Dokumente für ausgeschlossen und fordert von Indien die Auslieferung. Seit November starben bei politischen Zusammenstößen mindestens 26 Menschen, die Ankündigung erhöht die Spannung zusätzlich."
+          ],
+          "einschaetzung": "Ob die Rückkehr wirklich stattfindet, ist völlig offen; die Zahlen zum erwarteten Empfang stammen aus Hasinas Lager.",
+          "quellen": [
+            {"name": "Gulf News", "url": "https://gulfnews.com/world/asia/bangladesh-ex-pm-hasina-to-return-home-saturday-via-land-aide-2-1.500794384"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Kirchenschutz, Sturm und Ausweisungen.",
+          "liste": [
+            "<b>Frankreich:</b> Wegen erhöhter Terrorgefahr werden Kirchen über Weihnachten stärker geschützt.",
+            "<b>USA:</b> Sturm an der Ostküste: über <b>1.000 Flüge</b> verspätet, knapp 300 gestrichen, New Jersey ruft den Notstand aus.",
+            "<b>USA/Somalia:</b> UN-Menschenrechtskommissar Volker Türk kritisiert die geplante Ausweisung von mehr als <b>4.400 Somaliern</b>.",
+            "<b>Türkei:</b> Nach dem Beben der Stärke 5,7 in der Provinz Van kommen <b>800 Betroffene</b> nach Protesten in Hotels unter.",
+            "<b>China:</b> Die Mondsonde Chang'e-7 soll 2027 am Südpol nach Wasser suchen."
+          ],
+          "bewertung": "plausibel",
+          "einschaetzung": "Kurzmeldungen, teils nur aus einer Quelle.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "wetter.com (dpa) zum Van-Beben", "url": "https://www.wetter.com/news/tuerkei-mehrere-verletzte-durch-erdbeben-mit-staerke-5-7_aid_6b279fffba98141bbc0bcfb2.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "meldungen": [
+        {
+          "titel": "Maschmeyer springt für den TSV Havelse ein",
+          "kurz": "Der Investor hilft dem insolvenzbedrohten Drittligisten aus Garbsen, laut „Bild“ mit einem <b>höheren sechsstelligen Betrag</b>.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Garbsen", "suche": "TSV Havelse Garbsen"}],
+          "lang": [
+            "Dem Klub fehlten zuletzt rund 850.000 Euro, Mitte Dezember waren davon etwa 600.000 durch Zusagen gedeckt. Kurz vor Weihnachten meldete der Verein „wichtige Schritte“, nun ist Maschmeyer öffentlich als Helfer bekannt. Von den Geldsorgen soll er beim 3:3 von Hannover 96 gegen Hertha erfahren haben.",
+            "Er verweist auf seine unternehmerischen Wurzeln in Hannover und lobt die Nachwuchsarbeit: Mehr als 50 Spieler hat Havelse in den Profifußball gebracht. Nach den Feiertagen will der Verein einen neuen Trikotsponsor vorstellen, weitere Unternehmer aus der Region haben Hilfe angekündigt."
+          ],
+          "einschaetzung": "Die Hilfe selbst bestätigt der Verein; die genaue Summe ist nicht offiziell, sie stammt aus der „Bild“.",
+          "quellen": [{"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101591792/hannover-carsten-maschmeyer-hilft-tsv-havelse-aus-der-finanznot.html"}]
+        },
+        {
+          "titel": "Darts-WM: Drei Tage Pause, dann die Deutschen",
+          "kurz": "Ally Pally ruht bis Sonntag. Den Anfang macht <b>Martin Schindler</b> am 27. Dezember um <b>20.15 Uhr</b> gegen Krzysztof Ratajski.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Alexandra Palace", "suche": "Alexandra Palace London"}],
+          "lang": [
+            "Mit Schindler, Niko Springer und Max Hopp stehen drei Deutsche in Runde drei. Springer eröffnet am Montag um 13.45 Uhr die Nachmittagssession gegen den Schotten Alan Soutar. Hopp trifft am Dienstag gegen 15.15 Uhr auf den Engländer Dave Chisnall.",
+            "Am Dienstagabend folgen die ersten Achtelfinals, die Halbfinals sind am 2. Januar, das Finale am 3. Januar."
+          ],
+          "einschaetzung": "Sport1, Sportschau und dartn.de nennen dieselben Termine; einige ältere Spielpläne führen Schindler noch am Montag.",
+          "quellen": [
+            {"name": "Sport1", "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-spielplan-der-dritten-runde-mit-schindler-springer-hopp-steht-fest"},
+            {"name": "dartn.de", "url": "https://www.dartn.de/news/dart-wm-2027-spielplan-runde-3/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was in den nächsten Tagen ansteht.",
+          "liste": [
+            "<b>Scorpions:</b> Der Spitzenreiter spielt am Samstag um <b>20 Uhr</b> bei den Black Dragons Erfurt, am Montag kommt Herne nach Mellendorf.",
+            "<b>Recken:</b> Nach dem 25:25 in Hamburg und sieben Spielen ohne Sieg geht es erst am <b>14. Februar</b> gegen Kiel weiter.",
+            "<b>Hannover 96:</b> Weihnachtsurlaub, Trainingsstart am <b>2. Januar</b>.",
+            "<b>NFL:</b> Die Texans führten in Philadelphia bei Redaktionsschluss im zweiten Viertel <b>7:0</b>, das Ergebnis lag noch nicht vor."
+          ],
+          "bewertung": "gesichert",
+          "einschaetzung": "Termine aus Vereins- und Ligaplänen, NFL-Zwischenstand aus dem Live-Datendienst.",
+          "quellen": [
+            {"name": "Volksstimme (dpa) zum Recken-Spiel", "url": "https://www.volksstimme.de/panorama/hamburgs-handballer-teilen-die-punkte-mit-hannover-4378617"},
+            {"name": "radio hannover", "url": "https://www.radio-hannover.de/hannover-news/recken-weiter-sieglos-unentschieden-in-hamburg"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit war heute nicht erreichbar.",
+      "trends": [
+        {"begriff": "waffenruhe ukraine russland", "volumen": "10000+", "anlass": "Erste Feuerpause läuft"},
+        {"begriff": "erdbeben türkei", "volumen": "5000+", "anlass": "Betroffene in Van in Hotels"},
+        {"begriff": "macaulay culkin kevin", "volumen": "5000+", "anlass": "Kevin-Klassiker im TV"},
+        {"begriff": "victoria secret", "volumen": "1000+", "anlass": "Virale Schlägerei in US-Mall"},
+        {"begriff": "harrison ford", "volumen": "500+", "anlass": "Indiana-Jones-Film als Streaming-Hit"},
+        {"begriff": "julia brendler", "volumen": "200+", "anlass": "Quotenerfolg für Nord Nord Mord"},
+        {"begriff": "eagles – texans", "volumen": "200+", "anlass": "NFL am Weihnachtsabend"},
+        {"begriff": "jumanji filme", "volumen": "200+", "anlass": "Neuer Teil im Kino, alter im TV"}
+      ],
+      "meldungen": [
+        {
+          "titel": "Gericht stoppt Metas Kamerabrillen in den Niederlanden",
+          "kurz": "Das Bezirksgericht Amsterdam verbietet den Verkauf per Eilentscheidung. Aufnahmen von Niederländern darf Meta zudem <b>nicht fürs KI-Training</b> nutzen.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Rechtbank Amsterdam", "suche": "Rechtbank Amsterdam"}],
+          "lang": [
+            "Geklagt hatten der Verbraucherverband Consumentenbond und zwei Digitalrechts-Stiftungen. Das Gericht hält es für hinreichend wahrscheinlich, dass mit den unauffälligen Brillen massenhaft heimlich gefilmt wird. Das kleine Aufnahme-Lämpchen reiche als Warnung nicht. Den Einwand, allein die Träger seien verantwortlich, ließ es nicht gelten. Auslöser der Debatte waren Berichte über hunderte heimlich gefilmte Frauen, deren Videos über Telegram verbreitet wurden.",
+            "Ab dem 18. Januar drohen 100.000 Euro Zwangsgeld pro Tag, gedeckelt bei 10 Millionen. Meta spricht von einer falschen Einschätzung seiner Produkte und geht in Berufung. Das Urteil gilt nur für die Niederlande, dürfte aber auch in anderen EU-Ländern Nachahmer finden."
+          ],
+          "einschaetzung": "Al Jazeera, TechCrunch und der ZDF-Ticker berichten übereinstimmend; es ist eine vorläufige Entscheidung.",
+          "quellen": [
+            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"},
+            {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was die Suchleisten an Heiligabend füllt.",
+          "liste": [
+            "<b>Kevin:</b> Wie jedes Jahr läuft „Kevin – Allein zu Haus“, und viele googeln, was aus Macaulay Culkin wurde. Er arbeitet inzwischen unter anderem als Bildhauer.",
+            "<b>Indiana Jones:</b> „Der Tempel des Todes“ führt gut 40 Jahre nach Kinostart weltweite Streaming-Charts bei Apple TV an.",
+            "<b>Fortnite:</b> Der Item-Shop hat Skins aus der Zeichentrickserie „Smiling Friends“ im Angebot.",
+            "<b>TV-Quote:</b> „Nord Nord Mord“ mit Julia Brendler holt starke Zuschauerzahlen."
+          ],
+          "bewertung": "plausibel",
+          "einschaetzung": "Aus den Google-Trends-Anlässen; die Streaming-Chartangaben stammen von kleineren Portalen.",
+          "quellen": [
+            {"name": "Google Trends DE", "url": "https://trends.google.com/trending?geo=DE"},
+            {"name": "Filmstarts zu Culkin", "url": "https://www.filmstarts.de/nachrichten/1000238257.html"},
+            {"name": "DWDL zur Quote", "url": "https://m.dwdl.de/a/109056"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Korrektur:</b> Gestern schrieben wir, die Darts-WM gehe am 26. Dezember weiter und Schindler spiele am Montag um 15.15 Uhr. Richtig ist: Weiter geht es am <b>Sonntag, 27. Dezember</b>, Schindler spielt dann um <b>20.15 Uhr</b>. Am Montag ist Springer dran.",
+    "<b>Kinshasa:</b> Am Dienstag war noch von rund 20 Toten die Rede, jetzt von mindestens 115. Die Zahlen umfassen unterschiedliche Zeiträume, der Regen hielt bis Donnerstag an.",
+    "<b>Hasina:</b> Dass „20 Millionen“ sie empfangen würden, behauptet ihr Mitarbeiter. Die Regierung hält die Einreise für unmöglich. Ob sie überhaupt kommt, ist offen.",
+    "<b>Meta-Brillen:</b> Es ist ein Eilurteil, Meta geht in Berufung. Die Frist bis zum 18. Januar nennt Al Jazeera, TechCrunch erwähnt keine Frist."
+  ],
+  "woche": [
+    {"wann": "Fr 25. Dez", "titel": "Grauer erster Feiertag", "text": "Sprühregen bei sehr milden <b>11 bis 12 Grad</b>, kaum Wind. <b>13–18 Uhr:</b> Weihnachtspyramide am Kröpcke. <b>19.08 Uhr:</b> Steinmeiers letzte Weihnachtsansprache im ZDF. Gegen <b>22 Uhr</b> endet die erste Feuerpause in der Ukraine."},
+    {"wann": "Sa 26. Dez", "titel": "Wolkig und Eishockey", "text": "Wolkig, trocken, bis <b>13 Grad</b>. Roncalli-Dorf am Bahnhof wieder offen. Hasina will nach Bangladesch zurück. <b>20 Uhr:</b> Black Dragons Erfurt – Scorpions."},
+    {"wann": "So 27. bis Do 31. Dez", "titel": "Darts, Regen, Silvester", "text": "Sonntag kühler mit <b>9 Grad</b>, ab Montag windig mit Schauern, Silvester nur noch 7 Grad. <b>So, 20.15 Uhr:</b> Schindler – Ratajski. <b>Mo, 13.45 Uhr:</b> Springer – Soutar; abends Scorpions – Herne. <b>Di, ca. 15.15 Uhr:</b> Hopp – Chisnall. <b>Mi, 20.15 Uhr:</b> Tatort-Vorführung am Maschsee. <b>Do ab 20 Uhr:</b> Böllerverbot in der City; zweite Feuerpause in der Ukraine."}
+  ]
+}
