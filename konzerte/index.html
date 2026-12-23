@@ -4,46 +4,49 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Konzert-Radar – Metal & Rock rund um Hannover</title>
-<meta name="description" content="Das tägliche Konzert-Radar für Metal-, Rock- und Punkfans in und um Hannover: neue Termine, Vorverkaufsstarts, Absagen und ein Kalender der nächsten 14 Tage.">
+<meta name="description" content="Das tägliche Konzert-Radar für Metal- und Rockfans in und um Hannover: neue Tourdaten, Vorverkaufsstarts, Absagen und ein Kalender der nächsten 14 Tage.">
 <link rel="canonical" href="https://fruehausgabe.hilmerjahnke.de/konzerte/">
 <style>
-:root{--bg:#f7f3ec;--paper:#fffdf8;--ink:#1f1b16;--muted:#6b6258;--line:#e4dccf;--red:#9b1c1c;--petrol:#0f6b72;--ochre:#a8741a;--violet:#6a3d9a;--green:#2f7a4a;--warn:#b3261e;--c:var(--red)}
-@media (prefers-color-scheme:dark){:root{--bg:#161412;--paper:#211e1a;--ink:#efe8dd;--muted:#a89e91;--line:#3a342d;--red:#e06a5f;--petrol:#4fb3ba;--ochre:#e0a94a;--violet:#b08ae0;--green:#6cc48c;--warn:#ff7a6e}}
+:root{--bg:#f7f3ea;--paper:#fffdf8;--ink:#23201b;--muted:#6f675b;--line:#e4dccb;--red:#9b1c1c;--teal:#0f6b6b;--ochre:#a86b0c;--violet:#6a3d9a;--green:#2f7a3b;--warn:#b23a1e;--start:#1d5c8a}
+@media (prefers-color-scheme: dark){:root{--bg:#17150f;--paper:#221f18;--ink:#eee7d8;--muted:#a99f8d;--line:#3a352a;--red:#e0675f;--teal:#4fc0bd;--ochre:#e0a94a;--violet:#b48be0;--green:#6fc07c;--warn:#f08a68;--start:#6fb2e6}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Iowan Old Style","Palatino Linotype",Georgia,serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Iowan Old Style","Palatino Linotype",Georgia,serif;-webkit-text-size-adjust:100%}
 .wrap{max-width:980px;margin:0 auto;padding:22px 16px 40px}
-.eyebrow,.lab,.chip,.meta,.sec h2,.pill,footer{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
-.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
-h1{font-size:44px;line-height:1.05;margin:4px 0 6px;letter-spacing:-.01em}
-.date{color:var(--muted);font:600 14px "Helvetica Neue",Helvetica,Arial,sans-serif;margin:0}
+.eyebrow,.sec h2,.chip,.meta,.pill,.box h3,footer{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.eyebrow{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+h1{font-size:40px;line-height:1.05;margin:4px 0 6px;letter-spacing:-.01em}
+.date{font:600 14px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted);margin:0}
 .jump{font:700 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--green);text-decoration:none;display:inline-block;margin-top:6px}
-.box{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:14px 18px;margin:20px 0}
-.box h2{margin:0 0 8px;font:800 15px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--c)}
-.box ul{margin:0;padding-left:20px}.box li{margin:5px 0}
-.core{--c:var(--ink)}
-section{margin-top:30px}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:20px 0}
+.box h3{margin:0 0 8px;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.box ul{margin:0;padding-left:18px}.box li{margin:5px 0}
+.core{border-left:6px solid var(--red)}.core h3{color:var(--red)}
+.tip{border-left:6px solid var(--violet)}.tip h3{color:var(--violet)}
+.warn{border-left:6px solid var(--warn)}.warn h3{color:var(--warn)}
+section{margin:30px 0 8px}
 .sec{display:flex;align-items:center;gap:10px;margin-bottom:12px}
-.pill{background:var(--c);color:#fff;font-weight:800;font-size:12px;border-radius:999px;padding:3px 10px;letter-spacing:.05em}
-@media (prefers-color-scheme:dark){.pill{color:#161412}}
-.sec h2{margin:0;font-size:20px;font-weight:800}
-.s-new{--c:var(--red)}.s-fest{--c:var(--petrol)}.s-rem{--c:var(--ochre)}.s-tip{--c:var(--violet)}.s-warn{--c:var(--warn)}
+.pill{background:var(--c);color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;border-radius:999px;padding:3px 10px}
+@media (prefers-color-scheme: dark){.pill{color:#17150f}}
+.sec h2{margin:0;font-size:20px;color:var(--c)}
+.s-new{--c:var(--red)}.s-fest{--c:var(--teal)}.s-rem{--c:var(--ochre)}.s-tip{--c:var(--violet)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:36px}}
-.card{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:14px 16px}
-.card h3{margin:0 0 4px;font-size:20px;line-height:1.2}
-.meta{font-size:13px;color:var(--muted);margin:0 0 8px}
-.chip{display:inline-block;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;border:1px solid var(--c);color:var(--c);border-radius:6px;padding:1px 7px;margin-bottom:8px}
-.chip.off{border-color:var(--warn);color:var(--warn)}
+@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+.card{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:13px 16px}
+.card h3{margin:0 0 4px;font-size:19px;line-height:1.25}
+.meta{font-size:12.5px;color:var(--muted);margin:0 0 6px}
 .card p{margin:6px 0}
-details{margin-top:8px}
+.chip{display:inline-block;font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;border:1px solid var(--c);color:var(--c);border-radius:6px;padding:1px 6px;margin-bottom:4px}
+.chip.hot{border-color:var(--warn);color:var(--warn)}
+details{margin-top:6px}
 summary{cursor:pointer;font:700 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--c)}
 details p{font-size:15.5px}
 .src{font:12.5px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
 .src a,.box a,.card a{color:var(--c)}
+.box a{color:inherit}
 .sp{font:700 12px "Helvetica Neue",Helvetica,Arial,sans-serif;color:#1a8f4a;text-decoration:none;white-space:nowrap}.sp:hover{text-decoration:underline}
 .bl{font:12.5px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}.bl a{color:var(--c);font-weight:700;text-decoration:none}.bl a:hover{text-decoration:underline}
 .s-cal{--c:var(--green)}.cal{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:6px 16px}.day{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:9px 0;border-top:1px solid var(--line)}.day:first-child{border-top:0}.dh{font:800 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--c)}.dh span{display:block;font-weight:600;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em}.day ul{margin:0;padding:0;list-style:none}.day li{margin:2px 0;font-size:15.5px}.tag{font:700 10.5px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--warn);border:1px solid currentColor;border-radius:5px;padding:0 5px;margin-left:4px;white-space:nowrap}.cal details{border-top:1px solid var(--line);padding:6px 0}@media(max-width:640px){.day{grid-template-columns:1fr;gap:2px}}
-footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 footer a{color:var(--ink)}
 </style>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -51,175 +54,180 @@ footer a{color:var(--ink)}
 <body>
 <div class="wrap">
 <header>
-<div class="eyebrow">Metal · Rock · Punk rund um Hannover</div>
+<div class="eyebrow">Metal & Rock rund um Hannover · tägliche Ausgabe</div>
 <h1>Konzert-Radar</h1>
-<p class="date">Donnerstag, 31. Dezember 2026 · Stand: 03:39 Uhr</p>
+<p class="date">Freitag, 1. Januar 2027 · Stand: 03:39 Uhr</p>
 <a class="jump" href="#kalender">→ Kalender der nächsten 14 Tage</a>
 </header>
 
 <div class="box core">
-<h2>Das Wichtigste in 60 Sekunden</h2>
+<h3>Das Wichtigste in 60 Sekunden</h3>
 <ul>
-<li><b>U.D.O. bringt am 8. Januar das 20. Album „Voodoo Ranger“</b> und spielt fünf Tage später im Westand Braunschweig: unser Tipp des Tages.</li>
-<li><b>Black Sabbitch</b>, die Sabbath-Tributeband aus Los Angeles mit rein weiblicher Besetzung, kommt am <b>21. April</b> ins Faust (24,90 €).</li>
-<li><b>Abgesagt:</b> Thy Art Is Murder streichen ihre komplette Februar-Tour, auch den <b>25.2. im MusikZentrum</b>. Tickets gibt es dort zurück, wo sie gekauft wurden.</li>
-<li><b>KrawallBrüder</b> machen mit der „1993“-Tour am <b>30. April</b> im Westand Braunschweig Halt.</li>
-<li><b>Primal Fear</b> feiern im Herbst 30 Jahre und spielen dabei auch am <b>27.10. in den Hamburger Docks</b>, Hammer King im Vorprogramm.</li>
-<li><b>Rocktower 2027:</b> Der Vorverkauf soll an Neujahr starten.</li>
+<li><b>Panikorchester ohne Udo:</b> Die Lindenberg-Band geht 2027 allein auf Tour, nächster Halt ist Magdeburg am 15.3. Der <b>exklusive Online-Vorverkauf startet Mo 4.1. um 12 Uhr</b>, regulär ab Fr 8.1.</li>
+<li><b>Carpenter Brut sagt ab:</b> Die komplette Europatour im März ist gestrichen, auch <b>Köln (18.3.) und Berlin (21.3.)</b>. Das Geld soll automatisch zurückkommen.</li>
+<li><b>PISS in Hamburg ausverkauft:</b> Die Show am 27.2. ist vom Turmzimmer ins <b>Molotow</b> umgezogen und trotzdem voll.</li>
+<li><b>Doro im Sommer:</b> Die Metal-Queen spielt ihre „Magic Nights“ am <b>24.7. auf der Festung Mark in Magdeburg</b>.</li>
+<li><b>In gut drei Wochen in Hannover:</b> The Black Dahlia Murder feiern 20 Jahre „Nocturnal“ am <b>24.1. im Faust</b>. Unser Tipp des Tages.</li>
+<li><b>Stahlmann kommt nach Göttingen:</b> Die Neue-Deutsche-Härte-Band hängt an ihre Tour einen Termin am <b>29.5. im EXIL</b> an.</li>
 </ul>
+</div>
+
+<div class="box tip s-tip">
+<h3>Tipp des Tages</h3>
+<p><b>The Black Dahlia Murder – „Two Decades Of Nocturnal“</b> · So 24.1.2027 · Faust (60er-Jahre-Halle), Hannover</p>
+<p>Die Melodic-Death-Metaller aus Michigan bauen ihr Set diesmal rund um das Album <b>„Nocturnal“ von 2007</b>, dazu Favoriten aus allen zehn Platten. Hannover ist ein Sonntagabend-Termin am Ende des Deutschland-Laufs, der Hamburg-Termin im Grünspan liegt schon am 18.1. Wer den Faust-Saal kennt: nah dran, laut, verschwitzt, genau richtig für diesen Sound.</p>
+<p><strong>Hörtipp:</strong> „What a Horrible Night to Have a Curse“ <a class="sp" href="https://open.spotify.com/search/The%20Black%20Dahlia%20Murder%20What%20a%20Horrible%20Night%20to%20Have%20a%20Curse" target="_blank" rel="noopener">▶ Spotify</a> – der Klassiker von „Nocturnal“, live ein Pflichtstück.</p>
+<p class="bl"><a href="https://www.tbdmofficial.com" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/theblackdahliamurder_official/" target="_blank" rel="noopener">Instagram @theblackdahliamurder_official</a></p>
+<details><summary>Mehr über die Band</summary>
+<p>Gegründet 2001 in Waterford (Michigan), seit dem Debüt „Unhallowed“ 2003 bei Metal Blade. Nach dem Tod von Sänger Trevor Strnad 2022 wechselte Mitgründer <b>Brian Eschbach von der Gitarre ans Mikro</b>; das zehnte Album „Servitude“ erschien im September 2024.</p>
+<p>Live gilt die Band als Präzisionsmaschine mit viel Humor zwischen den Songs. Die aktuelle Besetzung: Eschbach, Ryan Knight und Wes Hauch an den Gitarren, Max Lavelle am Bass, Alan Cassidy am Schlagzeug.</p>
+<p class="src">Quellen: <a href="https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal" target="_blank" rel="noopener">Blabbermouth</a> · <a href="https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/" target="_blank" rel="noopener">Metal Blade</a> · Tickets: <a href="https://www.mvp.de/hannover/veranstaltungen/konzert-metal-hard-rock/" target="_blank" rel="noopener">mvp.de Hannover</a></p>
+</details>
 </div>
 
 <section class="s-new">
 <div class="sec"><span class="pill">NEU</span><h2>Neu entdeckt</h2></div>
+<p>Am Neujahrsmorgen ist die Ausbeute klein: vier Termine, die das Radar noch nicht hatte.</p>
 <div class="grid">
 
 <article class="card">
-<h3>Black Sabbitch</h3>
-<p class="meta">Mi 21.04.2027 · Faust (60er-Jahre-Halle), Hannover · 0 km · 24,90 €</p>
 <span class="chip">Bestätigt</span>
-<p>Vier Musikerinnen aus der kalifornischen Stoner- und Alternative-Szene spielen das frühe Black-Sabbath-Repertoire, und zwar so ernsthaft, dass sie damit schon <b>auf dem Wacken Open Air</b> standen.</p>
-<p><strong>Hörtipp:</strong> „Unrest In The West“ <a class="sp" href="https://open.spotify.com/search/Black%20Sabbitch%20Unrest%20In%20The%20West" target="_blank" rel="noopener">▶ Spotify</a> – das Live-Album zeigt, wie roh die Band die Klassiker spielt</p>
+<h3>unpeople + Native James</h3>
+<p class="meta">Fr 5.2.2027 · Molotow, Hamburg · ca. 155 km</p>
+<p>Britisches Alternative-Quartett mit schweren Riffs und großen Refrains, frisch ausgezeichnet als <b>„Best Breakthrough Live Artist“ bei den Heavy Music Awards 2026</b>. Im kleinen Molotow dürfte das eng werden.</p>
+<p><strong>Hörtipp:</strong> „smother“ <a class="sp" href="https://open.spotify.com/search/unpeople%20smother" target="_blank" rel="noopener">▶ Spotify</a> – die Single, mit der 2023 alles losging.</p>
 <details><summary>Mehr über die Band</summary>
-<p>Gegründet hat die Band 2012 Schlagzeugerin Angie Scarpa. Dazu kommen Gitarristin Emily Burton (Fireball Ministry), Bassistin Melanie Makaiwi (Penny Dreadfuls, Scarling) und Sängerin Alice Austin (Zola Turn). Alle haben also Erfahrung in eigenen Bands und kommen nicht aus der Coverband-Ecke.</p>
-<p>Ripple Music, ein Label mit Schwerpunkt auf Stoner und Doom, hat die Band unter Vertrag genommen und das Live-Album „Unrest In The West“ veröffentlicht. Für ein Tribute ist das ungewöhnlich und spricht für ihren Ruf in der Szene.</p>
-<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/black-sabbitch-hannover-kulturzentrum-faust-2027-04-21-tickets-WM7npPJRC9" target="_blank" rel="noopener">regioactive (Termin &amp; Tickets)</a> · <a href="https://blabbermouth.net/news/all-female-black-sabbath-tribute-band-black-sabbitch-to-release-live-album" target="_blank" rel="noopener">Blabbermouth</a></p>
+<p>unpeople wurden 2023 von Jake Crawford und Luke Caley gegründet, die vorher bei Press To Meco zusammen spielten; dazu kommen Em Lodge (Bass) und Richard Rayner (Drums). Ihr Sound verbindet Alternative Rock der 2000er mit metallischer Härte und mehrstimmigem Gesang.</p>
+<p>Das Debüt <b>„we are unpeople“</b> erschien am 9. Oktober 2026 mit zwölf Songs, darunter „blueprints“ und „friends“. Die Texte drehen sich oft um Frust über gesellschaftliche Zustände.</p>
+<p class="src">Quellen: <a href="https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/unpeople/" target="_blank" rel="noopener">hamburg-tourism.de</a> · <a href="https://www.impericon.com/fr/blogs/magazine/fresh-blood-unpeople-top-tier-alternative-rock-from-the-uk" target="_blank" rel="noopener">Impericon Magazin</a> · Tickets: <a href="https://www.mvp.de/hamburg/veranstaltungen/konzert-metal-hard-rock/" target="_blank" rel="noopener">mvp.de Hamburg</a></p>
 </details>
 </article>
 
 <article class="card">
-<h3>KrawallBrüder</h3>
-<p class="meta">Fr 30.04.2027 · Westand, Braunschweig · ca. 65 km · ab 52,15 €</p>
+<span class="chip hot">Vorverkauf startet</span>
+<h3>Das Panikorchester</h3>
+<p class="meta">Mo 15.3.2027 · GETEC Arena, Magdeburg · ca. 150 km</p>
+<p>Lindenbergs langjährige Band spielt die Klassiker mit zwei Gastsängern, <b>Udo selbst ist nicht dabei</b>. Exklusiver Online-Vorverkauf ab Mo 4.1. um 12 Uhr, allgemein ab Fr 8.1.</p>
+<p><strong>Hörtipp:</strong> „Andrea Doria“ <a class="sp" href="https://open.spotify.com/search/Udo%20Lindenberg%20Panikorchester%20Andrea%20Doria" target="_blank" rel="noopener">▶ Spotify</a> – Deutschrock-Urgestein, steht auch auf der 2027er Setliste.</p>
+<details><summary>Mehr über die Band</summary>
+<p>Das Panikorchester entstand 1973 rund um Udo Lindenberg. Auf der Bühne stehen 2027 unter anderem Steffi Stephan, Bertram Engel, Jean-Jacques und Pascal Kravetz sowie Helmut Krumminga; gesungen wird von <b>Ole Feddersen und Nathalie Dorra</b>.</p>
+<p>Weitere Termine im März: Rostock (17.3.), Berlin Tempodrom (18.3.), Düsseldorf (21.3.). Vorab gab es zwei Testkonzerte in Münster, Heidelberg folgt schon am 5.2.</p>
+<p class="src">Quellen: <a href="https://de.nachrichten.yahoo.com/hammer-nachricht-legend%C3%A4re-band-geht-173406231.html" target="_blank" rel="noopener">Yahoo Nachrichten</a> · <a href="https://www.heidelberg24.de/heidelberg/panikorchester-konzert-udo-lindenberg-stadthalle-tickets-besetzung-94657195.html" target="_blank" rel="noopener">Heidelberg24</a> · Tickets: Eventim</p>
+</details>
+</article>
+
+<article class="card">
 <span class="chip">Bestätigt</span>
-<p>Die Punkband aus Saarlouis spielt auf ihrer „1993“-Tour im Norden nur zwei Konzerte: <b>Braunschweig am 30.4.</b> und tags darauf Leipzig.</p>
-<p><strong>Hörtipp:</strong> Album „1993“ <a class="sp" href="https://open.spotify.com/search/KrawallBr%C3%BCder%201993" target="_blank" rel="noopener">▶ Spotify</a> – darauf baut die ganze Tour auf</p>
+<h3>Ghetto Justice – „Endlich Wochenende“</h3>
+<p class="meta">Fr 16.4.2027 · Schlachthof, Bremen · ca. 125 km · Sa 17.4. Hafenklang, Hamburg</p>
+<p>Berliner Crew, die Rap-Vocals, Elektronik und klassischen Hardcore mischt und sich dabei selbst nicht zu ernst nimmt. Es ist ihre <b>erste eigene Headline-Tour</b>.</p>
+<p><strong>Hörtipp:</strong> Einstieg übers Profil <a class="sp" href="https://open.spotify.com/search/Ghetto%20Justice" target="_blank" rel="noopener">▶ Spotify</a> – einen einzelnen Song konnten wir nicht verlässlich bestätigen.</p>
 <details><summary>Mehr über die Band</summary>
-<p>Die KrawallBrüder sind seit den Neunzigern eine feste Größe im deutschsprachigen Streetpunk: Mitgröl-Refrains, Gitarren mit Oi!-Einschlag und Texte über Freundschaft und Zusammenhalt. Der Tourname „1993“ verweist auf das Gründungsjahr der Band.</p>
-<p>Insgesamt sind für 2027 neun Termine angesetzt. Nach dem Frühjahr geht es im Herbst weiter, unter anderem nach Wien, Innsbruck und Köln. Wer aus Hannover kommt, hat mit Braunschweig den kürzesten Weg.</p>
-<p class="src">Quelle: <a href="https://www.regioactive.de/krawallbrueder/tour-termine-tickets" target="_blank" rel="noopener">regioactive (Tourtermine)</a></p>
+<p>Die Tour läuft über Audiolith Booking und wird von Ox Fanzine, CoreTex und weiteren Szene-Medien präsentiert. Hamburg-Tickets gibt es exklusiv über tixforgigs; Support-Bands sind noch nicht genannt.</p>
+<p>Wer Hardcore mit Party-Faktor mag, findet hier eine Alternative zu den großen Metalcore-Paketen des Frühjahrs.</p>
+<p class="src">Quellen: <a href="https://www.mvp.de/bremen/veranstaltungen/konzert-metal-hard-rock/" target="_blank" rel="noopener">mvp.de Bremen</a> · <a href="https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/ghetto-justice/" target="_blank" rel="noopener">hamburg-tourism.de</a></p>
 </details>
 </article>
 
 <article class="card">
-<h3>Trhä</h3>
-<p class="meta">Do 27.05.2027 · MS Stubnitz, Hamburg · ca. 150 km · Preis offen</p>
-<span class="chip">Details offen</span>
-<p>Raw-Atmospheric-Black-Metal als Rätsel: Damián Ojeda schreibt alle Texte in <b>selbst erfundenen Sprachen</b> und improvisiert viele Songs. Live ist das eine Seltenheit, hier auf einem Museumsschiff.</p>
-<p><strong>Hörtipp:</strong> „helëna“ <a class="sp" href="https://open.spotify.com/search/Trh%C3%A4%20hel%C3%ABna" target="_blank" rel="noopener">▶ Spotify</a> – fast eine Viertelstunde zwischen Lo-Fi-Raserei und Shoegaze-Schleier</p>
-<p class="bl"><a href="https://trha.bandcamp.com/" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/trha.taj/" target="_blank" rel="noopener">Instagram @trha.taj</a></p>
-<details><summary>Mehr über die Band</summary>
-<p>Trhä ist das wichtigste von mehr als zwanzig Soloprojekten des Musikers. Der Name soll „Schlüssel“ bedeuten, der Schlüssel zu einem erfundenen Feenreich. Die Produktion ist bewusst grob, die Stimmung schwankt zwischen Euphorie und Verzweiflung.</p>
-<p>Allein 2025 erschienen sechs Veröffentlichungen, darunter das Album „lact-eben“ und eine Split mit Midoran. Als Einflüsse nennt Ojeda auch Post-Hardcore und Shoegaze. Fans von Sadness oder Ultra-Lo-Fi-Black-Metal sollten sich den Abend vormerken.</p>
-<p class="src">Quellen: <a href="https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/trhae-us/" target="_blank" rel="noopener">Hamburg Tourismus (Termin)</a> · <a href="https://everythingisnoise.net/?p=113499" target="_blank" rel="noopener">Everything Is Noise</a></p>
-</details>
-</article>
-
-<article class="card">
-<h3>Steel Panther</h3>
-<p class="meta">Di 15.06.2027 · Kulturwerft Gollan, Lübeck · ca. 210 km · Preis offen</p>
 <span class="chip">Bestätigt</span>
-<p>Die Glam-Metal-Parodisten aus Los Angeles kommen im Juni 2027 zurück, kurz nachdem ihr neues Album erscheinen soll. Laut Sänger Michael Starr ist es <b>fertig gemastert</b> und kommt im Frühjahr, erste Singles vermutlich im Februar.</p>
-<p><strong>Hörtipp:</strong> „Death to All but Metal“ <a class="sp" href="https://open.spotify.com/search/Steel%20Panther%20Death%20to%20All%20but%20Metal" target="_blank" rel="noopener">▶ Spotify</a> – die Hymne, mit der die Band bekannt wurde</p>
+<h3>Doro – Magic Nights 2027</h3>
+<p class="meta">Sa 24.7.2027 · Festung Mark, Magdeburg · ca. 150 km · ab 80,15 €</p>
+<p>Open-Air-Abend in altem Festungsgemäuer statt Halle. Die Reihe macht auch in <b>Schwerin im Schlossinnenhof (21.8.)</b> Station.</p>
+<p><strong>Hörtipp:</strong> „All We Are“ <a class="sp" href="https://open.spotify.com/search/Doro%20All%20We%20Are" target="_blank" rel="noopener">▶ Spotify</a> – die Hymne, bei der jedes Publikum mitsingt.</p>
 <details><summary>Mehr über die Band</summary>
-<p>Steel Panther treiben die Klischees des 80er-Sunset-Strip-Metal auf die Spitze: Spandex, Haarspray und Texte, bei denen man rot wird. Hinter dem Klamauk stecken aber Musiker, die virtuos spielen, vor allem Gitarrist Satchel.</p>
-<p>Im Mai 2026 kam mit „The Mother's Day Song“ der erste neue Song seit drei Jahren heraus (Frontiers Music). Das Album hat noch keinen Titel. Live gibt es bei der Band Hits, Gags und Publikum auf der Bühne. Über die Kulturwerft hinaus sind noch keine weiteren Deutschlandtermine bekannt.</p>
-<p class="src">Quellen: <a href="https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/steel-panther-europe-2027/" target="_blank" rel="noopener">Hamburg Tourismus (Termin)</a> · <a href="https://blabbermouth.net/news/steel-panthers-new-album-to-arrive-in-spring-2027-it-is-mastered-and-all-the-songs-are-done" target="_blank" rel="noopener">Blabbermouth (Album)</a></p>
+<p>Doro Pesch aus Düsseldorf prägte mit Warlock in den Achtzigern den deutschen Heavy Metal und ist seit Jahrzehnten solo unterwegs. Ihre Shows leben von Fan-Nähe und einem Set quer durch Warlock- und Solo-Hits.</p>
+<p>Im Winter folgt die gemeinsame Tour „Winter Magic United“ mit Beyond The Black, unter anderem am 18.12. in der Hamburger Sporthalle.</p>
+<p class="src">Quellen: <a href="https://www.mvp.de/magdeburg/veranstaltungen/konzert-metal-hard-rock/" target="_blank" rel="noopener">mvp.de Magdeburg</a> · <a href="https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/doro-pesch-doro-magic-nights-2027/" target="_blank" rel="noopener">hamburg-tourism.de (Schwerin)</a></p>
 </details>
 </article>
 
-</div>
-</section>
-
-<section class="s-fest">
-<div class="sec"><span class="pill">FEST</span><h2>Festivals &amp; Tour-Ankündigungen</h2></div>
-<div class="grid">
-<article class="card">
-<h3>Saloon Showdown VI: Orden Ogan (+ Tankard)</h3>
-<p class="meta">Sa 28.08.2027 · Fort Fun Abenteuerland, Bestwig · ca. 210 km · ab 44,99 €</p>
-<span class="chip">Details offen</span>
-<p>Orden Ogan laden zum sechsten Mal in den Western-Saloon eines Freizeitparks im Sauerland. Laut Ticketportal kommt <b>Tankard</b> als Gast, auf der Bandseite ist das Line-up aber noch nicht genannt.</p>
-<p><strong>Hörtipp:</strong> „F.E.V.E.R.“ <a class="sp" href="https://open.spotify.com/search/Orden%20Ogan%20F.E.V.E.R." target="_blank" rel="noopener">▶ Spotify</a> – der Mitsing-Klassiker der Band · „Empty Tankard“ <a class="sp" href="https://open.spotify.com/search/Tankard%20Empty%20Tankard" target="_blank" rel="noopener">▶ Spotify</a> – Thrash-Bierhymne</p>
-<p class="bl"><a href="https://ordenogan.de/" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/ordenoganofficial/" target="_blank" rel="noopener">Instagram @ordenoganofficial</a></p>
-<details><summary>Mehr zum Abend</summary>
-<p>Das Konzept: Powermetal in einer Westernkulisse, passend zum Cowboy-Image der Band aus Arnsberg. Frühere Ausgaben brachten unter anderem Brainstorm, Rage und Angus McSix. Neben dem reinen Ticket gibt es Pakete mit Shirt (74,99 €) oder Zipper (99,99 €).</p>
-<p class="src">Quellen: <a href="https://ordenogan.de/pages/saloon-showdown" target="_blank" rel="noopener">Orden Ogan (offiziell)</a> · <a href="https://www.mvp.de/niedersachsen/veranstaltungen/konzert-metal-hard-rock/?from=400" target="_blank" rel="noopener">mvp.de (Line-up-Hinweis Tankard)</a></p>
-</details>
-</article>
 </div>
 </section>
 
 <section class="s-rem">
-<div class="sec"><span class="pill">ERINN.</span><h2>Nochmal zur Erinnerung</h2></div>
+<div class="sec"><span class="pill">ERINNERUNG</span><h2>Nochmal zur Erinnerung</h2></div>
 <div class="grid">
+
 <article class="card">
-<h3>Rhapsody of Fire + Serious Black</h3>
-<p class="meta">Do 07.01.2027 · Turock, Essen · ca. 250 km (7.2. Leipzig Hellraiser)</p>
-<p>Symphonischer Powermetal zum Jahresstart, mit Serious Black im Vorprogramm. Wer Essen zu weit findet, hat im Februar noch Leipzig.</p>
-<p><strong>Hörtipp:</strong> „Emerald Sword“ <a class="sp" href="https://open.spotify.com/search/Rhapsody%20of%20Fire%20Emerald%20Sword" target="_blank" rel="noopener">▶ Spotify</a> – die Fantasy-Hymne schlechthin</p>
-<p class="src">Quelle: <a href="https://www.regioactive.de/konzert/rhapsody-of-fire-serious-black-motocultor-across-europe-2027-leipzig-hellraiser-2027-02-07-Q9ZLJ9cdLZ" target="_blank" rel="noopener">regioactive</a></p>
+<span class="chip">Bestätigt</span>
+<h3>Wage War</h3>
+<p class="meta">Di 26.1.2027 · Markthalle, Hamburg · ca. 155 km</p>
+<p>Metalcore aus Florida, <b>Dienstagabend in der Markthalle</b>.</p>
+<p><strong>Hörtipp:</strong> „Circle the Drain“ <a class="sp" href="https://open.spotify.com/search/Wage%20War%20Circle%20the%20Drain" target="_blank" rel="noopener">▶ Spotify</a> – ihr großer Crossover-Hit.</p>
+<p class="src">Quelle: <a href="https://www.mvp.de/hamburg/veranstaltungen/konzert-metal-hard-rock/" target="_blank" rel="noopener">mvp.de Hamburg</a></p>
 </article>
+
 <article class="card">
-<h3>Lasernight XI: Night Laser &amp; Friends</h3>
-<p class="meta">Sa 16.01.2027 · KufA Haus, Braunschweig · ca. 65 km</p>
-<p>Night Laser laden zur elften Ausgabe ihrer Heavy-Metal-Nacht, mit Unsoulicited, Godsnake und Defcon Supernaut. Ein günstiger Abend in der Nähe.</p>
-<p><strong>Hörtipp:</strong> Night Laser <a class="sp" href="https://open.spotify.com/search/Night%20Laser" target="_blank" rel="noopener">▶ Spotify</a> – vorher reinhören lohnt sich</p>
-<p class="src">Quelle: <a href="https://www.mvp.de/braunschweig/veranstaltungen/januar/" target="_blank" rel="noopener">mvp.de Braunschweig</a></p>
+<span class="chip">Bestätigt</span>
+<h3>Bullet For My Valentine + Pendulum</h3>
+<p class="meta">Fr 29.1.2027 · Sporthalle, Hamburg · ca. 155 km</p>
+<p>Walisischer Metalcore trifft Drum'n'Bass-Rock – es gibt auch <b>Meet-&-Greet-Pakete</b>.</p>
+<p><strong>Hörtipp:</strong> „Tears Don't Fall“ <a class="sp" href="https://open.spotify.com/search/Bullet%20For%20My%20Valentine%20Tears%20Don%27t%20Fall" target="_blank" rel="noopener">▶ Spotify</a> – der Song, den alle erwarten.</p>
+<p class="src">Quelle: <a href="https://www.mvp.de/hamburg/veranstaltungen/konzert-metal-hard-rock/" target="_blank" rel="noopener">mvp.de Hamburg</a></p>
 </article>
+
 <article class="card">
-<h3>Downset</h3>
-<p class="meta">Di 02.03.2027 · KufA Haus, Braunschweig · ca. 65 km (3.3. Osnabrück Bastard Club)</p>
-<p>Die Rap-Metal-Pioniere aus L.A. sind im Winter unterwegs. Neu ist der zusätzliche <b>Termin am 3.3. im Bastard Club Osnabrück</b>.</p>
-<p><strong>Hörtipp:</strong> „Anger“ <a class="sp" href="https://open.spotify.com/search/Downset%20Anger" target="_blank" rel="noopener">▶ Spotify</a> – wütender Neunziger-Crossover</p>
-<p class="src">Quelle: <a href="https://lambgoat.com/tours/de/osnabruck/" target="_blank" rel="noopener">Lambgoat (Osnabrück)</a></p>
+<span class="chip">Bestätigt</span>
+<h3>Callejon</h3>
+<p class="meta">Sa 30.1.2027 · Gruenspan, Hamburg · ca. 155 km</p>
+<p>Düsseldorfer Metalcore mit deutschen Texten, <b>Samstag auf dem Kiez</b>.</p>
+<p><strong>Hörtipp:</strong> „Porn from Spain“ <a class="sp" href="https://open.spotify.com/search/Callejon%20Porn%20from%20Spain" target="_blank" rel="noopener">▶ Spotify</a> – das K.I.Z.-Cover, das im Club immer zündet.</p>
+<p class="src">Quelle: <a href="https://www.mvp.de/hamburg/veranstaltungen/konzert-metal-hard-rock/" target="_blank" rel="noopener">mvp.de Hamburg</a></p>
 </article>
+
 <article class="card">
-<h3>Primal Fear + Hammer King</h3>
-<p class="meta">Mi 27.10.2027 · Docks, Hamburg · ca. 150 km (21.10. Köln, 28.10. Bochum)</p>
-<p>Zum 30-jährigen Bestehen und zum Album „Shadowriders“ (16.4.2027) gibt es jetzt auch einen <b>Hamburg-Termin</b>, mit Hammer King als Special Guest.</p>
-<p><strong>Hörtipp:</strong> „Chainbreaker“ <a class="sp" href="https://open.spotify.com/search/Primal%20Fear%20Chainbreaker" target="_blank" rel="noopener">▶ Spotify</a> – Powermetal-Klassiker vom Debüt</p>
-<p class="src">Quelle: <a href="https://www.metal-hammer.de/metal-hammer-praesentiert-primal-fear-3-2572079/" target="_blank" rel="noopener">Metal Hammer</a></p>
+<span class="chip">Bestätigt</span>
+<h3>Stahlmann – Metamorphose Tour</h3>
+<p class="meta">Do 25.2.2027 · Factory, Magdeburg · ca. 150 km · Sa 29.5. EXIL, Göttingen · ab 34,70 €</p>
+<p>Neu im Tourplan: ein <b>Nachzügler-Termin in Göttingen</b>, rund 120 km von Hannover.</p>
+<p><strong>Hörtipp:</strong> Querschnitt übers Profil <a class="sp" href="https://open.spotify.com/search/Stahlmann" target="_blank" rel="noopener">▶ Spotify</a> – Neue Deutsche Härte mit Gothic-Einschlag.</p>
+<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/stahlmann-termine-tickets-6eb3787d28af" target="_blank" rel="noopener">regioactive.de</a> · <a href="https://www.mvp.de/magdeburg/veranstaltungen/konzert-metal-hard-rock/" target="_blank" rel="noopener">mvp.de Magdeburg</a></p>
 </article>
+
+<article class="card">
+<span class="chip hot">Ausverkauft</span>
+<h3>PISS</h3>
+<p class="meta">Sa 27.2.2027 · Molotow, Hamburg (statt Turmzimmer) · ca. 155 km</p>
+<p>Wegen der Nachfrage <b>ins größere Molotow hochverlegt</b> – und auch dort schon ausverkauft.</p>
+<p><strong>Hörtipp:</strong> Einstieg übers Profil <a class="sp" href="https://open.spotify.com/search/PISS" target="_blank" rel="noopener">▶ Spotify</a> – bei dem Bandnamen in der Suche genau auf das richtige Profil achten.</p>
+<p class="src">Quelle: <a href="https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/pisshochverlegt-aus-dem-turmzimmer/" target="_blank" rel="noopener">hamburg-tourism.de</a></p>
+</article>
+
 </div>
 </section>
 
-<section class="s-tip">
-<div class="box" style="--c:var(--violet)">
-<h2>Tipp des Tages</h2>
-<p><b>U.D.O. – Triple Anniversary Tour</b> · Mi 13.01.2027, 20 Uhr · Westand, Braunschweig · ca. 65 km · 53,45 €</p>
-<p>Drei Gründe in einer Show: Udo Dirkschneider wird 75, seine Band U.D.O. wird 40, und am 8. Januar erscheint das <b>20. Studioalbum „Voodoo Ranger“</b>. Braunschweig ist fünf Tage danach einer der ersten Abende mit neuem Material, und mit Ex-Accept-Bassist Peter Baltes in der Band hat das Ganze auch eine Accept-Note. Laut Ticketseite läuft der Vorverkauf, von Ausverkauf oder Absage ist nichts bekannt.</p>
-<p><strong>Hörtipp:</strong> „I'll Die Trying“ <a class="sp" href="https://open.spotify.com/search/U.D.O.%20I%27ll%20Die%20Trying" target="_blank" rel="noopener">▶ Spotify</a> – die erste Single vom neuen Album</p>
-<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/u-d-o-triple-anniversary-tour-2027-braunschweig-westand-2027-01-13-tickets-GZXJ02VXW7" target="_blank" rel="noopener">regioactive (Termin)</a> · <a href="https://blabbermouth.net/news/u-d-o-announces-20th-studio-album-voodoo-ranger-releases-ill-die-trying-music-video" target="_blank" rel="noopener">Blabbermouth (Album)</a></p>
-</div>
-</section>
-
-<div class="box s-warn" style="--c:var(--warn)">
-<h2>Hier genau hinschauen</h2>
+<div class="box warn">
+<h3>Hier genau hinschauen</h3>
 <ul>
-<li><b>Thy Art Is Murder (25.2., MusikZentrum):</b> abgesagt, weil sich die Albumaufnahmen verschoben haben. Manche Portale wie Songkick führen den Termin noch. Tickets bei der Vorverkaufsstelle zurückgeben, einen Ersatztermin gibt es bisher nicht. <span class="src">(<a href="https://karlobag.eu/en/music/thy-art-is-murder-cancel-2027-european-and-uk-tour-including-hannover-show-to-fo-gvhsy/" target="_blank" rel="noopener">Bericht zur Absage</a>)</span></li>
-<li><b>Saloon Showdown VI:</b> Die Bandseite nennt noch kein Line-up und im Text sogar das Datum der Vorjahresausgabe. Tankard taucht bisher nur auf einem Ticketportal auf.</li>
-<li><b>Kauta im MusikZentrum:</b> Songkick nennt im Titel den 10. Januar, im Text aber den 10. Juni 2027. Bitte vor dem Kauf beim Veranstalter prüfen.</li>
-<li><b>Ausverkaufte Shows</b> (z. B. Die Ärzte, Rockharz): Zweitmarkt-Angebote nur über die offiziellen Weiterverkaufsbörsen der Veranstalter nutzen, nie per Vorkasse an Privatleute.</li>
+<li><b>Carpenter Brut:</b> Die ganze März-Tour (Köln Carlswerk Victoria 18.3., Wiesbaden 20.3., Berlin Huxleys 21.3.) ist wegen zu schwacher Vorverkäufe abgesagt und wird nicht nachgeholt. Erstattung soll automatisch über die jeweilige Verkaufsstelle laufen. <a href="https://www.medienkonverter.de/artikel/carpenter-brut-sagt-europatour-2027-ab-koeln-wiesbaden-berlin" target="_blank" rel="noopener">Quelle</a></li>
+<li><b>Panikorchester in Hannover?</b> Auf Eventim-Magazinseiten taucht ein Termin am 20.3. im Hannover Congress Centrum auf, laut Bericht findet er aber wahrscheinlich nicht statt. Nicht auf Verdacht bei Drittanbietern kaufen. <a href="https://de.nachrichten.yahoo.com/hammer-nachricht-legend%C3%A4re-band-geht-173406231.html" target="_blank" rel="noopener">Quelle</a></li>
+<li><b>PISS Hamburg:</b> Ausverkauft heißt Zweitmarkt – Tickets nur über offizielle Tauschbörsen oder von Leuten, die man kennt.</li>
+<li><b>The Black Dahlia Murder:</b> Eine Tour-Übersicht nennt Fuming Mouth als Support in Hannover, die offiziellen Ankündigungen von Band und Label nennen noch keine Vorband. <a href="https://lambgoat.com/tours/de/hannover/" target="_blank" rel="noopener">Quelle</a></li>
 </ul>
 </div>
 
-<section class="s-cal" id="kalender"><div class="sec"><span class="pill">KAL</span><h2>Kalender: die nächsten 14 Tage</h2></div>
-<div class="cal">
-<div class="day"><div class="dh">Fr 1.1. <span>morgen</span></div><ul><li>Vorverkauf: Rocktower 2027 (Klein Wesenberg)</li></ul></div>
-<div class="day"><div class="dh">Di 5.1.</div><ul><li><b>MIGHT · Café Glocksee, Hannover</b></li></ul></div>
+<section class="s-cal" id="kalender"><div class="sec"><span class="pill">KAL</span><h2>Kalender: die nächsten 14 Tage</h2></div><div class="cal">
+<div class="day"><div class="dh">Fr 1.1. <span>heute</span></div><ul><li>Vorverkauf: Rocktower 2027 (Klein Wesenberg)</li></ul></div>
+<div class="day"><div class="dh">Mo 4.1.</div><ul><li>Vorverkauf: Panikorchester (exklusiv online), 12 Uhr</li></ul></div>
+<div class="day"><div class="dh">Di 5.1.</div><ul><li><b>MIGHT · Café Glocksee, Hannover</b> <span class="tag">frei</span></li></ul></div>
+<div class="day"><div class="dh">Mi 6.1.</div><ul><li>Afsky · Neue Zukunft, Berlin</li></ul></div>
+<div class="day"><div class="dh">Do 7.1.</div><ul><li>Afsky · Treibsand, Lübeck</li><li>Rhapsody of Fire + Serious Black · Turock, Essen</li></ul></div>
 <details><summary>Die Woche danach</summary>
-<div class="day"><div class="dh">Do 7.1.</div><ul><li>Rhapsody of Fire + Serious Black · Turock, Essen</li></ul></div>
-<div class="day"><div class="dh">Fr 8.1.</div><ul><li><b>Buster Shuffle · MusikZentrum, Hannover</b></li><li>Talco · Große Freiheit 36, Hamburg</li></ul></div>
+<div class="day"><div class="dh">Fr 8.1.</div><ul><li><b>Buster Shuffle · MusikZentrum, Hannover</b></li><li>Talco · Große Freiheit 36, Hamburg</li><li>Vorverkauf: Panikorchester (allgemein)</li></ul></div>
 <div class="day"><div class="dh">Sa 9.1.</div><ul><li>Wishbone Ash · Blues Garage, Isernhagen</li><li>Owls'n'Bats Winterfest · Stadthalle, Detmold</li><li>Imminence + August Burns Red · Sporthalle, Hamburg</li><li>Talco · Große Freiheit 36, Hamburg</li><li>U.D.O. · Haus Auensee, Leipzig</li></ul></div>
-<div class="day"><div class="dh">So 10.1.</div><ul><li>Afsky · Goldgrube, Kassel</li><li>Hate · Helvete, Oberhausen</li></ul></div>
+<div class="day"><div class="dh">So 10.1.</div><ul><li>Afsky · Goldgrube, Kassel</li><li>U.D.O. · Große Freiheit 36, Hamburg</li><li>Hate · Helvete, Oberhausen</li></ul></div>
+<div class="day"><div class="dh">Mo 11.1.</div><ul><li>Orden Ogan + Ensiferum · Aladin, Bremen</li></ul></div>
 <div class="day"><div class="dh">Di 12.1.</div><ul><li>Orden Ogan + Ensiferum · Kesselhaus, Berlin</li></ul></div>
-<div class="day"><div class="dh">Mi 13.1.</div><ul><li>U.D.O. · Westand, Braunschweig <span class="tag">Tipp des Tages</span></li><li>My'tallica · Exil, Göttingen</li></ul></div>
+<div class="day"><div class="dh">Mi 13.1.</div><ul><li>U.D.O. · Westand, Braunschweig</li><li>My'tallica (Tribute) · Exil, Göttingen</li><li>Orden Ogan + Ensiferum · Hellraiser, Leipzig</li></ul></div>
+<div class="day"><div class="dh">Do 14.1.</div><ul><li><b>Then Comes Silence + Agent Side Grinder · Lux, Hannover</b></li><li>Pyogenesis · Markthalle, Hamburg</li></ul></div>
 </details>
-</div>
-</section>
+</div></section>
 
 <footer>
 <p><a href="/konzerte/archiv/">Radar-Archiv</a></p>
 <p><a href="/">Hannover Frühausgabe</a> · <a href="/impressum.html">Impressum</a> · <a href="https://hilmerjahnke.de">hilmerjahnke.de</a></p>
-<p>Alle Termine ohne Gewähr. Bitte vor dem Ticketkauf beim Veranstalter prüfen.</p>
+<p>Alle Termine ohne Gewähr. Bitte vor dem Ticketkauf beim Veranstalter prüfen, ob Datum, Ort und Preis noch stimmen.</p>
 </footer>
 </div>
 </body>

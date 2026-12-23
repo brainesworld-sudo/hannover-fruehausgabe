@@ -1,0 +1,356 @@
+{
+  "stand": "Stand: Freitag, 1. Januar 2027 (Neujahr), 3 Uhr",
+  "kurz": [
+    "<b>Frohes neues Jahr!</b> Ab heute gelten u. a. <b>14,60 Euro Mindestlohn</b>, ein teureres Deutschlandticket für <b>66,80 Euro</b> und eine Minijob-Grenze von <b>633 Euro</b>.",
+    "<b>Tankrabatt vorbei:</b> Die Steuersenkung von knapp <b>17 Cent pro Liter</b> ist ausgelaufen. Gestern waren manche Tankstellen leer, in Berlin musste die Feuerwehr Umwege zum Tanken fahren.",
+    "<b>Emsland:</b> Plötzlicher Hagel löste auf der A31 zwischen Geeste und Wietmarschen eine Unfallserie aus, ein <b>44-jähriger Lkw-Fahrer</b> starb.",
+    "<b>Ukraine:</b> Kiew zählt fast <b>4000 Verstöße</b> gegen die Neujahrs-Feuerpause, Moskau wirft Kiew 420 vor. Die Waffenruhe soll bis heute Abend halten.",
+    "<b>Sport:</b> Darts-WM-Viertelfinals ab <b>13.45 Uhr</b>, abends Littler gegen Cross. Neujahrsspringen in Garmisch um <b>16.30 Uhr</b>. Hannover 96 startet morgen um <b>17 Uhr</b> ins Training.",
+    "<b>Hannover heute:</b> Windig, bis <b>6 Grad</b>, zeitweise Regen. In der Nacht zu Samstag sind <b>bis zu 3 cm Schnee</b> und Glätte möglich."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "hinweis": "Eine Silvester-Bilanz von Polizei und Feuerwehr Hannover lag bei Redaktionsschluss noch nicht vor; hannover.de und NDR waren für uns nicht abrufbar.",
+      "meldungen": [
+        {
+          "titel": "Neujahrsabend ganz in Hannover: Lindholm-Tatort und ein Recke bei Joko & Klaas",
+          "kurz": "Um <b>20.15 Uhr</b> läuft im Ersten der Tatort <b>„Schützenfest“</b>, gedreht beim Hannoverschen Schützenausmarsch. Zur gleichen Zeit tritt Recken-Kreisläufer <b>Justus Fischer</b> bei ProSieben mit der Handball-Nationalmannschaft gegen Joko und Klaas an.",
+          "bewertung": "gesichert",
+          "orte": ["Neues Rathaus Hannover", {"name": "Schützenplatz", "suche": "Schützenplatz Hannover"}],
+          "lang": [
+            "Im 34. Fall von Charlotte Lindholm (Maria Furtwängler) wird eine tote Sportschützin aus einem See geborgen. Kurz vorher hatte sie einen rätselhaften Notruf abgesetzt, und Lindholm muss klären, ob dem Schützenfest ein Anschlag droht. Gedreht wurde 2025 beim echten Ausmarsch, mit einem erfundenen Verein, dazu vor dem Neuen Rathaus und in einem Parkhaus in der City.",
+            "Auf ProSieben messen sich acht Nationalspieler mit dem Entertainer-Duo in Geschick- und Konzentrationsspielen, die Show ist aufgezeichnet. Für den 23-jährigen Fischer, gebürtiger Hannoveraner und im Sommer auf dem Weg zum THW Kiel, ist es ein Vorgeschmack auf die Heim-WM: Vom 20. bis 25. Januar spielt die Hauptrunde in der ZAG Arena."
+          ],
+          "einschaetzung": "Sendetermine und Inhalte stammen aus den Programmankündigungen von ARD, ProSieben und dem DHB.",
+          "quellen": [
+            {"name": "news.de (dpa)", "url": "https://www.news.de/tv/860299444/2027-beginnt-mit-einem-schuetzenfest-tatort-aus-hannover-tv-news-der-dpa-aktuell-zu-medien-tatort-und-tv-ausblick/1/"},
+            {"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101598506/hannover-recken-star-justus-fischer-tritt-gegen-joko-und-klaas-an.html"}
+          ]
+        },
+        {
+          "titel": "Sturmtief bringt Schnee: Samstag wird's glatt",
+          "kurz": "Nach einem windigen Neujahr mit Regen zieht ab Nachmittag ein zweites Tief heran. Der DWD rechnet im Süden und Osten Niedersachsens mit <b>bis zu 3 cm Neuschnee</b> auch im Flachland.",
+          "bewertung": "plausibel",
+          "orte": ["Hannover"],
+          "lang": [
+            "Heute sind in Niedersachsen bis mittags einzelne Graupelgewitter und stürmische Böen möglich, die Höchstwerte liegen um 6 bis 7 Grad. Ab dem Nachmittag folgen kräftige Niederschläge, die in der Nacht in Schnee übergehen können. Am Samstag bleibt es bei etwa 3 Grad mit Regen- und Schneeschauern, am Sonntag um 4 Grad.",
+            "Wie viel Schnee in Hannover liegen bleibt, ist offen: Die meisten Modelle zeigen wenige Zentimeter, einzelne auch 5 cm oder mehr. Wer morgen früh los muss, sollte mit glatten Gehwegen und Straßen rechnen."
+          ],
+          "einschaetzung": "Wettervorhersage mit erkennbarer Unsicherheit bei den Schneemengen; die Modelle gehen auseinander.",
+          "quellen": [
+            {"name": "t-online Hannover (dpa)", "url": "https://hannover.t-online.de/region/hannover/id_101598466/wetter-in-hannover-sturmtief-bringt-schnee-und-glaettegefahr.html"},
+            {"name": "wetter.com", "url": "https://www.wetter.com/deutschland/hannover/DE0004160.html"}
+          ]
+        },
+        {
+          "titel": "Laatzen: Vier Paletten Feuerwerk aus dem Leine-Center gestohlen",
+          "kurz": "Unbekannte sind in einen Pop-up-Feuerwerksladen im <b>Leine-Center</b> eingebrochen. Der Schaden liegt laut Polizei bei <b>mehreren tausend Euro</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Leine-Center Laatzen", "suche": "Leine-Center Laatzen"}],
+          "lang": [
+            "Die Tat passierte irgendwann zwischen dem 22. und dem 28. Dezember. Nach HAZ-Angaben verschwanden vier Paletten aus einem Lagerraum, die Ware stammte von einem Hersteller aus Brandenburg.",
+            "Es ist nicht der einzige Fall: Kurz zuvor wurden auch Verkaufsstellen in Hameln und Hambühren im Landkreis Celle ausgeräumt. Ob es einen Zusammenhang gibt, ist nicht bekannt."
+          ],
+          "einschaetzung": "Polizeiangaben, über Radio Hannover berichtet; die genaue Schadenssumme ist noch unklar.",
+          "quellen": [
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/laatzen-feuerwerk-fuer-tausende-euro-gestohlen"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst in Hannover und der Region wichtig ist.",
+          "liste": [
+            "<b>Train Surfing:</b> Ein 17-Jähriger fuhr kurz vor Weihnachten rund <b>150 km</b> auf der Kupplung eines ICE von Hamburg nach Hannover. Die Bundespolizei warnt eindringlich vor der lebensgefährlichen Mutprobe.",
+            "<b>Tannenbaum raus:</b> In der Stadt holt aha Weihnachtsbäume vom <b>4. bis 15. Januar</b> an über 200 Sammelstellen ab. Vorher rausgestellte Bäume bleiben liegen; maximal 1,50 m lang, ohne Schmuck.",
+            "<b>Gen Z regelt:</b> Die Initiative hatte für Silvester ab 18 Uhr eine Demo vom Lindener Marktplatz über die Limmerstraße angemeldet, die Polizei rechnete mit bis zu 80 Teilnehmenden. Eine Bilanz gab es bis zum Morgen nicht."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Lindener Marktplatz", "suche": "Lindener Marktplatz Hannover"}],
+          "lang": ["Kleinere Meldungen aus Stadt und Region."],
+          "einschaetzung": "Angaben von Bundespolizei, aha und Polizei, über Lokalmedien berichtet.",
+          "quellen": [
+            {"name": "Radio Hannover: Train Surfing", "url": "https://www.radio-hannover.de/hannover-news/polizei-warnt-vor-train-surfing"},
+            {"name": "t-online Hannover: Weihnachtsbaum", "url": "https://hannover.t-online.de/region/hannover/id_101594408/weihnachtsbaum-entsorgen-in-hannover-2027-diese-termine-und-regeln-gelten.html"},
+            {"name": "Radio Hannover: Demo", "url": "https://www.radio-hannover.de/hannover-news/gen-z-regelt-demonstriert-an-silvester"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Tankrabatt ist weg: Leere Zapfsäulen und Preissprung zu Neujahr",
+          "kurz": "Mit dem Jahreswechsel endet die befristete Steuersenkung von knapp <b>17 Cent je Liter</b>. Am Silvestertag bildeten sich lange Schlangen, manche Tankstellen hatten <b>keinen Sprit mehr</b>.",
+          "bewertung": "gesichert",
+          "orte": ["Berlin"],
+          "lang": [
+            "Der Rabatt galt seit Oktober als Reaktion auf die stark gestiegenen Preise infolge des Iran-Konflikts, eine Verlängerung wurde nicht beschlossen. Bei 50 Litern bedeutet das rechnerisch gut 8 Euro mehr pro Tankfüllung, falls der Rabatt zuvor voll weitergegeben wurde. Zusätzlich steigt die Pflichtquote für Biokraftstoffe, was die Preise leicht treiben kann.",
+            "In Berlin traf der Ansturm die Feuerwehr: Einsatzwagen müssen unterwegs tanken, geschlossene Stationen bedeuteten längere Wege. Die Feuerwehr sprach von Notlösungen, der Bundesverband Freier Tankstellen von „Chaos“."
+          ],
+          "einschaetzung": "dpa-Bericht und Verbraucherberichte stimmen überein; wie stark die Preise heute wirklich steigen, zeigt sich erst an den Zapfsäulen.",
+          "quellen": [
+            {"name": "Tagesspiegel (dpa)", "url": "https://www.tagesspiegel.de/berlin/dpa-probleme-zu-silvester-spritprobleme-bei-feuerwehr-engpasse-an-tankstellen-16471907.html"},
+            {"name": "leinetal24", "url": "https://www.leinetal24.de/wirtschaft/tankrabatt-endet-zu-silvester-eine-tankfuellung-kann-ab-januar-35-euro-mehr-kosten-zr-94615214.html"}
+          ]
+        },
+        {
+          "titel": "Ab heute neu: Mehr Mindestlohn, teureres Deutschlandticket",
+          "kurz": "Der Mindestlohn steigt von 13,90 auf <b>14,60 Euro</b>, das Deutschlandticket von 63 auf <b>66,80 Euro</b>. Die Stromsteuer sinkt für alle.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Minijobber dürfen jetzt bis zu 633 Euro im Monat verdienen. Für den Jahrgang 1962 liegt die reguläre Altersgrenze bei 66 Jahren und 8 Monaten. Die Beitragsbemessungsgrenze der Krankenversicherung klettert auf 6375 Euro monatlich, Gutverdiener zahlen also mehr.",
+            "Neu ist die Frühstartrente: Für Kinder der Jahrgänge 2020 und 2021 legt der Staat monatlich 10 Euro zurück. Der CO2-Preis für Sprit und Heizen bleibt unverändert, dafür steigt die Treibhausgasquote von 12 auf 17,5 Prozent."
+          ],
+          "einschaetzung": "Direkt aus der Übersicht der Bundesregierung.",
+          "quellen": [
+            {"name": "Bundesregierung", "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"}
+          ]
+        },
+        {
+          "titel": "Hagel auf der A31: Unfallserie im Emsland, ein Toter",
+          "kurz": "Ein plötzlicher Hagelschauer machte die A31 zwischen <b>Geeste und Wietmarschen</b> am Silvesternachmittag binnen Minuten spiegelglatt. Ein <b>44-jähriger Lkw-Fahrer</b> kam ums Leben.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "A31 zwischen Geeste und Wietmarschen", "suche": "A31 Anschlussstelle Geeste"}],
+          "lang": [
+            "Gegen 15.40 Uhr krachte es an mindestens sieben Stellen in Fahrtrichtung Emden. Der Lkw-Fahrer wurde nach einem Zusammenstoß auf dem Seitenstreifen erfasst. Zwei Menschen aus einem beteiligten Auto wurden lebensgefährlich verletzt, ein junger Fahrer schwer, nachdem sich sein Wagen überschlagen hatte.",
+            "Die Autobahn war stundenlang voll gesperrt und wurde gegen 20.15 Uhr wieder freigegeben."
+          ],
+          "einschaetzung": "Polizeiangaben, von mehreren Medien übereinstimmend berichtet.",
+          "quellen": [
+            {"name": "t-online", "url": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101598718/hagel-fuehrt-zu-unfaellen-auf-a31-mindestens-ein-toter.html"},
+            {"name": "news.de", "url": "https://www.news.de/lokales/860307124/blaulicht-news-polizei-einsatz-a31-31-12-26-autounfall-in-a31-heute/1/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst in Deutschland wichtig ist.",
+          "liste": [
+            "<b>Gelsenkirchen:</b> Eine von außen durchs Fenster geschossene Rakete explodierte in der Propsteikirche während eines Gottesdienstes mit rund 150 Menschen. Verletzt wurde niemand.",
+            "<b>Berlin:</b> Nach Böllerwürfen auf Feiernde an der Sonnenallee nahm die Polizei <b>acht Männer</b> fest. In Hamburg lief die Feuerwehr-Leitstelle wegen eines Serverausfalls im Notbetrieb.",
+            "<b>Gen-Z-Demos:</b> In mehreren Städten protestierten junge Leute an Silvester, in Leipzig laut Polizei knapp 1000.",
+            "<b>Parteispenden:</b> Großspenden sanken von rund 22 Millionen Euro (2025) auf etwa <b>5,5 Millionen</b>, die CDU liegt vorn.",
+            "<b>Leverkusen:</b> Die Trauerfeier für die acht Opfer des Hauseinsturzes ist für Montag geplant."
+          ],
+          "bewertung": "plausibel",
+          "orte": [{"name": "Propsteikirche Gelsenkirchen", "suche": "Propsteikirche St. Augustinus Gelsenkirchen"}, {"name": "Sonnenallee Berlin", "suche": "Sonnenallee Berlin-Neukölln"}],
+          "lang": ["Erste Meldungen aus der Silvesternacht; eine bundesweite Bilanz der Polizei steht noch aus."],
+          "einschaetzung": "Frühe Einzelmeldungen aus Live-Tickern, die Zahlen können sich im Laufe des Tages ändern.",
+          "quellen": [
+            {"name": "t-online Silvester-Ticker", "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101587706/silvester-2026-in-deutschland-feuerwehr-geht-sprit-aus-raketenunfaelle.html"},
+            {"name": "ZDFheute Schlagzeilen", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Ukraine: Feuerpause hält nur auf dem Papier",
+          "kurz": "Der ukrainische Generalstab meldet bis Silvesterabend fast <b>4000 Verstöße</b>, darunter über 3100 Drohnenangriffe, drei Menschen seien getötet worden. Russland spricht von <b>420 ukrainischen Verstößen</b>.",
+          "bewertung": "vorsicht",
+          "orte": ["Kiew"],
+          "lang": [
+            "Die zweite von drei vereinbarten Waffenruhen soll bis Ende des Neujahrstags gelten. Beide Seiten werfen sich gegenseitig vor, weiter zu schießen; unabhängig überprüfen lässt sich keine der Zahlen.",
+            "Eine dritte 48-stündige Feuerpause ist zum orthodoxen Weihnachtsfest am 6. und 7. Januar geplant. UN-Menschenrechtskommissar Türk rief beide Seiten auf, sich an die Abmachung zu halten."
+          ],
+          "einschaetzung": "Kriegsparteien-Angaben, die sich nicht verifizieren lassen und weit auseinanderliegen.",
+          "quellen": [
+            {"name": "blue News (dpa)", "url": "https://www.bluewin.ch/de/news/kiew-meldet-viele-verstoesse-gegen-feuerpause-li.3736043"},
+            {"name": "ZDFheute Schlagzeilen", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Zollstreit: Trump erhöht Autozölle gegen Kanada auf 35 Prozent",
+          "kurz": "Pkw und wichtige Autoteile aus Kanada kosten künftig <b>35 statt 25 Prozent</b> Zoll. Fahrzeuge nach den Regeln des Handelsabkommens USMCA werden nur auf ihren Nicht-US-Anteil verzollt.",
+          "bewertung": "gesichert",
+          "orte": ["Ottawa"],
+          "lang": [
+            "Das Weiße Haus teilte mit, Trump habe die Anordnung am Silvesterabend unterschrieben. Eine Begründung und ein genaues Startdatum nannte es zunächst nicht. ZDFheute meldet außerdem einen neuen US-Zoll auf Kupfer.",
+            "Für Kanadas Autoindustrie, die eng mit den US-Werken verflochten ist, ist das ein weiterer Schlag. Eine Reaktion aus Ottawa lag bis zum Morgen nicht vor."
+          ],
+          "einschaetzung": "Offizielle Mitteilung des Weißen Hauses, von ORF und Handelsblatt berichtet.",
+          "quellen": [
+            {"name": "ORF", "url": "https://orf.at/stories/3452518/"},
+            {"name": "Handelsblatt", "url": "https://www.handelsblatt.com/politik/international/zoelle-trump-erhoeht-zoelle-auf-autos-aus-kanada-auf-35-prozent/100281296.html"}
+          ]
+        },
+        {
+          "titel": "UN ohne Generalsekretär: Catherine Pollard übernimmt kommissarisch",
+          "kurz": "Guterres’ Amtszeit ist vorbei, der Sicherheitsrat konnte sich auf keinen Nachfolger einigen. Ab heute führt die Verwaltungsexpertin <b>Catherine Pollard</b> aus Guyana die UN für <b>zwei Monate</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "UN-Hauptquartier New York", "suche": "United Nations Headquarters New York"}],
+          "lang": [
+            "Es ist das erste Mal, dass die UN mangels Einigung eine Übergangsleitung bekommen, und Pollard ist die erste Frau an der Spitze. Favoritinnen wie Rebeca Grynspan aus Costa Rica fanden bei den Vetomächten keine ausreichende Unterstützung. Das Auswärtige Amt drängt auf eine schnelle Wahl.",
+            "Auch die USA stellen um: Trump ernannte EPA-Chef Lee Zeldin zusätzlich zum kommissarischen UN-Botschafter, weil Mike Waltz als Pressesprecher ins Weiße Haus wechselt."
+          ],
+          "einschaetzung": "UN-Vollversammlung hat Pollard bestätigt; Zeldins Ernennung kam per Truth Social.",
+          "quellen": [
+            {"name": "Volksstimme (dpa)", "url": "https://www.volksstimme.de/deutschland-und-welt/politik/un-pollard-als-ubergangs-generalsekretarin-bestatigt-4379243"},
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/ausland/usa-trump-zeldin-un-botschafter-100.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst in der Welt wichtig ist.",
+          "liste": [
+            "<b>Neujahr weltweit:</b> Sydney feierte trotz Regen mit rund <b>neun Tonnen</b> Feuerwerk, Hongkong mit dem größten Feuerwerk seiner Geschichte. In Serbien sagten nach der Explosion in einer Sprengstofffabrik mindestens 13 Städte ihre Feuerwerke ab.",
+            "<b>Schweiz:</b> Zwei deutsche Brüder (42 und 47) sollen am Bahnhof Oberglatt bei Zürich einen Mann verprügelt und aufs Gleis geworfen haben. Passanten zogen ihn kurz vor einem Zug zurück.",
+            "<b>Kongo:</b> Regierung und Rebellenbündnis vereinbarten in Doha eine einmonatige humanitäre Feuerpause.",
+            "<b>Pakistan:</b> Bei einem Angriff auf einen Sicherheitsposten in Belutschistan wurden laut Militär 18 Soldaten getötet.",
+            "<b>Genf:</b> Wegen einer Sturmwarnung fielen die öffentlichen Silvesterfeiern aus."
+          ],
+          "bewertung": "plausibel",
+          "orte": [{"name": "Bahnhof Oberglatt", "suche": "Bahnhof Oberglatt ZH"}, "Sydney Harbour Bridge"],
+          "lang": ["Kürzere Meldungen aus der Silvesternacht."],
+          "einschaetzung": "Agenturmeldungen; die Angaben aus Pakistan und Kongo stammen von Militär bzw. Verhandlungsparteien.",
+          "quellen": [
+            {"name": "ORF: Neujahr weltweit", "url": "https://orf.at/stories/3452507/"},
+            {"name": "Polizeinews.ch", "url": "https://www.polizeinews.ch/2026/12/31/nach-schwerem-angriff-am-bahnhof-zwei-deutsche-brueder-mit-42-und-47-jahren-verhaftet/"},
+            {"name": "ZDFheute Schlagzeilen", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "hinweis": "Ergebnisse der Nacht (NFL, NBA) lagen bei Redaktionsschluss noch nicht vor.",
+      "meldungen": [
+        {
+          "titel": "Hannover 96: Morgen Auftakt, in der Nacht ab nach Belek",
+          "kurz": "Die Roten bitten am Samstag um <b>17 Uhr</b> auf der Mehrkampfanlage zum ersten Training 2027. Direkt danach geht es zum Flughafen, der Flieger in die Türkei startet um <b>4 Uhr</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Heinz von Heiden Arena", "suche": "Heinz von Heiden Arena Hannover"}, {"name": "Belek", "suche": "Belek Antalya"}],
+          "lang": [
+            "In Belek stehen am Samstag, 9. Januar, gleich zwei Tests an: um 9.30 Uhr deutscher Zeit gegen Waldhof Mannheim und um 13.30 Uhr gegen den LASK aus Linz, beide im 96TV-Livestream.",
+            "Ernst wird es am Freitag, 15. Januar, um 18.30 Uhr bei Arminia Bielefeld. Das erste Rückrunden-Heimspiel steigt am 23. Januar um 13 Uhr gegen Energie Cottbus."
+          ],
+          "einschaetzung": "Termine direkt vom Verein.",
+          "quellen": [
+            {"name": "hannover96.de", "url": "https://www.hannover96.de/newscenter/news/details/start-ins-neue-jahr-so-geht-es-fuer-das-96-team-2027-weiter.html"}
+          ]
+        },
+        {
+          "titel": "Darts-WM: Littler gegen Cross ist das Duell des Abends",
+          "kurz": "Heute werden alle vier Viertelfinals gespielt. Um <b>22.15 Uhr</b> trifft Titelverteidiger Luke Littler auf Ex-Weltmeister <b>Rob Cross</b>, vorher Humphries gegen Gilding, den Schindler-Bezwinger.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Alexandra Palace", "suche": "Alexandra Palace London"}],
+          "lang": [
+            "Los geht es um 13.45 Uhr mit Alan Soutar gegen Ryan Joyce, um 15.45 Uhr folgt Gary Anderson gegen Ross Smith. Die Abendsession beginnt um 20.15 Uhr mit Luke Humphries gegen Andrew Gilding.",
+            "Deutsche sind nicht mehr dabei. Das Finale steigt am Sonntag, 3. Januar."
+          ],
+          "einschaetzung": "Spielplan laut Sender; eine Quelle nannte im Titel ein falsches Datum, die Sendezeiten passen aber zu Neujahr.",
+          "quellen": [
+            {"name": "Joyn", "url": "https://www.joyn.de/bts/themen/sport/darts-wm2027-uebertragung-viertelfinale-mit-luke-littler-luke-humphries-gary-anderson-livestream-228602"},
+            {"name": "Sportschau", "url": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html"}
+          ]
+        },
+        {
+          "titel": "Neujahrsspringen: Prevc gewinnt Quali, Deutsche weit hinten",
+          "kurz": "Titelverteidiger <b>Domen Prevc</b> siegte in der Qualifikation, bester Deutscher war <b>Karl Geiger auf Rang 20</b>. Der Wettkampf beginnt heute um <b>16.30 Uhr</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Große Olympiaschanze", "suche": "Große Olympiaschanze Garmisch-Partenkirchen"}],
+          "lang": [
+            "In der Gesamtwertung führt Oberstdorf-Sieger Marius Lindvik mit 13,9 Punkten vor Prevc, Stephan Embacher ist Dritter. Für die DSV-Adler lief der Tournee-Start historisch schwach: Erstmals landete beim Auftakt kein Deutscher unter den besten 15.",
+            "Das Erste überträgt ab 16.05 Uhr, Eurosport ab 16 Uhr."
+          ],
+          "einschaetzung": "Ergebnisse und Zeiten von Sport1 und ran übereinstimmend.",
+          "quellen": [
+            {"name": "Sport1", "url": "https://www.sport1.de/news/wintersport/skispringen/2026/12/garmisch-prevc-gewinnt-quali-geiger-20"},
+            {"name": "ran", "url": "https://ran.joyn.de/sports/wintersport/skispringen/vierschanzentournee-in-garmisch-partenkirchen-live-im-tv-und-stream-alle-sendezeiten-zum-neujahresspringen-233230"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst im Sport wichtig ist.",
+          "liste": [
+            "<b>Indians:</b> Der Oberligist verlängert mit Headcoach <b>Michael Baindl</b>. Nächstes Spiel laut Verein am Sonntag um 16 Uhr bei den Black Dragons Erfurt.",
+            "<b>TSV Havelse:</b> Der finanziell klamme Drittliga-Letzte hat einen neuen Haupt- und Trikotsponsor gefunden, den Namen nannte der Verein noch nicht.",
+            "<b>Recken:</b> Die Handball-Bundesliga pausiert für die Heim-WM, weiter geht es am <b>14. Februar</b> gegen den THW Kiel. Deutschland startet am 13. Januar in München gegen Tunesien."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Eisstadion am Pferdeturm", "suche": "Eisstadion am Pferdeturm Hannover"}],
+          "lang": ["Kleinere Sportmeldungen aus der Region."],
+          "einschaetzung": "Angaben der Vereine.",
+          "quellen": [
+            {"name": "hannover-indians.de", "url": "https://www.hannover-indians.de/"},
+            {"name": "Radio Hannover: Havelse", "url": "https://www.radio-hannover.de/hannover-news/hoffnung-fuer-havelse-tsv-findet-neuen-hauptsponsor"},
+            {"name": "die-recken.de", "url": "https://www.die-recken.de/spielplan/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit (r/hannover, r/de) war für uns gesperrt; heise.de ließ keinen Abruf zu.",
+      "trends": [
+        {"begriff": "bengals – ravens", "volumen": "2000+", "anlass": "NFL an Silvester"},
+        {"begriff": "alina", "volumen": "1000+", "anlass": "Alina Habba ist schwanger"},
+        {"begriff": "pelicans – lakers", "volumen": "1000+", "anlass": "NBA in der Nacht"},
+        {"begriff": "silvester unfälle heute", "volumen": "500+", "anlass": "Live-Ticker zur Nacht"},
+        {"begriff": "yeni yılın ilk günü", "volumen": "500+", "anlass": "Türkisches Neujahr"},
+        {"begriff": "silvester tote", "volumen": "200+", "anlass": "Ärzte warnen vor Böllern"},
+        {"begriff": "ntv news", "volumen": "200+", "anlass": "Kiew hat wieder Strom"},
+        {"begriff": "thunder – heat", "volumen": "200+", "anlass": "NBA-Spiel"}
+      ],
+      "meldungen": [
+        {
+          "titel": "„Silvester tote“: Handchirurgin warnt vor Kugelbomben",
+          "kurz": "Viele suchen nach Böllerunfällen. Eine Berliner Handchirurgin berichtet, illegale Kugelbomben und Selbstgebasteltes machten Verletzungen immer schwerer, oft bleibe <b>nur die Amputation</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "BG Unfallkrankenhaus Berlin", "suche": "BG Klinikum Unfallkrankenhaus Berlin"}],
+          "lang": [
+            "Ihre Klinik rechnet für diesen Jahreswechsel mit 40 bis 60 Verletzten, meist an den Händen. Typisch betroffen sind alkoholisierte Männer zwischen 20 und 50, zunehmend aber auch Kinder und Jugendliche. Schwere Fälle brauchen bis zu fünf Operationen und monatelange Reha.",
+            "Zum Jahreswechsel 2024/25 starben bundesweit fünf Männer durch Böller. Kugelbomben sind für Privatleute in Deutschland gar nicht zugelassen."
+          ],
+          "einschaetzung": "Aussagen einer Fachärztin gegenüber der dpa; eine Bilanz dieser Nacht folgt erst im Laufe des Tages.",
+          "quellen": [
+            {"name": "t-online (dpa)", "url": "https://www.t-online.de/gesundheit/aktuelles/id_101595648/aerztin-immer-mehr-schwere-boellerverletzungen-an-silvester.html"}
+          ]
+        },
+        {
+          "titel": "KI-Klagen fluten Niedersachsens Sozialgerichte",
+          "kurz": "Chatbots schreiben lange Klageschriften, die oft nicht zum Fall passen, und raten vorschnell zur Klage. Rund <b>26.700 neue Fälle</b> in neun Monaten übertreffen schon das ganze Jahr 2024.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Landessozialgericht Niedersachsen-Bremen", "suche": "Landessozialgericht Niedersachsen-Bremen Celle"}],
+          "lang": [
+            "Das geht aus einer Auswertung des Deutschen Richterbunds hervor. Demnach empfehlen KI-Werkzeuge etwa eine Klage gegen das Jobcenter, bevor dort überhaupt endgültig entschieden wurde. Fast jeder fünfte Fall ist ein Eilverfahren.",
+            "Der Verband erwartet 2027 weiter steigende Zahlen und fordert mehr Personal."
+          ],
+          "einschaetzung": "Die Fallzahlen sind belegt; wie groß der KI-Anteil am Anstieg wirklich ist, beziffert der Richterbund nicht.",
+          "quellen": [
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/ki-treibt-faelle-bei-sozialgerichten-hoch"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst im Netz los ist.",
+          "liste": [
+            "<b>Alina Habba:</b> Trumps frühere Anwältin (42) hat ihre erste Schwangerschaft öffentlich gemacht, das trieb die Suche nach „alina“.",
+            "<b>US-Sport:</b> Bengals gegen Ravens lief in der Nacht als NFL-Silvesterspiel, dazu mehrere NBA-Partien. Ergebnisse standen bei Redaktionsschluss noch aus.",
+            "<b>Kiew:</b> Laut n-tv-Ticker war die Stromversorgung in der Hauptstadt kurz nach Mitternacht wiederhergestellt."
+          ],
+          "bewertung": "plausibel",
+          "lang": ["Was hinter weiteren Trend-Begriffen steckt."],
+          "einschaetzung": "Anlässe laut den im Google-Trends-Feed verlinkten Artikeln.",
+          "quellen": [
+            {"name": "Google Trends DE", "url": "https://trends.google.com/trending?geo=DE"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Korrektur:</b> Gestern nannten wir für Sonntag ein Indians-Spiel gegen Halle. Die Vereinsseite nennt als nächstes Spiel nun Sonntag, <b>16 Uhr in Erfurt</b>, ein Datum steht dort aber nicht. Vor dem Stadionbesuch lieber den Spielplan prüfen.",
+    "<b>Ukraine:</b> 4000 gegen 420 Verstöße: Beide Zahlen stammen von Kriegsparteien und sind nicht überprüfbar.",
+    "<b>Silvesterbilanz:</b> Um 3 Uhr gab es nur Einzelmeldungen. Zahlen zu Verletzten und Festnahmen werden sich heute noch deutlich ändern.",
+    "<b>Tankrabatt:</b> Die „8 Euro mehr pro Tankfüllung“ sind eine Rechnung unter der Annahme, dass der Rabatt voll weitergegeben wurde. Eine Pflicht dazu gab es nicht."
+  ],
+  "woche": [
+    {"wann": "Fr 1. Jan", "titel": "Neujahr: Wind, Regen, abends Tatort", "text": "Windig, zeitweise Regen, <b>bis 6 Grad</b>, nachts um 0 Grad mit Schnee und Glätte. Darts-Viertelfinals ab <b>13.45 Uhr</b>, Littler – Cross <b>22.15 Uhr</b>. Neujahrsspringen <b>16.30 Uhr</b>. Tatort „Schützenfest“ und Handballer gegen Joko & Klaas, beide <b>20.15 Uhr</b>. Feuerpause Ukraine endet am Abend."},
+    {"wann": "Sa 2. Jan", "titel": "Schneeschauer und 96-Auftakt", "text": "Regen- und Schneeschauer, um <b>3 Grad</b>, morgens glatt. Hannover 96 trainiert um <b>17 Uhr</b> auf der Mehrkampfanlage, Abflug nach Belek in der Nacht um 4 Uhr."},
+    {"wann": "So 3. bis Do 7. Jan", "titel": "Darts-Finale, Baumabfuhr, Feuerpause", "text": "<b>So</b> um 4 Grad, meist trocken; Darts-WM-Finale, Indians um <b>16 Uhr</b> in Erfurt. <b>Mo</b> 1 bis 4 Grad; aha holt ab heute Weihnachtsbäume ab, Trauerfeier in Leverkusen. <b>Di</b> vereinzelt Regen, um 4 Grad. <b>Mi/Do</b> orthodoxes Weihnachten mit geplanter 48-Stunden-Feuerpause in der Ukraine."}
+  ]
+}
