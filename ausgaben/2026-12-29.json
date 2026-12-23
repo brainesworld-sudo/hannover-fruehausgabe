@@ -1,0 +1,368 @@
+{
+  "stand": "Stand: Dienstag, 29. Dezember, 3 Uhr",
+  "kurz": [
+    "<b>Kuba:</b> US-Kampfjets haben in der Nacht zu Montag eine Werft im Hafen von Havanna bombardiert. Kuba meldet <b>einen Verletzten</b>, der UN-Sicherheitsrat tagt heute um <b>16 Uhr deutscher Zeit</b>.",
+    "<b>Leverkusen:</b> Ein vierstöckiges Wohnhaus ist nach einem Knall eingestürzt. <b>Zwei Tote</b> sind geborgen, rund zehn Menschen werden noch vermisst. Gas scheidet laut Feuerwehr aus.",
+    "<b>Niedersachsen:</b> Ministerpräsident Lies will die Linke bei der Wahl im <b>September 2027</b> aus dem Landtag halten. Rot-Grün hat in Umfragen derzeit keine Mehrheit.",
+    "<b>Lufthansa:</b> Nur <b>33,8 Prozent</b> der Flugbegleiter in der Gewerkschaft Ufo stimmen dem Tarifpaket zu. Die Gehaltsfrage ist damit wieder offen.",
+    "<b>Sport:</b> Karl Geiger ist als <b>13.</b> bester Deutscher in der Oberstdorf-Quali, Favoriten Hörl und Lanisek sind raus. Zverev verliert in Riad gegen Djokovic <b>3:6, 4:6</b>.",
+    "<b>Heute:</b> Feuerwerk ist ab heute im Handel. Auftaktspringen der Tournee um <b>16.30 Uhr</b>, Max Hopp bei der Darts-WM am Nachmittag. Hannover: grau, <b>6 bis 8 Grad</b>."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "untertitel": "Vor der Haustür",
+      "hinweis": "Das Portal hannover.de war für uns heute nicht abrufbar.",
+      "meldungen": [
+        {
+          "titel": "Lies zieht eine Linie: Die Linke soll nicht in den Landtag",
+          "kurz": "Neun Monate vor der Landtagswahl sagt Ministerpräsident Olaf Lies (SPD) offen, er wolle die Linke <b>ganz aus dem Parlament</b> heraushalten. Sein Ziel bleibt ein Zweierbündnis.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Landtag Niedersachsen", "suche": "Niedersächsischer Landtag Hannover"}],
+          "lang": [
+            "Lies, seit 2025 Nachfolger von Stephan Weil, will die rot-grüne Koalition fortsetzen und hält Dreierbündnisse für mühsamer. In der letzten NDR-Umfrage von Infratest dimap aus dem November kam die SPD auf <b>27 Prozent</b>, CDU und AfD auf je 21, die Grünen auf 15, die Linke auf 5 und die FDP auf 4 Prozent.",
+            "Für Rot-Grün allein reicht das nicht. Rechnerisch gingen SPD, Grüne und Linke oder eine große Koalition. Die Linken-Landeschefin wirft Lies vor, er halte sich genau diese große Koalition offen. Gewählt wird am <b>26. September 2027</b>."
+          ],
+          "einschaetzung": "Aussagen und Umfragezahlen stammen aus einem dpa-Interview, das t-online wiedergibt, und sind klar belegt. Umfragen bleiben Momentaufnahmen.",
+          "quellen": [
+            {"name": "t-online Hannover (dpa)", "url": "https://hannover.t-online.de/region/hannover/id_101595382/wahl-2027-niedersachsen-olaf-lies-will-die-linke-aus-dem-landtag-halten.html"},
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/lies-will-linke-aus-landtag-raushalten"}
+          ]
+        },
+        {
+          "titel": "Böllerverbot in der City: 200 Euro Mindeststrafe, Hinweise auf dem Pflaster",
+          "kurz": "In der Silvesternacht ist Feuerwerk in der Innenstadt von <b>20 bis 3 Uhr</b> verboten. Wer erwischt wird, zahlt mindestens <b>200 Euro</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Kröpcke", "suche": "Kröpcke Hannover"}, {"name": "Ernst-August-Platz", "suche": "Ernst-August-Platz Hannover"}, {"name": "Steintor", "suche": "Steintor Hannover"}],
+          "lang": [
+            "Die Zone reicht vom Opernplatz über Kröpcke und Georgstraße bis zum Steintor samt Münzstraße. Dazu kommen Teile der Goseriede, die Karmarschstraße bis zum Platz der Weltausstellung, die Bahnhofstraße, der Ernst-August-Platz und der Raschplatz.",
+            "Neu sind aufgesprühte Hinweise auf dem Boden, die das Verbot markieren. Kontrollieren werden Polizei und Ordnungsamt, am Hauptbahnhof die Bundespolizei. Raketen und Böller gibt es ab heute im Handel, nur für Volljährige."
+          ],
+          "einschaetzung": "Die Regeln sind amtlich und decken sich mit den Angaben der Vortage.",
+          "quellen": [{"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/boeller-verbot-in-der-city-geldbusse-droht"}]
+        },
+        {
+          "titel": "Fridays for Future Hannover gibt auf",
+          "kurz": "Die Ortsgruppe hat ihr Ende auf Instagram verkündet. Von <b>über 30.000</b> Demonstrierenden 2019 waren beim Klimastreik im November noch rund <b>600</b> übrig.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Als Gründe nennt die Gruppe zwei Dinge: Demos allein brächten keine wirksame Klimapolitik mehr, und mit der Bundesorganisation habe es Streit gegeben, unter anderem über Palästina-Solidarität sowie antikapitalistische und antimilitaristische Positionen.",
+            "Ganz aufhören wollen die Aktiven nicht. Sie kündigen deutlich radikalere Aktionsformen an, ohne zu sagen, wie die aussehen sollen."
+          ],
+          "einschaetzung": "Die Auflösung beruht auf der eigenen Ankündigung der Gruppe. Was mit radikaleren Aktionen gemeint ist, bleibt offen.",
+          "quellen": [{"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/fridays-for-future-hannover-loest-sich-auf"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Kleinere Meldungen aus Stadt und Region.",
+          "liste": [
+            "<b>Üstra:</b> 236 Haltestellen bekommen noch dieses Jahr E-Paper-Anzeigen mit Echtzeit-Abfahrten und Vorlesefunktion statt Papierfahrplänen.",
+            "<b>Döhren:</b> Wegen des Südschnellweg-Tunnels ist die Willmerstraße zwischen Heuerstraße und Schützenallee ab <b>4. Januar, 7 Uhr</b>, bis voraussichtlich Ende Februar gesperrt.",
+            "<b>Garbsen:</b> Zwei Vermummte haben in der Nacht zu Montag am Siriushof einen 59-Jährigen in seiner Wohnung überfallen und mit einem Messer bedroht. Sie erbeuteten Geld und Handys.",
+            "<b>Trauer:</b> Paul-Eric Stolle, seit 2008 Präsident der Hannoverschen Schützenvereine, ist an Heiligabend mit <b>63 Jahren</b> gestorben.",
+            "<b>Ex-96-Trainer:</b> Christian Titz soll laut niederländischen Medien vor einem Wechsel zu NEC Nijmegen stehen. Bestätigt ist das nicht.",
+            "<b>Weihnachtsbäume:</b> Die kostenlose Abfuhr beginnt am 4. Januar."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Willmerstraße", "suche": "Willmerstraße Hannover Döhren"}, {"name": "Siriushof", "suche": "Siriushof Garbsen"}],
+          "lang": ["Die Titz-Meldung beruht auf Berichten aus den Niederlanden, alle anderen Punkte auf Angaben von Behörden, Üstra und Stadt."],
+          "einschaetzung": "Bis auf den Titz-Wechsel offiziell belegt.",
+          "quellen": [
+            {"name": "Radio Hannover: Üstra", "url": "https://www.radio-hannover.de/hannover-news/uestra-digitalisiert-bushaltestellen-weiter"},
+            {"name": "Radio Hannover: Südschnellweg", "url": "https://www.radio-hannover.de/hannover-news/suedschnellweg-tunnel-sperrungen-in-doehren"},
+            {"name": "Radio Hannover: Garbsen", "url": "https://www.radio-hannover.de/hannover-news/ueberfall-in-garbsen-59-jaehriger-in-wohnung-ausgeraubt"},
+            {"name": "Radio Hannover: Stolle", "url": "https://www.radio-hannover.de/hannover-news/hannover-trauert-um-schuetzenpraesident-stolle"},
+            {"name": "Radio Hannover: Titz", "url": "https://www.radio-hannover.de/hannover-news/ex-96-trainer-titz-geht-offenbar-in-die-niederlande"},
+            {"name": "t-online: Baumabfuhr", "url": "https://hannover.t-online.de/region/hannover/id_101594408/weihnachtsbaumabfuhr-hannover-2027-termine-sammelplaetze-und-regeln.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Leverkusen: Wohnhaus stürzt nachts ein, zwei Tote, viele Vermisste",
+          "kurz": "Gegen <b>3.30 Uhr</b> am Montag brach in Alkenrath ein vierstöckiges Haus mit acht Wohnungen zusammen. Zwei Leichen sind geborgen, mindestens <b>zehn Menschen</b> werden noch vermisst.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Leverkusen-Alkenrath", "suche": "Alkenrath Leverkusen"}],
+          "lang": [
+            "Nachbarn berichten von einem lauten Knall. Vier Menschen kamen lebend heraus, drei davon wurden aus den Trümmern gerettet. Rund 300 Einsatzkräfte räumen mit Händen und Spürhunden, die beiden Nachbarhäuser sind geräumt.",
+            "Die Ursache ist offen, die Kripo ermittelt. Eine Gasexplosion schließt die Feuerwehr aus: Das Haus hing an der Fernwärme, Messgeräte schlugen nicht an. Der NRW-Innenminister sagte, die Explosion scheine eher von oben gekommen zu sein."
+          ],
+          "einschaetzung": "Die Eckdaten sind mehrfach belegt. Die Zahl der Vermissten schwankte im Lauf des Tages zwischen zehn und elf.",
+          "quellen": [
+            {"name": "inFranken (dpa)", "url": "https://www.infranken.de/deutschland/hauseinsturz-leverkusen-zwei-tote-vier-ueberlebende-elf-vermisste-feuerwehr-widerspricht-geruechten-art-6421348"},
+            {"name": "t-online Köln", "url": "https://koeln.t-online.de/region/koeln/id_101594236/leverkusen-aktuell-explosion-in-wohnhaus-suche-in-truemmern-geht-weiter.html"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Lufthansa-Kabine kippt den Tarifdeal",
+          "kurz": "In der Urabstimmung der Gewerkschaft Ufo stimmten nur <b>33,8 Prozent</b> zu. Vor allem die <b>Nullrunde für 2027</b> stieß auf Ablehnung.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Das Paket für rund 20.000 Flugbegleiter sah 2027 kein Plus und ab März 2028 2,5 Prozent mehr vor. Im Gegenzug hätte Lufthansa betriebsbedingte Kündigungen bis Ende 2029 ausgeschlossen und bis 2031 tausend Stellen zusätzlich geschaffen.",
+            "Laut Ufo ist die Vergütung jetzt wieder offen. Ob Lufthansa nachverhandelt, ist unklar. Von Streiks ist bisher keine Rede."
+          ],
+          "einschaetzung": "Ergebnis von Handelsblatt, ZDF und Fachportalen übereinstimmend gemeldet.",
+          "quellen": [
+            {"name": "Handelsblatt", "url": "https://www.handelsblatt.com/unternehmen/industrie/luftfahrt-lufthansa-kabinenpersonal-laesst-tarifpaket-scheitern/100280636.html"},
+            {"name": "airportzentrale", "url": "https://www.airportzentrale.de/urabstimmung-lufthansa-kabinenpersonal-lehnt-tarifpaket-ab/95564/"}
+          ]
+        },
+        {
+          "titel": "Hilferuf aus Evin: Häftlinge im Iran bitten um Unterstützung",
+          "kurz": "Vier Europäer, darunter der deutsche Dokumentarfilmer <b>Bastian Brüsecke</b> und der Stuttgarter Helfer <b>Serkan Eren</b>, wenden sich in einem gemeinsamen Brief an die Weltöffentlichkeit.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Evin-Gefängnis", "suche": "Evin Prison Tehran"}],
+          "lang": [
+            "Die Gefangenen, zu denen auch ein britisches Ehepaar gehört, sitzen nach eigenen Angaben seit 18 bis 32 Monaten. Sie beteuern ihre Unschuld und beschreiben Isolation, fehlenden Zugang zu Anwälten und schlechte medizinische Versorgung. Das Ehepaar ist erneut im Hungerstreik.",
+            "Veröffentlicht hat den auf den 18. Dezember datierten Brief Erens Hilfsorganisation Stelp. Teheran wird seit Langem vorgeworfen, Ausländer als Faustpfand festzuhalten."
+          ],
+          "einschaetzung": "Brief und Namen sind von ZDF und weiteren Medien gemeldet. Die Haftbedingungen beruhen auf Angaben der Betroffenen, Erens Staatsangehörigkeit wird unterschiedlich angegeben.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "audimax", "url": "https://audimax.de/politik/hilferuf-aus-dem-evin-gefangnis-zwei-deutsche-unter-inhaftierten-europaern/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst in Deutschland passierte.",
+          "liste": [
+            "<b>Feuerwerk:</b> Verkauf ab heute. Der Handelsverband warnt vor Ware vom Schwarzmarkt, vorbestellte Onlinebestellungen dürfen in den letzten drei Werktagen geliefert werden.",
+            "<b>Alkohol:</b> Laut Barmer wurden im Vorjahr knapp <b>1,4 Millionen</b> Menschen wegen Alkoholmissbrauchs behandelt, besonders viele über 60.",
+            "<b>Förderung:</b> Das Programm „Invest“ für Wagniskapital läuft bis 2030 weiter, der Zuschuss je Investition steigt auf bis zu 200.000 Euro.",
+            "<b>Berlin:</b> Ein Polizist bekam sechs Monate auf Bewährung, weil er einer Demonstrantin zweimal ins Gesicht geschlagen hatte.",
+            "<b>Italien:</b> Bergretter haben fünf junge Deutsche auf rund 1.800 Metern im Apennin aus einem Wetterumschwung gerettet."
+          ],
+          "bewertung": "gesichert",
+          "lang": ["Alle Punkte stammen aus dem ZDF-Newsticker vom Montag."],
+          "einschaetzung": "Agenturmeldungen ohne Widersprüche.",
+          "quellen": [{"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "US-Bomben auf Havanna: Kuba bricht mit Washington, UN-Sicherheitsrat tagt",
+          "kurz": "Vier F-35 trafen in der Nacht zu Montag Lagerhallen einer Werft im Hafen von Havanna. Die USA sprechen von einem Schlag gegen <b>Kubas Drohnenprogramm</b>, Kuba meldet einen Verletzten.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Hafen von Havanna", "suche": "Puerto de La Habana"}, {"name": "UN-Hauptquartier", "suche": "United Nations Headquarters New York"}],
+          "lang": [
+            "Trump nennt Kuba einen Terrorstaat und eine direkte Bedrohung, legte aber keinen Beleg für konkrete Angriffspläne vor. Er droht mit härteren Schlägen, falls Havanna zurückschlägt, und kündigt zugleich Gespräche durch Außenminister Rubio an. Kuba bestätigt diese Gespräche nicht.",
+            "Präsident Díaz-Canel schwor vor Tausenden an der US-Botschaft auf Widerstand ein, schließt einen Gegenangriff aber aus. Russland und China haben eine Sondersitzung des Sicherheitsrats beantragt, heute <b>10 Uhr New Yorker Zeit</b>. Die Bundesregierung sieht bisher keinen Hinweis, dass der Angriff völkerrechtlich gedeckt war; Frankreichs Präsident Macron spricht von einem Bruch des Völkerrechts."
+          ],
+          "einschaetzung": "Angriff und Reaktionen sind von ZDF, dpa und weiteren Medien bestätigt. Der Abbruch der diplomatischen Beziehungen wird teils als förmlicher Schritt, teils nur als Ankündigung beschrieben.",
+          "quellen": [
+            {"name": "t-online", "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101595292/kuba-trump-kuendigt-gespraeche-an-und-droht-mit-weiteren-angriffen.html"},
+            {"name": "Tagesspiegel-Liveblog", "url": "https://www.tagesspiegel.de/internationales/liveblog/nach-us-luftschlag-in-havannaun-sicherheitsrat-setzt-sondersitzung-an--kubas-prasident-schwort-landsleute-auf-widerstand-ein-16456344.html"},
+            {"name": "Handelsblatt (dpa)", "url": "https://www.handelsblatt.com/politik/international/kuba-krise-un-sicherheitsrat-setzt-sondersitzung-zu-kuba-an/100280528.html"}
+          ]
+        },
+        {
+          "titel": "Marschflugkörper über Finnland: Putin spricht von Panne",
+          "kurz": "Im Telefonat mit Präsident Stubb hat Putin den Flugkörper, den Finnland vor Weihnachten abschoss, laut Moskau mit einer <b>technischen Fehlfunktion</b> erklärt.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Finnland", "suche": "Finnland"}],
+          "lang": [
+            "Finnland hatte ein mit Sprengstoff bestücktes Objekt über einem Wald in Zentralfinnland abgeschossen und es als sehr wahrscheinlich russischen Marschflugkörper eingestuft. Stubb sah darin keinen gezielten Angriff, zumindest vorerst nicht.",
+            "Die Erklärung aus Moskau ist die erste offizielle russische Einordnung. Prüfen lässt sie sich von außen nicht."
+          ],
+          "einschaetzung": "Das Telefonat ist gemeldet, die Pannen-Version ist Moskaus Darstellung und nicht unabhängig belegt.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Der Standard", "url": "https://www.derstandard.at/story/3000000355898/finnland-sieht-hinter-russischer-rakete-keinen-gezielten-angriff-noch-nicht"}
+          ]
+        },
+        {
+          "titel": "Russland und Ukraine wollen je 700 Gefangene austauschen",
+          "kurz": "Der Austausch ist für <b>Mittwoch</b> geplant, teilte der ukrainische Unterhändler David Arachamija mit. Mitte Dezember waren schon je 1.000 Gefangene freigekommen.",
+          "bewertung": "plausibel",
+          "lang": [
+            "Es wäre der zweite große Austausch binnen weniger Wochen. Für den Jahreswechsel ist zudem eine Feuerpause angekündigt.",
+            "Solche Vereinbarungen platzen gelegentlich kurzfristig, bestätigt ist der Austausch erst, wenn er läuft."
+          ],
+          "einschaetzung": "Ankündigung einer Seite, Moskau hat sich dazu noch nicht geäußert.",
+          "quellen": [{"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Weitere Meldungen aus aller Welt.",
+          "liste": [
+            "<b>Gaza:</b> Das von der Hamas kontrollierte Gesundheitsministerium zählt inzwischen <b>75.000 Tote</b> seit Kriegsbeginn. Unabhängig überprüfen lässt sich die Zahl nicht.",
+            "<b>Slowakei:</b> Regierungschef Fico kritisierte bei Putin in Moskau die EU-Sanktionen und das geplante Gas-Importverbot ab Ende 2027.",
+            "<b>Berlin:</b> Rund 1.200 Menschen protestierten friedlich vor der US-Botschaft gegen den Angriff auf Kuba.",
+            "<b>Reisen:</b> Deutsche Veranstalter bieten keine Kuba-Reisen an, das Auswärtige Amt warnt vor Reisen dorthin."
+          ],
+          "bewertung": "plausibel",
+          "orte": [{"name": "US-Botschaft Berlin", "suche": "US-Botschaft Pariser Platz Berlin"}],
+          "lang": ["Die Gaza-Zahl stammt von einer Kriegspartei. Unabhängige Auswertungen kamen in der Vergangenheit zu ähnlichen Größenordnungen."],
+          "einschaetzung": "Agenturmeldungen, bei Gaza mit Vorbehalt zur Quelle.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Tagesspiegel-Liveblog", "url": "https://www.tagesspiegel.de/internationales/liveblog/nach-us-luftschlag-in-havannaun-sicherheitsrat-setzt-sondersitzung-an--kubas-prasident-schwort-landsleute-auf-widerstand-ein-16456344.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "hinweis": "Die Ergebnisse von Scorpions (gegen Herne) und Indians (in Neuwied) vom Montagabend lagen uns bis Redaktionsschluss nicht verlässlich vor.",
+      "meldungen": [
+        {
+          "titel": "Oberstdorf: Alle Deutschen durch, zwei Favoriten scheitern",
+          "kurz": "Marius Lindvik gewinnt die Quali mit <b>134,5 Metern</b>. Jan Hörl und Anze Lanisek verpassen die Top 50 und fehlen beim Auftakt.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Schattenbergschanze", "suche": "Schattenbergschanze Oberstdorf"}],
+          "lang": [
+            "Bester Deutscher war Karl Geiger auf Rang 13 vor Philipp Raimund auf 15. Pius Paschke, Luca Roth und Andreas Wellinger kamen ebenfalls weiter, Geiger setzte sich im internen Duell gegen Felix Hoffmann durch. Zweiter der Quali wurde der Pole Kacper Tomasiak.",
+            "Der Österreicher Hörl landete nach 99 Metern auf Rang 55, Lanisek auf 52. Das Auftaktspringen beginnt heute um <b>16.30 Uhr</b> im ZDF."
+          ],
+          "einschaetzung": "Sportschau und ZDF melden übereinstimmend.",
+          "quellen": [
+            {"name": "Sportschau", "url": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-weltcup-qualifikation,vierschanzentournee-maenner-oberstdorf-qualifikation-100.html"},
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-oberstdorf-qualifikation-102.html"}
+          ]
+        },
+        {
+          "titel": "Darts-WM: Humphries ohne Satzverlust, Gurney dreht gegen van Veen",
+          "kurz": "Luke Humphries schlägt Ritchie Edhouse <b>4:0</b>. Daryl Gurney wirft Gian van Veen nach 1:3-Rückstand mit <b>4:3</b> raus. Heute spielt Max Hopp.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Alexandra Palace", "suche": "Alexandra Palace London"}],
+          "lang": [
+            "Ross Smith kam mit 4:1 gegen Niels Zonneveld weiter. Martin Schindler, der am Sonntag den ersten deutschen Neun-Darter der WM-Geschichte warf, trifft im Achtelfinale laut Sport1 auf Andrew Gilding; gespielt wird wohl am Mittwoch.",
+            "Heute ab 13.30 Uhr steht Max Hopp gegen Dave Chisnall an der Scheibe. Am Abend folgen unter anderem van Gerwen und die Achtelfinals von Littler und Beau Greaves, der ersten Frau in dieser Runde."
+          ],
+          "einschaetzung": "Humphries und Gurney sind doppelt belegt, Schindlers Gegner Gilding nur über eine Quelle.",
+          "quellen": [
+            {"name": "Sport1", "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/weiter-ohne-satzverlust-humphries-locker-im-wm-achtelfinale"},
+            {"name": "dartsnews.de", "url": "https://dartsnews.de/pdc/live-darts-wm-2027-sturzt-der-nachste-favorit-humphries-van-veen-und-smith-vor-achtelfinal-einzug-gefordert"},
+            {"name": "kicker: Spielplan", "url": "https://www.kicker.de/der-spielplan-der-darts-wm-2027-1276609/artikel"}
+          ]
+        },
+        {
+          "titel": "Riad: Zverev chancenlos gegen Djokovic",
+          "kurz": "Im Halbfinale des Six Kings Slam verliert Alexander Zverev <b>3:6, 4:6</b>. Djokovic spielt am Mittwoch im Finale gegen Lorenzo Musetti.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Riad", "suche": "Riad Saudi-Arabien"}],
+          "lang": [
+            "Auch Carlos Alcaraz schied aus, gegen Musetti mit 4:6, 5:7. Zverev und Alcaraz spielen am Mittwoch um Platz drei.",
+            "Das Turnier ist ein hoch dotierter Schaukampf ohne Weltranglistenpunkte."
+          ],
+          "einschaetzung": "Ergebnis von Joyn und weiteren Portalen gleichlautend.",
+          "quellen": [
+            {"name": "ran/Joyn", "url": "https://ran.joyn.de/sports/tennis/six-kings-slam-alexander-zverev-unterliegt-novak-djokovic-und-verpasst-finale-auch-carlos-alcaraz-ohne-chance-238432"},
+            {"name": "ad-hoc-news", "url": "https://ad-hoc-news.de/sport/tennis/six-kings-slam-djokovic-besiegt-zverev-6-3-6-4-in-riad/70707609"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst im Sport wichtig ist.",
+          "liste": [
+            "<b>Hannover 96:</b> Winterpause. Weiter geht es am <b>15. Januar</b>, 18.30 Uhr, in Bielefeld.",
+            "<b>Indians:</b> Am Mittwoch um 20 Uhr kommen die Icefighters Leipzig an den Pferdeturm.",
+            "<b>VfB Stuttgart:</b> Nationalspieler Angelo Stiller wechselt nach der Trennung von seinem Berater zur Agentur von Malick Thiaw."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Eisstadion am Pferdeturm", "suche": "Eisstadion am Pferdeturm Hannover"}],
+          "lang": ["Termine aus den Spielplänen der Vereine und der Liga."],
+          "einschaetzung": "Offizielle Spielpläne.",
+          "quellen": [
+            {"name": "hessenschau: 96-Spielplan", "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~team_id-14.html"},
+            {"name": "Hannover Indians", "url": "https://www.hannover-indians.de/"},
+            {"name": "n-tv: Stiller", "url": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-Angelo-Stiller-vom-VfB-Stuttgart-wechselt-von-Sports360-zur-Unique-Sports-Group-id31684646.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit (r/hannover, r/de) war für uns heute nicht erreichbar, heise.de ließ keinen Abruf zu.",
+      "trends": [
+        {"begriff": "nvidia-aktie", "volumen": "1000+", "anlass": "Chipgesetz und China-Konter"},
+        {"begriff": "lions – giants", "volumen": "500+", "anlass": "NFL in der Nacht"},
+        {"begriff": "capitals – oilers", "volumen": "500+", "anlass": "Ovechkin gegen McDavid"},
+        {"begriff": "rockstar games gta vi", "volumen": "500+", "anlass": "Spieler diskutieren das Spiel"},
+        {"begriff": "tennis zverev six kings slam", "volumen": "500+", "anlass": "Aus gegen Djokovic"},
+        {"begriff": "zoe saldana", "volumen": "500+", "anlass": "Bereut eine Filmrolle"},
+        {"begriff": "angelo stiller", "volumen": "200+", "anlass": "Neuer Berater"},
+        {"begriff": "star city", "volumen": "100+", "anlass": "Apple TV setzt Serie ab"}
+      ],
+      "meldungen": [
+        {
+          "titel": "Chip-Streit: China prüft Rohstoff-Bremse, auch Deutschland wäre betroffen",
+          "kurz": "Als Antwort auf das neue US-Exportgesetz erwägt Peking laut Reuters neue Ausfuhrgrenzen für <b>Seltene Erden</b>. Das Gesetz soll am <b>1. Januar</b> greifen.",
+          "bewertung": "plausibel",
+          "lang": [
+            "Beide Kammern des Kongresses haben das Gesetz ohne Gegenstimme verabschiedet. Trump lässt es in Kraft treten, ohne zu unterschreiben. Es könnte auch Chipanlagen aus Europa treffen, wenn die EU ihre Regeln nicht angleicht.",
+            "Für Deutschland ist das heikel: Mehr als die Hälfte der importierten Seltenen Erden kam 2025 aus China, beim Gallium beherrscht das Land fast die gesamte Weltproduktion. Das bereits verhängte Gallium- und Germanium-Verbot gegenüber den USA ist nur bis <b>27. Januar</b> ausgesetzt."
+          ],
+          "einschaetzung": "Die Prüfung in Peking stammt aus einem Reuters-Bericht, eine Entscheidung gibt es noch nicht.",
+          "quellen": [
+            {"name": "Berliner Zeitung", "url": "https://www.berliner-zeitung.de/article/chipkrieg-mit-den-usa-china-prueft-rohstoff-stopp-fuer-deutschlands-industrie-10740078"},
+            {"name": "WELT", "url": "https://www.welt.de/politik/ausland/article6b3196a65a25007e0a36d99d/trump-warnt-vor-drittem-weltkrieg-und-verweigert-chipgesetz-seine-unterschrift.html"}
+          ]
+        },
+        {
+          "titel": "Verbraucherschützer mahnen Meta wegen KI-Agent „Muse“ ab",
+          "kurz": "Beanstandet werden laut ZDF unzulässige Vertragsklauseln, ein <b>fehlendes Impressum</b> und Datenschutzmängel, etwa die Altersschätzung.",
+          "bewertung": "plausibel",
+          "lang": [
+            "Muse soll Alltagsaufgaben erledigen und dafür Postfach, Kalender und Kontakte anzapfen. Die niederländische Verbraucherorganisation rät schon vom Einsatz ab und nennt unter anderem Daten Dritter, die ohne Einwilligung verarbeitet werden, und die Gefahr manipulierter Befehle in E-Mails.",
+            "Mit der Abmahnung wird Meta aufgefordert, die Mängel abzustellen. Lenkt der Konzern nicht ein, droht eine Klage."
+          ],
+          "einschaetzung": "Die Abmahnung ist über den ZDF-Ticker gemeldet, welche Verbraucherzentrale sie verschickt hat, nennt die Meldung nicht.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "netzwelt", "url": "https://www.netzwelt.de/news/262541-metas-ki-agent-muse-verbraucherschuetzer-finden-7-ernste-probleme-nutzer-betroffen.html"}
+          ]
+        },
+        {
+          "titel": "Apple TV streicht „Star City“ und „Dark Matter“",
+          "kurz": "Der Sowjet-Ableger von „For All Mankind“ endet nach <b>einer Staffel</b>, trotz starker Kritiken. „Dark Matter“ ist nach zwei Staffeln Schluss.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Star City erzählt das Wettrennen ins All aus Moskauer Sicht als Politthriller. Dark Matter beruhte auf dem Roman von Blake Crouch.",
+            "Die Absetzungen fielen in eine Reihe stiller Serien-Aus über die Feiertage, die Fans erst über Branchenmedien erfuhren."
+          ],
+          "einschaetzung": "Ursprünglich vom US-Branchendienst Deadline gemeldet, von mehreren deutschen Portalen aufgegriffen.",
+          "quellen": [
+            {"name": "moviepilot", "url": "https://www.moviepilot.de/news/sci-fi-serien-absetzung-dark-matter-star-city-1166151"},
+            {"name": "Serienjunkies", "url": "https://www.serienjunkies.de/news/serien/serien-massaker-an-weihnachten-zehn-serien-sterben-leise-94655072.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Klickfänger und Rekorde.",
+          "liste": [
+            "<b>Streaming:</b> „Last Christmas“ wurde an Heiligabend laut GfK <b>8,18 Millionen</b> Mal abgerufen und verdrängte Mariah Carey von Platz eins.",
+            "<b>Darts:</b> Gesucht wird „order of merit“, weil Beau Greaves als erste Frau im WM-Achtelfinale steht.",
+            "<b>Celine Dion</b> kehrt laut Berichten für einen neuen Song zu „Die Schöne und das Biest“ zurück."
+          ],
+          "bewertung": "plausibel",
+          "lang": ["Die Dion-Meldung beruht bisher nur auf kleineren Portalen."],
+          "einschaetzung": "Streamingzahl offiziell, Dion-Bericht unbestätigt.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Sportschau: Greaves", "url": "https://www.sportschau.de/darts/erste-frau-im-achtelfinale-greaves-schreibt-geschichte,darts-wm-dritte-runde-greaves-drayton-100.html"},
+            {"name": "Google Trends", "url": "https://trends.google.com/trending?geo=DE"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Kuba:</b> Ob Havanna die Beziehungen förmlich abgebrochen oder nur angekündigt hat, berichten die Quellen unterschiedlich. Trumps Begründung mit einer akuten Drohnengefahr ist <b>nicht belegt</b>.",
+    "<b>Leverkusen:</b> Die Zahl der Vermissten schwankte zwischen zehn und elf. Gerüchte über eine Gasexplosion hat die Feuerwehr ausdrücklich zurückgewiesen.",
+    "<b>Finnland:</b> Die Panne-These ist Moskaus Version. Finnland hat sie bislang nicht übernommen.",
+    "<b>Wetter:</b> Ein Orkantief mit bis zu 8 cm Schnee in der Nacht zu Samstag zeigen nur einzelne Modellläufe. Die meisten Berechnungen sind <b>deutlich zurückhaltender</b>."
+  ],
+  "woche": [
+    {"wann": "Di 29. Dez", "titel": "Grau, Böllerstart, Tournee-Auftakt", "text": "Stark bewölkt, kaum Regen, <b>6 bis 8 Grad</b>. Feuerwerk ab heute im Handel. Darts ab <b>13.30 Uhr</b> mit Max Hopp gegen Chisnall, ab 20 Uhr van Gerwen und Greaves. <b>16 Uhr</b> UN-Sicherheitsrat zu Kuba. <b>16.30 Uhr</b> Auftaktspringen in Oberstdorf (ZDF)."},
+    {"wann": "Mi 30. Dez", "titel": "Regen, Schindler, Gefangenentausch", "text": "Regnerisch, <b>7 bis 10 Grad</b>. Darts-Achtelfinals ab 13.30 und 20 Uhr, Schindler gegen Gilding wahrscheinlich heute. Six-Kings-Finale Djokovic – Musetti. Ukraine und Russland wollen je 700 Gefangene tauschen. <b>20 Uhr:</b> Indians – Leipzig am Pferdeturm."},
+    {"wann": "Do 31. Dez bis Mo 4. Jan", "titel": "Silvester, Neujahr, Baustellen", "text": "<b>Do</b> Schauer bei 4 bis 6 Grad; Böllerverbot in der City <b>20 bis 3 Uhr</b>, mindestens 200 Euro Bußgeld; Kinder gratis in den Zoo. <b>Fr</b> bis 5 Grad, Neujahrsspringen in Garmisch. <b>Sa</b> um 3 Grad, Schnee oder Sturm möglich, aber unsicher; ab 18 Uhr fällt die S6 eine Woche aus. <b>Mo:</b> Willmerstraße gesperrt, Weihnachtsbaumabfuhr startet."}
+  ]
+}
