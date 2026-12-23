@@ -4,218 +4,237 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Konzert-Radar – Metal & Rock rund um Hannover</title>
-<meta name="claude:search" content="Tägliches Konzert-Radar für Metal, Rock und Punk in Hannover und Umgebung. Leser finden neue Tourneen, Festivals, Ticket-Hinweise und einen Kalender der nächsten 14 Tage. Gestaltet als Merkblatt mit farbigen Ressorts und Karten.">
-<meta name="description" content="Das tägliche Konzert-Radar für Metal, Rock und Punk in Hannover und bis 300 km Umkreis – neue Tourneen, Festivals, Ticket-Hinweise und der Kalender der nächsten 14 Tage.">
+<meta name="description" content="Das tägliche Konzert-Radar für Metal, Rock und Punk in Hannover und bis 300 km Umkreis: neue Termine, Vorverkauf, Tipp des Tages und Kalender.">
 <link rel="canonical" href="https://fruehausgabe.hilmerjahnke.de/konzerte/">
 <style>
-:root{--bg:#f7f3ea;--paper:#fffdf8;--ink:#23201b;--muted:#6f675b;--line:#e4dccb;--red:#9b1c1c;--teal:#0f6b6b;--ochre:#a26a00;--violet:#6b3fa0;--green:#2f7d32;--warn:#b3261e;--blue:#1f4e8c;--c:var(--red)}
-@media (prefers-color-scheme: dark){:root{--bg:#17150f;--paper:#211e17;--ink:#ece6d8;--muted:#a89f8f;--line:#383226;--red:#e0706a;--teal:#5cc2c2;--ochre:#e0a83c;--violet:#b391e6;--green:#7cc47f;--warn:#ff8a80;--blue:#8db4ec}}
+:root{--bg:#f7f3ec;--paper:#fffdf8;--ink:#1f1b16;--muted:#6b6257;--line:#e4dccf;--red:#9b1c1c;--petrol:#0f6b72;--ocker:#a86b00;--violet:#6a3fa0;--green:#2f7a3e;--warn:#b42318;--start:#1f6f43;--c:var(--red)}
+@media (prefers-color-scheme:dark){:root{--bg:#16130f;--paper:#211d18;--ink:#ece5da;--muted:#a59a8b;--line:#3a332a;--red:#e0605a;--petrol:#4fb3ba;--ocker:#e0a33a;--violet:#b18ae6;--green:#6cc47e;--warn:#ff7a6b;--start:#5fc48a}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Iowan Old Style","Palatino Linotype",Georgia,serif;-webkit-text-size-adjust:100%}
 .wrap{max-width:980px;margin:0 auto;padding:22px 16px 40px}
-header{border-bottom:3px double var(--line);padding-bottom:14px;margin-bottom:18px}
 .eyebrow,.lbl{font:700 11.5px "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-h1{font-size:44px;line-height:1.05;margin:4px 0 6px;letter-spacing:-.01em}
-.date{font:600 14px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
-.jump{font:700 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--green);text-decoration:none;display:inline-block;margin-top:6px}
+h1{font-size:44px;line-height:1.05;margin:6px 0 4px;letter-spacing:-.01em}
+.date{font:600 14px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted);margin:0}
+.jump{font:700 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--green);text-decoration:none}
+.jump:hover{text-decoration:underline}
 a{color:var(--c)}
-.box{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:14px 18px;margin:0 0 22px}
-.box h2{margin:0 0 8px;font-size:20px}
+.box{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:14px 18px;margin:18px 0}
+.box h2{margin:2px 0 8px;font-size:21px}
 .box ul{margin:0;padding-left:20px}.box li{margin:5px 0}
-.core{--c:var(--blue)}
-section{margin:30px 0}
-.sec{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.core{--c:var(--ink)}
+.sec{display:flex;align-items:center;gap:10px;margin:30px 0 12px}
 .sec h2{margin:0;font-size:24px}
-.pill{font:800 12px "Helvetica Neue",Helvetica,Arial,sans-serif;color:#fff;background:var(--c);border-radius:999px;padding:3px 10px;letter-spacing:.06em}
-@media (prefers-color-scheme: dark){.pill{color:#17150f}}
-.s-new{--c:var(--red)}.s-fest{--c:var(--teal)}.s-rem{--c:var(--ochre)}.tipp{--c:var(--violet)}.warn{--c:var(--warn)}
+.pill{font:800 12px "Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--c);color:var(--paper);border-radius:999px;padding:3px 10px;letter-spacing:.06em}
+.s-neu{--c:var(--red)}.s-fest{--c:var(--petrol)}.s-rem{--c:var(--ocker)}.s-tipp{--c:var(--violet)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:36px}}
 .card{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:14px 16px}
 .card h3{margin:0 0 4px;font-size:19px;line-height:1.25}
 .meta{font:600 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted);margin:0 0 8px}
 .card p{margin:6px 0}
-.chip{display:inline-block;font:700 10.5px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;border-radius:6px;padding:2px 7px;margin-bottom:6px;border:1px solid currentColor}
-.ok{color:var(--green)}.vvk{color:var(--blue)}.full{color:var(--warn)}.open{color:var(--ochre)}.off{color:var(--warn)}
+.chip{display:inline-block;font:700 11px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;border-radius:6px;padding:2px 7px;margin-bottom:6px;border:1px solid currentColor}
+.ok{color:var(--green)}.vvk{color:var(--petrol)}.hot{color:var(--warn)}.open{color:var(--ocker)}
 details{margin-top:8px}
 summary{cursor:pointer;font:700 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--c)}
 details p{font-size:15.5px}
-.src{font:12.5px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
+.src{font:13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
 .src a{color:var(--c)}
 .sp{font:700 12px "Helvetica Neue",Helvetica,Arial,sans-serif;color:#1a8f4a;text-decoration:none;white-space:nowrap}.sp:hover{text-decoration:underline}
 .bl{font:12.5px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}.bl a{color:var(--c);font-weight:700;text-decoration:none}.bl a:hover{text-decoration:underline}
-.rem .card h3{font-size:17px}
+.warnbox{--c:var(--warn)}
+.tippbox{--c:var(--violet)}
+.tippbox h3{font-size:22px;margin:4px 0}
 .s-cal{--c:var(--green)}.cal{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:6px 16px}.day{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:9px 0;border-top:1px solid var(--line)}.day:first-child{border-top:0}.dh{font:800 13px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--c)}.dh span{display:block;font-weight:600;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em}.day ul{margin:0;padding:0;list-style:none}.day li{margin:2px 0;font-size:15.5px}.tag{font:700 10.5px "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--warn);border:1px solid currentColor;border-radius:5px;padding:0 5px;margin-left:4px;white-space:nowrap}.cal details{border-top:1px solid var(--line);padding:6px 0}@media(max-width:640px){.day{grid-template-columns:1fr;gap:2px}}
-footer{margin-top:36px;border-top:3px double var(--line);padding-top:14px;font:13.5px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
+footer{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);font:13.5px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
 footer a{color:var(--ink)}
 </style>
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 <div class="wrap">
-<header>
-<div class="eyebrow">Metal · Rock · Punk · bis 300 km rund um Hannover</div>
+<div class="eyebrow">Metal · Rock · Punk · Hannover + 300 km</div>
 <h1>Konzert-Radar</h1>
-<div class="date">Sonntag, 27. Dezember 2026 · Stand: 03:40 Uhr</div>
-<a class="jump" href="#kalender">→ Kalender der nächsten 14 Tage</a>
-</header>
+<p class="date">Montag, 28. Dezember 2026 · Stand: 03:40 Uhr</p>
+<p><a class="jump" href="#kalender">→ Kalender der nächsten 14 Tage</a></p>
 
 <div class="box core">
+<div class="lbl">Kurz &amp; knapp</div>
 <h2>Das Wichtigste in 60 Sekunden</h2>
 <ul>
-<li>Zwischen den Jahren ist es ruhig bei neuen Ankündigungen – heute gibt es <b>drei frische Termine</b>, dafür ist der Kalender bis Silvester gut gefüllt.</li>
-<li><b>Eisheilige Nacht in Bremen am Dienstag (29.12.)</b>: Subway To Sally und Fiddler's Green als Doppelspitze, dazu Manntra und Saint City Orchestra – Tickets ab 62,40 €.</li>
-<li>Neu für den Frühling: <b>Year of the Cobra</b> spielen ihren Fuzz-Doom am 10.5. auf der MS Stubnitz in Hamburg, die Partypunks <b>Die Habenichtse</b> kommen am 21.5. ins Lux.</li>
-<li><b>Megadeth</b> in Hamburg (30.3.) bekommt laut Tourlisten Black Label Society und Testament als Vorbands.</li>
-<li>Buster Shuffle sind in <b>Köln bereits ausverkauft</b> – für Hannover (8.1.) gibt es noch Karten.</li>
+<li><b>Carpenter Brut sagt die komplette Europatour 2027 ab</b> – betroffen sind Köln (18.3.), Wiesbaden (20.3.) und Berlin (21.3.). Das Geld soll automatisch zurückkommen.</li>
+<li><b>Staubkind</b> bringt im Januar das Album „Weil wir Träumer sind“ und spielt am <b>4. Februar im MusikZentrum Hannover</b> (45 €).</li>
+<li>Punk-Urgestein satt: <b>The Exploited, Discharge, Varukers und Hass</b> am 13. Februar bei „Monsters of Punk 2“ im Berliner Astra.</li>
+<li>Türkischer Darkwave in Hannover: <b>She Past Away</b> kommt am 22. April ins MusikZentrum.</li>
+<li>Heute Abend: <b>Extrabreit im Capitol</b>, dazu Eisheilige Nacht in Bielefeld. Morgen <b>Caliban</b> im MusikZentrum. <b>Fat Belly (Lux) und Donots (Osnabrück) sind ausverkauft.</b></li>
 </ul>
 </div>
 
-<section class="s-new">
+<section class="s-neu">
 <div class="sec"><span class="pill">NEU</span><h2>Neu entdeckt</h2></div>
+<p style="margin-top:-4px;color:var(--muted);font-size:15px">Ein ruhiger Tag zwischen den Feiertagen: vier frische Termine, dafür mit Substanz.</p>
 <div class="grid">
 
 <article class="card">
 <span class="chip ok">Bestätigt</span>
-<h3>Eisheilige Nacht 2026: Subway To Sally &amp; Fiddler's Green + Manntra, Saint City Orchestra</h3>
-<p class="meta">Di 29.12.2026 · Pier 2 / Waterfront, Bremen · ca. 125 km · ab 62,40 €</p>
-<p>Das Folk-Rock-Winterpaket macht kurz vor Silvester in Bremen Station: <b>vier Bands an einem Abend, Beginn 19 Uhr</b>. Wer zwischen den Feiertagen noch einmal laut werden will, ist hier richtig.</p>
-<p><strong>Hörtipp:</strong> „Feuerkind“ <a class="sp" href="https://open.spotify.com/search/Subway%20To%20Sally%20Feuerkind" target="_blank" rel="noopener">▶ Spotify</a> – die Band hat das Stück gerade für ihre Nackt-III-Reihe neu und akustisch aufgenommen.</p>
+<h3>Staubkind</h3>
+<p class="meta">Do 4.2.2027 · MusikZentrum, Hannover · 0 km · 45 €</p>
+<p>Die Band um Louis Manke stellt ihr neues Album <b>„Weil wir Träumer sind“</b> vor, das im Januar erscheint. Einen Tag später geht es weiter in den Hamburger Kent Club.</p>
+<p><strong>Hörtipp:</strong> „An jedem einzelnen Tag“ <a class="sp" href="https://open.spotify.com/search/Staubkind%20An%20jedem%20einzelnen%20Tag" target="_blank" rel="noopener">▶ Spotify</a> – einer der Songs, mit denen die Band bekannt wurde</p>
+<details><summary>Mehr über die Band</summary>
+<p>Staubkind gibt es seit 2004. Sänger und Songschreiber Louis Manke verbindet Alternative Rock mit deutschsprachigen, sehr gefühlsbetonten Texten – eher Gänsehaut als Moshpit, aber mit Gitarrenwand.</p>
+<p>Auf dem neuen Album sind laut Veranstalter mehrere Gäste dabei, darunter IC Falkenberg und Felix Räuber. Die Tour umfasst 14 Termine, im Norden unter anderem Rostock, Lübeck, Hamburg und Herford.</p>
+<p class="src">Quelle: <a href="https://www.regioactive.de/konzert/staubkind-weil-wir-traeumer-sind-live-hannover-musikzentrum-2027-02-04-KLDVd2y1bJ" target="_blank" rel="noopener">regioactive (Termin, Preis, Tickets)</a> · <a href="https://www.mvp.de/hannover/veranstaltungen/staubkind-weil-wir-traeumer-sind-live-musikzentrum-hannover/" target="_blank" rel="noopener">mvp.de</a></p>
+</details>
+</article>
+
+<article class="card">
+<span class="chip ok">Bestätigt</span>
+<h3>Monsters of Punk 2: The Exploited, Discharge, Varukers, Hass</h3>
+<p class="meta">Sa 13.2.2027 · Astra Kulturhaus, Berlin · ca. 290 km · ab 56,05 €</p>
+<p>Ein Abend voller Punk- und Hardcore-Geschichte: <b>vier Bands, die seit den frühen Achtzigern laut sind</b>, an einem Abend. Beginn schon um 17 Uhr.</p>
+<p><strong>Hörtipp:</strong> „Punks Not Dead“ <a class="sp" href="https://open.spotify.com/search/The%20Exploited%20Punks%20Not%20Dead" target="_blank" rel="noopener">▶ Spotify</a> · „Protest and Survive“ <a class="sp" href="https://open.spotify.com/search/Discharge%20Protest%20and%20Survive" target="_blank" rel="noopener">▶ Spotify</a> – zwei Hymnen, die das Genre geprägt haben</p>
 <details><summary>Mehr über die Bands</summary>
-<p>Subway To Sally aus Potsdam gehören seit den Neunzigern zu den Gründern des deutschen Mittelalter-Rocks; die Eisheilige Nacht ist ihre eigene Wintertour, zu der sie jedes Jahr befreundete Bands einladen. Aktuell arbeitet die Band mit der Nackt-Reihe ihr Repertoire in reduzierten Fassungen auf – im Dezember ist dazu eine akustische Version von „Feuerkind“ erschienen.</p>
-<p>Fiddler's Green bringen Irish-Speedfolk mit, Manntra aus Kroatien liefern harten Folk-Metal mit Industrial-Kante, und Saint City Orchestra stehen für tanzbaren Irish Folk-Punk. Weitere Stationen der Tour: Würzburg (27.12.) und Berlin (30.12.).</p>
-<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/eisheilige-nacht-2026-subway-to-sally-fiddler-s-green-manntra-saint-city-orchestra-bremen-pier-2-waterfront-2026-12-29-tickets-vWDCFvMwdk" target="_blank" rel="noopener">regioactive (Tickets)</a> · <a href="https://www.mvp.de/bremen/veranstaltungen/eisheilige-nacht-2026-subway-to-sally-fiddler-s-green-29-12/" target="_blank" rel="noopener">mvp.de</a> · <a href="https://rocknloadmag.com/?p=312828" target="_blank" rel="noopener">Rock'n'Load (Feuerkind)</a></p>
+<p>The Exploited aus Edinburgh sind die Inkarnation des schottischen Streetpunk, Discharge aus Stoke-on-Trent gelten als Erfinder des D-Beat und haben Thrash- und Crust-Bands weltweit beeinflusst. Die Varukers stehen für britischen Hardcore-Punk der zweiten Welle, Hass für deutschen Punk aus Marl.</p>
+<p>Achtung: Ein zweites Listing für denselben Abend nennt zusätzlich Conflict und Dezerter – welche Besetzung endgültig gilt, sollte man vor dem Kauf beim Ticketanbieter prüfen.</p>
+<p class="src">Quelle: <a href="https://www.berlin.de/en/tickets/concerts/monsters-of-punk/2027-02-13-monsters-of-punk-2-feat-the-exploited-discharge-varukers-hass-support-ef34f168-7f43-4d8d-8232-93674dedd868/" target="_blank" rel="noopener">berlin.de (Termin, Preis, Tickets)</a> · <a href="https://www.mvp.de/berlin/veranstaltungen/monsters-of-punk-2-feat-the-exploited-discharge-varukers-hass/" target="_blank" rel="noopener">mvp.de</a></p>
+</details>
+</article>
+
+<article class="card">
+<span class="chip open">Details offen</span>
+<h3>Dr. Feelgood</h3>
+<p class="meta">Fr 2.4.2027 · Blues Garage, Isernhagen · ca. 12 km</p>
+<p>Die britischen <b>Pub-Rock-Pioniere von Canvey Island</b> kommen in die Blues Garage. Bisher nur in einem Konzertkalender gelistet, Preis noch offen.</p>
+<p><strong>Hörtipp:</strong> „Milk and Alcohol“ <a class="sp" href="https://open.spotify.com/search/Dr.%20Feelgood%20Milk%20and%20Alcohol" target="_blank" rel="noopener">▶ Spotify</a> – kantiger R&amp;B, der direkt in die Beine geht</p>
+<details><summary>Mehr über die Band</summary>
+<p>Dr. Feelgood gründeten sich 1971 in Essex und gelten mit ihrem rohen, schnörkellosen Rhythm &amp; Blues als wichtige Wegbereiter des britischen Punk. Die heutige Besetzung tourt ohne Gründungsmitglieder weiter; Sänger Lee Brilleaux starb 1994.</p>
+<p>Die Blues Garage ist für solche Abende wie gemacht: klein, nah dran, mit einem Publikum, das Gitarrenhandwerk zu schätzen weiß.</p>
+<p class="src">Quelle: <a href="https://www.songkick.com/metro-areas/34498-germany-hannover/2027/genre/rock" target="_blank" rel="noopener">Songkick (Termin)</a> · <a href="https://myrockshows.com/event/914480-dr-feelgood-blues-garage" target="_blank" rel="noopener">myrockshows (Bandhintergrund)</a></p>
 </details>
 </article>
 
 <article class="card">
 <span class="chip ok">Bestätigt</span>
-<h3>Year of the Cobra</h3>
-<p class="meta">Mo 10.5.2027 · MS Stubnitz, Hamburg · ca. 150 km · ab 23,70 €</p>
-<p>Ein Duo aus Seattle, nur <b>Bass, Schlagzeug und Stimme</b> – und trotzdem schwerer als manche Fünfer-Besetzung. Auf dem Schiff im Hamburger Hafen passt dieser Doom besonders gut.</p>
-<p><strong>Hörtipp:</strong> „Full Sails“ <a class="sp" href="https://open.spotify.com/search/Year%20of%20the%20Cobra%20Full%20Sails" target="_blank" rel="noopener">▶ Spotify</a> – zeigt, wie viel Wucht aus zwei Instrumenten kommen kann.</p>
-<p class="bl"><a href="https://yearofthecobra.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a> · <a href="https://www.instagram.com/yearofthecobra/" target="_blank" rel="noopener">Instagram @yearofthecobra</a></p>
+<h3>She Past Away</h3>
+<p class="meta">Do 22.4.2027 · MusikZentrum, Hannover · 0 km · 42,75 €</p>
+<p>Das Duo aus der Türkei bringt <b>Darkwave und Post-Punk mit türkischen Texten</b> nach Hannover – düstere Synthies, hallende Gitarren, tanzbar.</p>
+<p><strong>Hörtipp:</strong> „Durdu Dünya“ <a class="sp" href="https://open.spotify.com/search/She%20Past%20Away%20Durdu%20D%C3%BCnya" target="_blank" rel="noopener">▶ Spotify</a> – zeigt, wie Gothic-Rock und Tanzfläche zusammengehen</p>
+<p class="bl"><a href="https://shepastawayofficial.bandcamp.com/" target="_blank" rel="noopener">Website (Bandcamp)</a></p>
 <details><summary>Mehr über die Band</summary>
-<p>Amy Tung Barrysmith (Bass, Gesang) und Johanes Barrysmith (Schlagzeug) spielen Stoner- und Doom-Metal mit dichtem Fuzz-Bass, über dem ihre Stimme fast wie ein drittes Instrument schwebt.</p>
-<p>Ihr selbstbetiteltes drittes Album erschien 2025 bei Prophecy Productions, produziert von Matt Bayles, der schon mit Isis und Mastodon gearbeitet hat. Ob Dopethrone als Tourpartner auch in Hamburg dabei sind, nennt die Ticketseite bisher nicht.</p>
-<p class="src">Quellen: <a href="https://www.mvp.de/hamburg/veranstaltungen/year-of-the-cobra-hamburg-u4-hafencity-universitaet-oder-bus-111-baakenhoeft/" target="_blank" rel="noopener">mvp.de (Termin &amp; Tickets)</a> · <a href="https://theobelisk.net/obelisk/2025/02/28/year-of-the-cobra-yotc-review/" target="_blank" rel="noopener">The Obelisk (Album-Review)</a></p>
-</details>
-</article>
-
-<article class="card">
-<span class="chip ok">Bestätigt</span>
-<h3>Die Habenichtse („Auf mich!“-Tour)</h3>
-<p class="meta">Fr 21.5.2027 · Lux, Hannover · 19:45 Uhr · 28,20 €</p>
-<p>Partypunk mit Folk-Einschlag: laut, ungehobelt, aber herzlich. <b>Mitgröl-Refrains und Sozialkritik mit Augenzwinkern</b> – ein klassischer Lux-Abend.</p>
-<p><strong>Hörtipp:</strong> „Heckenpennerutopie“ (Album) <a class="sp" href="https://open.spotify.com/search/Die%20Habenichtse%20Heckenpennerutopie" target="_blank" rel="noopener">▶ Spotify</a> – ein guter Einstieg in den Sound der Band.</p>
-<details><summary>Mehr über die Band</summary>
-<p>Die Habenichtse mischen Punkrock mit Folk-Instrumenten und Trinkliedern; ihre Texte nehmen gesellschaftliche Schieflagen mit Humor aufs Korn. Live geht es eher um gemeinsames Feiern als um Pose.</p>
-<p>Die Tour umfasst 13 Termine, darunter Leipzig (20.3.), Berlin (17.4.) und Lübeck (22.5.). Im Dezember 2027 sind sie zudem Teil eines großen Folk-Abends mit Subway To Sally in Oberhausen.</p>
-<p class="src">Quellen: <a href="https://www.regioactive.de/konzert/die-habenichtse-auf-mich-tour-2027-hannover-lux-2027-05-21-gHpR6vlttL" target="_blank" rel="noopener">regioactive (Tickets)</a> · <a href="https://en.timezone-records.com/pages/die-habenichtse" target="_blank" rel="noopener">Timezone Records</a></p>
+<p>Volkan Caner (Gesang, Gitarre) und Doruk Öztürkcan (Drums, Synths, Produktion) haben sich mit Alben wie „Belirdi Gece“, „Narin Yalnızlık“ und „Disko Anksiyete“ eine große internationale Szene-Fangemeinde erspielt.</p>
+<p>Live setzen die beiden auf Druck statt Show: ein klarer, kalter Sound, der in einem Club wie dem MusikZentrum besonders gut wirkt.</p>
+<p class="src">Quelle: <a href="https://www.regioactive.de/konzert/she-past-away-hannover-musikzentrum-2027-04-22-tickets-JjWWGKpkxn" target="_blank" rel="noopener">regioactive (Termin, Preis, Tickets)</a> · <a href="https://www.mvp.de/hannover/veranstaltungen/she-past-away-musikzentrum-hannover/" target="_blank" rel="noopener">mvp.de</a></p>
 </details>
 </article>
 
 </div>
 </section>
 
-<section class="s-rem rem">
+<section class="s-fest">
+<div class="sec"><span class="pill">FEST</span><h2>Festivals &amp; Tour-Ankündigungen</h2></div>
+<div class="grid">
+<article class="card">
+<span class="chip open">Details offen</span>
+<h3>Feuerschwanz – METFEST 2027</h3>
+<p class="meta">Sa 11.12.2027 · Grugahalle, Essen · ca. 250 km</p>
+<p>Die Mittelalter-Metaller setzen ihr <b>jährliches Winter-Fest in der Grugahalle</b> fort. Gäste sind noch nicht bekannt.</p>
+<p><strong>Hörtipp:</strong> „Untot im Drachenboot“ <a class="sp" href="https://open.spotify.com/search/Feuerschwanz%20Untot%20im%20Drachenboot" target="_blank" rel="noopener">▶ Spotify</a> – Met-Hymne zum Mitgrölen</p>
+<details><summary>Mehr über die Band</summary>
+<p>Feuerschwanz aus Erlangen verbinden Folk-Instrumente, Power-Metal-Riffs und viel Augenzwinkern. Vorher sind sie 2027 schon mit In Extremo auf großer Hallentour, unter anderem in der Swiss Life Hall Hannover.</p>
+<p class="src">Quelle: <a href="https://www.mvp.de/niedersachsen/veranstaltungen/konzert-metal-hard-rock/?from=520" target="_blank" rel="noopener">mvp.de (Termin)</a> · <a href="https://www.regioactive.de/feuerschwanz/tour-termine-tickets" target="_blank" rel="noopener">regioactive (Tourübersicht)</a></p>
+</details>
+</article>
+</div>
+</section>
+
+<section class="s-rem">
 <div class="sec"><span class="pill">ERINNERUNG</span><h2>Nochmal zur Erinnerung</h2></div>
 <div class="grid">
-
 <article class="card">
 <span class="chip ok">Bestätigt</span>
-<h3>Hammerhai + Kaak</h3>
-<p class="meta">Mo 28.12. · Béi Chéz Heinz, Hannover · ab 21,50 €</p>
-<p>Schon <b>morgen</b>: Deutschpunk zum Jahresausklang in der Limmerstraße.</p>
-<p><strong>Hörtipp:</strong> Hammerhai querhören <a class="sp" href="https://open.spotify.com/search/Hammerhai" target="_blank" rel="noopener">▶ Spotify</a> – vorab in die Band reinhören.</p>
-<p class="src">Quelle: <a href="https://www.mvp.de/hannover/veranstaltungen/satanic-surfers-for-i-am-bei-chez-heinz-hannover/" target="_blank" rel="noopener">mvp.de-Veranstaltungsliste</a></p>
+<h3>Eisheilige Nacht 2026: Subway To Sally + Fiddler's Green, Manntra, Saint City Orchestra</h3>
+<p class="meta">Mo 28.12. Lokschuppen, Bielefeld · Di 29.12. Pier 2, Bremen</p>
+<p>Das Folk-Metal-Winterpaket macht <b>heute in Bielefeld und morgen in Bremen</b> Station.</p>
+<p><strong>Hörtipp:</strong> „Julia und die Räuber“ <a class="sp" href="https://open.spotify.com/search/Subway%20To%20Sally%20Julia%20und%20die%20R%C3%A4uber" target="_blank" rel="noopener">▶ Spotify</a> – der Live-Klassiker schlechthin</p>
+<p class="src">Quelle: <a href="https://www.regioactive.de/konzert/subway-to-sally-eisheilige-nacht-2026-bielefeld-lokschuppen-2026-12-28-tickets-j3xpZK03HL" target="_blank" rel="noopener">regioactive Bielefeld</a> · <a href="https://www.regioactive.de/konzert/subway-to-sally-eisheilige-nacht-2026-bremen-pier-2-2026-12-29-tickets-VJxrRgSkbb" target="_blank" rel="noopener">regioactive Bremen</a></p>
 </article>
-
 <article class="card">
 <span class="chip ok">Bestätigt</span>
-<h3>Torfrock</h3>
-<p class="meta">Di 29.12. · Halle 10, Celle (30.12. Westand, Braunschweig)</p>
-<p>Die norddeutsche Rock-Institution feiert bei der „Bagaluten-Wiehnacht“ <b>49 Jahre Torfrock</b> – mit zwei Terminen in der Nähe.</p>
-<p><strong>Hörtipp:</strong> „Beinhart“ <a class="sp" href="https://open.spotify.com/search/Torfrock%20Beinhart" target="_blank" rel="noopener">▶ Spotify</a> – der Klassiker schlechthin.</p>
-<p class="src">Quelle: <a href="https://www.regioactive.de/konzert/torfrock-bagaluten-wiehnacht-49-jahre-celle-cd-kaserne-2026-12-29-tickets-6rPkLHfgjn" target="_blank" rel="noopener">regioactive (Tickets Celle)</a></p>
+<h3>Torfrock – Bagaluten-Wiehnacht</h3>
+<p class="meta">Di 29.12. Halle 10, Celle · Mi 30.12. Westand, Braunschweig</p>
+<p>Das <b>Jahresend-Ritual der Nordrocker</b>, gleich zweimal in Reichweite von Hannover.</p>
+<p><strong>Hörtipp:</strong> „Beinhart“ <a class="sp" href="https://open.spotify.com/search/Torfrock%20Beinhart" target="_blank" rel="noopener">▶ Spotify</a> – ohne den geht kein Abend zu Ende</p>
+<p class="src">Quelle: <a href="https://www.regioactive.de/konzert/torfrock-bagaluten-wiehnacht-49-jahre-celle-cd-kaserne-2026-12-29-tickets-6rPkLHfgjn" target="_blank" rel="noopener">regioactive Celle</a> · <a href="https://www.regioactive.de/konzert/torfrock-35-bagaluten-wiehnacht-braunschweig-westand-2026-12-30-tickets-zZJ4vNkPqd" target="_blank" rel="noopener">regioactive Braunschweig</a></p>
 </article>
-
 <article class="card">
 <span class="chip ok">Bestätigt</span>
-<h3>Blitz Union + Distorted Heaven</h3>
-<p class="meta">Sa 16.1.2027 · Lux, Hannover</p>
-<p>Die Prager Industrial-Rocker sind zwei Wochen nach Neujahr in Hannover – <b>einen Tag vorher spielen sie in Köln</b>.</p>
-<p><strong>Hörtipp:</strong> Blitz Union querhören <a class="sp" href="https://open.spotify.com/search/Blitz%20Union" target="_blank" rel="noopener">▶ Spotify</a> – harter Groove mit Synthie-Schub.</p>
-<p class="src">Quelle: <a href="https://www.metal-hammer.de/konzerte/" target="_blank" rel="noopener">Metal Hammer Konzertkalender</a></p>
+<h3>Rhapsody of Fire + Serious Black</h3>
+<p class="meta">Do 7.1.2027 · Turock, Essen · ca. 250 km</p>
+<p>Italienischer <b>Symphonic Power Metal</b> zum Jahresstart, Teil der „Motocultor Across Europe“-Tour.</p>
+<p><strong>Hörtipp:</strong> „Emerald Sword“ <a class="sp" href="https://open.spotify.com/search/Rhapsody%20of%20Fire%20Emerald%20Sword" target="_blank" rel="noopener">▶ Spotify</a> – der Power-Metal-Klassiker</p>
+<p class="src">Quelle: <a href="https://www.mvp.de/nordrhein-westfalen/veranstaltungen/rhapsody-of-fire-serious-black-motocultor-tour-2027-turock-essen/" target="_blank" rel="noopener">mvp.de</a></p>
 </article>
-
 <article class="card">
 <span class="chip ok">Bestätigt</span>
-<h3>Nevermore + Rivers of Nihil, URNE</h3>
-<p class="meta">Fr 30.4.2027 · Gruenspan, Hamburg · ca. 150 km</p>
-<p>Zur Rückkehr der Prog-Thrasher ist das Paket jetzt komplett: <b>Rivers of Nihil und URNE</b> kommen mit.</p>
-<p><strong>Hörtipp:</strong> „This Godless Endeavor“ <a class="sp" href="https://open.spotify.com/search/Nevermore%20This%20Godless%20Endeavor" target="_blank" rel="noopener">▶ Spotify</a> – das Titelstück ihres stärksten Albums.</p>
-<p class="src">Quelle: <a href="https://lambgoat.com/tours/de/hamburg/" target="_blank" rel="noopener">Lambgoat Tourliste Hamburg</a></p>
+<h3>Talco + The Tips, Destination Anywhere</h3>
+<p class="meta">Fr 8.1. + Sa 9.1.2027 · Große Freiheit 36, Hamburg · ca. 150 km</p>
+<p>Die italienische <b>Ska-Punk-Band</b> mit ihrer „Freek“-Tour, gleich zwei Abende auf der Großen Freiheit.</p>
+<p><strong>Hörtipp:</strong> „St. Pauli“ <a class="sp" href="https://open.spotify.com/search/Talco%20St.%20Pauli" target="_blank" rel="noopener">▶ Spotify</a> – passt nirgends besser als auf dem Kiez</p>
+<p class="src">Quelle: <a href="https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/talco-freek-tour-2027-1/" target="_blank" rel="noopener">hamburg-tourism.de</a> · <a href="https://songkick.com/concerts/43196299-talco-at-grosse-freiheit-36" target="_blank" rel="noopener">Songkick</a></p>
 </article>
-
-<article class="card">
-<span class="chip ok">Bestätigt</span>
-<h3>Fit For A King</h3>
-<p class="meta">Di 8.6.2027 · Gruenspan, Hamburg · ca. 150 km</p>
-<p>Bisher war unklar, wo die Metalcore-Band aus Texas spielt – Tourlisten nennen jetzt <b>den Gruenspan</b>.</p>
-<p><strong>Hörtipp:</strong> „Falling Through The Sky“ <a class="sp" href="https://open.spotify.com/search/Fit%20For%20A%20King%20Falling%20Through%20The%20Sky" target="_blank" rel="noopener">▶ Spotify</a> – Breakdowns mit großem Refrain.</p>
-<p class="src">Quelle: <a href="https://lambgoat.com/tours/de/hamburg/" target="_blank" rel="noopener">Lambgoat Tourliste Hamburg</a></p>
-</article>
-
 </div>
 </section>
 
-<div class="box tipp">
-<h2>Tipp des Tages: Wishbone Ash</h2>
-<p class="meta">Sa 9.1.2027 · Blues Garage, Isernhagen · ca. 11 km · 20 Uhr · VVK 45 €, Abendkasse 50 €</p>
-<p>Die Erfinder der <b>Twin-Lead-Gitarren</b> spielen im Club direkt vor den Toren Hannovers: Seit 1969 stehen Wishbone Ash für zweistimmige Gitarrenläufe, die Generationen von Rock- und Metal-Bands geprägt haben. Angeführt von Gründungsmitglied Andy Powell bringt die <b>Road Warriors Tour</b> die Klassiker und Songs aus allen Phasen der Bandgeschichte – in der Blues Garage hautnah statt in der großen Halle.</p>
-<p><strong>Hörtipp:</strong> „Blowin' Free“ <a class="sp" href="https://open.spotify.com/search/Wishbone%20Ash%20Blowin%27%20Free" target="_blank" rel="noopener">▶ Spotify</a> – der Klassiker vom Album „Argus“.</p>
-<p class="src">Quellen: <a href="https://bluesgarage.de/events/wishbone-ash-time-was-tour-2026/" target="_blank" rel="noopener">Blues Garage</a> · <a href="https://www.regioactive.de/location/isernhagen/blues-garage-7LRmk6lqTZ" target="_blank" rel="noopener">regioactive</a></p>
+<section class="s-tipp">
+<div class="sec"><span class="pill">TIPP</span><h2>Tipp des Tages</h2></div>
+<div class="box tippbox">
+<span class="chip ok">Bestätigt</span>
+<h3>Wishbone Ash – Road Warriors Tour</h3>
+<p class="meta">Sa 9.1.2027 · 20 Uhr · Blues Garage, Isernhagen · ca. 12 km</p>
+<p>Zwölf Tage noch, direkt vor der Haustür: Die Erfinder der <b>Twin-Lead-Gitarren</b> eröffnen das Konzertjahr in der Blues Garage. Wer verstehen will, woher Iron Maiden und Thin Lizzy ihre Doppelgitarren-Harmonien haben, ist hier richtig – in einem Club, in dem man den Gitarristen fast auf die Finger schauen kann. Am Tag darauf spielt die Band in der Hamburger Fabrik.</p>
+<p><strong>Hörtipp:</strong> „Blowin' Free“ <a class="sp" href="https://open.spotify.com/search/Wishbone%20Ash%20Blowin%27%20Free" target="_blank" rel="noopener">▶ Spotify</a> – Paradebeispiel für die zweistimmigen Gitarrenlinien</p>
+<p class="src">Quelle: <a href="https://www.regioactive.de/konzert/wishbone-ash-road-warriors-tour-berlin-frannz-club-2027-01-16-XgpdHCynnF" target="_blank" rel="noopener">regioactive (Tourtermine)</a> · <a href="https://www.songkick.com/metro-areas/34498-germany-hannover/2027/genre/rock" target="_blank" rel="noopener">Songkick</a></p>
 </div>
+</section>
 
-<div class="box warn">
+<div class="box warnbox">
+<div class="lbl">Vorsicht</div>
 <h2>Hier genau hinschauen</h2>
 <ul>
-<li><b>U.D.O.:</b> Die Tour startet am 9.1. in Leipzig (Haus Auensee), Hamburg folgt am 10.1. (Große Freiheit 36, mit Striker), <b>Braunschweig erst am 13.1.</b> im Westand. <a href="https://www.regioactive.de/u-d-o/tour-termine-tickets" target="_blank" rel="noopener">regioactive</a></li>
-<li><b>Ausverkauft:</b> Donots (Osnabrück, alle Abende), Fat Belly (Lux, 29.12.) und Buster Shuffle in Köln. Karten nur über offizielle Weiterverkaufsbörsen der Veranstalter kaufen, nicht über Kleinanzeigen.</li>
-<li><b>The Zipheads</b> tauchen im Metal-Hammer-Kalender für Hannover am 15.1. auf, eine Venue haben wir dafür noch nicht gefunden. Sicher ist bisher nur Hamburg (Stellwerk, 17.1.). <a href="https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/the-zipheads/" target="_blank" rel="noopener">hamburg-tourism.de</a></li>
-<li><b>The Black Dahlia Murder:</b> Fuming Mouth sind als Vorband gelistet – in Hamburg (18.1., Grünspan) und in Hannover (24.1., Faust). <a href="https://lambgoat.com/tours/de/hannover/" target="_blank" rel="noopener">Lambgoat</a></li>
+<li><b>Carpenter Brut:</b> Alle zehn Europatermine im März 2027 sind gestrichen, auch Köln, Wiesbaden und Berlin. Grund laut Bericht: zu wenig verkaufte Tickets. Es gibt keinen Ersatztermin, die Erstattung läuft über die Vorverkaufsstelle. <a href="https://www.medienkonverter.de/artikel/carpenter-brut-sagt-europatour-2027-ab-koeln-wiesbaden-berlin" target="_blank" rel="noopener">Quelle</a></li>
+<li><b>Monsters of Punk 2 (Berlin, 13.2.):</b> Zwei Listings mit unterschiedlichem Line-up (mit bzw. ohne Conflict und Dezerter). Vor dem Kauf die aktuelle Besetzung prüfen.</li>
+<li><b>Dr. Feelgood (Isernhagen, 2.4.):</b> bisher nur in einem Konzertkalender gelistet – auf die offizielle Bestätigung der Blues Garage warten.</li>
+<li><b>Ausverkauft:</b> Fat Belly (Lux, 29.12.) und Donots (Osnabrück, 28./29.12.). Tickets nur über offizielle Fan-Börsen kaufen, nicht über Kleinanzeigen oder Social-Media-Angebote – dort kursieren regelmäßig Fake-Tickets.</li>
 </ul>
 </div>
 
-<section class="s-cal" id="kalender">
-<div class="sec"><span class="pill">KAL</span><h2>Kalender: die nächsten 14 Tage</h2></div>
-<div class="cal">
-<div class="day"><div class="dh">So 27.12. <span>heute</span></div><ul>
-<li>Donots · Hyde Park, Osnabrück <span class="tag">ausverkauft</span></li>
-</ul></div>
-<div class="day"><div class="dh">Mo 28.12. <span>morgen</span></div><ul>
+<section class="s-cal" id="kalender"><div class="sec"><span class="pill">KAL</span><h2>Kalender: die nächsten 14 Tage</h2></div><div class="cal">
+<div class="day"><div class="dh">Mo 28.12. <span>heute</span></div><ul>
 <li><b>Extrabreit · Capitol, Hannover</b></li>
 <li><b>Hammerhai + Kaak · Béi Chéz Heinz, Hannover</b></li>
 <li><b>Biertoifel + Underdogz, Smart Attitude · Lux, Hannover</b></li>
-<li>Lemmyversary Vol. X · Markthalle, Hamburg</li>
+<li>Eisheilige Nacht (Subway To Sally + Fiddler's Green) · Lokschuppen, Bielefeld</li>
+<li>Donots · Rosenhof, Osnabrück <span class="tag">ausverkauft</span></li>
+<li>Lemmyversary Vol. X (Motörizer) · Markthalle, Hamburg</li>
 </ul></div>
-<div class="day"><div class="dh">Di 29.12.</div><ul>
+<div class="day"><div class="dh">Di 29.12. <span>morgen</span></div><ul>
 <li><b>Caliban · MusikZentrum, Hannover</b></li>
 <li><b>Fat Belly · Lux, Hannover</b> <span class="tag">ausverkauft</span></li>
 <li>Torfrock · Halle 10, Celle</li>
-<li>Eisheilige Nacht (Subway To Sally, Fiddler's Green) · Pier 2, Bremen</li>
+<li>Eisheilige Nacht (Subway To Sally + Fiddler's Green) · Pier 2, Bremen</li>
+<li>Donots · Rosenhof, Osnabrück <span class="tag">ausverkauft</span></li>
 </ul></div>
 <div class="day"><div class="dh">Mi 30.12.</div><ul>
 <li>Torfrock · Westand, Braunschweig</li>
-<li>Die Apokalyptischen Reiter + Robse · Essigfabrik, Köln</li>
+<li>Caliban · Kulttempel, Oberhausen</li>
+<li>Die Apokalyptischen Reiter + Robse, Disillusion · Essigfabrik, Köln</li>
 </ul></div>
 <div class="day"><div class="dh">Fr 1.1.</div><ul>
-<li>Vorverkauf: Rocktower Festival 2027 (Klein Wesenberg)</li>
+<li>Vorverkauf: Rocktower 2027 (Klein Wesenberg)</li>
 </ul></div>
 <details><summary>Die Woche danach</summary>
 <div class="day"><div class="dh">Di 5.1.</div><ul>
-<li><b>MIGHT · Café Glocksee, Hannover</b></li>
+<li><b>MIGHT · Café Glocksee, Hannover</b> <span class="tag">Eintritt frei</span></li>
 </ul></div>
 <div class="day"><div class="dh">Do 7.1.</div><ul>
 <li>Rhapsody of Fire + Serious Black · Turock, Essen</li>
@@ -225,19 +244,25 @@ footer a{color:var(--ink)}
 <li>Talco · Große Freiheit 36, Hamburg</li>
 </ul></div>
 <div class="day"><div class="dh">Sa 9.1.</div><ul>
-<li><b>Wishbone Ash · Blues Garage, Isernhagen</b> <span class="tag">Tipp des Tages</span></li>
+<li>Wishbone Ash · Blues Garage, Isernhagen <span class="tag">Tipp des Tages</span></li>
 <li>Owls'n'Bats Winterfest · Stadthalle, Detmold</li>
 <li>Imminence + August Burns Red · Sporthalle, Hamburg</li>
+<li>Talco · Große Freiheit 36, Hamburg</li>
 <li>U.D.O. · Haus Auensee, Leipzig</li>
 </ul></div>
+<div class="day"><div class="dh">So 10.1.</div><ul>
+<li>Afsky · Goldgrube, Kassel</li>
+<li>Wishbone Ash · Fabrik, Hamburg</li>
+<li>U.D.O. · Große Freiheit 36, Hamburg</li>
+<li>Hate · Helvete, Oberhausen</li>
+</ul></div>
 </details>
-</div>
-</section>
+</div></section>
 
 <footer>
 <p><a href="/konzerte/archiv/">Radar-Archiv</a></p>
 <p><a href="/">Hannover Frühausgabe</a> · <a href="/impressum.html">Impressum</a> · <a href="https://hilmerjahnke.de">hilmerjahnke.de</a></p>
-<p>Alle Termine ohne Gewähr – bitte vor dem Ticketkauf beim Veranstalter prüfen.</p>
+<p>Alle Termine ohne Gewähr. Bitte vor dem Ticketkauf beim Veranstalter prüfen, ob Datum, Ort und Preis noch stimmen.</p>
 </footer>
 </div>
 </body>

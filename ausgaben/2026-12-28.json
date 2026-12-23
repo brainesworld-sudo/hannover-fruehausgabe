@@ -1,0 +1,351 @@
+{
+  "stand": "Stand: Montag, 28. Dezember, 3 Uhr",
+  "kurz": [
+    "<b>Kuba:</b> Die USA verlegen laut Flugdaten mindestens <b>22 Tankflugzeuge</b> nach Florida. Im Kongress warnen Demokraten und Republikaner Trump vor einem Angriff ohne Zustimmung des Parlaments.",
+    "<b>Libanon:</b> Israel hat bei Beirut den Generalstabschef der Hisbollah getötet, der <b>erste Angriff im Großraum Beirut</b> seit der Waffenruhe im Juni. Präsident Aoun spricht von einem Bruch der Vereinbarung.",
+    "<b>Serbien:</b> Chemieprofessor Radomir Saičić, Kandidat der Studentenbewegung, gewinnt die Präsidentenwahl laut Hochrechnung mit rund <b>81 Prozent</b>.",
+    "<b>Laatzen:</b> Der an Heiligabend Erschossene war <b>38 Jahre</b> alt, nicht 30. Die Polizei geht von einer gezielten Tat aus.",
+    "<b>Sport:</b> Martin Schindler wirft bei der Darts-WM den <b>ersten deutschen Neun-Darter</b> der WM-Geschichte und steht im Achtelfinale. Arsenal kommt in Palace nur zu einem <b>1:1</b>.",
+    "<b>Heute:</b> Vierschanzentournee startet in Oberstdorf (Quali Herren <b>17.45 Uhr</b>), Scorpions gegen Herne um <b>20 Uhr</b>. Wetter in Hannover: Schauer, böig, <b>6 bis 9 Grad</b>."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "untertitel": "Vor der Haustür",
+      "hinweis": "Das Portal hannover.de war für uns heute nicht abrufbar.",
+      "meldungen": [
+        {
+          "titel": "Schüsse in Alt-Laatzen: Opfer war 38, Polizei spricht von gezielter Tat",
+          "kurz": "Die Obduktion bestätigt: Der Mann starb an <b>mehreren Schussverletzungen</b>. Die Ermittler gehen von einer gezielten Tat aus, das Motiv ist weiter offen.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Alt-Laatzen", "suche": "Alt-Laatzen Laatzen"}],
+          "lang": [
+            "In einer Nachtragsmeldung hat die Polizei das Alter des Toten korrigiert: Er war 38 Jahre alt und lebte in Laatzen, zunächst war von einem 30-Jährigen die Rede. Die Obduktion am Samstag ergab, dass er an den Schussverletzungen gestorben ist. Nach aktuellem Stand fielen mehrere Schüsse.",
+            "Die Wohnung des Getöteten ist inzwischen durchsucht, Befragungen von Zeugen und Anwohnern laufen weiter. Von einer Festnahme ist nichts bekannt. Hinweise nimmt der Kriminaldauerdienst unter <b>0511 109-5555</b> entgegen."
+          ],
+          "einschaetzung": "Offizielle Nachtragsmeldung der Polizeidirektion Hannover vom Sonntagnachmittag.",
+          "quellen": [
+            {"name": "Polizei Hannover (Presseportal)", "url": "https://www.presseportal.de/blaulicht/pm/66841/6416698"}
+          ]
+        },
+        {
+          "titel": "Anfang Januar fallen drei S-Bahn-Linien aus",
+          "kurz": "Von <b>Samstag, 2. Januar, 18 Uhr</b> bis Freitag, 8. Januar, 4 Uhr fährt keine S6 nach Celle. Auch die Verstärkerlinien S21 und S51 fallen aus.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Hannover Hauptbahnhof", "suche": "Hannover Hauptbahnhof"}, {"name": "Bahnhof Celle", "suche": "Bahnhof Celle"}],
+          "lang": [
+            "Grund sind Bauarbeiten der DB InfraGO und damit verbundene Umleitungen. Wer von Burgdorf oder Celle nach Hannover will, soll auf die S7 über Lehrte ausweichen. Bei der S3 nach Hildesheim entfallen nur die zusätzlichen Fahrten zwischen Lehrte und Hannover, der normale Takt bleibt.",
+            "Für die S21 nach Barsinghausen und die S51 nach Hameln wird keine eigene Alternative genannt, die regulären Linien fahren aber. Aktuelle Verbindungen zeigen DB Navigator, ÜSTRA-App und FahrPlaner."
+          ],
+          "einschaetzung": "Angaben des S-Bahn-Betreibers, zusammengefasst von t-online; kurzfristige Änderungen sind bei Bauarbeiten möglich.",
+          "quellen": [
+            {"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101593798/hannover-drei-s-bahn-linien-fallen-anfang-januar-2027-aus.html"}
+          ]
+        },
+        {
+          "titel": "Silvester-Service: Gratis in den Zoo, nachts mit der Stadtbahn heim",
+          "kurz": "Kinder und Jugendliche bis <b>16 Jahre</b> kommen an Silvester kostenlos in den Zoo. In der Neujahrsnacht fahren die Stadtbahnen von <b>0.45 bis 4.45 Uhr</b> halbstündlich ab Kröpcke.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Erlebnis-Zoo Hannover", "suche": "Erlebnis-Zoo Hannover"}, {"name": "Kröpcke", "suche": "Kröpcke Hannover"}],
+          "lang": [
+            "Der Zoo öffnet am 31. Dezember nur von 9 bis 14 Uhr, letzter Einlass 13.30 Uhr. Der freie Eintritt gilt nur in Begleitung eines Erwachsenen, die Gratis-Karten gibt es vorab im Onlineshop. Die ZooLights pausieren an Silvester und laufen an Neujahr weiter.",
+            "Die ÜSTRA fährt an Silvester tagsüber nach Samstagsfahrplan, nachts kommen Stadtbahnen, mehrere Buslinien im 30-Minuten-Takt und der sprinti bis 4 Uhr dazu. Ab 1. Januar wird es teurer: Eine Einzelkarte für eine Zone kostet dann <b>3,80 Euro</b>, das Deutschlandticket <b>66,80 Euro</b> (unter Vorbehalt der Genehmigung)."
+          ],
+          "einschaetzung": "Angaben von Zoo (über t-online) und ÜSTRA selbst.",
+          "quellen": [
+            {"name": "t-online: Zoo an Silvester", "url": "https://hannover.t-online.de/region/hannover/id_101593622/zoo-hannover-kostenloser-eintritt-fuer-kinder-an-silvester.html"},
+            {"name": "ÜSTRA: Feiertage", "url": "https://www.uestra.de/aktuelles/neuigkeiten/aktuelle-meldungen/news-detail/mit-der-uestra-unterwegs-an-den-feiertagen/"},
+            {"name": "ÜSTRA: Preise 2027", "url": "https://www.uestra.de/aktuelles/neuigkeiten/aktuelle-meldungen/news-detail/ticketpreise-2027/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Zwei schwere Unfälle aus der Region.",
+          "liste": [
+            "<b>B 217 bei Springe:</b> Ein Autofahrer, der schon vorher in Schlangenlinien unterwegs war, geriet am Samstagmittag in den Gegenverkehr. <b>Fünf Verletzte</b>, darunter drei Jugendliche; die Polizei hat Hinweise auf eingeschränkte Fahrtüchtigkeit. Zeugen: <b>0511 109-1888</b>.",
+            "<b>Barsinghausen:</b> Der 72-Jährige, der vergangene Woche auf der B 65 gegen einen Baum prallte, ist am zweiten Weihnachtstag im Krankenhaus gestorben."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "B 217 Springe", "suche": "B217 Altenhagen Springe"}, {"name": "B 65 Barsinghausen", "suche": "B65 Großgoltern Barsinghausen"}],
+          "einschaetzung": "Polizeimeldungen, zitiert über Presseportal und t-online.",
+          "quellen": [
+            {"name": "Polizei Hannover: B 217", "url": "https://www.presseportal.de/blaulicht/pm/66841/6416706"},
+            {"name": "t-online: Barsinghausen", "url": "https://hannover.t-online.de/region/hannover/id_101593818/unfall-bei-barsinghausen-72-jaehriger-prallt-mit-auto-gegen-baum-und-stirbt.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Kretschmer: Koalitionsbruch wäre „Harakiri“",
+          "kurz": "Sachsens Ministerpräsident sorgt sich um das schwindende Vertrauen in Schwarz-Rot. <b>2027 sei entscheidend</b>, die Regierung müsse bei Reformen liefern.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Im Kölner Stadt-Anzeiger warnte der CDU-Vize: Je unbeliebter die Bundesregierung werde, desto wahrscheinlicher sei ein Bruch. Angesichts der Umfragen wäre das aber Selbstzerstörung. Eine Minderheitsregierung der Union sei derzeit kein Thema. Die Koalition beschließe zwar viele Gesetze, packe aber nicht die Themen an, die den Menschen am Herzen liegen.",
+            "Ob Friedrich Merz erneut antreten soll, ließ Kretschmer offen. Hintergrund ist der Umbau an der SPD-Spitze: Mit Manuela Schwesig als erwarteter Vorsitzender rückt eine scharfe Kritikerin der Koalition nach vorn."
+          ],
+          "einschaetzung": "Interview-Aussagen, dokumentiert im Handelsblatt; die Einordnung zur SPD-Spitze stammt aus einer dpa-Meldung von Mitte Dezember.",
+          "quellen": [
+            {"name": "Handelsblatt", "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-koalitionsbruch-im-bund-waere-lautkretschmer-harakiri/100137034.html"},
+            {"name": "dpa-AFX (Finanznachrichten)", "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70395469-merz-sieht-regierungskoalition-nicht-in-gefahr-016.htm"}
+          ]
+        },
+        {
+          "titel": "Wehrpflicht: Röwekamp widerspricht Pistorius",
+          "kurz": "Der CDU-Verteidigungsexperte erwartet spätestens <b>im Sommer 2027</b> eine neue Debatte über die Wehrpflicht. Pistorius sei „in seiner eigenen Partei gefangen“.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Verteidigungsminister Pistorius hatte vor Weihnachten gesagt, es gebe derzeit keinen Grund, ernsthaft über eine Pflicht zu reden. Thomas Röwekamp, Chef des Verteidigungsausschusses, sieht das anders: Die bisherigen Ziele seien erreicht, aber niedrig gesteckt. Größte Sorge seien weniger die Freiwilligen als Fachleute für spezialisierte Posten in der Truppe.",
+            "Die Bundeswehr hat gut <b>190.000</b> aktive Soldatinnen und Soldaten, bis 2035 sollen es rund 260.000 werden. Der neue Wehrdienst setzt auf Freiwilligkeit, der Bundestag kann aber eine Bedarfswehrpflicht beschließen, wenn Zwischenziele verfehlt werden."
+          ],
+          "einschaetzung": "AFP-Meldung, von mehreren Zeitungen übernommen.",
+          "quellen": [
+            {"name": "Yahoo Nachrichten (AFP)", "url": "https://de.nachrichten.yahoo.com/cdu-verteidigungsexperte-r%C3%B6wekamp-erwartet-neue-113540536.html"},
+            {"name": "Echo24", "url": "https://www.echo24.de/welt/streit-um-wehrpflicht-roewekamp-stellt-sich-gegen-pistorius-zr-94655540.html"}
+          ]
+        },
+        {
+          "titel": "Hausexplosion in Jülich: Selbstgemischter Sprengstoff gefunden",
+          "kurz": "In den Trümmern des an Heiligabend explodierten Hauses fanden LKA-Experten ein Gefäß mit einem <b>zündfähigen Selbstlaborat</b>. Ein 18-Jähriger wird weiter vermisst.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Jülich", "suche": "Jülich"}],
+          "lang": [
+            "Die Detonation hat das Einfamilienhaus weitgehend zerstört, ihr Zentrum vermuten die Ermittler im Keller. Dort soll sich der junge Mann aufgehalten haben, Suchhunde schlugen nicht an. Der Landrat geht davon aus, dass er nur noch tot geborgen werden kann. Die Mutter wurde verletzt und ist wieder aus dem Krankenhaus entlassen.",
+            "Die gefundene Substanz wurde kontrolliert gesprengt und wird untersucht. Ermittelt wird unter anderem wegen des Verdachts, eine Sprengstoffexplosion herbeigeführt zu haben. Ob der Fund die Ursache war, ist <b>noch offen</b>."
+          ],
+          "einschaetzung": "Fakten von Polizei und Landrat gesichert; der Zusammenhang zwischen Fund und Explosion ist noch nicht belegt.",
+          "quellen": [
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/panorama/juelich-explosion-haus-sprengstoff-100.html"},
+            {"name": "Yahoo Nachrichten", "url": "https://de.nachrichten.yahoo.com/vermisster-hausexplosion-j%C3%BClich-18-j%C3%A4hriger-160346018.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst am Wochenende passierte.",
+          "liste": [
+            "<b>Gelsenkirchen:</b> Bei einer Hochzeitsfeier mit rund 500 Gästen in einer Eventhalle in Schalke prügelten sich am Samstagabend <b>50 bis 100 Menschen</b>. Die Polizei löste die Feier auf, ein Gast kam ins Krankenhaus, zwei Männer wurden vorübergehend festgenommen.",
+            "<b>Fernsehen:</b> ProSiebenSat.1 schaltet Anfang 2027 den Teletext ab, die Nutzung tendiere laut Sender gegen null. Untertitel bleiben."
+          ],
+          "bewertung": "plausibel",
+          "orte": [{"name": "Magdeburger Straße Gelsenkirchen", "suche": "Magdeburger Straße Gelsenkirchen"}],
+          "einschaetzung": "Die Gelsenkirchen-Angaben gehen auf die Polizei zurück, liegen uns aber nur über ein Nachrichtenportal vor; die Ursache des Streits ist unklar.",
+          "quellen": [
+            {"name": "polizei.news", "url": "https://polizei.news/2026/12/27/hochzeit-mit-500-gaesten-eskaliert-bis-zu-100-menschen-pruegeln-sich-polizei-loest-feier-auf/"},
+            {"name": "kino.de: Teletext", "url": "https://www.kino.de/news/prosieben-und-sat-1-ziehen-den-stecker-zuschauer-muessen-sich-bald-eine-alternative-suchen--01M63GG9DP2040PSPF3A2A6F89"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Tankflugzeuge nach Florida: Kongress warnt Trump vor Kuba-Einsatz",
+          "kurz": "Binnen eines Tages wurden laut Flugdaten mindestens <b>22 US-Tankflugzeuge</b> nach Florida verlegt. Der Zweck ist offen, das Militär schweigt.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Havanna", "suche": "Havanna Kuba"}, {"name": "Guantánamo", "suche": "Guantanamo Bay"}],
+          "lang": [
+            "Trump erhöht den Druck auf Kuba mit Sanktionen und scharfen Worten, hält sich aber auch einen Deal offen. Ein US-Kriegsschiff wurde an Heiligabend vor der Küste gesichtet, das Militär hat Übungen in der Karibik angekündigt. Im Kongress wächst der Widerstand: Der Demokrat Jim Himes nennt einen Angriff „offenkundig illegal“, auch Republikaner wie Rand Paul und Bill Cassidy fordern, dass das Parlament zustimmen muss.",
+            "Kuba erklärt, man sei keine Bedrohung, werde sich aber verteidigen. Der karibische Staatenbund Caricom hat angeboten, zwischen Washington und Havanna zu vermitteln."
+          ],
+          "einschaetzung": "Die Truppenbewegungen beruhen auf AFP-Auswertungen öffentlicher Flugdaten, was dahinter steckt, ist nicht bestätigt; die Warnungen aus dem Kongress sind gut belegt.",
+          "quellen": [
+            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba"},
+            {"name": "Münster Aktuell (AFP/Reuters)", "url": "https://ms-aktuell.de/welt/kuba-usa-tankflugzeuge-27-12-2026/"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Israel tötet Hisbollah-Militärchef bei Beirut",
+          "kurz": "Bilal Abu Issa, seit gut einem Jahr Generalstabschef der Hisbollah, starb am Samstagabend bei einem Luftangriff südlich von Beirut. Mit ihm kamen <b>zwei weitere Menschen</b> ums Leben.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Dohat al-Hoss", "suche": "Dohat Al Hoss Lebanon"}, {"name": "Beirut", "suche": "Beirut"}],
+          "lang": [
+            "Israel begründet den Angriff mit einer unmittelbaren Bedrohung, Abu Issa habe den Wiederaufbau der Miliz vorangetrieben. Beide Seiten bestätigen seinen Tod. Es war der erste israelische Schlag im Großraum Beirut seit der von den USA vermittelten Waffenruhe vom 19. Juni. Am Sonntag folgten Angriffe in der Bekaa-Ebene.",
+            "Libanons Präsident Aoun verurteilte den Angriff als Verstoß gegen die Vereinbarung, Iran sprach von Terror. Die Hisbollah kündigt eine neue Phase an. Die Regierung in Beirut hat sich verpflichtet, die Miliz zu entwaffnen, was diese ablehnt."
+          ],
+          "einschaetzung": "Von Israel und Hisbollah bestätigt, berichtet von dpa (t-online) und ZDF.",
+          "quellen": [
+            {"name": "t-online (dpa)", "url": "https://t-online.de/nachrichten/ausland/id_101593416/israel-toetet-hisbollah-militaerchef-libanon-unter-druck.html"},
+            {"name": "nd", "url": "https://www.nd-aktuell.de/artikel/1204808.israelische-angriffe-auf-beirut-luftangriffe-auf-beirut-hisbollah-bestaetigt-tod-ihres-militaerchefs.html"}
+          ]
+        },
+        {
+          "titel": "Serbien: Studentenbewegung gewinnt auch das Präsidentenamt",
+          "kurz": "Radomir Saičić, 65 Jahre alter Chemieprofessor, kommt laut offizieller Hochrechnung auf <b>81,4 Prozent</b>. Er folgt auf Aleksandar Vučić.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Belgrad", "suche": "Belgrad"}],
+          "lang": [
+            "Nach dem Sieg bei der Parlamentswahl im Oktober vollendet die Bewegung damit den Machtwechsel. Vučićs Fortschrittspartei stellte keinen eigenen Kandidaten auf, Saičićs Gegner waren zwei frühere Verbündete von Vučić.",
+            "Saičić will Serbien näher an die EU führen, Sanktionen gegen Russland lehnt er aber ab. Fachleute erwarten, dass er das Amt zurückhaltend ausfüllt: repräsentieren und kontrollieren, nicht regieren."
+          ],
+          "einschaetzung": "Hochrechnung der Wahlkommission; das amtliche Endergebnis steht noch aus.",
+          "quellen": [
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-radomir-saicic-100.html"},
+            {"name": "Echo24", "url": "https://www.echo24.de/welt/wahl-in-serbien-chemieprofessor-vor-praesidentschaft-zr-94642968.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Unglücke, eine Warnung und das Ende einer Pariser Institution.",
+          "liste": [
+            "<b>Kamerun:</b> Bei einem Gedränge vor einem Konzert des Rappers Tiakola im Militärstadion von Jaunde starben mindestens <b>21 Menschen</b>. Erwartet waren rund 15.000 Besucher, gekommen waren wohl deutlich mehr.",
+            "<b>Ukraine:</b> Selenskyj warnt vor einem massiven russischen Angriff in den Tagen vor Neujahr. Die nächste 48-stündige Feuerpause soll am <b>30. Dezember um 22.01 Uhr</b> beginnen.",
+            "<b>Paris:</b> Das Kaufhaus BHV an der Rue de Rivoli hat nach <b>170 Jahren</b> für immer geschlossen, für das insolvente Haus fand sich kein Käufer.",
+            "<b>Kreta:</b> Bei einem Bootsunglück mit Migranten aus Libyen starben drei Menschen, 45 wurden gerettet."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Jaunde", "suche": "Yaoundé Kamerun"}, {"name": "BHV Marais", "suche": "BHV Marais Paris"}, {"name": "Kreta", "suche": "Kreta"}],
+          "einschaetzung": "Agenturmeldungen; die Opferzahl in Kamerun kann noch steigen, die ukrainische Warnung stützt sich auf unbestätigte Geheimdienstangaben.",
+          "quellen": [
+            {"name": "SRF: Kamerun", "url": "https://www.srf.ch/news/international/vor-auftritt-von-rapper-ueber-20-tote-bei-gedraenge-vor-konzert-in-kamerun"},
+            {"name": "Berliner Zeitung: Ukraine", "url": "https://www.berliner-zeitung.de/article/ukraine-selenskyj-warnt-russland-grossangriff-neujahr-waffenruhe-10737422"},
+            {"name": "t-online: BHV", "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101594028/insolvenz-in-paris-bekannte-kaufhaus-ikone-schliesst-fuer-immer.html"},
+            {"name": "ORF: Kreta", "url": "https://orf.at/stories/3447666/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "meldungen": [
+        {
+          "titel": "Perfektes Leg im Ally Pally: Schindler schreibt WM-Geschichte",
+          "kurz": "Martin Schindler schlägt Krzysztof Ratajski <b>4:2</b> und wirft im fünften Satz den ersten Neun-Darter eines Deutschen bei einer Darts-WM.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Alexandra Palace", "suche": "Alexandra Palace London"}],
+          "lang": [
+            "501 Punkte mit neun Pfeilen, mehr Perfektion gibt es im Darts nicht. Laut Sportschau ist es der <b>17. Neun-Darter</b> der PDC-WM-Geschichte. Schindler steht zum ersten Mal im Achtelfinale, 60.000 Pfund Preisgeld sind ihm sicher. Gegner ist der Sieger aus Andrew Gilding gegen Archie Self, die heute Nachmittag spielen.",
+            "Ebenfalls Geschichte schrieb Beau Greaves: Mit einem 4:2 gegen Jack Drayton steht sie als erste Frau im WM-Achtelfinale. Luke Littler setzte sich gegen Scott Williams ebenfalls mit 4:2 durch."
+          ],
+          "einschaetzung": "Übereinstimmend bei Sportschau und dartn.de.",
+          "quellen": [
+            {"name": "Sportschau", "url": "https://www.sportschau.de/regional/rbb/rbb-darts-wm-schindler-wirft-9-darter-und-steht-im-achtelfinale-100.html"},
+            {"name": "dartn.de", "url": "https://www.dartn.de/news/dart-wm-2027-schindler-mit-historischem-9-darter-ins-achtelfinale/"}
+          ]
+        },
+        {
+          "titel": "Hannovers Eishockey: Spitzenreiter gegen Herne, Indians in Neuwied",
+          "kurz": "Die Scorpions führen die Oberliga Nord mit <b>68 Punkten</b> an, sieben vor Tilburg. Heute um 20 Uhr kommt Herne nach Mellendorf.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "ARS Arena Mellendorf", "suche": "ARS Arena Wedemark"}, {"name": "Neuwied", "suche": "Eisstadion Neuwied"}],
+          "lang": [
+            "Nach den Siegen am zweiten Feiertag (Scorpions 6:2 in Erfurt, Indians 6:3 gegen Tilburg) geht es ohne Pause weiter. Die Indians sind Sechster und treten heute bei den Bären Neuwied an. Am Mittwoch spielen die Scorpions in Herford, die Indians empfangen Leipzig.",
+            "Bei Hannover 96 ruht der Ball: Trainingsauftakt ist am <b>2. Januar</b>, danach geht es bis 10. Januar ins Trainingslager nach Belek. Das erste Pflichtspiel 2027 steigt am 15. Januar in Bielefeld."
+          ],
+          "einschaetzung": "Tabelle und Termine aus der Ergebnisübersicht der Oberliga und vom Verein Hannover 96.",
+          "quellen": [
+            {"name": "icehockeypage.net: Oberliga Nord", "url": "https://www.icehockeypage.net/index.php/ergebnisse-tabellen-mainmenu/oberliga-nord"},
+            {"name": "Reservix: Scorpions – Herne", "url": "https://www.reservix.de/tickets-hannover-scorpions-herner-ev-miners-in-wedemark-ars-arena-am-28-12-2026/e2586844"},
+            {"name": "Hannover 96", "url": "https://www.hannover96.de/newscenter/news/details/37730-trainingslager-im-winter-hannover-96-kehrt-nach-belek-zurueck.html"}
+          ]
+        },
+        {
+          "titel": "Arsenal patzt bei Crystal Palace",
+          "kurz": "Kai Havertz brachte die Londoner in der 71. Minute in Führung, Axel Disasi glich zehn Minuten später aus: <b>1:1</b> beim Tabellen-18.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Selhurst Park", "suche": "Selhurst Park London"}],
+          "lang": [
+            "Arsenal hat damit 38 Punkte und liegt vorerst vier vor Manchester City, das am zweiten Feiertag in Newcastle gewonnen hatte. Palace steckt mit nun 13 Punkten weiter tief im Abstiegskampf."
+          ],
+          "einschaetzung": "Das Ergebnis bestätigen ESPN und weitere Portale; die Torschützen haben wir nur aus einer Quelle.",
+          "quellen": [
+            {"name": "ESPN", "url": "https://www.espn.co.uk/football/match/_/gameId/401878735"},
+            {"name": "SportyTrader", "url": "https://www.sportytrader.com/en/results-live/crystal-palace-arsenal-8558975/"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Schanzen, Rücktritte und die Recken in der Pause.",
+          "liste": [
+            "<b>Vierschanzentournee:</b> Heute in Oberstdorf Qualifikation der Damen (13.30 Uhr), Auftaktspringen der Damen (<b>15.15 Uhr</b>) und Quali der Herren (17.45 Uhr). Das erste Herrenspringen folgt am Dienstag um 16.30 Uhr.",
+            "<b>Skispringen:</b> Die Österreicherin Meghann Wadsak, Olympia-Teilnehmerin 2026, beendet mit nur <b>19 Jahren</b> ihre Karriere.",
+            "<b>Recken:</b> Die Handballer gehen nach dem 25:25 in Hamburg mit sieben Spielen ohne Sieg in die Winterpause."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Schattenbergschanze Oberstdorf", "suche": "Schattenbergschanze Oberstdorf"}],
+          "einschaetzung": "Termine laut Veranstalter-Übersicht, wetterbedingte Verschiebungen möglich.",
+          "quellen": [
+            {"name": "leinetal24: Tournee-Termine", "url": "https://www.leinetal24.de/sport/vierschanzentournee-2026-27-alle-termine-und-ergebnisse-zr-94641535.html"},
+            {"name": "Sport1: Wadsak", "url": "https://www.sport1.de/news/wintersport/skispringen/2026/12/skispringen-meghann-wadsak-beendet-karriere-mit-19"},
+            {"name": "Radio Hannover: Recken", "url": "https://www.radio-hannover.de/hannover-news/recken-weiter-sieglos-unentschieden-in-hamburg"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit (r/hannover, r/de) war für uns heute nicht erreichbar, heise.de ließ keinen Abruf zu.",
+      "trends": [
+        {"begriff": "polizei gelsenkirchen", "volumen": "10000+", "anlass": "Massenschlägerei bei Hochzeit"},
+        {"begriff": "prosieben", "volumen": "1000+", "anlass": "Teletext wird abgeschaltet"},
+        {"begriff": "meghann wadsak", "volumen": "1000+", "anlass": "Karriereende mit 19"},
+        {"begriff": "miami vice film", "volumen": "500+", "anlass": "Kultserie wieder gefragt"},
+        {"begriff": "heat – hornets", "volumen": "500+", "anlass": "NBA in der Nacht"},
+        {"begriff": "cowboys – jaguars", "volumen": "200+", "anlass": "NFL am Sonntagabend"},
+        {"begriff": "kevin costner", "volumen": "200+", "anlass": "Yellowstone-Nostalgie"},
+        {"begriff": "ai", "volumen": "100+", "anlass": "Trumps Kehrtwende beim Chip-Gesetz"}
+      ],
+      "meldungen": [
+        {
+          "titel": "KI-Chips: Trump lässt Exportgesetz passieren und warnt vor Taiwan-Angriff",
+          "kurz": "Das Gesetz soll den Verkauf der stärksten KI-Chips an China verbieten. Trump will es <b>nicht unterschreiben</b>, aber in Kraft treten lassen.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Taiwan", "suche": "Taiwan"}],
+          "lang": [
+            "Der Export Controls Modernization Act ging einstimmig durch den Senat und mit 331:0 durchs Repräsentantenhaus. Trump nannte ihn auf Truth Social unnötig und schädlich für das Verhältnis zu China. Er behauptete, das Gesetz mache einen chinesischen Angriff auf Taiwan „unvermeidlich“, und bezeichnete Taiwan als Teil Chinas, ein Bruch mit der bisherigen US-Linie.",
+            "Erst am 23. Dezember hatte er vor einem Handelskrieg gewarnt, einen Tag später Zustimmung signalisiert. China droht mit Gegenmaßnahmen. Ohne Veto wird das Gesetz nach Ablauf der Frist zum Jahreswechsel geltendes Recht."
+          ],
+          "einschaetzung": "Trumps Post ist dokumentiert; die Nachricht an Abgeordnete kennt man nur aus einem Axios-Bericht, und die Fristberechnung unterscheidet sich je nach Quelle leicht.",
+          "quellen": [
+            {"name": "CBS News", "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"},
+            {"name": "StockAnalysis (nach Axios)", "url": "https://stockanalysis.com/news/white-house-chip-bill-taiwan-attack-warning/"}
+          ]
+        },
+        {
+          "titel": "Das Ende einer Ära: ProSieben und Sat.1 schalten den Teletext ab",
+          "kurz": "Anfang 2027 ist Schluss mit Seite 100. Die Nutzung tendiere <b>„gegen Null“</b>, sagt ein Sprecher der Sendergruppe.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Schon Anfang 2025 hatte ProSiebenSat.1 das Angebot stark eingedampft, jetzt wird es ganz eingestellt. Programminfos gibt es künftig vor allem in der Mediathek Joyn, Sport und Nachrichten online, etwa bei ran.de.",
+            "Wer Untertitel nutzt, muss nicht verzichten: Sie bleiben erhalten und werden künftig direkt im Menü des Fernsehers oder Receivers eingeschaltet."
+          ],
+          "einschaetzung": "Senderangabe, berichtet von kino.de und giga.de.",
+          "quellen": [
+            {"name": "kino.de", "url": "https://www.kino.de/news/prosieben-und-sat-1-ziehen-den-stecker-zuschauer-muessen-sich-bald-eine-alternative-suchen--01M63GG9DP2040PSPF3A2A6F89"},
+            {"name": "giga.de", "url": "https://www.giga.de/tech/prosieben-und-sat-1-ziehen-den-stecker-anfang-2027-ist-schluss--01M63K67DNY7QETJ84W2CYET0J"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Sicherheitslücken und Klickfänger.",
+          "liste": [
+            "<b>Vodafone:</b> Nach einem Cyberangriff am 22. Dezember hatten Unbekannte Zugriff auf begrenzte Daten von <b>weniger als 25.000</b> Kundinnen und Kunden, nach bisherigen Angaben in Großbritannien.",
+            "<b>Bank of Cyprus:</b> Das Institut hat nach einem möglichen Cyberangriff vorsorglich mehrere digitale Dienste abgeschaltet.",
+            "<b>Gelsenkirchen:</b> Die Hochzeitsschlägerei ist der meistgesuchte Begriff des Abends, über <b>10.000</b> Suchanfragen."
+          ],
+          "bewertung": "plausibel",
+          "einschaetzung": "Vodafone hat den Vorfall bestätigt; ob deutsche Kunden betroffen sind, sagt das Unternehmen nicht. Die Bank-of-Cyprus-Meldung kennen wir nur aus dem ZDF-Ticker.",
+          "quellen": [
+            {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Google Trends", "url": "https://trends.google.com/trending?geo=DE"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Korrektur:</b> Gestern schrieben wir, der in Laatzen Erschossene sei wohl 30 Jahre alt. Die Polizei hat das korrigiert: Er war <b>38</b>.",
+    "<b>Kuba:</b> Die Zahl der Tankflugzeuge stammt aus einer AFP-Auswertung von Flugdaten (zuerst 19, dann 22). Was die USA damit vorhaben, ist <b>nicht bekannt</b>.",
+    "<b>Taiwan-Warnung:</b> Trumps öffentlicher Post ist belegt, die Nachricht an republikanische Abgeordnete nur über Axios. Ob die Frist am 1. Januar oder später endet, wird unterschiedlich angegeben.",
+    "<b>Arsenal:</b> Das 1:1 ist mehrfach bestätigt, die Torschützen Havertz und Disasi haben wir nur aus einer Quelle."
+  ],
+  "woche": [
+    {"wann": "Mo 28. Dez", "titel": "Böig, Schanzen, Scorpions", "text": "Schauer, <b>6 bis 9 Grad</b>, Warnung vor Windböen bis 18 Uhr. Darts ab <b>13.30 Uhr</b> (Gilding – Self entscheidet über Schindlers Gegner), abends Humphries. Oberstdorf: Damen-Springen <b>15.15 Uhr</b>, Herren-Quali 17.45 Uhr. <b>20 Uhr:</b> Scorpions – Herne in Mellendorf, Indians in Neuwied."},
+    {"wann": "Di 29. Dez", "titel": "Grau, Böllerverkauf, Tournee-Auftakt", "text": "Stark bewölkt, meist trocken, <b>6 bis 7 Grad</b>. Feuerwerk ist ab heute im Handel, nur für Volljährige. <b>16.30 Uhr:</b> Auftaktspringen der Herren in Oberstdorf. Darts-WM läuft weiter."},
+    {"wann": "Mi 30. Dez bis So 3. Jan", "titel": "Regen, Silvester, Neustart", "text": "<b>Mi</b> Regen bei bis zu 9 Grad, zum Jahreswechsel etwas kühler. <b>Mi:</b> Scorpions in Herford, Indians – Leipzig; Feuerpause in der Ukraine ab 22.01 Uhr. <b>Do:</b> Zoo bis 14 Uhr, Kinder gratis; Böllerverbot in der City <b>20 bis 3 Uhr</b>; Stadtbahn-Nachtverkehr ab Kröpcke. <b>Fr:</b> Neujahrsspringen 16.30 Uhr, Hannover-Tatort im Ersten, neue ÜSTRA-Preise. <b>Sa:</b> Trainingsauftakt bei 96; ab 18 Uhr fällt die S6 eine Woche aus."}
+  ]
+}
