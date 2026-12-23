@@ -1,0 +1,362 @@
+{
+  "stand": "Stand: Donnerstag, 31. Dezember (Silvester), 3 Uhr",
+  "kurz": [
+    "<b>Leverkusen:</b> Alle Vermissten sind tot geborgen, die Zahl der Opfer steigt auf <b>acht</b>, darunter ein siebenjähriges Mädchen. Gegen den 56-jährigen Bewohner gibt es einen Haftbefehl wegen <b>achtfachen Mordes</b>.",
+    "<b>Ukraine:</b> Seit gestern <b>22.01 Uhr</b> läuft die zweite von drei Feuerpausen, sie soll bis Neujahr 22.01 Uhr halten. Heute werden erneut je <b>350 Gefangene</b> ausgetauscht.",
+    "<b>Kanzler Merz</b> wirbt in seiner Neujahrsansprache für Zusammenhalt und Geduld bei Reformen. Das ZDF zeigt sie ab <b>19.15 Uhr</b>.",
+    "<b>Kalifornien:</b> Ein Wintersturm setzt Teile der Bay Area unter Wasser, Los Angeles hat seine <b>Silvesterfeier in Downtown abgesagt</b>.",
+    "<b>Sport:</b> Martin Schindler verliert das Darts-Achtelfinale <b>3:4 gegen Andrew Gilding</b>, damit ist kein Deutscher mehr dabei. Hannover 96 startet am <b>2. Januar</b> in die Vorbereitung.",
+    "<b>Hannover heute:</b> Grau, 5 bis 7 Grad, ab und zu Regen. Böllerverbot in der City von <b>20 bis 3 Uhr</b>, im Hauptbahnhof den ganzen Tag."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "untertitel": "Vor der Haustür",
+      "hinweis": "Das Portal hannover.de haben wir heute nicht abgerufen; die Polizei-Meldungen bei Presseportal reichten nur bis Dienstagabend.",
+      "meldungen": [
+        {
+          "titel": "Silvester in Hannover: Verbotszone, Demo in Linden, Party im HCC",
+          "kurz": "Zwischen Opernplatz, Kröpcke, Steintor, Ernst-August-Platz und Raschplatz sind Böller und Raketen von <b>20 bis 3 Uhr</b> tabu, schon das Mitführen kostet in der Regel <b>200 Euro</b>.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Kröpcke", "suche": "Kröpcke Hannover"},
+            {"name": "Hauptbahnhof Hannover", "suche": "Hannover Hauptbahnhof"},
+            {"name": "Lindener Marktplatz", "suche": "Lindener Marktplatz Hannover"},
+            {"name": "HCC Hannover", "suche": "Hannover Congress Centrum"}
+          ],
+          "lang": [
+            "Die Zone gilt für Feuerwerk der Kategorien F2 bis F4. Im <b>Hauptbahnhof</b> ist Pyrotechnik von heute 0 Uhr bis Neujahr 12 Uhr ganz verboten, dort kontrolliert die Bundespolizei. Am Rand der Zone stehen Container, in denen man Feuerwerk loswerden kann. Zwischen Raschplatz und Steintor gilt außerdem rund um die Uhr das Waffenverbot. Stadtweit darf nicht in der Nähe von Kirchen, Krankenhäusern sowie Kinder- und Altenheimen geböllert werden.",
+            "Um <b>18 Uhr</b> startet die Initiative „Gen Z regelt“ am Lindener Marktplatz einen Demozug über Schwarzen Bär, Goetheplatz und Limmerstraße zum Halim-Dener-Platz, die Polizei erwartet bis zu 80 Leute. Die große Party im HCC beginnt um 21 Uhr auf drei Floors, Karten kosten an der Kasse des HCC 45 Euro plus Gebühr."
+          ],
+          "einschaetzung": "Regeln von Stadt und Polizei, Demo- und Partydaten von Radio Hannover und t-online.",
+          "quellen": [
+            {"name": "Polizei Hannover (Presseportal)", "url": "https://www.presseportal.de/blaulicht/pm/66841/6414917"},
+            {"name": "Radio Hannover: Gen-Z-Demo", "url": "https://www.radio-hannover.de/hannover-news/gen-z-regelt-demonstriert-an-silvester"},
+            {"name": "t-online Hannover: HCC-Party", "url": "https://hannover.t-online.de/region/hannover/id_101597710/silvester-in-hannover-feiern-grosse-party-im-hcc-eintritt-und-programm.html"}
+          ]
+        },
+        {
+          "titel": "Langenhagen: Brand mit fliegenden Feuerwerkskörpern, sieben Verletzte",
+          "kurz": "Bei einem Feuer in einem Mehrfamilienhaus wurden <b>sieben Menschen leicht verletzt</b>. Das Haus ist vorerst nicht bewohnbar.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Langenhagen", "suche": "Langenhagen"}],
+          "lang": [
+            "Laut Feuerwehr waren Explosionsgeräusche zu hören, aus einem Fenster flogen Feuerwerkskörper. Eine verletzte Person kam ins Krankenhaus, sechs wurden vor Ort versorgt.",
+            "Die Polizei hält es für möglich, dass gelagerte Böller oder Raketen den Brand ausgelöst haben, festgelegt hat sie sich aber nicht. Ein Grund mehr, Feuerwerk bis heute Abend kühl, trocken und weit weg von Wärmequellen aufzubewahren."
+          ],
+          "einschaetzung": "Brand und Verletzte sind belegt, die Ursache ist noch offen.",
+          "quellen": [{"name": "Nord24 (dpa)", "url": "https://www.nord24.de/niedersachsen/brand-in-langenhagen-feuerwerkskoerper-fliegen-aus-fenster-440538.html"}]
+        },
+        {
+          "titel": "Stöcken: Muslimische Gräber beschädigt, Staatsschutz ermittelt",
+          "kurz": "Auf dem <b>Stadtfriedhof Stöcken</b> haben Unbekannte mehrere muslimische Gräber beschädigt.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Stadtfriedhof Stöcken", "suche": "Stadtfriedhof Stöcken Hannover"}],
+          "lang": [
+            "Ermittelt wird wegen Sachbeschädigung und Störung der Totenruhe. Weil der Staatsschutz übernommen hat, prüft die Polizei auch ein politisches oder religiös motiviertes Motiv.",
+            "Wie viele Gräber betroffen sind und wann die Tat geschah, sagt die Polizei mit Verweis auf die laufenden Ermittlungen nicht."
+          ],
+          "einschaetzung": "Die Tat ist von der Polizei bestätigt, Details fehlen noch.",
+          "quellen": [{"name": "Radio Hannover", "url": "https://www.radio-hannover.de/hannover-news/stoecken-beschaedigung-muslimischer-graeber-staatsschutz-ermittelt"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst in Hannover und der Region wichtig ist.",
+          "liste": [
+            "<b>KI-Klagen:</b> Die Sozialgerichte in Niedersachsen zählen bis Ende September rund <b>26.700 neue Verfahren</b>, mehr als im ganzen Jahr 2024. Der Richterbund macht dafür auch seitenlange, oft unpassende Klageschriften aus Chatbots verantwortlich.",
+            "<b>Train Surfing:</b> Ein 17-Jähriger fuhr kurz vor Weihnachten rund <b>150 Kilometer</b> auf der Kupplung eines ICE von Hamburg nach Hannover. Die Bundespolizei warnt eindringlich vor solchen Mutproben.",
+            "<b>Laatzen:</b> Aus einem Pop-up-Store im Leine-Center wurde Feuerwerk im Wert von mehreren tausend Euro gestohlen.",
+            "<b>Tatort:</b> Der Hannover-Krimi mit Maria Furtwängler rund ums Schützenfest läuft an <b>Neujahr um 20.15 Uhr</b> im Ersten."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Leine-Center Laatzen", "suche": "Leine-Center Laatzen"}],
+          "lang": ["Kleinere Meldungen von Radio Hannover und t-online Hannover vom Mittwoch."],
+          "einschaetzung": "Belegte Einzelmeldungen; die KI-Begründung ist eine Einschätzung des Richterbunds.",
+          "quellen": [
+            {"name": "Radio Hannover: Sozialgerichte", "url": "https://www.radio-hannover.de/hannover-news/ki-treibt-faelle-bei-sozialgerichten-hoch"},
+            {"name": "Radio Hannover: Train Surfing", "url": "https://www.radio-hannover.de/hannover-news/polizei-warnt-vor-train-surfing"},
+            {"name": "Radio Hannover: Laatzen", "url": "https://www.radio-hannover.de/hannover-news/laatzen-feuerwerk-fuer-tausende-euro-gestohlen"},
+            {"name": "t-online Hannover: Tatort", "url": "https://hannover.t-online.de/region/hannover/id_101595842/hannover-tatort-maria-furtwaengler-vergleicht-schuetzenfest-mit-oktoberfest.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Leverkusen: Acht Tote, Haftbefehl wegen Mordes",
+          "kurz": "Nach dem Hauseinsturz sind alle Vermissten tot geborgen, insgesamt gibt es <b>acht Opfer</b>. Das Amtsgericht Köln hat Haftbefehl gegen den <b>56-jährigen Bewohner</b> erlassen.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Leverkusen", "suche": "Leverkusen"}],
+          "lang": [
+            "Vorgeworfen werden ihm unter anderem achtfacher Mord, zweifacher versuchter Mord und das Herbeiführen einer Sprengstoffexplosion mit Todesfolge. Er soll in der Nacht zum 28. Dezember in seiner Wohnung Feuer gelegt und damit die Explosion ausgelöst haben. Der Mann liegt schwer verletzt im Koma, wann ihm der Haftbefehl verkündet werden kann, ist offen. Es gilt die Unschuldsvermutung.",
+            "Unter den Toten sollen nach dpa-Informationen seine frühere Partnerin und deren Lebensgefährte sein. Die Staatsanwaltschaft prüft eine Beziehungstat, hat ein Motiv aber nicht bestätigt. Für die Siedlung rund um den Unglücksort hat die Stadt ein zweitägiges Feuerwerksverbot erlassen, damit die beschädigten Nachbarhäuser nicht in Brand geraten."
+          ],
+          "einschaetzung": "Opferzahl und Haftbefehl sind offiziell, das Motiv ist weiterhin nur eine Spur.",
+          "quellen": [
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html"},
+            {"name": "t-online", "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101596586/hauseinsturz-in-leverkusen-letzter-vermisster-tot-schwerer-verdacht.html"}
+          ]
+        },
+        {
+          "titel": "Merz zum Jahreswechsel: Zusammenhalt statt Spaltung",
+          "kurz": "In seiner Neujahrsansprache ruft der Kanzler dazu auf, <b>Spaltung nicht zuzulassen</b>, und bittet um Geduld bei Reformen.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Merz nennt Gesundheit, Pflege und Rente sowie Entlastungen für die Wirtschaft als Baustellen, die Schritt für Schritt angegangen würden. Als Gründe für Zuversicht zählt er unter anderem die Wirtschaftskraft des Landes, einen Gründerboom und rund 27 Millionen Ehrenamtliche auf.",
+            "Er warnt vor radikalen Kräften, Fremdenfeindlichkeit und Antisemitismus, ohne die AfD beim Namen zu nennen, und sagt der Ukraine weitere Unterstützung zu. Online ist die Rede ab 18 Uhr abrufbar, im ZDF läuft sie ab <b>19.15 Uhr</b>."
+          ],
+          "einschaetzung": "Inhalt liegt vorab vor und ist bei ZDFheute dokumentiert.",
+          "quellen": [{"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html"}]
+        },
+        {
+          "titel": "Großeinsatz zur Silvesternacht: Berlin mit 4000 Polizisten",
+          "kurz": "Berlin setzt rund <b>4000 Einsatzkräfte</b> ein, auch aus anderen Bundesländern. Feuerwerk ist an <b>drei Orten</b> verboten.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Alexanderplatz", "suche": "Alexanderplatz Berlin"},
+            {"name": "Sonnenallee", "suche": "Sonnenallee Berlin"}
+          ],
+          "lang": [
+            "Verbotszonen sind der Alexanderplatz, Teile der Sonnenallee in Neukölln und neu Teile des Märkischen Viertels in Reinickendorf, jeweils von 18 bis 6 Uhr. Die BVG fährt in der Nacht dichter.",
+            "Die Polizei war in den Tagen vor Silvester intensiv hinter illegaler Pyrotechnik her: Laut ZDF-Ticker stellte sie in einer Lagerhalle in Lichtenberg <b>fünf Tonnen</b> sicher, in einer Wohnung in Wedding wurden 43 Kugelbomben gefunden."
+          ],
+          "einschaetzung": "Einsatzplanung offiziell, die Fünf-Tonnen-Zahl haben wir nur aus einer Quelle.",
+          "quellen": [
+            {"name": "Tagesspiegel Liveblog", "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-in-berlin-2026-verkauf-von-bollern-und-raketen-hat-begonnen-16459350.html"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst in Deutschland wichtig ist.",
+          "liste": [
+            "<b>Tesla Grünheide:</b> Der Autobauer hat eine zweite Teilgenehmigung für den Ausbau beantragt. Geplant ist eine neue Produktionshalle, Tesla spricht von rund <b>drei Milliarden Euro</b> Investition.",
+            "<b>E-Autos:</b> Niedersachsens Ministerpräsident Olaf Lies warnt davor, die Kfz-Steuerbefreiung für Elektroautos anzutasten.",
+            "<b>Trade Republic:</b> Der Neobroker will seine Kundenzahl in Deutschland 2027 auf <b>zehn Millionen</b> verdoppeln und setzt dabei aufs neue Altersvorsorgedepot."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Tesla Gigafactory Grünheide", "suche": "Tesla Gigafactory Grünheide"}],
+          "lang": ["Kleinere Meldungen vom Mittwoch."],
+          "einschaetzung": "Firmen- und Politikeraussagen, klar zugeordnet.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"},
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/aktuell/news"},
+            {"name": "trading-house.net (dts)", "url": "https://www.trading-house.net/trade-republic-will-kundenzahl-in-deutschland-auf-zehn-millionen-verdoppeln/70710099"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Ukraine: Zweite Feuerpause läuft, Gefangenenaustausch geht weiter",
+          "kurz": "Seit <b>Mittwoch, 22.01 Uhr</b> unserer Zeit gilt die Neujahrs-Waffenruhe, bis Neujahr 22.01 Uhr. Heute kommen erneut je <b>350 Gefangene</b> frei.",
+          "bewertung": "plausibel",
+          "orte": [{"name": "Kyjiw", "suche": "Kyjiw Ukraine"}, {"name": "Lgow", "suche": "Lgow Kursk"}],
+          "lang": [
+            "Es ist die zweite von drei unter US-Vermittlung vereinbarten Feuerpausen, die dritte folgt zum orthodoxen Weihnachtsfest. Moskau bezieht sie auf das Gebiet seiner „Spezialoperation“, Kyjiw auf das ganze Land und das Schwarze Meer. Bei der ersten Pause blieb das Hinterland ruhig, an der Front gab es Verstöße.",
+            "Kurz vor Beginn wurde noch heftig angegriffen: Russland traf erneut die Energie- und Wasserversorgung, in Lgow in der Region Kursk starben nach russischen Angaben mindestens 18 Menschen durch einen ukrainischen Angriff. Für Januar ist eine neue Gesprächsrunde in Abu Dhabi im Gespräch."
+          ],
+          "einschaetzung": "Zeiten und Austausch sind von beiden Seiten bestätigt, ob die Waffenruhe hält, ist offen.",
+          "quellen": [
+            {"name": "Handelsblatt (dpa)", "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-zweite-von-drei-feuerpausen-im-ukraine-krieg-laeuft/100280974.html"},
+            {"name": "Euronews", "url": "https://de.euronews.com/2026/12/30/waffenruhe-russland-ukraine-gefangene-krieg"}
+          ]
+        },
+        {
+          "titel": "Kuba: Trump lobt Gespräche, Havanna dementiert",
+          "kurz": "Trump spricht von <b>„äußerst guten“</b> Gesprächen seines Außenministers mit Kuba. Havanna sagt, es gebe <b>keine Verhandlungen</b>, nur Kommunikation.",
+          "bewertung": "vorsicht",
+          "orte": [{"name": "Havanna", "suche": "Havanna Kuba"}],
+          "lang": [
+            "Kubas Vize-Außenminister bestreitet einen strukturierten Dialog. Präsident Díaz-Canel sagt, man verhandle nicht unter Druck, sei aber grundsätzlich zu einer Verständigung bereit. Trump hat zugleich klargemacht, dass er die kubanische Führung loswerden will.",
+            "Seit dem US-Angriff auf militärische Anlagen am Hafen von Havanna in der Nacht zu Montag hat Kuba nach Angaben von Aktivisten mindestens sieben Oppositionelle festgenommen. Amnesty International fordert ihre Freilassung."
+          ],
+          "einschaetzung": "Beide Seiten widersprechen sich offen, unabhängig prüfen lässt sich der Stand der Gespräche nicht.",
+          "quellen": [
+            {"name": "finanzen.net (dpa-AFX)", "url": "https://www.finanzen.net/nachricht/aktien/kuba-es-gibt-keinen-formellen-dialog-mit-washington-16138665"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Kalifornien: Sturzfluten in der Bay Area, LA sagt Silvesterfeier ab",
+          "kurz": "Ein Wintersturm überflutet Orte rund um San Francisco, der Flughafen meldet die <b>nasseste Stunde seit 1945</b>. In Los Angeles fällt die Silvesterparty in Downtown aus.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "San Anselmo", "suche": "San Anselmo California"},
+            {"name": "Los Angeles", "suche": "Los Angeles"}
+          ],
+          "lang": [
+            "In Teilen von Marin, Santa Cruz und Monterey gelten Evakuierungsanordnungen, zeitweise waren über 22.000 Haushalte ohne Strom. Der Yosemite-Nationalpark ist bis Freitag geschlossen, in der Sierra Nevada droht ein Blizzard mit mehreren Metern Neuschnee.",
+            "Für Südkalifornien erwarten die Meteorologen von heute Nacht bis Neujahr sehr viel Regen. In den Brandgebieten der vergangenen Jahre rund um Los Angeles drohen Schlammlawinen, dort sollen gefährdete Häuser geräumt werden."
+          ],
+          "einschaetzung": "Übereinstimmend von AP und dpa berichtet.",
+          "quellen": [
+            {"name": "AP über Yahoo News", "url": "https://www.yahoo.com/news/weather-news/articles/massive-storm-moves-california-blizzard-030421587.html"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst in der Welt wichtig ist.",
+          "liste": [
+            "<b>Flucht übers Meer:</b> Laut UNHCR sind 2026 mindestens <b>4400 Menschen</b> auf Meeresrouten gestorben oder verschwunden, im Mittelmeer 15 Prozent mehr als im Vorjahr. Vor Tunesien werden nach einem Bootsunglück über 25 Menschen vermisst.",
+            "<b>Crans-Montana:</b> Der Schweizer Skiort gedenkt in der Neujahrsnacht der <b>41 Toten</b> des Barbrands vor einem Jahr, mit einer Schweigeminute um 1.26 Uhr.",
+            "<b>Brasilien:</b> Ein Gericht lehnt Bolsonaros Antrag auf Haftverkürzung ab.",
+            "<b>Indien:</b> Heftiger Schneefall im Norden hat mindestens <b>28 Menschen</b> das Leben gekostet."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Crans-Montana", "suche": "Crans-Montana Schweiz"}],
+          "lang": ["Kleinere Meldungen aus dem ZDF-Ticker und vom ORF."],
+          "einschaetzung": "Zahlen von UN-Flüchtlingshilfswerk und Behörden, die Indien-Opferzahl beruht auf Medienberichten.",
+          "quellen": [
+            {"name": "ORF: UNHCR-Zahlen", "url": "https://orf.at/stories/3452442/"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "hinweis": "Ein Ergebnis von Indians gegen Leipzig lag uns bei Redaktionsschluss nicht vor; die Seite der Scorpions ließ keinen Abruf zu.",
+      "meldungen": [
+        {
+          "titel": "Darts-WM: Schindler verliert Krimi gegen Gilding",
+          "kurz": "Der letzte Deutsche ist raus: Martin Schindler unterliegt Andrew Gilding im Achtelfinale <b>3:4</b>, nachdem der Engländer mehrere Matchdarts vergeben hatte.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Alexandra Palace", "suche": "Alexandra Palace London"}],
+          "lang": [
+            "Schindler startete stark und hatte im Schnitt die besseren Würfe, Gilding war aber bei den hohen Finishes kaltschnäuziger und holte sich den entscheidenden siebten Satz mit einem Break. Es war die sechste Niederlage im sechsten Duell gegen ihn. Als Trost bleiben rund 60.000 Pfund Preisgeld.",
+            "Im Viertelfinale an <b>Neujahr</b> trifft Gilding auf Luke Humphries (4:1 gegen Wattimena). Außerdem: Luke Littler gegen Rob Cross, Gary Anderson gegen Ross Smith und Alan Soutar gegen den Sieger aus Joyce gegen Chisnall."
+          ],
+          "einschaetzung": "Ergebnis und Paarungen stimmen bei Kicker, ZDF und Sportschau überein.",
+          "quellen": [
+            {"name": "Kicker", "url": "https://www.kicker.de/drama-gegen-gilding-schindler-scheitert-im-achtelfinale-der-darts-wm-1285054/artikel"},
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/sport/darts-wm-achtelfinale-martin-schindler-andrew-gilding-100.html"},
+            {"name": "Sportschau: Spielplan", "url": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html"}
+          ]
+        },
+        {
+          "titel": "Hannover 96: Am Samstag geht's los, dann ab nach Belek",
+          "kurz": "Die Roten starten am <b>2. Januar</b> in Hannover in die Vorbereitung und fliegen am 3. Januar für eine Woche ins Trainingslager nach <b>Belek</b>.",
+          "bewertung": "gesichert",
+          "orte": [
+            {"name": "Heinz-von-Heiden-Arena", "suche": "Heinz von Heiden Arena Hannover"},
+            {"name": "Belek", "suche": "Belek Türkei"}
+          ],
+          "lang": [
+            "In der Türkei bleibt das Team bis zum 10. Januar. Als Testgegner wird laut Kicker-Spielplan am 9. Januar Waldhof Mannheim genannt, der Verein hat das aber noch nicht offiziell bestätigt.",
+            "Ernst wird es am <b>Freitag, 15. Januar, um 18.30 Uhr</b> bei Arminia Bielefeld. 96 überwintert laut fussballnationalmannschaft.net auf Platz 9 mit 22 Punkten, fünf Zähler hinter dem Relegationsrang."
+          ],
+          "einschaetzung": "Termine vom Verein bestätigt, Testspiel und Tabellenstand aus einer weiteren Quelle.",
+          "quellen": [
+            {"name": "hannover96.de", "url": "https://www.hannover96.de/newscenter/news/details/37730-trainingslager-im-winter-hannover-96-kehrt-nach-belek-zurueck.html"},
+            {"name": "fussballnationalmannschaft.net", "url": "https://www.fussballnationalmannschaft.net/hannover-96-trainingslager-2027-belek-mannheim-bielefeld-123360922.html"}
+          ]
+        },
+        {
+          "titel": "Tournee: Quali in Garmisch, Lindvik vorn",
+          "kurz": "Heute um <b>16.30 Uhr</b> steht die Qualifikation zum Neujahrsspringen an. Der Norweger Marius Lindvik führt mit <b>13,9 Punkten</b> Vorsprung vor Domen Prevc.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Große Olympiaschanze", "suche": "Große Olympiaschanze Garmisch-Partenkirchen"}],
+          "lang": [
+            "Nach dem schwächsten deutschen Tournee-Auftakt seit Jahrzehnten (Geiger als 16. Bester) müssen die DSV-Adler in Garmisch zeigen, dass Oberstdorf ein Ausrutscher war. Hinter Lindvik und Prevc liegen Stephan Embacher, Gregor Deschwanden und Ryoyu Kobayashi.",
+            "Das Neujahrsspringen beginnt morgen um 16.30 Uhr im K.-o.-Modus, weiter geht es am 2. und 3. Januar in Innsbruck."
+          ],
+          "einschaetzung": "Zeitplan und Gesamtstand laut Ergebnisdienst, Änderungen sind möglich.",
+          "quellen": [{"name": "snow-online", "url": "https://www.snow-online.de/skimagazin/vierschanzentournee-maenner-2026-2027-ergebnisse.htm"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst im Sport wichtig ist.",
+          "liste": [
+            "<b>Titz:</b> Der frühere 96-Trainer übernimmt jetzt offiziell NEC Nijmegen und unterschreibt bis <b>Sommer 2029</b>.",
+            "<b>TSV Havelse:</b> Der finanziell angeschlagene Drittligist hat mit <b>Landbasis Baulogistik</b> aus Barsinghausen einen neuen Trikotsponsor, erstmals zu sehen am 17. Januar gegen Düsseldorf.",
+            "<b>Die Recken</b> pausieren nach dem 25:25 in Hamburg bis zum <b>14. Februar</b> (gegen Kiel). Fünf Recken spielen im Januar bei der Handball-WM in Deutschland."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Wilhelm-Langrehr-Stadion", "suche": "Wilhelm-Langrehr-Stadion Garbsen"}],
+          "lang": ["Kleinere Meldungen aus Radio Hannover, Kicker und von den Recken."],
+          "einschaetzung": "Vereinsangaben, klar zugeordnet.",
+          "quellen": [
+            {"name": "Radio Hannover", "url": "https://www.radio-hannover.de/aktuell/news"},
+            {"name": "Kicker: Havelse", "url": "https://www.kicker.de/keine-blanke-brust-mehr-havelse-praesentiert-hauptsponsor-1284811/artikel"},
+            {"name": "Die Recken", "url": "https://www.die-recken.de/punkteteilung-zum-jahresabschluss-im-hamburg/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit (r/hannover, r/de) war für uns gesperrt; heise.de haben wir nicht abrufen können.",
+      "trends": [
+        {"begriff": "new year's eve", "volumen": "5000+", "anlass": "Silvester weltweit"},
+        {"begriff": "playstation 5", "volumen": "500+", "anlass": "Ausblick auf 2027"},
+        {"begriff": "yılbaşı", "volumen": "500+", "anlass": "Türkischer Jahreswechsel"},
+        {"begriff": "wann darf man böllern", "volumen": "200+", "anlass": "Nur 31.12. und 1.1."},
+        {"begriff": "christian hecker", "volumen": "200+", "anlass": "Trade-Republic-Pläne"},
+        {"begriff": "lottozahlen mittwoch ziehung", "volumen": "200+", "anlass": "Letzte Ziehung 2026"},
+        {"begriff": "bruins – oilers", "volumen": "200+", "anlass": "NHL in der Nacht"},
+        {"begriff": "timothee chalamet", "volumen": "200+", "anlass": "Urlaubsfotos aus Aspen"}
+      ],
+      "meldungen": [
+        {
+          "titel": "Snapchat legt Jugendschutz-Streit bei: Zeitlimits für Teenager",
+          "kurz": "Snap zahlt US-Bundesstaaten <b>bis zu 500 Millionen Dollar</b> und führt für 13- bis 17-Jährige tägliche Zeitlimits und eine Nachtsperre ein.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Die Generalstaatsanwälte hatten Snap vorgeworfen, junge Menschen süchtig zu machen und Risiken zu verschweigen. Zunächst fließen rund 350 Millionen Dollar, die Summe steigt, wenn sich weitere Kläger anschließen. Dazu kommen weniger Benachrichtigungen während der Schulzeit, mehr Einblick für Eltern und eine strengere Altersprüfung, alles für zehn Jahre.",
+            "Gelten soll das erst, wenn ein Gericht zustimmt. Snap ist nach Meta der zweite Konzern mit einem solchen Großvergleich, Verfahren gegen Google und ByteDance laufen weiter."
+          ],
+          "einschaetzung": "Reuters-Meldung; die genaue Zahl der Bundesstaaten schwankt zwischen den Quellen.",
+          "quellen": [
+            {"name": "onvista (Reuters)", "url": "https://www.onvista.de/news/2026/12-30-snap-legt-us-streit-ueber-jugendschutz-fuer-bis-zu-500-mio-dollar-bei-0-20-26598437"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "„Humans are so stupid“: Metas KI-Chef entschuldigt sich",
+          "kurz": "Nach einem Bericht der „New York Times“ über einen heimlichen Mitschnitt entschuldigt sich <b>Alexandr Wang</b> für abfällige Sprüche über Menschen.",
+          "bewertung": "gesichert",
+          "lang": [
+            "Auf einem privaten Gründertreffen im Sommer soll Wang Menschen als dumm bezeichnet, ein Schimpfwort für geistig Behinderte benutzt und vorhergesagt haben, dass wenige KI-Labore bald die Weltwirtschaft kontrollieren. Auf X nannte er seine Worte nun dumm und falsch, beklagt aber, sie seien aus dem Zusammenhang gerissen.",
+            "Der Gastgeber des Treffens sagt, die Aufnahme sei unerlaubt entstanden. Peinlich ist der Vorfall für Meta trotzdem: Der Konzern steckt Rekordsummen in KI, während das Misstrauen in der Bevölkerung wächst."
+          ],
+          "einschaetzung": "Entschuldigung ist öffentlich, die Zitate stammen aus dem NYT-Mitschnitt.",
+          "quellen": [{"name": "Fortune", "url": "https://fortune.com/2026/12/30/alexandr-wang-meta-apology-humans-so-stupid-leaked-audio/"}]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was sonst im Netz los ist.",
+          "liste": [
+            "<b>Böllern, aber wann?</b> Viel gesucht: Privates Feuerwerk ist nur am <b>31. Dezember und 1. Januar</b> erlaubt, wer früher zündet, riskiert hohe Bußgelder.",
+            "<b>Meta „Muse“:</b> Die Verbraucherzentrale Niedersachsen mahnt Meta wegen der Nutzungsbedingungen und eines fehlenden Impressums bei dem KI-Agenten ab.",
+            "<b>Trade Republic:</b> Gründer Christian Hecker kündigt für 2027 neue Produkte schon im ersten Quartal an, Kredite und eine US-Expansion schließt er vorerst aus."
+          ],
+          "bewertung": "gesichert",
+          "lang": ["Kleinere Netzthemen vom Mittwoch."],
+          "einschaetzung": "Belegte Einzelmeldungen.",
+          "quellen": [
+            {"name": "Deutschlandfunk: Feuerwerk", "url": "https://www.deutschlandfunk.de/umstrittenes-silvester-feuerwerk-was-erlaubt-ist-und-wieso-die-politik-kein-verbot-verhaengt-102.html"},
+            {"name": "Radio Hannover: Meta Muse", "url": "https://www.radio-hannover.de/hannover-news/verbraucherzentrale-mahnt-meta-wegen-ki-agent-muse-ab"},
+            {"name": "trading-house.net (dts)", "url": "https://www.trading-house.net/trade-republic-will-kundenzahl-in-deutschland-auf-zehn-millionen-verdoppeln/70710099"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Korrektur:</b> Gestern konnten wir den Beginn der Ukraine-Waffenruhe nicht klären. Laut dpa gilt sie seit <b>Mittwoch, 22.01 Uhr</b> unserer Zeit, die von Euronews genannte Uhrzeit 10.01 Uhr war falsch.",
+    "<b>Leverkusen:</b> Gestern meldeten wir vier Tote und vier Vermisste, inzwischen sind alle acht tot geborgen. Das Beziehungsmotiv ist weiter nicht offiziell bestätigt.",
+    "<b>Kuba:</b> Ob die USA und Kuba wirklich verhandeln, steht Aussage gegen Aussage. Trumps Lob und Havannas Dementi sind beide politisch gefärbt.",
+    "<b>Snapchat:</b> Reuters spricht von 38 Generalstaatsanwälten, das ZDF von 39 Bundesstaaten. Ein genaues Minutenlimit, das manche Seiten nennen, steht in der Reuters-Meldung nicht."
+  ],
+  "woche": [
+    {"wann": "Do 31. Dez", "titel": "Silvester grau und mild", "text": "Bewölkt, ab und zu leichter Regen, <b>5 bis 7 Grad</b>, um Mitternacht eher nass als frostig. Skispringen-Quali Garmisch <b>16.30 Uhr</b>. Gen-Z-Demo ab <b>18 Uhr</b> Lindener Marktplatz. Merz-Ansprache <b>19.15 Uhr</b> im ZDF. Böllerverbot City <b>20 bis 3 Uhr</b>, HCC-Party ab 21 Uhr."},
+    {"wann": "Fr 1. Jan", "titel": "Neujahr mit Wolken", "text": "Stark bewölkt, vereinzelt Regen, <b>2 bis 6 Grad</b>, windig. Darts-Viertelfinals, darunter Humphries – Gilding und Littler – Cross. Neujahrsspringen Garmisch <b>16.30 Uhr</b>. Hannover-Tatort <b>20.15 Uhr</b> im Ersten. Waffenruhe in der Ukraine endet um 22.01 Uhr."},
+    {"wann": "Sa 2. bis Mo 4. Jan", "titel": "96-Auftakt, S-Bahn-Lücke, Schillerstraße", "text": "<b>Sa</b> 3 bis 4 Grad, Regen, nachts örtlich Schnee möglich; 96 startet in die Vorbereitung, ab <b>18 Uhr</b> keine S6, S21 und S51 bis 8. Januar. <b>So</b> trocken, 2 bis 4 Grad; Tournee-Springen in Innsbruck, Indians gegen Halle. <b>Mo</b> 1 bis 2 Grad; Schillerstraße voll gesperrt."}
+  ]
+}
