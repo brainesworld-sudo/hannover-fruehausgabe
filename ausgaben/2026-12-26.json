@@ -1,0 +1,302 @@
+{
+  "stand": "Stand: Samstag, 2. Weihnachtsfeiertag, 3 Uhr",
+  "kurz": [
+    "<b>Laatzen:</b> Ein 30-Jähriger ist an Heiligabend in Alt-Laatzen auf offener Straße erschossen worden. Der Schütze ist weiter <b>auf der Flucht</b>, die Staatsanwaltschaft ermittelt.",
+    "<b>Ukraine:</b> Die Weihnachts-Feuerpause ist am Freitagabend ausgelaufen, eine Verlängerung lehnte der Kreml ab. Die nächste Pause ist für <b>31. Dezember bis 1. Januar</b> angesetzt.",
+    "<b>Finnland:</b> Das am Mittwoch abgeschossene Flugobjekt war nach Regierungsangaben mit sehr hoher Wahrscheinlichkeit ein <b>russischer Marschflugkörper mit Sprengstoff</b>.",
+    "<b>Jülich:</b> Nach der Explosion eines Einfamilienhauses an Heiligabend gilt der vermisste junge Mann als <b>vermutlich tot</b>. Auch in Bockau im Erzgebirge knallte es, zehn Verletzte.",
+    "<b>Corona:</b> Die neue Variante <b>PJ.2.1 „Perijove“</b> stellt in Deutschland inzwischen 17 Prozent der Nachweise. Die WHO sieht bislang kein höheres Risiko.",
+    "<b>Sport:</b> Die Texans gewannen an Heiligabend <b>17:13</b> in Philadelphia, die Bears sind nach dem 21:19 gegen Green Bay in den Playoffs. Heute: Boxing Day in England, abends <b>Newcastle gegen City</b>."
+  ],
+  "ressorts": [
+    {
+      "id": "hannover",
+      "untertitel": "Vor der Haustür",
+      "meldungen": [
+        {
+          "titel": "Schüsse an Heiligabend: Mann in Alt-Laatzen getötet",
+          "kurz": "Gegen <b>21.45 Uhr</b> fielen in der Birkenstraße mehrere Schüsse. Ein 30-Jähriger starb kurz darauf im Krankenhaus, der Täter entkam.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Birkenstraße, Alt-Laatzen", "suche": "Birkenstraße Laatzen"}],
+          "lang": [
+            "Zeugen alarmierten am späten Heiligabend die Polizei, weil ein Mann verletzt auf der Straße lag. Ein Anwohner erzählte, er habe drei laute Knalle gehört und zunächst an Böller gedacht. Der Mann, laut Polizei ein 30-Jähriger aus Laatzen, starb kurz nach der Einlieferung in eine Klinik. Seine Identität wird noch abschließend geprüft.",
+            "Der Schütze floh in unbekannte Richtung, auch ein Spürhund brachte zunächst keine Spur. Die Straße war über Nacht gesperrt und ist seit Freitagfrüh wieder frei. Die Staatsanwaltschaft Hannover leitet die Ermittlungen, ein Motiv ist nicht bekannt. Hinweise nimmt der Kriminaldauerdienst unter <b>0511 109-5555</b> entgegen."
+          ],
+          "einschaetzung": "Beruht auf der Pressemitteilung der Polizeidirektion Hannover, ergänzt durch t-online; Stand Freitagmittag, eine Festnahme ist bislang nicht gemeldet.",
+          "quellen": [
+            {"name": "Polizei Hannover (Presseportal)", "url": "https://www.presseportal.de/blaulicht/pm/66841/6416181"},
+            {"name": "t-online Hannover", "url": "https://hannover.t-online.de/region/hannover/id_101592310/laatzen-bei-hannover-schuesse-an-heiligabend-was-bislang-bekannt-ist.html"}
+          ]
+        },
+        {
+          "titel": "Hannover–Berlin: 609 Tage Verspätung in acht Wochen",
+          "kurz": "Seit die Strecke über Wolfsburg und Stendal im Oktober gesperrt ist, sammeln die umgeleiteten Züge zusammen täglich rund <b>elf Tage</b> Verspätung an.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Hauptbahnhof Hannover", "suche": "Hauptbahnhof Hannover"}],
+          "lang": [
+            "Die Zahl stammt aus einer Antwort des Bundesverkehrsministeriums auf eine Anfrage der Linken. Weil die Hauptstrecke seit dem 2. Oktober saniert wird und auch die Ausweichroute über die Lehrter Stammbahn wegen Bauarbeiten dicht ist, fährt der Fernverkehr über Braunschweig und Magdeburg.",
+            "Wer zwischen den Jahren nach Berlin will, sollte rund <b>80 Minuten</b> mehr einplanen. Zusätzlich bremst noch ein tödlicher ICE-Unfall bei Potsdam vom 19. Dezember den Betrieb."
+          ],
+          "einschaetzung": "Ministeriumszahlen, berichtet von radio hannover; die 609 Tage sind auf die ersten acht Wochen hochgerechnet.",
+          "quellen": [
+            {"name": "radio hannover", "url": "https://www.radio-hannover.de/hannover-news/bahnstrecke-hannover-berlin-verspaetungen-summieren-sich-auf-609-tage"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Blaulicht aus Stadt und Region, und was heute wieder aufmacht.",
+          "liste": [
+            "<b>Burgdorf:</b> Ein 25-Jähriger mit Axt und Messer hat in der Blücherstraße vier Polizisten angegriffen, alle leicht verletzt. Er kam in eine <b>psychiatrische Klinik</b>.",
+            "<b>Steintorviertel:</b> Am Marstall eskalierte ein Streit, ein 24-Jähriger erlitt <b>Stichverletzungen</b>, nicht lebensgefährlich. Die Polizei ermittelt wegen gefährlicher Körperverletzung.",
+            "<b>Sahlkamp:</b> Ein <b>achtjähriger Junge</b> wurde am Donnerstag von einem Auto erfasst und schwer verletzt, die Polizei sucht Zeugen.",
+            "<b>Braunschweig:</b> Auf einem Fitnessstudio-Parkplatz wurde ein 33-Jähriger angeschossen, ein <b>22-Jähriger</b> sitzt in U-Haft.",
+            "<b>Heute offen:</b> Das Roncalli-Weihnachtsdorf am Ernst-August-Platz macht wieder auf (bis 30. Dezember), die Pyramide am Kröpcke hat von <b>13 bis 18 Uhr</b> geöffnet."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Blücherstraße Burgdorf", "suche": "Blücherstraße Burgdorf"}, {"name": "Am Marstall", "suche": "Am Marstall Hannover"}, {"name": "Roncalli-Weihnachtsdorf", "suche": "Ernst-August-Platz Hannover"}],
+          "einschaetzung": "Polizeimeldungen und Lokalberichte; zum Braunschweiger Fall konnten wir nur die Überschriften von NDR und Zeit lesen, die Seiten waren für uns gesperrt.",
+          "quellen": [
+            {"name": "radio hannover: Burgdorf", "url": "https://www.radio-hannover.de/hannover-news/angriff-auf-polizei-in-burgdorf-vier-beamte-verletzt"},
+            {"name": "radio hannover: Marstall", "url": "https://www.radio-hannover.de/hannover-news/messerangriff-am-marstall-zwei-maenner-nach-streit-verletzt"},
+            {"name": "Polizei Hannover: Sahlkamp", "url": "https://www.presseportal.de/blaulicht/pm/66841/6416164"},
+            {"name": "Braunschweiger Zeitung", "url": "https://www.braunschweiger-zeitung.de/niedersachsen/braunschweig/article414031475/lebensgefaehrlich-verletzt-mann-wird-auf-fitnessstudio-parkplatz-angeschossen.html"},
+            {"name": "t-online: Weihnachtsmärkte", "url": "https://hannover.t-online.de/region/hannover/id_101589150/weihnachtsmaerkte-hannover-diese-sind-zwischen-den-jahren-geoeffnet.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutschland",
+      "meldungen": [
+        {
+          "titel": "Explosionen an Heiligabend: Vermisster in Jülich vermutlich tot",
+          "kurz": "Ein Einfamilienhaus im Kreis Düren wurde am Donnerstagnachmittag zerstört. Für den <b>vermissten jungen Mann</b> sehen die Retter kaum noch Hoffnung.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Jülich", "suche": "Jülich"}, {"name": "Bockau", "suche": "Bockau Erzgebirge"}],
+          "lang": [
+            "Kurz nach 15 Uhr wurde die Feuerwehr alarmiert, nach der Detonation brannte es. Eine Bewohnerin kam verletzt ins Krankenhaus und ist inzwischen entlassen. Weil das Haus einsturzgefährdet ist, konnte der Keller, wo das Zentrum der Explosion vermutet wird, lange nicht durchsucht werden. Das Gebäude hat einen Gasanschluss, ob er eine Rolle spielt, ist offen. Ein Gutachter ist eingeschaltet.",
+            "In der Nacht zum ersten Feiertag explodierte zudem im Keller eines Wohnhauses im sächsischen Bockau etwas. <b>Zehn Menschen</b> wurden verletzt, ein 21-Jähriger lebensgefährlich, ein 46-Jähriger schwer. Auch dort ist die Ursache ungeklärt."
+          ],
+          "einschaetzung": "dpa-Meldungen, übereinstimmend bei mehreren Medien; die Ursachen sind in beiden Fällen offen.",
+          "quellen": [
+            {"name": "Kurierverlag (dpa)", "url": "https://www.kurierverlag.de/welt/explosionen-an-weihnachten-in-juelich-und-bockau-viele-verletzte-zr-94654128.html"},
+            {"name": "Newstime", "url": "https://newstime.joyn.de/themen/panorama/explosion-an-heiligabend-junger-mann-in-juelich-weiterhin-vermisst-237340"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        },
+        {
+          "titel": "Corona-Variante „Perijove“ legt zu",
+          "kurz": "PJ.2.1 ist in Deutschland laut den jüngsten Sequenzdaten mit <b>17 Prozent</b> die zweithäufigste Variante. Der Suchbegriff nach ihren Symptomen führt die Google-Trends an.",
+          "bewertung": "plausibel",
+          "lang": [
+            "Die Variante stammt von JN.1 ab und trägt gegenüber ihrem Vorgänger 24 Veränderungen im Spike-Protein, die WHO spricht von einem sprunghaften Entwicklungsschritt. Seit dem 19. November führt sie PJ.2.1 als „Variante unter Beobachtung“, die niedrigste ihrer drei Stufen. Weltweit war Ende November knapp ein Drittel der Proben PJ.2.1, besonders stark in den USA und Kanada.",
+            "Hinweise auf schwerere Verläufe gibt es bisher nicht, die klinischen Daten sind aber dünn. Im Labor neutralisierten Seren von Menschen mit den aktuellen Impfstoffen (XFG, LP.8.1) das Virus. Eigene, typische Symptome nennen die Fachportale bislang nicht."
+          ],
+          "einschaetzung": "Zahlen aus Pharmazeutischer Zeitung und aponet, beide auf WHO-Daten gestützt; die WHO selbst stuft ihre Risikobewertung als wenig belastbar ein.",
+          "quellen": [
+            {"name": "Pharmazeutische Zeitung", "url": "https://www.pharmazeutische-zeitung.de/neue-corona-variante-verbreitet-sich-weltweit-172888/"},
+            {"name": "aponet", "url": "https://www.aponet.de/artikel/neue-corona-variante-perijove-was-ueber-verbreitung-und-risiko-bekannt-ist-34292"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Predigten, Russland-Debatte und ein Glyphosat-Nachspiel.",
+          "liste": [
+            "<b>Predigten:</b> Kardinal Woelki warnte zu Weihnachten vor Ausgrenzung, Bischofskonferenz-Chef Wilmer in Münster vor einer <b>Verrohung der Sprache</b>.",
+            "<b>Russland:</b> CDU-Verteidigungspolitiker Thomas Röwekamp verlangt, offener über die konkrete Bedrohung zu sprechen. Außenminister Wadephul lobte Finnlands schnelle Reaktion auf den Marschflugkörper.",
+            "<b>Bayer:</b> Dutzende Kläger gehen gegen die Genehmigung des <b>7,25-Milliarden-Dollar-Vergleichs</b> zu Roundup in Berufung. Bayer hält die Entscheidung für gut begründet.",
+            "<b>AfD-Verbot:</b> Krimiautor Volker Kutscher („Babylon Berlin“) fordert ein Verbotsverfahren, als Lehre aus Weimar.",
+            "<b>Gaza:</b> Das Zentralkomitee der Katholiken wirft der Bundesregierung Zögerlichkeit vor."
+          ],
+          "bewertung": "plausibel",
+          "einschaetzung": "Kurzmeldungen aus dem ZDF-Ticker; die Details der Interviews konnten wir nicht im Original lesen.",
+          "quellen": [
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welt",
+      "meldungen": [
+        {
+          "titel": "Feuerpause vorbei, keine Verlängerung",
+          "kurz": "Die 48-stündige Weihnachtswaffenruhe in der Ukraine endete am Freitagabend. Moskau sagte <b>Nein</b> zu Rufen aus Kiew und Europa, sie zu verlängern.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Kiew", "suche": "Kiew Ukraine"}],
+          "lang": [
+            "Ganz still war es nicht: Der ukrainische Generalstab zählte 101 russische Angriffsversuche und 665 Beschüsse, Moskau meldete seinerseits über 3.000 ukrainische Drohneneinsätze. Laut offiziellen Angaben starben an Weihnachten mindestens vier Zivilisten. Beide Seiten sprachen dennoch nicht von einem Scheitern.",
+            "Selenskyj, Kanzler Merz und andere hatten für mehr Zeit geworben. Kreml-Sprecher Peskow sagte, es lägen keine konkreten Vorschläge vor. Geplant sind noch zwei kurze Pausen: an <b>Silvester/Neujahr</b> und zum orthodoxen Weihnachtsfest am <b>6. und 7. Januar</b>."
+          ],
+          "einschaetzung": "Handelsblatt-Liveblog und ZDF-Ticker decken sich; die Zahlen zu Verstößen stammen von den Kriegsparteien selbst und sind nicht unabhängig überprüfbar.",
+          "quellen": [
+            {"name": "Handelsblatt", "url": "https://www.handelsblatt.com/politik/international/ukraine-weihnachts-waffenruhe-in-der-ukraine-beendet-zahlreiche-verstoesse/27982126.html"},
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/ausland/ukraine-militaer-gefechte-waffenruhe-weihnachten-100.html"}
+          ]
+        },
+        {
+          "titel": "Russischer Marschflugkörper über Finnland abgeschossen",
+          "kurz": "Kampfjets holten das Objekt am Mittwoch über Zentralfinnland vom Himmel. Präsident Stubb: Es war <b>mit Sprengstoff bestückt</b>.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Havukkamäki, Finnland", "suche": "Havukkamäki Finnland"}],
+          "lang": [
+            "Die Luftwaffe verfolgte das Objekt von der Grenze aus und schoss es über dem Gebiet Havukkamäki ab, wo möglichst wenig Menschen gefährdet waren. Die Regierung hält es mit sehr hoher Wahrscheinlichkeit für einen russischen Marschflugkörper.",
+            "Stubb sieht bislang keinen gezielten Angriff auf sein Land und keine unmittelbare militärische Bedrohung, nennt den Vorfall aber sehr ernst. Er hat Nato-Generalsekretär Rutte informiert, die Grenzbehörden sprechen mit der russischen Seite. Eine Stellungnahme aus Moskau lag nicht vor."
+          ],
+          "einschaetzung": "Finnische Regierungsangaben, berichtet von ZDFheute und dpa; die abschließende Untersuchung steht noch aus.",
+          "quellen": [
+            {"name": "ZDFheute", "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"},
+            {"name": "Tagesspiegel (dpa)", "url": "https://www.tagesspiegel.de/internationales/dpa-herkunft-unklar-finnische-luftwaffe-schiesst-unbekanntes-flugobjekt-ab-16450562.html"}
+          ]
+        },
+        {
+          "titel": "Bangladesch: Heute könnte Hasina an der Grenze stehen",
+          "kurz": "Die gestürzte Regierungschefin will aus Indien zurückkehren. Ihre Partei ruft zu einem <b>48-Stunden-„Lockdown“</b> auf, die Regierung droht mit sofortiger Festnahme.",
+          "bewertung": "vorsicht",
+          "orte": [{"name": "Grenzübergang Benapole", "suche": "Benapole Land Port Bangladesh"}],
+          "lang": [
+            "Ein Mitarbeiter hatte den Samstag als Rückkehrtag genannt, ihr Sprecher sagte aber, das sei nicht ihre offizielle Linie. Die Awami League kündigte für Samstag und Sonntag einen landesweiten Stillstand an, ohne ein Datum zu bestätigen. Am Übergang Benapole versperren Sandsäcke die Zufahrt, Bambusstangen sollen Hubschrauberlandungen verhindern.",
+            "Gegen Hasina besteht ein Todesurteil, in Abwesenheit verhängt wegen der Niederschlagung der Proteste 2024. Die Regierung verweigert ihr einen Pass und spricht von Tausenden Sicherheitskräften im Einsatz. Indien erklärt, ohne Reisedokumente aus Bangladesch gehe es nicht."
+          ],
+          "einschaetzung": "Al Jazeera und indische Medien berichten übereinstimmend über die Vorbereitungen; ob Hasina tatsächlich kommt, ist völlig offen.",
+          "quellen": [
+            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return"},
+            {"name": "The Tribune", "url": "https://www.tribuneindia.com/news/awami-league-protest/awami-league-calls-two-day-lockdown-in-bangladesh-amid-tensions-over-sheikh-hasinas-return-plan"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Katastrophen, ein Virus und ein Flughafen.",
+          "liste": [
+            "<b>Peru:</b> Nach der Schlammlawine in der Provinz Puno zählt die Staatsanwaltschaft <b>64 Tote</b>, Dutzende werden noch vermisst. Die Angaben der Behörden weichen voneinander ab.",
+            "<b>China:</b> Drei Mers-Fälle in Ürümqi geben Rätsel auf, eine Patientin starb. Virologe Drosten sieht <b>keinen Grund für Panik</b>, die EU-Gesundheitsbehörde ECDC ein geringes Risiko.",
+            "<b>Nigeria:</b> In Calabar starben bei einem Gedränge um eine angebliche Reisausgabe mindestens <b>19 Menschen</b>. Eine Verteilung gab es gar nicht.",
+            "<b>Libyen:</b> Der Flughafen von Tripolis ist nach mehr als <b>zwölf Jahren</b> wieder in Betrieb.",
+            "<b>Vatikan:</b> Papst Leo XIV. erinnerte im Segen Urbi et Orbi an Kinder in der Ukraine, in Gaza und im Sudan."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "San Gabán, Peru", "suche": "San Gabán Puno Peru"}, {"name": "Ürümqi", "suche": "Ürümqi China"}, {"name": "Calabar", "suche": "Calabar Nigeria"}],
+          "einschaetzung": "Agenturmeldungen; die Opferzahlen in Peru und Nigeria können sich noch ändern.",
+          "quellen": [
+            {"name": "The Rio Times: Peru", "url": "https://www.riotimesonline.com/peru-san-gaban-mudslide-toll-54-missing-2026/"},
+            {"name": "ZDFheute: Mers", "url": "https://www.zdfheute.de/panorama/china-mers-infektionen-drosten-who-100.html"},
+            {"name": "ZDFheute: Papst", "url": "https://www.zdfheute.de/panorama/papst-leo-weihnachtspredigt-ki-gefahren-100.html"},
+            {"name": "ZDFheute Newsticker", "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "meldungen": [
+        {
+          "titel": "Boxing Day: Sieben Spiele, City muss nach Newcastle",
+          "kurz": "Die Premier League spielt am zweiten Feiertag wieder groß auf. Höhepunkt ist <b>Newcastle gegen Manchester City</b> um 21 Uhr deutscher Zeit.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "St James' Park", "suche": "St James' Park Newcastle"}, {"name": "MKM Stadium Hull", "suche": "MKM Stadium Hull"}],
+          "lang": [
+            "Los geht es um 13.30 Uhr mit Aston Villa gegen Leeds, um 16 Uhr folgen vier Partien, darunter Everton gegen Sunderland und Tottenham gegen Bournemouth. Um 18.30 Uhr empfängt Hull City den FC Liverpool.",
+            "Tabellenführer Arsenal hat sechs Punkte Vorsprung auf City und spielt heute nicht. Am anderen Ende steht ausgerechnet <b>Manchester United</b>: Mit 11 Punkten aus 16 Spielen sind die Red Devils Letzter."
+          ],
+          "einschaetzung": "Spielplan von der Premier League, Tabelle aus dem Live-Datendienst.",
+          "quellen": [
+            {"name": "Premier League", "url": "https://www.premierleague.com/en/news/4713230"}
+          ]
+        },
+        {
+          "titel": "NFL an Weihnachten: Bears in den Playoffs, Bills drehen spät auf",
+          "kurz": "Chicago schlug Green Bay <b>21:19</b> und hat das Playoff-Ticket sicher. Buffalo gewann in Denver <b>24:20</b> und bleibt die Nummer eins der AFC.",
+          "bewertung": "gesichert",
+          "orte": [{"name": "Soldier Field", "suche": "Soldier Field Chicago"}, {"name": "Empower Field Denver", "suche": "Empower Field at Mile High Denver"}],
+          "lang": [
+            "Für die Packers wird es nach der knappen Niederlage im Rennen um die Endrunde eng. In Denver sorgte Buffalo erst in der Schlussphase für die Entscheidung. Schon an Heiligabend hatten die Texans in Philadelphia mit <b>17:13</b> gewonnen.",
+            "Das dritte Weihnachtsspiel lief bei Redaktionsschluss noch: Die Rams führten in Seattle im zweiten Viertel 7:3. Für Los Angeles geht es um die Playoff-Chance."
+          ],
+          "einschaetzung": "Ergebnisse aus dem Live-Datendienst, bestätigt durch NBC Sports, Yahoo Sports und CBS Sports.",
+          "quellen": [
+            {"name": "NBC Sports", "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-come-through-late-beat-broncos-24-20"},
+            {"name": "Yahoo Sports", "url": "https://sports.yahoo.com/nfl/live/bears-packers-score-live-updates-highlights-stats-week-16-christmas-day-163759082.html"},
+            {"name": "NFL.com", "url": "https://www.nfl.com/news/christmas-tripleheader-what-we-learned-from-packers-bears-bills-broncos-rams-seahawks"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Was in Hannover und anderswo ansteht.",
+          "liste": [
+            "<b>Scorpions:</b> Der Oberliga-Spitzenreiter spielt heute um <b>20 Uhr</b> bei den Black Dragons Erfurt, am Montag kommt Herne nach Mellendorf.",
+            "<b>Hannover 96:</b> Nach dem Sieg gegen Kaiserslautern ist Urlaub. Trainingsstart am <b>2. Januar</b>, ab 3. Januar Trainingslager in Belek, am 15. Januar geht es in Bielefeld weiter.",
+            "<b>Recken:</b> Nach sieben Spielen ohne Sieg Winterpause bis zum <b>14. Februar</b>.",
+            "<b>Darts-WM:</b> Ab Sonntag wird im Ally Pally wieder geworfen, Martin Schindler spielt um <b>20.15 Uhr</b> gegen Krzysztof Ratajski.",
+            "<b>Cricket:</b> In Melbourne läuft der traditionelle Boxing-Day-Test zwischen Australien und Neuseeland."
+          ],
+          "bewertung": "gesichert",
+          "orte": [{"name": "Eissporthalle Erfurt", "suche": "Eissporthalle Erfurt"}],
+          "einschaetzung": "Termine aus Vereins- und Ligaplänen.",
+          "quellen": [
+            {"name": "Hannover 96: Winterfahrplan", "url": "https://www.hannover96.de/newscenter/news/details/37730-trainingslager-im-winter-hannover-96-kehrt-nach-belek-zurueck.html"},
+            {"name": "Sportschau: 96 gegen Kaiserslautern", "url": "https://www.sportschau.de/regional/ndr/hannover-96-gewinnt-voellig-verruecktes-spiel-gegen-kaiserslautern,hannover-1470.html"},
+            {"name": "radio hannover: Recken", "url": "https://www.radio-hannover.de/hannover-news/recken-weiter-sieglos-unentschieden-in-hamburg"},
+            {"name": "Sportschau: Darts-Spielplan", "url": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "hinweis": "Reddit (r/hannover, r/de) war für uns heute nicht erreichbar.",
+      "trends": [
+        {"begriff": "symptome neue corona variante", "volumen": "20000+", "anlass": "PJ.2.1 „Perijove“ breitet sich aus"},
+        {"begriff": "seahawks – rams", "volumen": "2000+", "anlass": "NFL-Spiel in der Weihnachtsnacht"},
+        {"begriff": "aus vs nz", "volumen": "500+", "anlass": "Boxing-Day-Test in Melbourne"},
+        {"begriff": "braunschweig schüsse", "volumen": "200+", "anlass": "Mann vor Fitnessstudio angeschossen"},
+        {"begriff": "markt", "volumen": "200+", "anlass": "Welche Weihnachtsmärkte noch offen sind"},
+        {"begriff": "nfl spielplan", "volumen": "200+", "anlass": "Football an allen Feiertagen"},
+        {"begriff": "die gentlemen bitten zur kasse im tv", "volumen": "100+", "anlass": "Krimi-Klassiker im NDR"},
+        {"begriff": "timberwolves – thunder", "volumen": "100+", "anlass": "NBA am Weihnachtsabend"}
+      ],
+      "meldungen": [
+        {
+          "titel": "Gentlemen-Gauner zwischen den Jahren",
+          "kurz": "Der NDR zeigt den Dreiteiler von 1966 über die Feiertage. Der letzte Teil läuft heute um <b>22.45 Uhr</b>.",
+          "bewertung": "gesichert",
+          "lang": [
+            "In „Die Gentlemen bitten zur Kasse“ spielt Horst Tappert, später als „Derrick“ bekannt, den Kopf einer Bande, die einen Postzug ausraubt und gut 2,6 Millionen Pfund erbeutet. Vorbild war der britische Postzugraub von 1963, der Stoff wurde damals zum Straßenfeger.",
+            "Im Finale „Die Bande löst sich auf“ zerstreiten sich die Täter, und die Polizei holt einen nach dem anderen ein. Wer die ersten Teile verpasst hat, findet die Reihe in der ARD-Mediathek."
+          ],
+          "einschaetzung": "Sendetermin laut Programmzeitschrift TV Movie und ARD-Mediathek; kurzfristige Programmänderungen sind möglich.",
+          "quellen": [
+            {"name": "TV Movie", "url": "https://www.tvmovie.de/tv/die-gentlemen-bitten-zur-kasse-die-bande-loest-sich-auf-epg-240159382"},
+            {"name": "ARD Mediathek", "url": "https://www.ardmediathek.de/tv-programm/6b062d889099c42c1e103d3f"}
+          ]
+        },
+        {
+          "titel": "Kurz notiert",
+          "kurz": "Wonach Deutschland an Weihnachten sucht.",
+          "liste": [
+            "<b>Corona:</b> Mit Abstand meistgesucht ist die neue Variante, mehr dazu im Ressort Deutschland. Eigene typische Symptome sind bisher <b>nicht beschrieben</b>.",
+            "<b>Glühwein danach:</b> Viele fragen, welche Weihnachtsmärkte nach dem Fest noch offen haben. In Hannover sind es das Roncalli-Dorf und die Pyramide am Kröpcke.",
+            "<b>NFL:</b> Football läuft rund um die Feiertage fast täglich, heute Nacht um <b>22.30 Uhr</b> Bengals bei den Colts.",
+            "<b>Cricket:</b> Der Boxing-Day-Test im Melbourne Cricket Ground lockt auch in Deutschland Suchende an."
+          ],
+          "bewertung": "plausibel",
+          "einschaetzung": "Aus den Anlässen im Google-Trends-Feed; die Volumen sind grobe Richtwerte.",
+          "quellen": [
+            {"name": "Google Trends DE", "url": "https://trends.google.com/trending?geo=DE"},
+            {"name": "Travelbook: Märkte nach Weihnachten", "url": "https://www.travelbook.de/service/weihnachten-vorbei-diese-weihnachtsmaerkte-bleiben-geoeffnet-6b291b5df553008fdbbe0163"}
+          ]
+        }
+      ]
+    }
+  ],
+  "faktencheck": [
+    "<b>Nachtrag:</b> Gestern stand das NFL-Spiel Texans gegen Eagles noch aus. Endstand: <b>17:13 für Houston</b>.",
+    "<b>Hasina:</b> Ein Mitarbeiter nannte den Samstag, ihr Sprecher distanzierte sich davon. Dass sie heute einreist, ist <b>nicht bestätigt</b>.",
+    "<b>Feuerpause:</b> Die Zahlen zu Verstößen kommen von Kiew und Moskau selbst, unabhängig geprüft sind sie nicht.",
+    "<b>Peru:</b> Staatsanwaltschaft (64), Zivilschutz (61) und Regionalbehörde (54) nennen unterschiedliche Opferzahlen, auch die Zahl der Vermissten ist unsicher."
+  ],
+  "woche": [
+    {"wann": "Sa 26. Dez", "titel": "Mild, trocken, Boxing Day", "text": "Wolkig, kaum Regen, <b>8 bis 13 Grad</b>, schwacher Südwestwind. Roncalli-Dorf wieder offen, Pyramide am Kröpcke <b>13–18 Uhr</b>. Premier League ab <b>13.30 Uhr</b>, <b>21 Uhr</b> Newcastle – City. <b>20 Uhr:</b> Black Dragons Erfurt – Scorpions. <b>22.45 Uhr:</b> „Die Gentlemen bitten zur Kasse“ im NDR."},
+    {"wann": "So 27. Dez", "titel": "Kühler, Darts kehrt zurück", "text": "Wolkig, höchstens <b>9 Grad</b>, Böen bis 30 km/h. Pyramide am Kröpcke wieder bis 21 Uhr. <b>20.15 Uhr:</b> Darts-WM, Schindler – Ratajski. NFL ab 19 Uhr mit sechs Spielen."},
+    {"wann": "Mo 28. bis Do 31. Dez", "titel": "Schauer, Wind, Silvester", "text": "Täglich Schauer bei <b>9 Grad</b>, Böen bis 46 km/h, Silvester nur noch 7 Grad. <b>Mo, 13.45 Uhr:</b> Springer – Soutar; abends Scorpions – Herne. <b>Di, ca. 15.15 Uhr:</b> Hopp – Chisnall. <b>Mi:</b> Letzter Tag im Roncalli-Dorf, <b>20.15 Uhr</b> Tatort-Vorführung am Maschsee. <b>Do ab 20 Uhr:</b> Böllerverbot in der City; Feuerpause in der Ukraine angekündigt."}
+  ]
+}
